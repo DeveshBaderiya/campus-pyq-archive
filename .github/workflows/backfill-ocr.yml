@@ -31,7 +31,7 @@ jobs:
       - name: Install OCRmyPDF & Tesseract
         run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr ghostscript qpdf poppler-utils
+          sudo apt-get install -y tesseract-ocr ghostscript qpdf poppler-utils libxml2-dev libxslt1-dev
           pip install -r pipeline/requirements-ci.txt
           pip install -e ./pipeline --no-deps
       - name: Run shard OCR & upload Releases
