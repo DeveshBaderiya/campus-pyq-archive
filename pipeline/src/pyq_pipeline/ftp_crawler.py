@@ -235,12 +235,13 @@ class ResilientFTPClient:
         self.user = user
         self.password = password
         self.timeout = timeout
+        self.encoding = "utf-8"
         self._ftp: ftplib.FTP | None = None
 
     def connect(self) -> str:
         self.close()
         ftp = ftplib.FTP(timeout=self.timeout)
-        ftp.encoding = "utf-8"
+        ftp.encoding = self.encoding
         welcome = ftp.connect(self.host, self.port, timeout=self.timeout)
         ftp.login(self.user, self.password)
         ftp.set_pasv(True)
@@ -281,9 +282,9 @@ class ResilientFTPClient:
                 return entries
             except _FTP_LIST_ERRORS as exc:
                 last_err = exc
-                if isinstance(exc, UnicodeDecodeError) and self._ftp is not None:
-                    self._ftp.encoding = "latin-1"
-                elif attempt < retries - 1:
+                if isinstance(exc, UnicodeDecodeError):
+                    self.encoding = "latin-1"
+                if attempt < retries - 1:
                     self.close()
         raise RuntimeError(f"Failed listing FTP directory {remote_dir}: {last_err}")
 

@@ -47,6 +47,23 @@ def test_ftp_download_retries_when_initial_connection_fails(tmp_path, monkeypatc
     assert attempts == 2
 
 
+def test_ftp_listing_reconnects_with_latin1_after_decode_error(monkeypatch):
+    first_ftp = Mock()
+    first_ftp.retrlines.side_effect = UnicodeDecodeError(
+        "utf-8", b"\x96", 0, 1, "invalid start byte"
+    )
+    second_ftp = Mock()
+    clients = iter([first_ftp, second_ftp])
+    monkeypatch.setattr(ftplib, "FTP", lambda timeout: next(clients))
+    client = ResilientFTPClient("example.invalid", timeout=1)
+
+    assert client.list_dir("/", retries=2) == []
+
+    assert second_ftp.encoding == "latin-1"
+    second_ftp.retrlines.assert_called_once()
+    client.close()
+
+
 def test_parse_iis_list_lines():
     dir_line = "05-02-26  02:50PM       <DIR>          B. E"
     file_line = "03-25-15 01:56PM               209682  DATA STRUCTURE AND PROGRAM DESIGN.pdf"
