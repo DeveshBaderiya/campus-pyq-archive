@@ -26,6 +26,27 @@ def test_ftp_client_handles_ftp_errors_in_listing_and_download(tmp_path):
         client.download_file("/missing.pdf", tmp_path / "missing.pdf", retries=1)
 
 
+def test_ftp_download_retries_when_initial_connection_fails(tmp_path, monkeypatch):
+    ftp = Mock()
+    ftp.retrbinary.side_effect = lambda _command, write, blocksize: write(b"pdf")
+    client = ResilientFTPClient("example.invalid", timeout=1)
+    attempts = 0
+
+    def connect():
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            raise TimeoutError("temporary connection timeout")
+        client._ftp = ftp
+
+    monkeypatch.setattr(client, "connect", connect)
+
+    output = client.download_file("/paper.pdf", tmp_path / "paper.pdf", retries=2)
+
+    assert output.read_bytes() == b"pdf"
+    assert attempts == 2
+
+
 def test_parse_iis_list_lines():
     dir_line = "05-02-26  02:50PM       <DIR>          B. E"
     file_line = "03-25-15 01:56PM               209682  DATA STRUCTURE AND PROGRAM DESIGN.pdf"

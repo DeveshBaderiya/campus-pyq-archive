@@ -284,7 +284,7 @@ class ResilientFTPClient:
                 if isinstance(exc, UnicodeDecodeError) and self._ftp is not None:
                     self._ftp.encoding = "latin-1"
                 elif attempt < retries - 1:
-                    self.connect()
+                    self.close()
         raise RuntimeError(f"Failed listing FTP directory {remote_dir}: {last_err}")
 
     def download_file(self, remote_path: str, local_path: Path, retries: int = 3) -> Path:
@@ -303,7 +303,7 @@ class ResilientFTPClient:
                 if tmp_path.exists():
                     tmp_path.unlink(missing_ok=True)
                 if attempt < retries - 1:
-                    self.connect()
+                    self.close()
         raise RuntimeError(f"Failed downloading {remote_path}: {last_err}")
 
     def walk_pdfs(

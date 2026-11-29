@@ -194,7 +194,6 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     texts_by_program: dict[str, dict[str, list[str]]] = {}
 
     try:
-        client.connect()
         with tempfile.TemporaryDirectory() as tmp_dir_str:
             tmp_dir = Path(tmp_dir_str)
             for item in shard_items:
