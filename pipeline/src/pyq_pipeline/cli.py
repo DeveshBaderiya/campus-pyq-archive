@@ -22,7 +22,12 @@ from .ftp_crawler import (
     save_manifest,
 )
 from .metadata import extract_paper_metadata
-from .notifier import read_github_gist_json, send_change_email, update_github_gist
+from .notifier import (
+    read_github_gist_json,
+    send_change_email,
+    send_github_issue_alert,
+    update_github_gist,
+)
 from .ocr_worker import process_pdf
 from .question_ai import split_questions
 from .release_sync import upload_pdf_to_release
@@ -138,25 +143,38 @@ def cmd_notify(args: argparse.Namespace, config: PipelineConfig) -> int:
     if status.get("diff_hash") and status["diff_hash"] == last_hash:
         print(f"Diff hash {last_hash} already notified; skipping duplicate email.")
         return 0
-    if not os.getenv("SMTP_USER") or not os.getenv("SMTP_PASS"):
-        print("SMTP_USER/SMTP_PASS not set; skipping email.")
-        return 0
+    if os.getenv("SMTP_USER") and os.getenv("SMTP_PASS"):
+        send_change_email(
+            status=status,
+            added=diff_data.get("added", []),
+            modified=diff_data.get("modified", []),
+            removed=diff_data.get("removed", []),
+            site_url=args.site_url,
+            repo_url=f"https://github.com/{config.github_repo}",
+        )
+        print(f"Sent SMTP alert email for diff_hash={status.get('diff_hash')}")
+    else:
+        gh_token = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or ""
+        if not gh_token:
+            print("Neither SMTP_PASS nor GH_TOKEN set; skipping notification.")
+            return 0
+        issue_url = send_github_issue_alert(
+            repo=config.github_repo,
+            token=gh_token,
+            status=status,
+            added=diff_data.get("added", []),
+            modified=diff_data.get("modified", []),
+            removed=diff_data.get("removed", []),
+            site_url=args.site_url,
+        )
+        print(f"Created zero-password GitHub Issue alert: {issue_url}")
 
-    send_change_email(
-        status=status,
-        added=diff_data.get("added", []),
-        modified=diff_data.get("modified", []),
-        removed=diff_data.get("removed", []),
-        site_url=args.site_url,
-        repo_url=f"https://github.com/{config.github_repo}",
-    )
     if gist_id and os.getenv("GIST_TOKEN") and status.get("diff_hash"):
         update_github_gist(
             gist_id,
             os.environ["GIST_TOKEN"],
             {"notified-state.json": {"last_notified_hash": status["diff_hash"]}},
         )
-    print(f"Sent alert email for diff_hash={status.get('diff_hash')}")
     return 0
 
 

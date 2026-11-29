@@ -1,4 +1,4 @@
-"""Email notification (Gmail SMTP) and GitHub Gist status publisher for FTP changes."""
+"""Zero-password GitHub Issue alerts, optional SMTP email, and GitHub Gist status publisher."""
 
 from __future__ import annotations
 
@@ -48,6 +48,71 @@ def update_github_gist(gist_id: str, token: str, files_map: dict[str, dict]) -> 
             raise RuntimeError(f"Gist update failed with HTTP {resp.status}")
 
 
+def format_change_summary(
+    status: dict,
+    added: list[dict],
+    modified: list[dict],
+    removed: list[str],
+    site_url: str,
+    repo_url: str,
+) -> tuple[str, str]:
+    """Build consistent subject and body text for both email and GitHub Issue alerts."""
+    subject = f"[PYQ Watcher] {len(added)} new / {len(modified)} updated files on FTP"
+    added_lines = "\n".join(f"- `+` `{item['ftp_path']}` ({item['size']} bytes)" for item in added[:50])
+    mod_lines = "\n".join(f"- `~` `{item['ftp_path']}` ({item['size']} bytes)" for item in modified[:30])
+    rem_lines = "\n".join(f"- `-` `{path}`" for path in removed[:30])
+
+    body = f"""New PYQ FTP changes detected on `{status.get('host')}`.
+
+- **Checked at:** {status.get('checked_at')}
+- **Diff hash:** `{status.get('diff_hash')}`
+- **Added:** {len(added)} | **Modified:** {len(modified)} | **Removed:** {len(removed)}
+
+### Added files (showing up to 50)
+{added_lines or '- (none)'}
+
+### Modified files (showing up to 30)
+{mod_lines or '- (none)'}
+
+### Removed files (showing up to 30)
+{rem_lines or '- (none)'}
+
+- Live site: {site_url}
+- Actions: {repo_url}/actions
+"""
+    return subject, body
+
+
+def send_github_issue_alert(
+    repo: str,
+    token: str,
+    status: dict,
+    added: list[dict],
+    modified: list[dict],
+    removed: list[str],
+    site_url: str,
+) -> str:
+    """Open a GitHub Issue assigned to the repo owner (triggers GitHub's zero-password email alert)."""
+    repo_url = f"https://github.com/{repo}"
+    title, body = format_change_summary(status, added, modified, removed, site_url, repo_url)
+    owner = repo.split("/", 1)[0]
+    payload = json.dumps({"title": title, "body": body, "assignees": [owner]}).encode("utf-8")
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/issues",
+        data=payload,
+        method="POST",
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "User-Agent": "campus-pyq-watcher",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        res_data = json.loads(resp.read().decode("utf-8"))
+        return str(res_data.get("html_url", ""))
+
+
 def send_change_email(
     status: dict,
     added: list[dict],
@@ -61,33 +126,9 @@ def send_change_email(
     smtp_pass = os.environ["SMTP_PASS"]
     notify_email = os.getenv("NOTIFY_EMAIL", smtp_user)
 
-    added_lines = "\n".join(f"  + {item['ftp_path']} ({item['size']} bytes)" for item in added[:50])
-    mod_lines = "\n".join(f"  ~ {item['ftp_path']} ({item['size']} bytes)" for item in modified[:30])
-    rem_lines = "\n".join(f"  - {path}" for path in removed[:30])
-
-    body = f"""New PYQ FTP changes detected on {status.get('host')}!
-
-Checked at: {status.get('checked_at')}
-Diff hash:  {status.get('diff_hash')}
-Added:      {len(added)}
-Modified:   {len(modified)}
-Removed:    {len(removed)}
-
-Added files (showing up to 50):
-{added_lines or '  (none)'}
-
-Modified files (showing up to 30):
-{mod_lines or '  (none)'}
-
-Removed files (showing up to 30):
-{rem_lines or '  (none)'}
-
-Live site: {site_url}
-Actions:   {repo_url}/actions
-"""
-
+    subject, body = format_change_summary(status, added, modified, removed, site_url, repo_url)
     msg = EmailMessage()
-    msg["Subject"] = f"[PYQ Watcher] {len(added)} new / {len(modified)} updated files on FTP"
+    msg["Subject"] = subject
     msg["From"] = smtp_user
     msg["To"] = notify_email
     msg.set_content(body)

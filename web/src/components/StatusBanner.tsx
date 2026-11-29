@@ -81,14 +81,14 @@ export function StatusBanner() {
   }
 
   let pillClass = "status-pill";
-  let label = "Checking FTP watcher...";
-  if (status) {
+  let label = "Awaiting first FTP check...";
+  if (status && typeof status.accessible === "boolean" && Boolean(status.checked_at)) {
     if (!status.accessible) {
       pillClass = "status-pill err";
       label = `FTP Unreachable (${formatRelative(status.checked_at)})`;
     } else if (status.changed) {
       pillClass = "status-pill warn";
-      label = `FTP Online · ${status.added_count + status.modified_count} new/updated files (Maintainer emailed)`;
+      label = `FTP Online · ${status.added_count + status.modified_count} new/updated files (Maintainer notified)`;
     } else {
       pillClass = "status-pill ok";
       label = `FTP Online (${status.remote_count} PDFs) · Up to date · ${formatRelative(status.checked_at)}`;

@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
   actions: write
+  issues: write
 
 jobs:
   check-and-notify:
@@ -35,9 +36,10 @@ jobs:
               out.write(f"diff_hash={data['diff_hash']}\n")
           EOF
         shell: bash
-      - name: Send Gmail SMTP alert if changed
+      - name: Notify owner on change (zero-password GitHub Issue or optional SMTP)
         if: steps.ftp.outputs.changed == 'true'
         env:
+          GH_TOKEN: ${{ github.token }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
