@@ -312,10 +312,34 @@ class ResilientFTPClient:
         roots: Iterable[str] = ("/",),
         extensions: set[str] = SUPPORTED_EXTENSIONS,
         on_dir: Callable[[str], None] | None = None,
+        partition: tuple[int, int] | None = None,
     ) -> list[RemoteEntry]:
-        queue = list(roots)
+        """Walk roots, optionally assigning each immediate entry and its subtree to one shard."""
+        queue: list[str] = []
         visited: set[str] = set()
         files: list[RemoteEntry] = []
+
+        if partition is None:
+            queue.extend(roots)
+        else:
+            shard_index, shard_count = partition
+            if shard_count < 1 or not 0 <= shard_index < shard_count:
+                raise ValueError("Invalid FTP crawl shard")
+            for root in roots:
+                if root in visited:
+                    continue
+                visited.add(root)
+                if on_dir is not None:
+                    on_dir(root)
+                for entry in self.list_dir(root):
+                    digest = hashlib.sha256(entry.ftp_path.encode("utf-8")).digest()
+                    bucket = int.from_bytes(digest[:8], "big")
+                    if bucket % shard_count != shard_index:
+                        continue
+                    if entry.is_dir:
+                        queue.append(entry.ftp_path)
+                    elif Path(entry.name).suffix.lower() in extensions:
+                        files.append(entry)
 
         while queue:
             current = queue.pop(0)
@@ -393,7 +417,11 @@ def compute_diff(
     )
 
 
-def crawl_with_fallback(config: PipelineConfig, roots: tuple[str, ...] = ("/",)) -> tuple[str, list[RemoteEntry]]:
+def crawl_with_fallback(
+    config: PipelineConfig,
+    roots: tuple[str, ...] = ("/",),
+    partition: tuple[int, int] | None = None,
+) -> tuple[str, list[RemoteEntry]]:
     """Try primary FTP host first, falling back to campus LAN IP if configured."""
     hosts = [config.ftp_host]
     if config.ftp_fallback_host and config.ftp_fallback_host != config.ftp_host:
@@ -410,7 +438,7 @@ def crawl_with_fallback(config: PipelineConfig, roots: tuple[str, ...] = ("/",))
         )
         try:
             client.connect()
-            files = client.walk_pdfs(roots=roots)
+            files = client.walk_pdfs(roots=roots, partition=partition)
             return host, files
         except Exception as exc:
             errors.append(f"{host}: {exc}")

@@ -175,8 +175,9 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     manifest = load_manifest(config.manifest_path)
     records = manifest.get("records", {})
     roots = _parse_roots(args)
+    partition = (args.shard_index, args.shard_count) if args.limit == 0 and args.shard_count > 1 else None
 
-    used_host, remote_entries = crawl_with_fallback(config, roots=roots)
+    used_host, remote_entries = crawl_with_fallback(config, roots=roots, partition=partition)
     pending = []
     for entry in remote_entries:
         prev = records.get(entry.ftp_path)
@@ -186,7 +187,10 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     if args.limit > 0:
         pending = pending[: args.limit]
 
-    shard_items = [e for idx, e in enumerate(pending) if idx % args.shard_count == args.shard_index]
+    if partition is None:
+        shard_items = [e for idx, e in enumerate(pending) if idx % args.shard_count == args.shard_index]
+    else:
+        shard_items = pending
     print(f"Host={used_host} Total pending={len(pending)} Shard {args.shard_index}/{args.shard_count} items={len(shard_items)}")
 
     client = ResilientFTPClient(host=used_host, port=config.ftp_port, user=config.ftp_user, password=config.ftp_password, timeout=config.ftp_timeout)

@@ -64,6 +64,30 @@ def test_ftp_listing_reconnects_with_latin1_after_decode_error(monkeypatch):
     client.close()
 
 
+def test_walk_pdfs_partitions_root_entries_without_duplicates(monkeypatch):
+    listings = {
+        "/": [
+            RemoteEntry("/A", 0, "", "A", True),
+            RemoteEntry("/B", 0, "", "B", True),
+            RemoteEntry("/root.pdf", 10, "", "root.pdf"),
+        ],
+        "/A": [RemoteEntry("/A/a.pdf", 10, "", "a.pdf")],
+        "/B": [RemoteEntry("/B/b.pdf", 10, "", "b.pdf")],
+    }
+    results = []
+
+    for shard_index in range(2):
+        client = ResilientFTPClient("example.invalid")
+        monkeypatch.setattr(client, "list_dir", lambda path: listings[path])
+        results.extend(
+            entry.ftp_path
+            for entry in client.walk_pdfs(partition=(shard_index, 2))
+        )
+
+    assert sorted(results) == ["/A/a.pdf", "/B/b.pdf", "/root.pdf"]
+    assert len(results) == len(set(results))
+
+
 def test_parse_iis_list_lines():
     dir_line = "05-02-26  02:50PM       <DIR>          B. E"
     file_line = "03-25-15 01:56PM               209682  DATA STRUCTURE AND PROGRAM DESIGN.pdf"
