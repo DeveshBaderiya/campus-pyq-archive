@@ -1,0 +1,60 @@
+{
+  "course_slug": "project-management",
+  "course_code": "24SM50TH1180",
+  "course_name": "Project Management",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management",
+      "hours": null,
+      "topics": [
+        "Project Management Concepts Characteristics of a project",
+        "Need for project management",
+        "Roles of project managers",
+        "Project Life Cycle",
+        "Developing a Project Plan Work Breakdown Structure"
+      ],
+      "raw_text": "Project Management Concepts Characteristics of a project, Need for project management, Roles of project managers, Project Life Cycle. Developing a Project Plan Work Breakdown Structure,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Scheduling and Network Analysis and Risk Management",
+      "hours": null,
+      "topics": [
+        "Developing the project network Activities: Sequencing, Duration and Scheduling, CPM/PERT",
+        "Use of Project Management Software",
+        "Project Risk Management Risk Management Process",
+        "Risk Identification",
+        "Risk Assessment",
+        "Risk Response Development & Risk Response Control"
+      ],
+      "raw_text": "Developing the project network Activities: Sequencing, Duration and Scheduling, CPM/PERT. Use of Project Management Software. Project Risk Management Risk Management Process, Risk Identification, Risk Assessment, Risk Response Development & Risk Response Control"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sustainable Project Management",
+      "hours": null,
+      "topics": [
+        "Green Energy initiatives",
+        "Waste Management and Recycling programmes",
+        "Sustainable Infrastructure"
+      ],
+      "raw_text": "Green Energy initiatives, Waste Management and Recycling programmes, Sustainable Infrastructure."
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Performance and Closure",
+      "hours": null,
+      "topics": [
+        "Project Performance",
+        "Evaluation & Closure Structure of Project Monitoring Information System",
+        "Project Control process",
+        "Monitoring Time performance through Gantt chart",
+        "Types of Project Closure",
+        "Wrap-up Closure Activities"
+      ],
+      "raw_text": "Project Performance, Evaluation & Closure Structure of Project Monitoring Information System, Project Control process, Monitoring Time performance through Gantt chart, Types of Project Closure. Wrap-up Closure Activities."
+    }
+  ]
+}

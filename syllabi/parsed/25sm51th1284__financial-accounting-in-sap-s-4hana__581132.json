@@ -1,0 +1,67 @@
+{
+  "course_slug": "financial-accounting-in-sap-s-4hana",
+  "course_code": "25SM51TH1284",
+  "course_name": "Financial Accounting in SAP S/4HANA",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Organizational Structures",
+      "hours": null,
+      "topics": [
+        "Lesson: Assigning a Chart of Accounts and a Chart of Depreciation to a Company Code Lesson: Assigning Management Accounting Objects to Fixed Assets Lesson: Defining How Depreciation Areas Post to the General Ledger Lesson: Understanding the Importance of Asset Classes in Fixed Assets"
+      ],
+      "raw_text": "Lesson: Assigning a Chart of Accounts and a Chart of Depreciation to a Company Code Lesson: Assigning Management Accounting Objects to Fixed Assets Lesson: Defining How Depreciation Areas Post to the General Ledger Lesson: Understanding the Importance of Asset Classes in Fixed Assets"
+    },
+    {
+      "unit_number": 2,
+      "title": "Master Data",
+      "hours": null,
+      "topics": [
+        "Lesson: Explaining the Components of an Asset Class Lesson: Creating and Changing Master Data in Asset Accounting Lesson: Carrying Out Mass Changes to Asset Master Data Using a Worklist"
+      ],
+      "raw_text": "Lesson: Explaining the Components of an Asset Class Lesson: Creating and Changing Master Data in Asset Accounting Lesson: Carrying Out Mass Changes to Asset Master Data Using a Worklist"
+    },
+    {
+      "unit_number": 3,
+      "title": "Asset Transactions",
+      "hours": null,
+      "topics": [
+        "Lesson: Processing Acquisitions Lesson: Posting Non-Integrated Asset Acquisitions and Understanding the Integration with Materials Management Lesson: Posting Integrated and Non-Integrated Asset Retirements Lesson: Performing Transfers Within Company Code and Intercompany Asset Transfers Lesson: Representing",
+        "Distributing",
+        "and Settling Assets Under Construction Lesson: Entering and Analyzing Unplanned Depreciation"
+      ],
+      "raw_text": "Lesson: Processing Acquisitions Lesson: Posting Non-Integrated Asset Acquisitions and Understanding the Integration with Materials Management Lesson: Posting Integrated and Non-Integrated Asset Retirements Lesson: Performing Transfers Within Company Code and Intercompany Asset Transfers Lesson: Representing, Distributing, and Settling Assets Under Construction Lesson: Entering and Analyzing Unplanned Depreciation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Periodic Processing and Valuation",
+      "hours": null,
+      "topics": [
+        "Lesson: Defining Depreciation Areas",
+        "Keys",
+        "Calculation",
+        "and Posting Lesson: Executing Programs for Fiscal Year Change and Year-End Closing in Asset Accounting Lesson: Investment Support Measures Lesson: Parallel Accounting in Asset Accounting"
+      ],
+      "raw_text": "Lesson: Defining Depreciation Areas, Keys, Calculation, and Posting Lesson: Executing Programs for Fiscal Year Change and Year-End Closing in Asset Accounting Lesson: Investment Support Measures Lesson: Parallel Accounting in Asset Accounting"
+    },
+    {
+      "unit_number": 5,
+      "title": "Reporting in Asset Accounting",
+      "hours": null,
+      "topics": [
+        "Lesson: Executing Various Asset Accounting Reports Using SAP List Viewer and Sort Variants Lesson: A basic understanding of the analytics architecture in SAP S/4HANA Lesson: Executing Depreciation and Transaction Simulation Lesson: Understanding the Layout of an Asset History Sheet"
+      ],
+      "raw_text": "Lesson: Executing Various Asset Accounting Reports Using SAP List Viewer and Sort Variants Lesson: A basic understanding of the analytics architecture in SAP S/4HANA Lesson: Executing Depreciation and Transaction Simulation Lesson: Understanding the Layout of an Asset History Sheet"
+    },
+    {
+      "unit_number": 6,
+      "title": "Legacy Data Transfer",
+      "hours": null,
+      "topics": [
+        "Lesson: Entering Legacy Data Part 2"
+      ],
+      "raw_text": "Lesson: Entering Legacy Data Part 2"
+    }
+  ]
+}

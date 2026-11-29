@@ -1,0 +1,87 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "24HS02TH0103",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System",
+      "hours": null,
+      "topics": [
+        "Importance of ancient knowledge",
+        "defining IKS",
+        "Historicity of IKS",
+        "Some unique aspects of IKS"
+      ],
+      "raw_text": "Importance of ancient knowledge, defining IKS, Historicity of IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic corpus",
+      "hours": null,
+      "topics": [
+        "Introduction of Vedas",
+        "four Vedas",
+        "divisions of four Vedas",
+        "six Vedangas",
+        "Distinct features of Vedic life"
+      ],
+      "raw_text": "Introduction of Vedas, four Vedas, divisions of four Vedas, six Vedangas, Distinct features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical systems",
+      "hours": null,
+      "topics": [
+        "Development and unique features",
+        "Vedic schools of philosophy",
+        "Samkhya and Yoga School of philosophy",
+        "Nayay and Vaisesika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "Development and unique features, Vedic schools of philosophy, Samkhya and Yoga School of philosophy, Nayay and Vaisesika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vedic Maths -1",
+      "hours": null,
+      "topics": [
+        "Introduction of Vedic Mathematics",
+        "Bodhyan geometry",
+        "circular functions",
+        "inverse circular functions"
+      ],
+      "raw_text": "Introduction of Vedic Mathematics, Bodhyan geometry, circular functions, inverse circular functions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vedic Maths \u2013 2",
+      "hours": null,
+      "topics": [
+        "Multiplication of polynomials by nikhila\u1e43 and \u016brdhvatiryagbhy\u0101m sutra",
+        "Verification by Gunitasamuccaya\u1e25",
+        "Division of two polynomials using par\u0101vartya yojayet",
+        "HCF and LCM of two polynomials using \u0101dyam\u0101dyen\u0101ntyamantyena and \u0101nur\u016bpye\u1e47a",
+        "Factorization of polynomials up- to degree 3 using \u0101nur\u016bpye\u1e47a",
+        "Lopanasth\u0101pan\u0101bhy\u0101m",
+        "\u0101dyam\u0101dyen\u0101ntyamantyena",
+        "Reference material 1",
+        "Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R",
+        "N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2",
+        "S.C",
+        "Chatterjee and D.M",
+        "Datta",
+        "An introduction to Indian Philosophy",
+        "University of Calcutta",
+        "1984 Syllabus for Semester I",
+        "Tech",
+        "Computer Science & Engineering"
+      ],
+      "raw_text": "Multiplication of polynomials by nikhila\u1e43 and \u016brdhvatiryagbhy\u0101m sutra. Verification by Gunitasamuccaya\u1e25. Division of two polynomials using par\u0101vartya yojayet. HCF and LCM of two polynomials using \u0101dyam\u0101dyen\u0101ntyamantyena and \u0101nur\u016bpye\u1e47a. Factorization of polynomials up- to degree 3 using \u0101nur\u016bpye\u1e47a, Lopanasth\u0101pan\u0101bhy\u0101m, \u0101dyam\u0101dyen\u0101ntyamantyena. Reference material 1. B. Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R. N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2. S.C. Chatterjee and D.M. Datta, An introduction to Indian Philosophy, University of Calcutta, 1984 Syllabus for Semester I, B. Tech. Computer Science & Engineering"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "course_slug": "theory-of-computation",
+  "course_code": "24CS03TH0301",
+  "course_name": "Theory of Computation",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Theory of Computation, Basics of Sets and Relation, Countability and",
+      "hours": null,
+      "topics": [
+        "Diagonalization, Pigeon- hole principle",
+        "Fundamentals of formal languages and grammars, Chomsky hierarchy of languages"
+      ],
+      "raw_text": "Diagonalization, Pigeon- hole principle. Fundamentals of formal languages and grammars, Chomsky hierarchy of languages."
+    },
+    {
+      "unit_number": 2,
+      "title": "Finite Automata, Deterministic finite automata (DFA), Nondeterministic finite",
+      "hours": null,
+      "topics": [
+        "automata (NFA) and equivalence with DFA",
+        "Minimization of finite automata",
+        "NFA with Epsilon Transitions",
+        "Finite Automata with output"
+      ],
+      "raw_text": "automata (NFA) and equivalence with DFA, Minimization of finite automata, NFA with Epsilon Transitions, Finite Automata with output."
+    },
+    {
+      "unit_number": 3,
+      "title": "Regular expressions and Regular languages, Regular grammars and equivalence",
+      "hours": null,
+      "topics": [
+        "with finite automata",
+        "properties of regular languages",
+        "pumping lemma for regular languages",
+        "Context-free grammars (CFG) and language (CFL",
+        "parse trees",
+        "ambiguity in CFG",
+        "Reduction of CFGs",
+        "Chomsky and Greibach normal forms"
+      ],
+      "raw_text": "with finite automata, properties of regular languages, pumping lemma for regular languages, Context-free grammars (CFG) and language (CFL), parse trees, ambiguity in CFG, Reduction of CFGs, Chomsky and Greibach normal forms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Push Down Automata, Deterministic pushdown automata and non-deterministic",
+      "hours": null,
+      "topics": [
+        "pushdown automata",
+        "Acceptance by two methods: Empty stack and Final State",
+        "Equivalence of PDA with CFG",
+        "closure properties of CFLs"
+      ],
+      "raw_text": "pushdown automata, Acceptance by two methods: Empty stack and Final State, Equivalence of PDA with CFG, closure properties of CFLs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Turing Machines, The basic model for Turing machines (TM), Turing recognizable",
+      "hours": null,
+      "topics": [
+        "recursively enumerable) and Turing-decidable (recursive) languages",
+        "variants of Turing machines",
+        "unrestricted grammars and equivalence with Turing machines",
+        "and TMs as enumerators"
+      ],
+      "raw_text": "recursively enumerable) and Turing-decidable (recursive) languages, variants of Turing machines, unrestricted grammars and equivalence with Turing machines, and TMs as enumerators."
+    }
+  ]
+}

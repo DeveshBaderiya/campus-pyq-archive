@@ -1,0 +1,95 @@
+{
+  "course_slug": "cat402-3",
+  "course_code": "CAT402-3",
+  "course_name": "CAT402-3",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Distributed systems: Examples of distributed systems, challenges,",
+      "hours": null,
+      "topics": [
+        "architectural models",
+        "issues in distributed operating systems",
+        "communication primitives",
+        "Theoretical Foundations - inherent limitations of a distributed system",
+        "Lamports logical clocks",
+        "vector clocks",
+        "casual ordering of messages",
+        "global state",
+        "cuts of a distributed computation",
+        "termination detection"
+      ],
+      "raw_text": "architectural models, issues in distributed operating systems, communication primitives, Theoretical Foundations - inherent limitations of a distributed system, Lamports logical clocks, vector clocks, casual ordering of messages, global state, cuts of a distributed computation, termination detection."
+    },
+    {
+      "unit_number": 2,
+      "title": "Distributed Mutual Exclusion: Introduction, classification of mutual exclusion and associated",
+      "hours": null,
+      "topics": [
+        "algorithms (token based and non-token based approach",
+        "a comparative performance analysis"
+      ],
+      "raw_text": "algorithms (token based and non-token based approach), a comparative performance analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Distributed Deadlock Detection: Introduction, deadlock handling strategies in distributed",
+      "hours": null,
+      "topics": [
+        "systems",
+        "issues in deadlock detection and resolution",
+        "control organizations for distributed deadlock detection",
+        "centralized and distributed deadlock detection algorithms",
+        "hierarchical deadlock detection algorithms",
+        "Agreement protocols: introduction",
+        "the system model",
+        "a classification of agreement problems",
+        "solutions to the Byzantine agreement problem 16",
+        "P a g e"
+      ],
+      "raw_text": "systems, issues in deadlock detection and resolution, control organizations for distributed deadlock detection, centralized and distributed deadlock detection algorithms, hierarchical deadlock detection algorithms. Agreement protocols: introduction, the system model, a classification of agreement problems, solutions to the Byzantine agreement problem 16 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Distributed File system: Introduction to DFS , design issues , File service architecture ,",
+      "hours": null,
+      "topics": [
+        "Distributed shared memory: design issues",
+        "Architecture",
+        "algorithms for implementing DSM",
+        "memory coherence and protocols"
+      ],
+      "raw_text": "Distributed shared memory: design issues, Architecture, algorithms for implementing DSM, memory coherence and protocols"
+    },
+    {
+      "unit_number": 5,
+      "title": "Distributed Scheduling: Introduction, issues in load distributing, components of a load",
+      "hours": null,
+      "topics": [
+        "distributing algorithm",
+        "load distributing algorithms",
+        "performance comparison",
+        "selecting a suitable load sharing algorithm",
+        "requirements for load distributing",
+        "task migration and associated issues"
+      ],
+      "raw_text": "distributing algorithm, load distributing algorithms, performance comparison, selecting a suitable load sharing algorithm, requirements for load distributing, task migration and associated issues."
+    },
+    {
+      "unit_number": 6,
+      "title": "Failure Recovery: introduction, basic concepts, classification of failures recovery in concurrent",
+      "hours": null,
+      "topics": [
+        "systems",
+        "consistent set of check points",
+        "synchronous and asynchronous check pointing and recovery",
+        "Fault Tolerance: Introduction",
+        "Atomic Actions and committing",
+        "Commit protocols",
+        "Voting Protocols"
+      ],
+      "raw_text": "systems, consistent set of check points, synchronous and asynchronous check pointing and recovery. Fault Tolerance: Introduction, Atomic Actions and committing, Commit protocols, Voting Protocols"
+    }
+  ]
+}

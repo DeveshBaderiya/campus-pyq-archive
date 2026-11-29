@@ -1,0 +1,63 @@
+{
+  "course_slug": "workshop-manufacturing",
+  "course_code": "INT151",
+  "course_name": "Workshop/Manufacturing",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of metal cutting, single point cutting tool, fundamental mechanics of metal cutting,",
+      "hours": null,
+      "topics": [
+        "fitting operations, and associated measuring and marking tools"
+      ],
+      "raw_text": "fitting operations, and associated measuring and marking tools"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to pattern making for metal casting, different types of carpentry tools, measuring tools",
+      "hours": null,
+      "topics": [
+        "and marking tools, holding devices, different types of carpentry joints"
+      ],
+      "raw_text": "and marking tools, holding devices, different types of carpentry joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Smithy and Forging, Forging tools like chisels, hammers, types of furnaces, types of coal,",
+      "hours": null,
+      "topics": [
+        "Forming operations, Hot working and Cold working of metals"
+      ],
+      "raw_text": "Forming operations, Hot working and Cold working of metals."
+    },
+    {
+      "unit_number": 4,
+      "title": "Metal joining Process, mechanics of welding, types of welding, soldering and brazing, types of joints",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to foundries, Metal Casting, types of sand, Introduction to Molding tools & casting",
+      "hours": null,
+      "topics": [
+        "process"
+      ],
+      "raw_text": "process."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Plastic Injection Molding",
+      "hours": null,
+      "topics": [
+        "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A",
+        "K , Roy Nirjhar Vol",
+        "I and Vol .II, Media Promoters and Publishers Private Ltd",
+        "Mumbai"
+      ],
+      "raw_text": "Suggested Text Book 1. \"Elements of Workshop Technology\" Hajra S.K, Choudhury A. K , Roy Nirjhar Vol. I and Vol .II, Media Promoters and Publishers Private Ltd. Mumbai."
+    }
+  ]
+}

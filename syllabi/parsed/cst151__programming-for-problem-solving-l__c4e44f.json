@@ -1,0 +1,99 @@
+{
+  "course_slug": "programming-for-problem-solving-l",
+  "course_code": "CST151",
+  "course_name": "Programming for Problem Solving L",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to components of a computer system (disks, memory, processor, where a program is stored and executed, operating system, compilers etc.) Idea of Algorithm : Steps to solve logical and numerical problems",
+        "Representation of Algorithm: Flowchart / Pseudocode with examples",
+        "Arithmetic expressions and precedence"
+      ],
+      "raw_text": "Introduction to components of a computer system (disks, memory, processor, where a program is stored and executed, operating system, compilers etc.) Idea of Algorithm : Steps to solve logical and numerical problems. Representation of Algorithm: Flowchart / Pseudocode with examples. Arithmetic expressions and precedence"
+    },
+    {
+      "unit_number": 2,
+      "title": "C Programming Language",
+      "hours": null,
+      "topics": [
+        "Introduction to C language: Keywords",
+        "Constant",
+        "Variable",
+        "Data types",
+        "Operators",
+        "Types of Statements",
+        "Preprocessor Directives",
+        "Decision Control Statement-if",
+        "if-else",
+        "Nested if-else statement",
+        "Switch case",
+        "Loops and Writing and evaluation of conditionals and consequent branching"
+      ],
+      "raw_text": "Introduction to C language: Keywords, Constant, Variable, Data types, Operators, Types of Statements, Preprocessor Directives, Decision Control Statement-if, if-else, Nested if-else statement, Switch case, Loops and Writing and evaluation of conditionals and consequent branching."
+    },
+    {
+      "unit_number": 3,
+      "title": "Arrays and Basic Algorithms Arrays",
+      "hours": null,
+      "topics": [
+        "1-D, 2-D, Character arrays and Strings",
+        "Searching",
+        "Basic Sorting Algorithms (Bubble, Insertion and Selection",
+        "Finding roots of equations",
+        "notion of order of complexity through example programs (no formal definition required"
+      ],
+      "raw_text": "1-D, 2-D, Character arrays and Strings. Searching, Basic Sorting Algorithms (Bubble, Insertion and Selection), Finding roots of equations, notion of order of complexity through example programs (no formal definition required)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Functions and Recursion",
+      "hours": null,
+      "topics": [
+        "User defined and Library Functions",
+        "Parameter passing in functions",
+        "call by value",
+        "Passing arrays to functions: idea of call by reference",
+        "Recursion: As a different way of solving problems",
+        "Example programs, such as Finding Factorial, Fibonacci series, Ackerman function etc",
+        "Quick sort or Merge sort. 30 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "User defined and Library Functions, Parameter passing in functions, call by value, Passing arrays to functions: idea of call by reference. Recursion: As a different way of solving problems. Example programs, such as Finding Factorial, Fibonacci series, Ackerman function etc. Quick sort or Merge sort. 30 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Pointers and Structures",
+      "hours": null,
+      "topics": [
+        "Structures",
+        "Defining structures",
+        "Array of Structures",
+        "Introduction to pointers",
+        "Defining pointers",
+        "Pointer arithmetic",
+        "pointer operators",
+        "Use of Pointers in self- referential structures",
+        "notion of linked list (no implementation"
+      ],
+      "raw_text": "Structures, Defining structures, Array of Structures, Introduction to pointers, Defining pointers, Pointer arithmetic, pointer operators, Use of Pointers in self- referential structures, notion of linked list (no implementation)"
+    },
+    {
+      "unit_number": 6,
+      "title": "File handling",
+      "hours": null,
+      "topics": [
+        "Streams in C",
+        "Types of Files",
+        "File Input/ Output Operations: Modes of file opening",
+        "Reading andwriting the file",
+        "Closing the files",
+        "using fflush("
+      ],
+      "raw_text": "Streams in C, Types of Files, File Input/ Output Operations: Modes of file opening, Reading andwriting the file, Closing the files, using fflush()."
+    }
+  ]
+}

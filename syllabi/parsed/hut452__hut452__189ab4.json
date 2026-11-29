@@ -1,0 +1,80 @@
+{
+  "course_slug": "hut452",
+  "course_code": "HUT452",
+  "course_name": "HUT452",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation of Engineering Economics: Definition of Economics, basic concepts of Economics",
+      "hours": null,
+      "topics": [
+        "(value, goods, wealth, income, savings, utility",
+        "definition and scope of engineering economics",
+        "demand and supply: Laws and elasticity"
+      ],
+      "raw_text": "(value, goods, wealth, income, savings, utility); definition and scope of engineering economics; demand and supply: Laws and elasticity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Engineering Economic decision: Rational decision-making process, Engineer\u201fs role in",
+      "hours": null,
+      "topics": [
+        "business",
+        "types of strategic engineering economic decisions",
+        "fundamental principles in engineering economics",
+        "methods to evaluate business and engineering projects (the teacher can take up one method from the text book"
+      ],
+      "raw_text": "business, types of strategic engineering economic decisions, fundamental principles in engineering economics, methods to evaluate business and engineering projects (the teacher can take up one method from the text book)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost and Revenues: Revenue concepts: Marginal Revenue, Average revenue, operating and",
+      "hours": null,
+      "topics": [
+        "non-operating revenue",
+        "Cost concepts: Marginal cost",
+        "Average cost",
+        "Sunk cost",
+        "Opportunity cost",
+        "Recurring cost",
+        "Non-recurring cost",
+        "Incremental cost",
+        "Cash cost",
+        "Book costs",
+        "life cycle cost",
+        "direct and indirect costs",
+        "Application of the concepts in business/industry. 135",
+        "P a g e"
+      ],
+      "raw_text": "non-operating revenue; Cost concepts: Marginal cost, Average cost, Sunk cost, Opportunity cost, Recurring cost, Non-recurring cost, Incremental cost, Cash cost, Book costs, life cycle cost, direct and indirect costs, Application of the concepts in business/industry. 135 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Market and Pricing: Types of markets, price and output determination, Industry equilibrium;",
+      "hours": null,
+      "topics": [
+        "Inflation: types, causes, inflation adjusted decisions",
+        "Break-even analysis, Index numbers"
+      ],
+      "raw_text": "Inflation: types, causes, inflation adjusted decisions; Break-even analysis, Index numbers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Accounting: Balance sheet, Income Statement, Ratio analysis, Depreciation",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Financial institutions and Market: Financial institutions: Regulatory, Banking, NBFIs and",
+      "hours": null,
+      "topics": [
+        "NBSFOs",
+        "Financial markets: Call Money, Treasury Bills, Bond, Stock, Derivatives"
+      ],
+      "raw_text": "NBSFOs; Financial markets: Call Money, Treasury Bills, Bond, Stock, Derivatives."
+    }
+  ]
+}

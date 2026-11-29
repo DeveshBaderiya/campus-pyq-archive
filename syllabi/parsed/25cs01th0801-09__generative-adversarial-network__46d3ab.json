@@ -1,0 +1,72 @@
+{
+  "course_slug": "generative-adversarial-network",
+  "course_code": "25CS01TH0801-09",
+  "course_name": "Generative Adversarial Network",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Deep Learning Review and Introduction to Generative Modeling",
+      "hours": null,
+      "topics": [
+        "Review of Deep Learning essentials: Neural Networks",
+        "Activation Functions",
+        "Loss Functions",
+        "Optimizers \u2013 Introduction to Generative Models: Explicit vs Implicit Density Estimation \u2013 Generative vs Discriminative Models \u2013 Motivation for Generative Modeling \u2013 Introduction to GANs: Architecture",
+        "Generator",
+        "Discriminator \u2013 Mathematical Formulation and Advantages of GANs"
+      ],
+      "raw_text": "Review of Deep Learning essentials: Neural Networks, Activation Functions, Loss Functions, Optimizers \u2013 Introduction to Generative Models: Explicit vs Implicit Density Estimation \u2013 Generative vs Discriminative Models \u2013 Motivation for Generative Modeling \u2013 Introduction to GANs: Architecture, Generator, Discriminator \u2013 Mathematical Formulation and Advantages of GANs."
+    },
+    {
+      "unit_number": 2,
+      "title": "GAN Architectures and Variants",
+      "hours": null,
+      "topics": [
+        "Building a simple GAN using PyTorch or TensorFlow \u2013 Training dynamics: convergence",
+        "instability \u2013 Vanilla GAN \u2013 Deep Convolutional GANs (DCGAN) \u2013 Conditional GANs (cGAN) \u2013 Least Squares GAN (LSGAN"
+      ],
+      "raw_text": "Building a simple GAN using PyTorch or TensorFlow \u2013 Training dynamics: convergence, instability \u2013 Vanilla GAN \u2013 Deep Convolutional GANs (DCGAN) \u2013 Conditional GANs (cGAN) \u2013 Least Squares GAN (LSGAN)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced GAN Techniques",
+      "hours": null,
+      "topics": [
+        "Wasserstein GAN (WGAN) \u2013 CycleGAN \u2013 Progressive Growing of GANs \u2013 StyleGAN and StyleGAN2 \u2013 Self-Attention GANs \u2013 BigGAN \u2013 InfoGAN \u2013 Transfer Learning with Pretrained GANs"
+      ],
+      "raw_text": "Wasserstein GAN (WGAN) \u2013 CycleGAN \u2013 Progressive Growing of GANs \u2013 StyleGAN and StyleGAN2 \u2013 Self-Attention GANs \u2013 BigGAN \u2013 InfoGAN \u2013 Transfer Learning with Pretrained GANs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Evaluation and Stabilization of GANs",
+      "hours": null,
+      "topics": [
+        "Evaluation Metrics: Inception Score",
+        "Frechet Inception Distance (FID",
+        "Precision & Recall \u2013 Human-centered evaluation \u2013 Challenges in GAN evaluation \u2013 Training stabilization techniques: Feature Matching",
+        "Minibatch Discrimination",
+        "Label Smoothing \u2013 Importance of Evaluation in Generative Modeling"
+      ],
+      "raw_text": "Evaluation Metrics: Inception Score, Frechet Inception Distance (FID), Precision & Recall \u2013 Human-centered evaluation \u2013 Challenges in GAN evaluation \u2013 Training stabilization techniques: Feature Matching, Minibatch Discrimination, Label Smoothing \u2013 Importance of Evaluation in Generative Modeling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Ethics of GANs",
+      "hours": null,
+      "topics": [
+        "Applications: Image Synthesis & Editing",
+        "Super-resolution (SRGAN",
+        "Data Augmentation",
+        "Video Generation",
+        "Text-to-Image Synthesis (DALL\u00b7E, AttnGAN",
+        "Image-to-Image Translation (CycleGAN, Pix2Pix",
+        "Privacy Preservation \u2013 Ethical Considerations: Fairness",
+        "Bias",
+        "Deepfakes",
+        "Adversarial Attacks & Defenses \u2013 Recent Trends: Diffusion Models vs GANs \u2013 Open Challenges and Future Directions"
+      ],
+      "raw_text": "Applications: Image Synthesis & Editing, Super-resolution (SRGAN), Data Augmentation, Video Generation, Text-to-Image Synthesis (DALL\u00b7E, AttnGAN), Image-to-Image Translation (CycleGAN, Pix2Pix), Privacy Preservation \u2013 Ethical Considerations: Fairness, Bias, Deepfakes, Adversarial Attacks & Defenses \u2013 Recent Trends: Diffusion Models vs GANs \u2013 Open Challenges and Future Directions."
+    }
+  ]
+}

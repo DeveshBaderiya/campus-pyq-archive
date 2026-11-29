@@ -1,0 +1,58 @@
+{
+  "course_slug": "automotive-engineering",
+  "course_code": "METM41",
+  "course_name": "Automotive Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction and Classification of automobiles, Chassis types and construction, I.C Engines,",
+      "hours": null,
+      "topics": [
+        "Lubrication and Cooling. 08 hr"
+      ],
+      "raw_text": "Lubrication and Cooling. 08 hr"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fuels for I.C Engines, Alternate Fuel, Fuel Supply systems: Carburetor and Fuel Injection system,",
+      "hours": null,
+      "topics": [
+        "CRDi",
+        "Emissions and its Control. 07hr"
+      ],
+      "raw_text": "CRDi. Emissions and its Control. 07hr"
+    },
+    {
+      "unit_number": 3,
+      "title": "Transmission and Drive Line Components: Clutches, Gearbox, Driveline Components,",
+      "hours": null,
+      "topics": [
+        "Differential",
+        "Axles, wheels and Tyres. 08 hr"
+      ],
+      "raw_text": "Differential. Axles, wheels and Tyres. 08 hr"
+    },
+    {
+      "unit_number": 4,
+      "title": "Steering, Suspension and Braking system: Need, classification, working, latest trends. 07 hr",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Auto Electricals and Electronics, Automotive Lighting, Safety. 08 hr",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Hybrid and Electric vehicles, Auto Mechatronics and latest trends. 07 hr",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ]
+}

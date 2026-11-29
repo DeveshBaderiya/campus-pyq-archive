@@ -1,0 +1,95 @@
+{
+  "course_slug": "cat304",
+  "course_code": "CAT304",
+  "course_name": "CAT304",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Compilers- Introduction to Compilers, Phases of compiler design, Relating",
+      "hours": null,
+      "topics": [
+        "Compilation Phases with Formal Systems",
+        "Lexical Analysis- Lexical analysis",
+        "tokens",
+        "pattern and lexemes",
+        "Design of Lexical analyzer",
+        "Regular Expression",
+        "transition diagram",
+        "recognition of tokens",
+        "Lexical Errors"
+      ],
+      "raw_text": "Compilation Phases with Formal Systems. Lexical Analysis- Lexical analysis, tokens, pattern and lexemes, Design of Lexical analyzer, Regular Expression, transition diagram, recognition of tokens, Lexical Errors."
+    },
+    {
+      "unit_number": 2,
+      "title": "Syntax Analysis- Specification of syntax of programming languages using CFG, Top-down parser,",
+      "hours": null,
+      "topics": [
+        "design of LL (1) parser",
+        "bottom-up parsing techniques",
+        "LR parsing",
+        "Design of SLR",
+        "CLR",
+        "LALR parsers",
+        "Parser Conflicts"
+      ],
+      "raw_text": "design of LL (1) parser, bottom-up parsing techniques, LR parsing, Design of SLR, CLR, LALR parsers, Parser Conflicts."
+    },
+    {
+      "unit_number": 3,
+      "title": "Syntax directed translation- Study of syntax directed definitions & syntax directed translation",
+      "hours": null,
+      "topics": [
+        "schemes",
+        "Type and Type Checking",
+        "implementation of SDTS",
+        "intermediate notations- postfix",
+        "syntax tree",
+        "TAC",
+        "translation of Assignment Statement",
+        "expressions",
+        "controls structures",
+        "Array reference"
+      ],
+      "raw_text": "schemes, Type and Type Checking, implementation of SDTS, intermediate notations- postfix, syntax tree, TAC, translation of Assignment Statement, expressions, controls structures, Array reference."
+    },
+    {
+      "unit_number": 4,
+      "title": "Code optimization- Machine-independent Optimisation- Local optimization techniques, loop",
+      "hours": null,
+      "topics": [
+        "optimization- control flow analysis",
+        "data flow analysis",
+        "Loop invariant computation",
+        "Induction variable removal",
+        "other loop optimization techniques",
+        "Elimination of Common sub expression",
+        "and Machine-dependent optimisation techniques"
+      ],
+      "raw_text": "optimization- control flow analysis, data flow analysis, Loop invariant computation, Induction variable removal, other loop optimization techniques, Elimination of Common sub expression, and Machine-dependent optimisation techniques."
+    },
+    {
+      "unit_number": 5,
+      "title": "Code generation \u2013 Problems in code generation, Simple code generator, code generation using",
+      "hours": null,
+      "topics": [
+        "labelling algorithm, Code Generation by Dynamic Programming"
+      ],
+      "raw_text": "labelling algorithm, Code Generation by Dynamic Programming."
+    },
+    {
+      "unit_number": 6,
+      "title": "Storage allocation & Error Handling- Run time storage administration stack allocation, Activation",
+      "hours": null,
+      "topics": [
+        "of Procedures",
+        "Storage Allocation Strategies",
+        "symbol table management",
+        "Error detection and recovery- lexical",
+        "syntactic and semantic"
+      ],
+      "raw_text": "of Procedures, Storage Allocation Strategies, symbol table management, Error detection and recovery- lexical, syntactic and semantic."
+    }
+  ]
+}

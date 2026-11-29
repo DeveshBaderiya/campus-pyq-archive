@@ -1,0 +1,64 @@
+{
+  "course_slug": "introduction-to-robotics",
+  "course_code": "COURSE",
+  "course_name": "Introduction to Robotics",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotics",
+      "hours": null,
+      "topics": [
+        "\ue12c Definition and classification of robots \ue12c Historical development and evolution of robots \ue12c Anatomy of a robot: Links",
+        "joints",
+        "DOF",
+        "workspace \ue12c Types of robots (serial, parallel, mobile) \ue12c Robot characteristics and performance parameters \ue12c Basic components: Controller",
+        "manipulator",
+        "end effector",
+        "sensors"
+      ],
+      "raw_text": "\ue12c Definition and classification of robots \ue12c Historical development and evolution of robots \ue12c Anatomy of a robot: Links, joints, DOF, workspace \ue12c Types of robots (serial, parallel, mobile) \ue12c Robot characteristics and performance parameters \ue12c Basic components: Controller, manipulator, end effector, sensors"
+    },
+    {
+      "unit_number": 2,
+      "title": "Industrial Robots and Their Applications",
+      "hours": null,
+      "topics": [
+        "\ue12c Types of industrial robots: Cartesian",
+        "SCARA",
+        "Articulated",
+        "Delta \ue12c Selection criteria for industrial robots Page 88 of 118 \ue12c Programming methods: Teach pendant",
+        "offline programming \ue12c Applications: o Material handling and machine loading/unloading o Welding",
+        "painting",
+        "and assembly operations o Pick-and-place and palletizing o Inspection and quality control \ue12c Case studies from automotive",
+        "electronics",
+        "and manufacturing industries"
+      ],
+      "raw_text": "\ue12c Types of industrial robots: Cartesian, SCARA, Articulated, Delta \ue12c Selection criteria for industrial robots Page 88 of 118 \ue12c Programming methods: Teach pendant, offline programming \ue12c Applications: o Material handling and machine loading/unloading o Welding, painting, and assembly operations o Pick-and-place and palletizing o Inspection and quality control \ue12c Case studies from automotive, electronics, and manufacturing industries"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors and Actuators in Robotics",
+      "hours": null,
+      "topics": [
+        "Sensors: \ue12c Internal vs external sensors \ue12c Position sensors: Potentiometers",
+        "encoders",
+        "resolvers \ue12c Velocity and acceleration sensors \ue12c Proximity and tactile sensors \ue12c Force/torque sensors \ue12c Vision and ultrasonic sensors Actuators: \ue12c Electric actuators: DC",
+        "stepper",
+        "and servo motors \ue12c Hydraulic and pneumatic actuators \ue12c Comparisons and selection criteria \ue12c Drive systems: Direct drive",
+        "gearboxes",
+        "belts"
+      ],
+      "raw_text": "Sensors: \ue12c Internal vs external sensors \ue12c Position sensors: Potentiometers, encoders, resolvers \ue12c Velocity and acceleration sensors \ue12c Proximity and tactile sensors \ue12c Force/torque sensors \ue12c Vision and ultrasonic sensors Actuators: \ue12c Electric actuators: DC, stepper, and servo motors \ue12c Hydraulic and pneumatic actuators \ue12c Comparisons and selection criteria \ue12c Drive systems: Direct drive, gearboxes, belts"
+    },
+    {
+      "unit_number": 4,
+      "title": "Transformation and Robot Kinematics",
+      "hours": null,
+      "topics": [
+        "\ue12c Introduction to coordinate frames \ue12c Homogeneous transformation matrices \ue12c Rotation matrices and Euler angles Page 89 of 118 \ue12c Denavit\u2013Hartenberg (D-H) parameters \ue12c Forward kinematics for serial manipulators \ue12c Basic introduction to inverse kinematics \ue12c Robot configuration and singularity"
+      ],
+      "raw_text": "\ue12c Introduction to coordinate frames \ue12c Homogeneous transformation matrices \ue12c Rotation matrices and Euler angles Page 89 of 118 \ue12c Denavit\u2013Hartenberg (D-H) parameters \ue12c Forward kinematics for serial manipulators \ue12c Basic introduction to inverse kinematics \ue12c Robot configuration and singularity"
+    }
+  ]
+}

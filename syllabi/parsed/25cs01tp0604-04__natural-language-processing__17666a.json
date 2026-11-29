@@ -1,0 +1,121 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "25CS01TP0604-04",
+  "course_name": "Natural Language Processing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to NLP, Definition and Scope, A Brief History, Importance, Challenges, Tasks,",
+      "hours": null,
+      "topics": [
+        "Significance",
+        "NLP Pipeline and Applications",
+        "Morphological Analysis and Generation using Finite State Automata",
+        "Finite State Transducer",
+        "Hidden Markov model",
+        "Viterbi Algorithm"
+      ],
+      "raw_text": "Significance, NLP Pipeline and Applications, Morphological Analysis and Generation using Finite State Automata, Finite State Transducer, Hidden Markov model, Viterbi Algorithm."
+    },
+    {
+      "unit_number": 2,
+      "title": "Lexical Analysis, Part-of-Speech (POS) Tagging, Approaches for POS Tagging, Rule-Based,",
+      "hours": null,
+      "topics": [
+        "Stochastic, Hybrid Approach, Taggers Evaluations, Applications of Tagging",
+        "Syntax and Parsing",
+        "Types of Constituents in Sentences",
+        "Context-Free Grammar (CFG",
+        "CFG Parsing",
+        "Top-Down Parser",
+        "Bottom-Up Parser",
+        "Shallow Parsing and Chunking",
+        "Thematic Roles",
+        "Conditional Random Fields",
+        "Maximum Likelihood Estimation",
+        "Lexical and Probabilistic Parsing",
+        "Probabilistic Context Free Grammars",
+        "Inside-Outside Algorithm",
+        "CKY Parsing"
+      ],
+      "raw_text": "Stochastic, Hybrid Approach, Taggers Evaluations, Applications of Tagging. Syntax and Parsing, Types of Constituents in Sentences, Context-Free Grammar (CFG), CFG Parsing, Top-Down Parser, Bottom-Up Parser, Shallow Parsing and Chunking, Thematic Roles, Conditional Random Fields, Maximum Likelihood Estimation, Lexical and Probabilistic Parsing, Probabilistic Context Free Grammars, Inside-Outside Algorithm, CKY Parsing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Semantic Analysis, Lexical Vs Compositional Semantic Analysis, Word Senses and",
+      "hours": null,
+      "topics": [
+        "Relations",
+        "Types of Lexical Semantics",
+        "Word Sense Disambiguation",
+        "WordNet and Online Thesauri",
+        "Word Similarity and Thesaurus Methods",
+        "Text Representation",
+        "Word Embedding",
+        "TF-IDF",
+        "Bag of Words",
+        "Word2Vec",
+        "Skip-Gram",
+        "Pragmatic Analysis and Discourse",
+        "Discourse Phenomena",
+        "Coherence and Coreference",
+        "Importance of Coreference Relations",
+        "Discourse Segmentation",
+        "Algorithms for Coreference Resolution"
+      ],
+      "raw_text": "Relations, Types of Lexical Semantics, Word Sense Disambiguation, WordNet and Online Thesauri, Word Similarity and Thesaurus Methods, Text Representation, Word Embedding, TF-IDF, Bag of Words, Word2Vec, Skip-Gram. Pragmatic Analysis and Discourse, Discourse Phenomena, Coherence and Coreference, Importance of Coreference Relations, Discourse Segmentation, Algorithms for Coreference Resolution."
+    },
+    {
+      "unit_number": 4,
+      "title": "N-Gram Language Model, Language Modeling and Chain Rule, Markov Chain in N-Gram",
+      "hours": null,
+      "topics": [
+        "Model",
+        "Shannon\u2019s Method in N-Gram Model",
+        "Smoothing Techniques",
+        "Extrinsic Evaluation Scheme",
+        "Zero Counts Problems",
+        "Laplace (Add-One) Smoothing",
+        "Add- k Smoothing",
+        "Backoff and Interpolation Smoothing",
+        "Good Turing Smoothing",
+        "The Transformer",
+        "Large Language Models",
+        "Language Model Evaluation",
+        "Entropy",
+        "Perplexity",
+        "ROUGE",
+        "BLEU"
+      ],
+      "raw_text": "Model, Shannon\u2019s Method in N-Gram Model, Smoothing Techniques, Extrinsic Evaluation Scheme, Zero Counts Problems, Smoothing Techniques, Laplace (Add-One) Smoothing, Add- k Smoothing, Backoff and Interpolation Smoothing, Good Turing Smoothing, The Transformer, Large Language Models, Language Model Evaluation, Entropy, Perplexity, ROUGE, BLEU."
+    },
+    {
+      "unit_number": 5,
+      "title": "Major NLP Applications, Information Retrieval Systems, Social Network Analysis, Sentiment",
+      "hours": null,
+      "topics": [
+        "Analysis",
+        "Information Extraction",
+        "Named Entity Recognition",
+        "Text Classification",
+        "Text Summarization Systems",
+        "Machine Translation",
+        "Word Alignment",
+        "Content Recommendation System",
+        "Answering Questions",
+        "Applications in Finance",
+        "E-Commerce",
+        "Travel and Hospitality",
+        "Marketing",
+        "Insurance",
+        "Healthcare",
+        "Law",
+        "Supply Chain",
+        "Telecommunication",
+        "Education and Research"
+      ],
+      "raw_text": "Analysis, Information Extraction, Named Entity Recognition, Text Classification, Text Summarization Systems, Machine Translation, Word Alignment, Content Recommendation System, Answering Questions, Applications in Finance, E-Commerce, Travel and Hospitality, Marketing, Insurance, Healthcare, Law, Supply Chain, Telecommunication, Education and Research."
+    }
+  ]
+}

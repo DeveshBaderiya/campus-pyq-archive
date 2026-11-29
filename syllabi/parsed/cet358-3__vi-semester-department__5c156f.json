@@ -1,0 +1,91 @@
+{
+  "course_slug": "vi-semester-department",
+  "course_code": "CET358-3",
+  "course_name": "VI Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to air pollution, Air pollutants, Sources, classification, Effects on Health, vegetation, materials",
+      "hours": null,
+      "topics": [
+        "and atmosphere",
+        "Reactions of pollutants in the atmosphere and their effects- Smoke",
+        "smog and ozone layer disturbance",
+        "Greenhouse effect"
+      ],
+      "raw_text": "and atmosphere, Reactions of pollutants in the atmosphere and their effects- Smoke, smog and ozone layer disturbance, Greenhouse effect."
+    },
+    {
+      "unit_number": 2,
+      "title": "Meteorological parameters affecting air pollution, Micrometeorological processes lapse rate and",
+      "hours": null,
+      "topics": [
+        "atmospheric stability",
+        "plume behavior",
+        "wind rose",
+        "pollution rose",
+        "Stack height computation",
+        "Regional air quality models",
+        "Source inventories and significance",
+        "Gaussian and other dispersion model"
+      ],
+      "raw_text": "atmospheric stability, plume behavior, wind rose, pollution rose, Stack height computation, Regional air quality models, Source inventories and significance, Gaussian and other dispersion model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Air sampling and pollution measurement methods, principles and instruments, Ambient air quality and",
+      "hours": null,
+      "topics": [
+        "emission standards",
+        "Air pollution indices",
+        "Air Act",
+        "legislation and regulations",
+        "control principles",
+        "Removal of gaseous pollutants by adsorption",
+        "absorption",
+        "reaction and other methods"
+      ],
+      "raw_text": "emission standards, Air pollution indices, Air Act, legislation and regulations, control principles, Removal of gaseous pollutants by adsorption, absorption, reaction and other methods."
+    },
+    {
+      "unit_number": 4,
+      "title": "Particulate emission control, settling chambers, cyclone separation, Wet collectors, fabric filters,",
+      "hours": null,
+      "topics": [
+        "electrostatic precipitators",
+        "scrubbers and other removal methods like absorption",
+        "adsorption",
+        "precipitation etc",
+        "Biological air pollution control technologies, Indoor air quality"
+      ],
+      "raw_text": "electrostatic precipitators, scrubbers and other removal methods like absorption, adsorption, precipitation etc. Biological air pollution control technologies, Indoor air quality."
+    },
+    {
+      "unit_number": 5,
+      "title": "Noise pollution : Sources, Basics of acoustics and specification of sound; sound power, sound intensity",
+      "hours": null,
+      "topics": [
+        "and sound pressure levels, calculation of weighted noise level index",
+        "plane, point and line sources, multiple sources",
+        "outdoor and indoor noise propagation",
+        "effects of noise on health",
+        "annoyance rating schemes",
+        "103 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "and sound pressure levels, calculation of weighted noise level index; plane, point and line sources, multiple sources; outdoor and indoor noise propagation, effects of noise on health, annoyance rating schemes; 103 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to vehicular pollution, special noise environments; noise standards and limit values; noise",
+      "hours": null,
+      "topics": [
+        "instrumentation and monitoring procedure",
+        "Noise indices",
+        "Noise management and control methods"
+      ],
+      "raw_text": "instrumentation and monitoring procedure, Noise indices, Noise management and control methods."
+    }
+  ]
+}

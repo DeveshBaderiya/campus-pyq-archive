@@ -1,0 +1,90 @@
+{
+  "course_slug": "cheminformatics",
+  "course_code": "25HS01TP0102",
+  "course_name": "ChemInformatics",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cheminformatics",
+      "hours": null,
+      "topics": [
+        "Introduction to Cheminformatics",
+        "overview of the field and its applications",
+        "Introduction to databases",
+        "Types of database",
+        "Chemical data representation",
+        "Introduction of line notations",
+        "SMILES",
+        "SMARTS"
+      ],
+      "raw_text": "Introduction to Cheminformatics, overview of the field and its applications, Introduction to databases, Types of database, Chemical data representation , Introduction of line notations, SMILES, SMARTS"
+    },
+    {
+      "unit_number": 2,
+      "title": "Materials in computer hardware",
+      "hours": null,
+      "topics": [
+        "Conducting materials \u2013 conducting polymers, synthesis and applications",
+        "Semiconduction materials - semiconductors",
+        "doping",
+        "Silicon wafer production Insulating materials- Plastics",
+        "ceramics and fibre glass"
+      ],
+      "raw_text": "Conducting materials \u2013 conducting polymers, synthesis and applications. Semiconduction materials - semiconductors, doping, Silicon wafer production Insulating materials- Plastics, ceramics and fibre glass."
+    },
+    {
+      "unit_number": 3,
+      "title": "Chemical Interactions",
+      "hours": null,
+      "topics": [
+        "Material compatibility (Interfacial reactions, material degradation",
+        "Thermal Interactions (Thermal degradation, Inter-metallic compound formation) Factors influencing degradation- moisture",
+        "humidity",
+        "stress",
+        "temperature",
+        "chemical and biological agents"
+      ],
+      "raw_text": "Material compatibility (Interfacial reactions, material degradation), Thermal Interactions (Thermal degradation, Inter-metallic compound formation) Factors influencing degradation- moisture, humidity, stress, temperature, chemical and biological agents."
+    },
+    {
+      "unit_number": 4,
+      "title": "Drug and Data Bases",
+      "hours": null,
+      "topics": [
+        "Drug and Data bases: Introduction",
+        "classification of drugs",
+        "Drug Solubility and factors affecting it",
+        "permeability and factors affecting it",
+        "Drug Likeness Introduction to Pharmacokinetics and Pharmacodynamics",
+        "ADMET"
+      ],
+      "raw_text": "Drug and Data bases: Introduction, classification of drugs, Drug Solubility and factors affecting it, permeability and factors affecting it, Drug Likeness Introduction to Pharmacokinetics and Pharmacodynamics, ADMET"
+    },
+    {
+      "unit_number": 5,
+      "title": "Computer Aided Drug Design",
+      "hours": null,
+      "topics": [
+        "Introduction to molecular docking",
+        "rigid docking",
+        "flexible docking- shape complementarity",
+        "3D data base searching and virtual searching",
+        "brief introduction about various online tools for drug designing and molecular docking"
+      ],
+      "raw_text": "Introduction to molecular docking, rigid docking, flexible docking- shape complementarity, 3D data base searching and virtual searching, brief introduction about various online tools for drug designing and molecular docking."
+    },
+    {
+      "unit_number": 6,
+      "title": "Tools for Cheminformatics",
+      "hours": null,
+      "topics": [
+        "Visualization tools like ChemDraw",
+        "Data management tools like PubChem",
+        "CheMBL",
+        "ChemSpider etc"
+      ],
+      "raw_text": "Visualization tools like ChemDraw, Data management tools like PubChem, CheMBL, ChemSpider etc."
+    }
+  ]
+}

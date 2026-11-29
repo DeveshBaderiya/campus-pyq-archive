@@ -1,0 +1,67 @@
+{
+  "course_slug": "control",
+  "course_code": "25SM50TH1375-1",
+  "course_name": "Control",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Facility, Capacity, Location and Layouts",
+      "hours": null,
+      "topics": [
+        "Long-range capacity planning",
+        "Facility Location",
+        "Layout",
+        "Manufacturing Facility layouts",
+        "Service facility layouts",
+        "Use machine learning-based demand forecasting to adjust production levels and avoid overproduction or underutilization"
+      ],
+      "raw_text": "Long-range capacity planning, Facility Location, Layout, Manufacturing Facility layouts, Service facility layouts. Use machine learning-based demand forecasting to adjust production levels and avoid overproduction or underutilization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Production Planning Hierarchy",
+      "hours": null,
+      "topics": [
+        "Aggregate Planning in detail",
+        "Numericals on Aggregate Planning",
+        "Use AI-based circular economy modeling to plan for recyclable materials and eco-friendly processes",
+        "Predictive analytics for aligning sales forecasts with production capacity"
+      ],
+      "raw_text": "Aggregate Planning in detail. Numericals on Aggregate Planning. Use AI-based circular economy modeling to plan for recyclable materials and eco-friendly processes. Predictive analytics for aligning sales forecasts with production capacity."
+    },
+    {
+      "unit_number": 3,
+      "title": "Master Production Schedules",
+      "hours": null,
+      "topics": [
+        "Capacity & MPS",
+        "Bill of Material",
+        "Disaggregation",
+        "Managing and Maintaining MPS",
+        "Eco- friendly practices in MPS"
+      ],
+      "raw_text": "Capacity & MPS, Bill of Material, Disaggregation, Managing and Maintaining MPS, Eco- friendly practices in MPS"
+    },
+    {
+      "unit_number": 4,
+      "title": "MRP & CRP",
+      "hours": null,
+      "topics": [
+        "Materials Requirement Planning and Capacity Requirement Planning, Load Schedules",
+        "Circular Economy integrated in MRP and CRP",
+        "Utilizing AI algorithms to optimize batch scheduling and improve production efficiency"
+      ],
+      "raw_text": "Materials Requirement Planning and Capacity Requirement Planning, Load Schedules. Circular Economy integrated in MRP and CRP. Utilizing AI algorithms to optimize batch scheduling and improve production efficiency."
+    },
+    {
+      "unit_number": 5,
+      "title": "Scheduling Product Focused Manufacturing",
+      "hours": null,
+      "topics": [
+        "Batch Scheduling, Line of Balance"
+      ],
+      "raw_text": "Batch Scheduling, Line of Balance."
+    }
+  ]
+}

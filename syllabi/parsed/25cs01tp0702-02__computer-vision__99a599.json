@@ -1,0 +1,72 @@
+{
+  "course_slug": "computer-vision",
+  "course_code": "25CS01TP0702-02",
+  "course_name": "Computer Vision",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Image Processing Foundations",
+      "hours": null,
+      "topics": [
+        "Introduction to basic image processing techniques \u2013 Classical filtering operations \u2013 Thresholding techniques \u2013 Edge detection methods \u2013 Corner and interest point detection \u2013 Mathematical morphology \u2013 Texture analysis"
+      ],
+      "raw_text": "Introduction to basic image processing techniques \u2013 Classical filtering operations \u2013 Thresholding techniques \u2013 Edge detection methods \u2013 Corner and interest point detection \u2013 Mathematical morphology \u2013 Texture analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Formation and Processing",
+      "hours": null,
+      "topics": [
+        "Overview of image formation and processing \u2013 State-of-the-art methods \u2013 Fundamentals of image formation \u2013 Geometric transformations: Orthogonal",
+        "Euclidean",
+        "Affine",
+        "and Projective \u2013 Fourier Transform \u2013 Convolution and Filtering \u2013 Image enhancement and restoration \u2013 Histogram processing techniques"
+      ],
+      "raw_text": "Overview of image formation and processing \u2013 State-of-the-art methods \u2013 Fundamentals of image formation \u2013 Geometric transformations: Orthogonal, Euclidean, Affine, and Projective \u2013 Fourier Transform \u2013 Convolution and Filtering \u2013 Image enhancement and restoration \u2013 Histogram processing techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Feature Extraction",
+      "hours": null,
+      "topics": [
+        "Edge detectors: Canny",
+        "LoG",
+        "DoG \u2013 Line detection using Hough Transform \u2013 Corner detection: Harris and Hessian Affine \u2013 Orientation histogram methods \u2013 Local descriptors: SIFT",
+        "SURF",
+        "HOG",
+        "GLOH \u2013 Scale-space analysis with image pyramids and Gaussian derivatives \u2013 Gabor filters and Discrete Wavelet Transform (DWT"
+      ],
+      "raw_text": "Edge detectors: Canny, LoG, DoG \u2013 Line detection using Hough Transform \u2013 Corner detection: Harris and Hessian Affine \u2013 Orientation histogram methods \u2013 Local descriptors: SIFT, SURF, HOG, GLOH \u2013 Scale-space analysis with image pyramids and Gaussian derivatives \u2013 Gabor filters and Discrete Wavelet Transform (DWT)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Segmentation",
+      "hours": null,
+      "topics": [
+        "Segmentation using region growing and edge-based approaches \u2013 Advanced methods: Graph Cuts",
+        "Mean-Shift",
+        "Markov Random Fields (MRFs) \u2013 Texture-based segmentation \u2013 Introduction to object detection methods"
+      ],
+      "raw_text": "Segmentation using region growing and edge-based approaches \u2013 Advanced methods: Graph Cuts, Mean-Shift, Markov Random Fields (MRFs) \u2013 Texture-based segmentation \u2013 Introduction to object detection methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pattern Analysis",
+      "hours": null,
+      "topics": [
+        "Clustering techniques: K-Means",
+        "K-Medoids",
+        "Mixture of Gaussians \u2013 Classification: Discriminant functions",
+        "Supervised",
+        "Unsupervised",
+        "and Semi-supervised learning \u2013 Classifiers: Bayes",
+        "K-Nearest Neighbors (KNN",
+        "Artificial Neural Networks (ANN) \u2013 Dimensionality reduction techniques: Principal Component Analysis (PCA",
+        "Linear Discriminant Analysis (LDA",
+        "Independent Component Analysis (ICA) \u2013 Non-parametric classification methods"
+      ],
+      "raw_text": "Clustering techniques: K-Means, K-Medoids, Mixture of Gaussians \u2013 Classification: Discriminant functions, Supervised, Unsupervised, and Semi-supervised learning \u2013 Classifiers: Bayes, K-Nearest Neighbors (KNN), Artificial Neural Networks (ANN) \u2013 Dimensionality reduction techniques: Principal Component Analysis (PCA), Linear Discriminant Analysis (LDA), Independent Component Analysis (ICA) \u2013 Non-parametric classification methods."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "course_slug": "transportation-engineering",
+  "course_code": "CET5001",
+  "course_name": "Transportation Engineering",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Highway Development & Planning",
+      "hours": null,
+      "topics": [
+        "Principles of Highway planning",
+        "Road development in India",
+        "Classification of roads",
+        "network patterns,Planning,Surveys.HighwayAlignment:Requirements,EngineeringSurveys"
+      ],
+      "raw_text": "Principles of Highway planning, Road development in India, Classification of roads, network patterns,Planning,Surveys.HighwayAlignment:Requirements,EngineeringSurveys."
+    },
+    {
+      "unit_number": 2,
+      "title": "Highway Geometric Design",
+      "hours": null,
+      "topics": [
+        "Cross Section elements",
+        "carriageways",
+        "camber",
+        "stopping & overtaking sight Distances",
+        "Horizontal alignment- Curves",
+        "design of super elevation",
+        "widening,transition curves",
+        "vertical curves"
+      ],
+      "raw_text": "Cross Section elements, carriageways, camber, stopping & overtaking sight Distances, Horizontal alignment- Curves, design of super elevation, widening,transition curves, vertical curves."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pavement Design",
+      "hours": null,
+      "topics": [
+        "Types of pavements & characteristic",
+        "Design parameters",
+        "Axle & Wheel load",
+        "tyre pressure",
+        "ESWL for dual Wheels",
+        "repetitions",
+        "Group Index & IRC method of flexible pavement design",
+        "Analysis of load & temperaturestressesofrigidpavement,joints"
+      ],
+      "raw_text": "Types of pavements & characteristic, Design parameters, Axle & Wheel load, tyre pressure, ESWL for dual Wheels, repetitions, Group Index & IRC method of flexible pavement design. Analysis of load & temperaturestressesofrigidpavement,joints."
+    },
+    {
+      "unit_number": 4,
+      "title": "Highway Construction materials, methods & Maintenance",
+      "hours": null,
+      "topics": [
+        "Highway Materials: Properties of sub grade and pavement component materials",
+        "Tests on subgradesoils",
+        "aggregates and bituminous materials",
+        "Application of Geosynthetics",
+        "Earthen/Gravel road",
+        "Water Bound Macadam",
+        "Wet Mix macadam",
+        "Bituminous pavement",
+        "Cement Concrete pavement",
+        "Pavement failures, maintenanceandstrengtheningmeasures"
+      ],
+      "raw_text": "Highway Materials: Properties of sub grade and pavement component materials, Tests on subgradesoils, aggregates and bituminous materials. Application of Geosynthetics, Earthen/Gravel road, Water Bound Macadam, Wet Mix macadam, Bituminous pavement, Cement Concrete pavement. Pavement failures, maintenanceandstrengtheningmeasures."
+    },
+    {
+      "unit_number": 5,
+      "title": "Traffic Engineering",
+      "hours": null,
+      "topics": [
+        "Traffic characteristics (Road User, Driver and Vehicular characteristics",
+        "Traffic Studies (Volume studies, speed studies, parking studies and accident studies",
+        "Traffic Safety (Causes and types of accidents, Use of intelligent transportation system",
+        "Traffic controls (Road markings, Traffic signs,traffic signals"
+      ],
+      "raw_text": "Traffic characteristics (Road User, Driver and Vehicular characteristics), Traffic Studies (Volume studies, speed studies, parking studies and accident studies), Traffic Safety (Causes and types of accidents, Use of intelligent transportation system), Traffic controls (Road markings, Traffic signs,traffic signals)"
+    }
+  ]
+}

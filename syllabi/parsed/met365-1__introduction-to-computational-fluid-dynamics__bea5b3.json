@@ -1,0 +1,94 @@
+{
+  "course_slug": "introduction-to-computational-fluid-dynamics",
+  "course_code": "MET365-1",
+  "course_name": "Introduction to Computational Fluid Dynamics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computational Fluid Dynamics (CFD",
+      "hours": 7,
+      "topics": [
+        "Introduction to Computational Fluid Dynamics (CFD",
+        "Need for CFD",
+        "Applications of CFD",
+        "The Strategy of CFD",
+        "Eulerian and Lagrangian methods",
+        "Reynolds transport theorem",
+        "Fluid flow governing equations",
+        "Continuity",
+        "Navier-stokes and energy equation",
+        "Euler equation",
+        "Concept of Boundary layer and flow over flat plate"
+      ],
+      "raw_text": "Introduction to Computational Fluid Dynamics (CFD), Need for CFD, Applications of CFD, The Strategy of CFD, Eulerian and Lagrangian methods, Reynolds transport theorem, Fluid flow governing equations, Continuity, Navier-stokes and energy equation. Euler equation. Concept of Boundary layer and flow over flat plate."
+    },
+    {
+      "unit_number": 2,
+      "title": "Boundary conditions",
+      "hours": 8,
+      "topics": [
+        "Boundary conditions",
+        "Elliptic",
+        "Parabolic and Hyperbolic PDEs",
+        "Grid generation",
+        "Structured and unstructured grids",
+        "Grid Convergence",
+        "Developments in Grid generation",
+        "Concept of FDM, FEM and FVM",
+        "Taylor series expansion",
+        "Finite difference equations (FDE) of 1st and 2nd Order derivatives",
+        "Truncation errors",
+        "order of accuracy",
+        "Discretization Using the Finite- Difference Method, explicit and implicit method",
+        "Application of Boundary Conditions, Assembly and solution of Discrete System"
+      ],
+      "raw_text": "Boundary conditions, Elliptic, Parabolic and Hyperbolic PDEs, Grid generation, Structured and unstructured grids, Grid Convergence, Developments in Grid generation. Concept of FDM, FEM and FVM. Taylor series expansion, Finite difference equations (FDE) of 1st and 2nd Order derivatives, Truncation errors, order of accuracy. Discretization Using the Finite- Difference Method, explicit and implicit method. Application of Boundary Conditions, Assembly and solution of Discrete System."
+    },
+    {
+      "unit_number": 3,
+      "title": "Finite Volume Mesh Generations Discretization Using Finite-Volume Meth",
+      "hours": 7,
+      "topics": [
+        "Finite Volume Mesh Generations Discretization Using Finite-Volume Method",
+        "Finite Volume Method for Diffusion problems Finite Volume Method for Convection-Diffusion Problems",
+        "Central Differencing scheme",
+        "The upwind differencing scheme",
+        "The Crank\u2013 Nicholson MethodMODULE IV: (7 Hrs) 104 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) TDMA",
+        "Space Marching",
+        "The pressure correction formula",
+        "Pressure-velocity coupling in steady flows and algorithms",
+        "staggered grids",
+        "Stability analysis",
+        "FEM for 1 D and 2D PDEs"
+      ],
+      "raw_text": "Finite Volume Mesh Generations Discretization Using Finite-Volume Method, Finite Volume Method for Diffusion problems Finite Volume Method for Convection-Diffusion Problems, Central Differencing scheme, The upwind differencing scheme. The Crank\u2013 Nicholson MethodMODULE IV: (7 Hrs) 104 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) TDMA, Space Marching, The pressure correction formula, Pressure-velocity coupling in steady flows and algorithms, staggered grids, Stability analysis, FEM for 1 D and 2D PDEs"
+    },
+    {
+      "unit_number": 5,
+      "title": "Concept of Various Turbulence models",
+      "hours": 7,
+      "topics": [
+        "Concept of Various Turbulence models",
+        "Time averaged Navier-Stokes Equation",
+        "mixing length model",
+        "RANS equation",
+        "k-epsilon model Concept of Compressible and incompressible fluid flow",
+        "isentropic flow and normal shock"
+      ],
+      "raw_text": "Concept of Various Turbulence models. Time averaged Navier-Stokes Equation, mixing length model, RANS equation, k-epsilon model Concept of Compressible and incompressible fluid flow, isentropic flow and normal shock."
+    },
+    {
+      "unit_number": 6,
+      "title": "Concept of multi phase fluid flow",
+      "hours": 8,
+      "topics": [
+        "Concept of multi phase fluid flow",
+        "Understanding and implementing commercial CFD software",
+        "Applications of Sc Flow software"
+      ],
+      "raw_text": "Concept of multi phase fluid flow. Understanding and implementing commercial CFD software. Applications of Sc Flow software."
+    }
+  ]
+}

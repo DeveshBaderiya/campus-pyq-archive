@@ -1,0 +1,58 @@
+{
+  "course_slug": "statistics-for-engineers",
+  "course_code": "MAT3001",
+  "course_name": "Statistics for Engineers",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Probability Distribution",
+      "hours": 9,
+      "topics": [
+        "Probability spaces, conditional probability, independence",
+        "Discrete random variables",
+        "Binomial distribution",
+        "Poisson distribution",
+        "Normal distribution",
+        "Relation between binomial, Poisson and Normal distributions"
+      ],
+      "raw_text": "Probability spaces, conditional probability, independence; Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution. Relation between binomial, Poisson and Normal distributions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sampling, sampling Distributions and Estimation",
+      "hours": 9,
+      "topics": [
+        "Introduction to sampling",
+        "sampling with and without replacement",
+        "introduction to sampling distributions",
+        "sampling distribution of means",
+        "sampling distribution of proportion",
+        "standard errors",
+        "Central limit theorem",
+        "Introduction",
+        "point estimates",
+        "interval estimates",
+        "confidence intervals",
+        "p-value",
+        "calculating interval estimates of the mean from large samples",
+        "calculating interval estimates of the proportions from large samples",
+        "interval estimates using the t distribution"
+      ],
+      "raw_text": "Introduction to sampling, sampling with and without replacement, introduction to sampling distributions, sampling distribution of means, sampling distribution of proportion, standard errors. Central limit theorem, Introduction, point estimates, interval estimates, confidence intervals, p-value, calculating interval estimates of the mean from large samples, calculating interval estimates of the proportions from large samples, interval estimates using the t distribution."
+    },
+    {
+      "unit_number": 3,
+      "title": "Testing of Hypothesis",
+      "hours": 9,
+      "topics": [
+        "Testing of Hypothesis for single mean and proportion",
+        "Testing of Hypothesis for difference of mean and proportion",
+        "Test for ratio of variances - Chi-square test for goodness of fit",
+        "F-distribution. 81 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Testing of Hypothesis for single mean and proportion, Testing of Hypothesis for difference of mean and proportion, Test for ratio of variances - Chi-square test for goodness of fit, F-distribution. 81 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    }
+  ]
+}

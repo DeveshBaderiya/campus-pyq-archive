@@ -1,0 +1,66 @@
+{
+  "course_slug": "cost-and-management",
+  "course_code": "25SM01TH0503",
+  "course_name": "Cost and Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Understand the Meaning, Scope and importance of Cost and",
+      "hours": null,
+      "topics": [
+        "Management Accounting",
+        "Difference between Financial Accounting",
+        "Cost Accounting & Management Accounting",
+        "Cost Concepts & Classification",
+        "Cost Centres and Cost Units",
+        "Preparation of Cost Sheet"
+      ],
+      "raw_text": "Management Accounting. Difference between Financial Accounting, Cost Accounting & Management Accounting, Cost Concepts & Classification, Cost Centres and Cost Units, Preparation of Cost Sheet."
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods of Costing: Introduction to Job Costing, Process Costing (Normal and",
+      "hours": null,
+      "topics": [
+        "Abnormal Loss, Joint and By-products",
+        "Understanding Operating/Service Costing and computation of operating costs"
+      ],
+      "raw_text": "Abnormal Loss, Joint and By-products). Understanding Operating/Service Costing and computation of operating costs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ratio Analysis: Meaning, Importance, and Types of Ratios, Liquidity Ratios",
+      "hours": null,
+      "topics": [
+        "Current Ratio",
+        "Quick Ratio",
+        "Profitability Ratios: Gross Profit Ratio",
+        "Net Profit Ratio",
+        "Return on Capital Employed",
+        "Activity Ratios: Stock Turnover",
+        "Debtors Turnover",
+        "Interpretation and Decision-Making"
+      ],
+      "raw_text": "Current Ratio, Quick Ratio, Profitability Ratios: Gross Profit Ratio, Net Profit Ratio, Return on Capital Employed, Activity Ratios: Stock Turnover, Debtors Turnover, Interpretation and Decision-Making."
+    },
+    {
+      "unit_number": 4,
+      "title": "Marginal Costing and Decision Making: Learning the application of Marginal",
+      "hours": null,
+      "topics": [
+        "costing, Cost Volume Profit analysis and BEP analysis"
+      ],
+      "raw_text": "costing, Cost Volume Profit analysis and BEP analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Understanding the preparation of Budgets: Fixed and Flexible Budget, Cash",
+      "hours": null,
+      "topics": [
+        "Budget and the concept of Budgetary control"
+      ],
+      "raw_text": "Budget and the concept of Budgetary control."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "course_slug": "international-human",
+  "course_code": "25SM01TH0605-6",
+  "course_name": "International Human",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "International Business Overview: evolution, drivers, influences, stages of",
+      "hours": null,
+      "topics": [
+        "internationalization",
+        "differences between domestic and international business",
+        "approaches",
+        "modes of entry",
+        "goals",
+        "advantages",
+        "problems",
+        "Social and Cultural Context of IHRM: culture",
+        "why cultures differ",
+        "cultural sensitivity",
+        "social environment",
+        "Hofstede's model of four cultural dimensions",
+        "Managing Culture Diversity: culture and its factors",
+        "cross-cultural differences",
+        "workforce diversity",
+        "managing diversity"
+      ],
+      "raw_text": "internationalization, differences between domestic and international business, approaches, modes of entry, goals, advantages, problems. Social and Cultural Context of IHRM: culture, why cultures differ, cultural sensitivity, social environment, Hofstede's model of four cultural dimensions. Managing Culture Diversity: culture and its factors, cross-cultural differences, workforce diversity, managing diversity."
+    },
+    {
+      "unit_number": 2,
+      "title": "International Human Resource Management: introduction, expatriate, domestic",
+      "hours": null,
+      "topics": [
+        "versus international HRM",
+        "Organization Structure and HRM: organizational design, structure, nature, approaches",
+        "International Human Resource Planning: international division of labour",
+        "global human resource planning",
+        "Issues in supply",
+        "different categories of employees"
+      ],
+      "raw_text": "versus international HRM. Organization Structure and HRM: organizational design, structure, nature, approaches. International Human Resource Planning: international division of labour, global human resource planning, Issues in supply, different categories of employees."
+    },
+    {
+      "unit_number": 3,
+      "title": "International Recruitment and Selection: Macro-level sources of recruitment,",
+      "hours": null,
+      "topics": [
+        "approaches: ethnocentric",
+        "polycentric",
+        "regiocentric and geocentric",
+        "advantages",
+        "disadvantages",
+        "implications",
+        "Centralized Vs. decentralized recruitment",
+        "Micro-level sources of recruitment",
+        "recruitment techniques",
+        "Selection: the expatriate system, expatriate failure, selection techniques",
+        "International Performance Management: challenges",
+        "areas to be appraised",
+        "organizational role expectations",
+        "who should appraise the performance",
+        "system of performance appraisal",
+        "problems",
+        "effectiveness"
+      ],
+      "raw_text": "approaches: ethnocentric, polycentric, regiocentric and geocentric, advantages, disadvantages, implications; Centralized Vs. decentralized recruitment; Micro-level sources of recruitment; recruitment techniques; Selection: the expatriate system, expatriate failure, selection techniques. International Performance Management: challenges, areas to be appraised, organizational role expectations, who should appraise the performance, system of performance appraisal, problems, effectiveness."
+    },
+    {
+      "unit_number": 4,
+      "title": "International Training and Development: why global training, areas of global",
+      "hours": null,
+      "topics": [
+        "training and development",
+        "International Compensation and Benefits: complexities",
+        "objectives",
+        "factors that affect internal compensation management",
+        "components/structure of international compensation package",
+        "executive compensation",
+        "approaches to internal compensation management"
+      ],
+      "raw_text": "training and development, International Compensation and Benefits: complexities, objectives, factors that affect internal compensation management, components/structure of international compensation package, executive compensation, approaches to internal compensation management."
+    },
+    {
+      "unit_number": 5,
+      "title": "International Industrial Relations: three actors of industrial relations, trade unions",
+      "hours": null,
+      "topics": [
+        "and their concern in MNC",
+        "collective negotiations",
+        "disputes/conflicts",
+        "quality circles and participative management",
+        "International Strategic Human Resource Management: Peculiarities of global strategic management",
+        "value creation",
+        "global strategic management process",
+        "MNCs' business and IHRM strategies",
+        "formulation of alternative business unit level strategies",
+        "collaborative strategies",
+        "organizational and HRM strategies",
+        "Shifts in International Human Resource Management and Industrial Relations: Shifts in global Business",
+        "shifts in human resources management",
+        "shifts in industrial relations"
+      ],
+      "raw_text": "and their concern in MNC, collective negotiations, disputes/conflicts, quality circles and participative management. International Strategic Human Resource Management: Peculiarities of global strategic management, value creation, global strategic management process, MNCs' business and IHRM strategies, formulation of alternative business unit level strategies, collaborative strategies, organizational and HRM strategies. Shifts in International Human Resource Management and Industrial Relations: Shifts in global Business, shifts in human resources management, shifts in industrial relations."
+    }
+  ]
+}

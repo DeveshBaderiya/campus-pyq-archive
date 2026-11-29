@@ -1,0 +1,78 @@
+{
+  "course_slug": "introduction-to-computer-networks",
+  "course_code": "25CS18TP0403",
+  "course_name": "Introduction to Computer Networks",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Components of data communication, Types of data: analog and digital, Data",
+      "hours": null,
+      "topics": [
+        "flow: simplex",
+        "half-duplex",
+        "full-duplex",
+        "Network criteria and performance",
+        "Types of networks: LAN",
+        "MAN",
+        "WAN",
+        "Network topologies",
+        "Protocols and standards"
+      ],
+      "raw_text": "flow: simplex, half-duplex, full-duplex, Network criteria and performance, Types of networks: LAN, MAN, WAN, Network topologies, Protocols and standards"
+    },
+    {
+      "unit_number": 2,
+      "title": "Transmission Media and Networking Devices: Guided media: twisted pair, coaxial cable,",
+      "hours": null,
+      "topics": [
+        "fiber-optic cable",
+        "Unguided media: radio waves",
+        "microwaves",
+        "infrared",
+        "Transmission impairments: attenuation",
+        "distortion",
+        "noise",
+        "Network devices and Switching techniques"
+      ],
+      "raw_text": "fiber-optic cable, Unguided media: radio waves, microwaves, infrared, Transmission impairments: attenuation, distortion, noise, Network devices and Switching techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Network Models and Data Link Layer: OSI model: layers and their functions, TCP/IP",
+      "hours": null,
+      "topics": [
+        "model: layers and comparison with OSI",
+        "Framing and flow control",
+        "stop-and-wait",
+        "sliding window",
+        "Error detection methods: parity check",
+        "CRC"
+      ],
+      "raw_text": "model: layers and comparison with OSI, Framing and flow control, stop-and-wait, sliding window, Error detection methods: parity check, CRC."
+    },
+    {
+      "unit_number": 4,
+      "title": "Network Layer and Routing: Functions of network layer, IP addressing (IPv4) , Subnetting ,",
+      "hours": null,
+      "topics": [
+        "Routing basics: static vs dynamic, Routing algorithms: distance vector and link state"
+      ],
+      "raw_text": "Routing basics: static vs dynamic, Routing algorithms: distance vector and link state"
+    },
+    {
+      "unit_number": 5,
+      "title": "Transport, Application Layer: Duties of transport layer, TCP vs UDP: features and",
+      "hours": null,
+      "topics": [
+        "differences",
+        "Ports and sockets (basic idea",
+        "Application layer protocols: DNS",
+        "FTP",
+        "HTTP",
+        "SMTP"
+      ],
+      "raw_text": "differences, Ports and sockets (basic idea), Application layer protocols: DNS, FTP, HTTP, SMTP."
+    }
+  ]
+}

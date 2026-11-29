@@ -1,0 +1,102 @@
+{
+  "course_slug": "mlops-and-federated-learning",
+  "course_code": "25CS01TP0702-04",
+  "course_name": "MLOps and Federated Learning",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MLOps and Foundational Concepts",
+      "hours": null,
+      "topics": [
+        "Overview of MLOps: Introduction to MLOps",
+        "challenges",
+        "DevOps vs MLOps",
+        "MLOps to mitigate risk and ensure Responsible AI",
+        "People of MLOps: Roles and responsibilities of Subject Matter Experts",
+        "Data Scientists",
+        "Data Engineers",
+        "Software Engineers",
+        "DevOps",
+        "Model Risk Managers/Auditors",
+        "and Machine Learning Architects in the ML life cycle",
+        "Key MLOps Features: Model Development",
+        "Productionalization and Deployment",
+        "Introduction to Monitoring",
+        "Iteration",
+        "and Governance"
+      ],
+      "raw_text": "Overview of MLOps: Introduction to MLOps, challenges, DevOps vs MLOps, MLOps to mitigate risk and ensure Responsible AI. People of MLOps: Roles and responsibilities of Subject Matter Experts, Data Scientists, Data Engineers, Software Engineers, DevOps, Model Risk Managers/Auditors, and Machine Learning Architects in the ML life cycle. Key MLOps Features: Model Development, Productionalization and Deployment, Introduction to Monitoring, Iteration, and Governance."
+    },
+    {
+      "unit_number": 2,
+      "title": "ML Model Development and Production Readiness",
+      "hours": null,
+      "topics": [
+        "Developing Models: Machine Learning Model",
+        "Data exploration",
+        "Feature Engineering",
+        "and Selection",
+        "Experimentation",
+        "Evaluating",
+        "and Comparing Models",
+        "Version Management and Reproducibility",
+        "Preparing for Production: Runtime Environments",
+        "Model Risk Evaluation",
+        "Quality Assurance for Machine Learning",
+        "Machine Learning Security",
+        "Model Risk Mitigation"
+      ],
+      "raw_text": "Developing Models: Machine Learning Model, Data exploration, Feature Engineering, and Selection, Experimentation, Evaluating, and Comparing Models, Version Management and Reproducibility. Preparing for Production: Runtime Environments, Model Risk Evaluation, Quality Assurance for Machine Learning, Machine Learning Security, Model Risk Mitigation."
+    },
+    {
+      "unit_number": 3,
+      "title": "MLOps in Practice: Deployment, Monitoring, and Governance",
+      "hours": null,
+      "topics": [
+        "Deploying to Production: CI/CD Pipelines for ML",
+        "Building and testing ML Artifacts",
+        "Deployment Strategies and considerations for sending models to production",
+        "Maintenance in Production",
+        "Containerization",
+        "and Scaling Deployments",
+        "Monitoring and Feedback Loop: Model Degradation",
+        "Drift Detection in practice",
+        "Feedback Loop: Logging",
+        "Model Evaluation",
+        "Online Evaluation",
+        "Model Governance: Establishing governance policies and matching governance with risk level Current Regulations Driving MLOps Governance",
+        "Emergence of Responsible AI and its key elements",
+        "A template for MLOps Governance"
+      ],
+      "raw_text": "Deploying to Production: CI/CD Pipelines for ML, Building and testing ML Artifacts, Deployment Strategies and considerations for sending models to production, Maintenance in Production, Containerization, and Scaling Deployments. Monitoring and Feedback Loop: Model Degradation, Drift Detection in practice, Feedback Loop: Logging, Model Evaluation, Online Evaluation. Model Governance: Establishing governance policies and matching governance with risk level Current Regulations Driving MLOps Governance, Emergence of Responsible AI and its key elements, A template for MLOps Governance."
+    },
+    {
+      "unit_number": 4,
+      "title": "Real-World MLOps Applications and Case Studies",
+      "hours": null,
+      "topics": [
+        "MLOps in Practice: Consumer Credit Risk Management",
+        "MLOps in Practice: Marketing Recommendation Engine",
+        "MLOps in Practice: Consumption Forecast"
+      ],
+      "raw_text": "MLOps in Practice: Consumer Credit Risk Management, MLOps in Practice: Marketing Recommendation Engine, MLOps in Practice: Consumption Forecast."
+    },
+    {
+      "unit_number": 5,
+      "title": "Fundamentals of Federated Learning",
+      "hours": null,
+      "topics": [
+        "Centralized vs Federated Learning",
+        "Privacy-preserving ML techniques",
+        "Federated Averaging FL architecture: client-server model",
+        "aggregation",
+        "Challenges in FL",
+        "Federated transfer learning",
+        "and vertical FL",
+        "MLOps and FL integration pipelines"
+      ],
+      "raw_text": "Centralized vs Federated Learning, Privacy-preserving ML techniques, Federated Averaging FL architecture: client-server model, aggregation, Challenges in FL, Federated transfer learning, and vertical FL, MLOps and FL integration pipelines."
+    }
+  ]
+}

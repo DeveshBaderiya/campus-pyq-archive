@@ -1,0 +1,81 @@
+{
+  "course_slug": "environment-management",
+  "course_code": "24SM50TH1184",
+  "course_name": "Environment Management",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ecosystem, Biodiversity and its conservation, Types of environmental",
+      "hours": null,
+      "topics": [
+        "pollution",
+        "Conservation of resources"
+      ],
+      "raw_text": "pollution. Conservation of resources."
+    },
+    {
+      "unit_number": 2,
+      "title": "Waste Management in India; Ways of managing waste; usage of landfills",
+      "hours": null,
+      "topics": [
+        "Electronic waste",
+        "effective management of electronic waste",
+        "role of extended producer responsibility"
+      ],
+      "raw_text": ";Electronic waste; effective management of electronic waste; role of extended producer responsibility."
+    },
+    {
+      "unit_number": 3,
+      "title": "Industrial pollution and its impact on the environment; Environment Impact",
+      "hours": null,
+      "topics": [
+        "assessment",
+        "Environmental clearance in India",
+        "procedure & importance",
+        "difference between environment impact assessment and environmental audit",
+        "National Green Tribunal and its powers",
+        "Issues involved in enforcement of environmental legislation",
+        "(Posco steel plant case"
+      ],
+      "raw_text": "assessment; Environmental clearance in India; procedure & importance; difference between environment impact assessment and environmental audit; National Green Tribunal and its powers; Issues involved in enforcement of environmental legislation; (Posco steel plant case)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Social Issues: Construction of dams & Industrial projects and displacement of people",
+      "hours": null,
+      "topics": [
+        "and its issues",
+        "Narmada dam case study",
+        "Environment and human health"
+      ],
+      "raw_text": "and its issues; Narmada dam case study. Environment and human health."
+    },
+    {
+      "unit_number": 5,
+      "title": "Public Rights: Right to information: Concept, Procedure, Rights & Cases; Public",
+      "hours": null,
+      "topics": [
+        "Interest Litigation: Concept",
+        "Procedure",
+        "Rights & Cases",
+        "Role of NGOs in Environmental Protection",
+        "(Cases"
+      ],
+      "raw_text": "Interest Litigation: Concept, Procedure, Rights & Cases, Role of NGOs in Environmental Protection; (Cases)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Concerns: Bhopal Gas Tragedy case study. Climate change, global warming,",
+      "hours": null,
+      "topics": [
+        "Consumerism and waste products",
+        "Public awareness (Plastic beads in Shampoos",
+        "Natural calamities and diseases. (Cases",
+        "Sustainable development",
+        "Triple Bottom Line"
+      ],
+      "raw_text": "Consumerism and waste products. Public awareness (Plastic beads in Shampoos). Natural calamities and diseases. (Cases). Sustainable development. Triple Bottom Line"
+    }
+  ]
+}

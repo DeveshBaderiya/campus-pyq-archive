@@ -1,0 +1,76 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET452-6",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Scope, Meaning and Definition of Construction Project, Project Categories, Characteristics of Project, Project",
+      "hours": null,
+      "topics": [
+        "Management Functions, Roles of Project Manager, Temporary Structures in Construction",
+        "site layout including enabling structures",
+        "Stages of project planning: pre-tender planning",
+        "pre- construction planning",
+        "detailed construction planning",
+        "concept of productivities",
+        "estimating durations",
+        "sequence of activities",
+        "activity utility data",
+        "Techniques of planning",
+        "Management Information System"
+      ],
+      "raw_text": "Management Functions, Roles of Project Manager, Temporary Structures in Construction; site layout including enabling structures. Stages of project planning: pre-tender planning, pre- construction planning, detailed construction planning, concept of productivities, estimating durations, sequence of activities, activity utility data; Techniques of planning. Management Information System."
+    },
+    {
+      "unit_number": 2,
+      "title": "Work Break down structure, Bar charts, Detailed Bar chart for a Construction Project, CPM and PERT",
+      "hours": null,
+      "topics": [
+        "analysis",
+        "Application of operations research in construction management"
+      ],
+      "raw_text": "analysis. Application of operations research in construction management."
+    },
+    {
+      "unit_number": 3,
+      "title": "Equipment Management : Classification, selection, Equipment of major projects: Excavating Machines",
+      "hours": null,
+      "topics": [
+        "(Shovels, draglines, Bulldozer, Scrapper",
+        "Drilling and blasting",
+        "Transporting and Handling equipment Cranes",
+        "Hoists",
+        "Conveyor belts",
+        "Dumpers",
+        "Cableways",
+        "Concrete equipment: Mixers",
+        "vibrators",
+        "batch mixing plants",
+        "Calculation of Unit rate for Excavating Equipment and Concreting Equipment"
+      ],
+      "raw_text": "(Shovels, draglines, Bulldozer, Scrapper), Drilling and blasting, Transporting and Handling equipment Cranes, Hoists, Conveyor belts, Dumpers, Cableways. Concrete equipment: Mixers, vibrators, batch mixing plants, Calculation of Unit rate for Excavating Equipment and Concreting Equipment."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quality and Safety : Introduction \u2013 Definitions and objectives \u2013 Factors influencing construction",
+      "hours": null,
+      "topics": [
+        "quality",
+        "Quality control: Principles, Measurements and achievements",
+        "Safety management: Planning for safety: safety in construction",
+        "National safety council",
+        "Safety organization Construction hazards",
+        "accidents",
+        "its cost",
+        "cause",
+        "types and preventions",
+        "Safety policies",
+        "Personal protection equipment (PPEs). 156 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "quality. Quality control: Principles, Measurements and achievements. Safety management: Planning for safety: safety in construction. National safety council, Safety organization Construction hazards, accidents, its cost, cause, types and preventions, Safety policies, Personal protection equipment (PPEs). 156 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ]
+}

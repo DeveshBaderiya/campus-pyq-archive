@@ -1,0 +1,69 @@
+{
+  "course_slug": "computer-graphics",
+  "course_code": "25CS18TP0605-3",
+  "course_name": "Computer Graphics",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Graphics, Types and Applications, Overview of Graphic",
+      "hours": null,
+      "topics": [
+        "Systems: Raster vs Random Scan",
+        "Basic Input/Output Devices used in Graphics",
+        "Introduction to Graphics Software and Standards"
+      ],
+      "raw_text": "Systems: Raster vs Random Scan, Basic Input/Output Devices used in Graphics, Introduction to Graphics Software and Standards"
+    },
+    {
+      "unit_number": 2,
+      "title": "Points, Lines, Circles \u2013 Concept and Drawing Logic, Basic Line Drawing Algorithm,",
+      "hours": null,
+      "topics": [
+        "Circle Drawing, Simple Character Drawing and Pixel Coloring, Line and Fill Attributes"
+      ],
+      "raw_text": "Circle Drawing, Simple Character Drawing and Pixel Coloring, Line and Fill Attributes"
+    },
+    {
+      "unit_number": 3,
+      "title": "2D Transformations and Viewing: Translation, Scaling, Rotation Matrix",
+      "hours": null,
+      "topics": [
+        "Representation and Homogeneous Coordinates",
+        "Composite Transformations",
+        "Window-to- Viewport Mapping",
+        "Simple Clipping Concepts"
+      ],
+      "raw_text": "Representation and Homogeneous Coordinates, Composite Transformations, Window-to- Viewport Mapping, Simple Clipping Concepts"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to 3D Graphics: Why 3D? Real-world Examples, Introduction to 3D",
+      "hours": null,
+      "topics": [
+        "Objects",
+        "3D Transformations: Translation",
+        "Scaling",
+        "Rotation",
+        "Orthographic vs Perspective Projection",
+        "3D Object Representation: Polygons",
+        "Meshes",
+        "Depth and Z-buffer Concept",
+        "Simple 3D Viewing Pipeline Overview"
+      ],
+      "raw_text": "Objects, 3D Transformations: Translation, Scaling, Rotation, Orthographic vs Perspective Projection, 3D Object Representation: Polygons, Meshes, Depth and Z-buffer Concept, Simple 3D Viewing Pipeline Overview"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Bezier Curves, Color Models: RGB and CMY, Introduction to",
+      "hours": null,
+      "topics": [
+        "Animation in Graphics: Keyframes",
+        "Tweening",
+        "Introduction to Frame Rate and Timing in Animation",
+        "Overview of Morphing and Motion Paths"
+      ],
+      "raw_text": "Animation in Graphics: Keyframes, Tweening, Introduction to Frame Rate and Timing in Animation, Overview of Morphing and Motion Paths"
+    }
+  ]
+}

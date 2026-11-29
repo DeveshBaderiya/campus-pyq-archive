@@ -1,0 +1,90 @@
+{
+  "course_slug": "software-engineering-and-project-management",
+  "course_code": "CCT6003",
+  "course_name": "Software Engineering and Project Management",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Software engineering principles, Software Myths, Software Engineering",
+      "hours": null,
+      "topics": [
+        "a Layered Technology",
+        "Software Process Framework",
+        "Requirements Engineering Tasks",
+        "Requirement Engineering Process",
+        "Eliciting Requirement: Software Requirements Specification",
+        "Software Process Models: Waterfall Model",
+        "Incremental Process Models",
+        "Evolutionary Process Models",
+        "Specialized Process Models"
+      ],
+      "raw_text": "- a Layered Technology, Software Process Framework, Requirements Engineering Tasks, Requirement Engineering Process, Eliciting Requirement: Software Requirements Specification. Software Process Models: Waterfall Model, Incremental Process Models, Evolutionary Process Models, Specialized Process Models."
+    },
+    {
+      "unit_number": 2,
+      "title": "Agile Process Models, Requirements Analysis, Analysis Modeling Approaches, Data Modeling, Object",
+      "hours": null,
+      "topics": [
+        "Oriented Analysis",
+        "Scenario-Based Modeling",
+        "Flow-Oriented Modeling",
+        "Class-based Modeling",
+        "Behavioral Model",
+        "Design Engineering Concepts, Design Model"
+      ],
+      "raw_text": "Oriented Analysis, Scenario-Based Modeling, Flow-Oriented Modeling, Class-based Modeling, Behavioral Model. Design Engineering Concepts, Design Model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Software Project Management, The Business Case, Project Success and Failure, Project Evaluation, Cost",
+      "hours": null,
+      "topics": [
+        "benefit evaluation technique",
+        "Project Planning-stepwise project Planning",
+        "Software Effort Estimation- Albrecht Function Point Analysis",
+        "COCOMO Model",
+        "COSMIC Function Point",
+        "Project Scheduling"
+      ],
+      "raw_text": "benefit evaluation technique, Project Planning-stepwise project Planning, Software Effort Estimation- Albrecht Function Point Analysis, COCOMO Model, COSMIC Function Point, Project Scheduling."
+    },
+    {
+      "unit_number": 4,
+      "title": "Testing Life Cycle, Testing Strategies - Structural Testing, Functional Technique, Static testing, Dynamic",
+      "hours": null,
+      "topics": [
+        "testing",
+        "Unit Testing",
+        "Integration Testing",
+        "Validation Testing",
+        "System Testing",
+        "Debugging",
+        "Software Approaches - Black-Box Testing",
+        "White-Box Testing",
+        "Web Testing",
+        "Test case design",
+        "building and execution",
+        "Automated Testing"
+      ],
+      "raw_text": "testing, Unit Testing, Integration Testing, Validation Testing, System Testing, Debugging. Software Approaches - Black-Box Testing, White-Box Testing, Web Testing, Test case design, building and execution. Automated Testing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Software Quality, A Framework for Product Metrics, Metrics for Analysis and Design Models, Metrics for",
+      "hours": null,
+      "topics": [
+        "Source Code, Metrics for Testing and Maintenance",
+        "Metrics for process and project - Software measurement and software quality Risk management - Risk strategies",
+        "Software risk identification",
+        "Risk refinement",
+        "RMMM",
+        "Risk Response development and Risk Response Control",
+        "Risk Analysis",
+        "Agile risk management using Jira",
+        "Software Configuration Management"
+      ],
+      "raw_text": "Source Code, Metrics for Testing and Maintenance. Metrics for process and project - Software measurement and software quality Risk management - Risk strategies, Software risk identification, Risk refinement, RMMM, Risk Response development and Risk Response Control, Risk Analysis, Agile risk management using Jira, Software Configuration Management."
+    }
+  ]
+}

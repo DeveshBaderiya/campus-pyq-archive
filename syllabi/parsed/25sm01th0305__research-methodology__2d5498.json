@@ -1,0 +1,66 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "25SM01TH0305",
+  "course_name": "Research Methodology",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Research Methodology-Introduction: Meaning, Objectives & Types of",
+      "hours": null,
+      "topics": [
+        "Research",
+        "Research Process",
+        "Criteria of Good Research",
+        "Research Problem: Selection & Techniques involved in research problem"
+      ],
+      "raw_text": "Research, Research Process, Criteria of Good Research, Research Problem: Selection & Techniques involved in research problem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Research Design: Features & important concepts related to Research Design,",
+      "hours": null,
+      "topics": [
+        "Types of Research Design",
+        "Sampling Design: Census & Sample Survey",
+        "Steps in Sample Design",
+        "Criteria & Characteristics of Good Sample Design",
+        "Probability & Non-Probability Sampling Technique",
+        "Sampling Errors"
+      ],
+      "raw_text": "Types of Research Design. Sampling Design: Census & Sample Survey, Steps in Sample Design, Criteria & Characteristics of Good Sample Design, Probability & Non-Probability Sampling Technique, Sampling Errors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Measurement & Scaling Techniques: Measurement Scales, Sources of errors,",
+      "hours": null,
+      "topics": [
+        "Tests of sound measurement, Meaning of scaling, Important Scaling Techniques"
+      ],
+      "raw_text": "Tests of sound measurement, Meaning of scaling, Important Scaling Techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Collection: Collection of Primary Data, Collection of Secondary Data,",
+      "hours": null,
+      "topics": [
+        "and Selection of Appropriate Method for Data Collection"
+      ],
+      "raw_text": "and Selection of Appropriate Method for Data Collection."
+    },
+    {
+      "unit_number": 5,
+      "title": "Processing, Interpretation and Report Writing: Processing Operations,",
+      "hours": null,
+      "topics": [
+        "Problems in Processing",
+        "Meaning of Interpretation",
+        "Technique of Interpretation",
+        "Different Steps in Writing Report",
+        "Layout of the Research Report",
+        "Types of Reports"
+      ],
+      "raw_text": "Problems in Processing, Meaning of Interpretation, Technique of Interpretation, Different Steps in Writing Report, Layout of the Research Report, Types of Reports."
+    }
+  ]
+}

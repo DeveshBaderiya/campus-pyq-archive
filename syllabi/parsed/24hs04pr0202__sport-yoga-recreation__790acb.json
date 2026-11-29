@@ -1,0 +1,40 @@
+{
+  "course_slug": "sport-yoga-recreation",
+  "course_code": "24HS04PR0202",
+  "course_name": "Sport-Yoga-Recreation",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-ExercisesforHealthandWellness",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Warm-UpandCoolDown -General&SpecificExercises \uf0b7 PhysicalFitnessActivities \uf0b7 StretchingExercises \uf0b7 General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinativeabilities \uf0b7 CardiovascularExercises \uf0b7 AssessmentofBMI \uf0b7 Relaxationtechniques \uf0b7 PhysicalEfficiencyTests"
+      ],
+      "raw_text": "\uf0b7 Warm-UpandCoolDown -General&SpecificExercises \uf0b7 PhysicalFitnessActivities \uf0b7 StretchingExercises \uf0b7 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinativeabilities \uf0b7 CardiovascularExercises \uf0b7 AssessmentofBMI \uf0b7 Relaxationtechniques \uf0b7 PhysicalEfficiencyTests"
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "\uf0b7 ShukshmaVyayam \uf0b7 Suryanamaskar \uf0b7 BasicSetofYogasanas\u2013Sitting,standing,supineandproneposition \uf0b7 BasicSetofPranayama&Meditation References: 1",
+        "Russell,R.P.(1994).HealthandFitnessThroughPhysicalEducation.USA:HumanKinetics. 2",
+        "Uppal,A.K.(1992).PhysicalFitness.NewDelhi:FriendsPublication. 3",
+        "AAPHERD\u201cHealthrelatedPhysicalFitnessTestManual.\u201d1980PublishedbyAssociationdriveRe ston Virginia 4",
+        "Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5",
+        "Dr.DevinderK.Kansal,ATextbookofTestEvaluation,Accreditation,MeasurementsandStandar ds(TEAMS\u2018Science) Proposed RBU Civil Engineering Scheme (2025-26 Batch) With provision for Accelerated and Extended Degree Programmes to Enhance Academic Flexibility To provide greater academic flexibility for students",
+        "the following degree pathways are proposed: 1",
+        "Accelerated Degree Programme Under the accelerated degree programme",
+        "students can complete their degree in three years instead of the regular four-year duration. \uf0b7 Courses typically offered in the seventh and eighth semesters (including the provision for one semester of internship or project work) may be completed during the first to sixth semesters. \uf0b7 Students may fulfill the required credits through MOOC courses or by enrolling in summer term offerings. 2",
+        "Extended Degree Programme Under the extended degree programme",
+        "students are allowed to register for lesser number of courses and remaining courses are completed in an additional two semesters beyond the regular course duration. \uf0b7 This additional time can be utilized for completing internships or apprenticeships to enhance their skills and improve employability"
+      ],
+      "raw_text": "\uf0b7 ShukshmaVyayam \uf0b7 Suryanamaskar \uf0b7 BasicSetofYogasanas\u2013Sitting,standing,supineandproneposition \uf0b7 BasicSetofPranayama&Meditation References: 1. Russell,R.P.(1994).HealthandFitnessThroughPhysicalEducation.USA:HumanKinetics. 2. Uppal,A.K.(1992).PhysicalFitness.NewDelhi:FriendsPublication. 3. AAPHERD\u201cHealthrelatedPhysicalFitnessTestManual.\u201d1980PublishedbyAssociationdriveRe ston Virginia 4. Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5. Dr.DevinderK.Kansal,ATextbookofTestEvaluation,Accreditation,MeasurementsandStandar ds(TEAMS\u2018Science) Proposed RBU Civil Engineering Scheme (2025-26 Batch) With provision for Accelerated and Extended Degree Programmes to Enhance Academic Flexibility To provide greater academic flexibility for students, the following degree pathways are proposed: 1. Accelerated Degree Programme Under the accelerated degree programme, students can complete their degree in three years instead of the regular four-year duration. \uf0b7 Courses typically offered in the seventh and eighth semesters (including the provision for one semester of internship or project work) may be completed during the first to sixth semesters. \uf0b7 Students may fulfill the required credits through MOOC courses or by enrolling in summer term offerings. 2. Extended Degree Programme Under the extended degree programme, students are allowed to register for lesser number of courses and remaining courses are completed in an additional two semesters beyond the regular course duration. \uf0b7 This additional time can be utilized for completing internships or apprenticeships to enhance their skills and improve employability."
+    }
+  ]
+}

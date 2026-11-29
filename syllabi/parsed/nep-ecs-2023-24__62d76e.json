@@ -1,0 +1,99 @@
+{
+  "course_slug": "nep-ecs-2023-24",
+  "course_code": null,
+  "course_name": "NEP ECS 2023 24",
+  "source_file": "NEP_ECS_2023_24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Quantum Mechanics",
+      "hours": null,
+      "topics": [
+        "Wave-particle duality",
+        "Heisenberg uncertainty relations",
+        "the quantum state wave function and its probability interpretation",
+        "Schr\u00f6dinger's equation",
+        "Particle in an infinite potential well",
+        "Quantum tunneling"
+      ],
+      "raw_text": "Wave-particle duality, Heisenberg uncertainty relations, the quantum state wave function and its probability interpretation, Schr\u00f6dinger's equation, Particle in an infinite potential well, Quantum tunneling."
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronic Materials",
+      "hours": null,
+      "topics": [
+        "Formation of energy bands in solids",
+        "Classification of electronic materials",
+        "Kronig-Penney model",
+        "E- k diagram",
+        "Direct and indirect bandgaps",
+        "Valence and conduction bands",
+        "Density of states",
+        "Fermi- Dirac statistics",
+        "Fermi level",
+        "Effective mass"
+      ],
+      "raw_text": "Formation of energy bands in solids, Classification of electronic materials, Kronig-Penney model, E- k diagram, Direct and indirect bandgaps, Valence and conduction bands, Density of states, Fermi- Dirac statistics, Fermi level, Effective mass."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intrinsic and Extrinsic Semiconductors",
+      "hours": null,
+      "topics": [
+        "Intrinsic and extrinsic semiconductors",
+        "Dependence of Fermi level on carrier concentration and temperature",
+        "Carrier transport: diffusion and drift"
+      ],
+      "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier concentration and temperature, Carrier transport: diffusion and drift."
+    },
+    {
+      "unit_number": 4,
+      "title": "Non-Equilibrium Semiconductors",
+      "hours": null,
+      "topics": [
+        "Carrier generation and recombination",
+        "Continuity equation",
+        "Ambipolar transport equation",
+        "Quasi- Fermi Energy levels",
+        "Excess Carrier Lifetime",
+        "Qualitative introduction to recombination mechanisms"
+      ],
+      "raw_text": "Carrier generation and recombination, Continuity equation, Ambipolar transport equation, Quasi- Fermi Energy levels, Excess Carrier Lifetime, Qualitative introduction to recombination mechanisms."
+    },
+    {
+      "unit_number": 5,
+      "title": "Junction Physics",
+      "hours": null,
+      "topics": [
+        "p-n junction diode",
+        "Zero-applied bias",
+        "forward bias",
+        "reverse bias",
+        "Application of diode as a rectifier",
+        "Zener diode",
+        "Special diodes: Tunnel diode",
+        "Schottky diode",
+        "Ohmic contacts",
+        "NPN and PNP transistor and its characteristics",
+        "classification"
+      ],
+      "raw_text": "p-n junction diode, Zero-applied bias, forward bias, reverse bias, Application of diode as a rectifier, Zener diode, Special diodes: Tunnel diode, Schottky diode, Ohmic contacts, NPN and PNP transistor and its characteristics, classification."
+    },
+    {
+      "unit_number": 6,
+      "title": "Optoelectronic Devices",
+      "hours": null,
+      "topics": [
+        "Optical absorption in semiconductors",
+        "Light emitting diodes",
+        "Laser diode",
+        "Stimulated emission and photon amplification",
+        "Einstein Coefficients",
+        "Solar Energy Spectrum",
+        "Solar cells"
+      ],
+      "raw_text": "Optical absorption in semiconductors, Light emitting diodes, Laser diode, Stimulated emission and photon amplification, Einstein Coefficients, Solar Energy Spectrum, Solar cells."
+    }
+  ]
+}

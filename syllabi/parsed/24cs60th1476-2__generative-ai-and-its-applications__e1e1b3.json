@@ -1,0 +1,38 @@
+{
+  "course_slug": "generative-ai-and-its-applications",
+  "course_code": "24CS60TH1476-2",
+  "course_name": "Generative AI and its Applications",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Neural Language Models, CNN, RNN, LSTM, GRU, Encoder Decoder Architecture, Problems in",
+      "hours": null,
+      "topics": [
+        "encoder decoder Architecture",
+        "UNIT \u2013 III Attention Mechanism in Encoder Decoder Architecture",
+        "Attention Mechanism",
+        "Bahdanau Attention Vs Luong Attention",
+        "Introduction to Transformers",
+        "Problems in encoder decoder architecture with LSTM"
+      ],
+      "raw_text": "encoder decoder Architecture. UNIT \u2013 III Attention Mechanism in Encoder Decoder Architecture, Attention Mechanism, Bahdanau Attention Vs Luong Attention, Introduction to Transformers, Problems in encoder decoder architecture with LSTM."
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Attention, The Problem of average meaning, Query, Key and Value Vectors in self",
+      "hours": null,
+      "topics": [
+        "attention, Scaled dot product Attention",
+        "Multi-Head Attention",
+        "UNIT \u2013 V Positional Encoding",
+        "Requirements of the Positional Embedding",
+        "Formulation of Positional Embedding Vectors",
+        "Layer Normalization: Batch Normalization",
+        "Internal covariate shift",
+        "Implementation of Transformers using PyTorch"
+      ],
+      "raw_text": "attention, Scaled dot product Attention. Multi-Head Attention. UNIT \u2013 V Positional Encoding, Requirements of the Positional Embedding, Formulation of Positional Embedding Vectors, Layer Normalization: Batch Normalization, Internal covariate shift, Implementation of Transformers using PyTorch"
+    }
+  ]
+}

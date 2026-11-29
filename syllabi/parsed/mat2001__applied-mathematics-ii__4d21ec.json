@@ -1,0 +1,104 @@
+{
+  "course_slug": "applied-mathematics-ii",
+  "course_code": "MAT2001",
+  "course_name": "Applied Mathematics II",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Matrices",
+      "hours": 8,
+      "topics": [
+        "Algebra of matrices, Inverse and rank of a matrix, rank-nullity theorem",
+        "System of linear equations",
+        "Symmetric, skew-symmetric and orthogonal matrices",
+        "Eigen values and eigenvectors",
+        "Diagonalization of matrices",
+        "Cayley-Hamilton Theorem",
+        "Orthogonal transformation and quadratic to canonical forms",
+        "Introduction to n-dimensional space"
+      ],
+      "raw_text": "Algebra of matrices, Inverse and rank of a matrix, rank-nullity theorem; System of linear equations; Symmetric, skew-symmetric and orthogonal matrices; Eigen values and eigenvectors; Diagonalization of matrices; Cayley-Hamilton Theorem, Orthogonal transformation and quadratic to canonical forms, Introduction to n-dimensional space."
+    },
+    {
+      "unit_number": 2,
+      "title": "Integral Calculus",
+      "hours": 8,
+      "topics": [
+        "Evaluation of definite and improper integrals",
+        "Beta and Gamma functions and their properties",
+        "Tracing of curves (Cartesian form) Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 53"
+      ],
+      "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves (Cartesian form) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 53"
+    },
+    {
+      "unit_number": 3,
+      "title": "Multiple Integrals",
+      "hours": 10,
+      "topics": [
+        "Multiple Integration: Double and triple integrals (Cartesian and polar",
+        "change of order of integration in double integrals",
+        "Change of variables (Cartesian to polar",
+        "Applications: area",
+        "mass and volume by double integration",
+        "Center of mass and Gravity (basic concepts"
+      ],
+      "raw_text": "Multiple Integration: Double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: area, mass and volume by double integration, Center of mass and Gravity (basic concepts)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Vector Calculus (Differentiation)",
+      "hours": 7,
+      "topics": [
+        "Scalar point function",
+        "Vector point function",
+        "vector differentiation",
+        "gradient",
+        "divergence and curl",
+        "directional derivatives with their physical interpretations",
+        "solenoidal and irrotational motions",
+        "Scalarpotential function"
+      ],
+      "raw_text": "Scalar point function, Vector point function, vector differentiation, gradient, divergence and curl, directional derivatives with their physical interpretations, solenoidal and irrotational motions, Scalarpotential function."
+    },
+    {
+      "unit_number": 5,
+      "title": "Vector Calculus (Integration)(7 hours)(All Branches except Biomedical",
+      "hours": null,
+      "topics": [
+        "Engineering) Vector integration: Line integrals",
+        "work done",
+        "conservative fields",
+        "surface integrals and volume integrals",
+        "Stoke's theorem",
+        "Gauss divergence theorem",
+        "Green's theorem and their simple applications"
+      ],
+      "raw_text": "Engineering) Vector integration: Line integrals, work done, conservative fields, surface integrals and volume integrals, Stoke's theorem, Gauss divergence theorem, Green's theorem and their simple applications. OR"
+    },
+    {
+      "unit_number": 5,
+      "title": "Descriptive Statistics (7- Lectures)(Only for Bio-Medical Engineering)",
+      "hours": null,
+      "topics": [
+        "Types of statistical data: categorical, ranked, discrete, and continuous",
+        "Distinction between univariate",
+        "bi-variate",
+        "and multivariate statistics",
+        "Visualization techniques such as joint contingency tables",
+        "scatter plots",
+        "2D histograms and line graphs",
+        "Measures of central tendency and Dispersion",
+        "Topics for self learning Rolle\u201fs theorem",
+        "Mean value theorems",
+        "Indeterminate forms",
+        "Applications of definite integrals to evaluate perimeter",
+        "area",
+        "surface areas and volumes of revolutions"
+      ],
+      "raw_text": "Types of statistical data: categorical, ranked, discrete, and continuous. Distinction between univariate, bi-variate, and multivariate statistics, Visualization techniques such as joint contingency tables, scatter plots, 2D histograms and line graphs , Measures of central tendency and Dispersion . Topics for self learning Rolle\u201fs theorem, Mean value theorems, Indeterminate forms, Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
+    }
+  ]
+}

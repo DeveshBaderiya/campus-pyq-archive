@@ -1,0 +1,75 @@
+{
+  "course_slug": "statistics-using-r",
+  "course_code": "24SM50TH1379-5",
+  "course_name": "Statistics Using R",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to R Programming: Introduction to R and its applications, Installing and running",
+      "hours": null,
+      "topics": [
+        "R Sessions and Functions",
+        "Basic Math operations",
+        "Variables",
+        "and Data Types",
+        "In-built Functions and Installing Packages",
+        "Importing and Exporting Data (CSV, Excel, JSON, SQL"
+      ],
+      "raw_text": "R, R Sessions and Functions, Basic Math operations, Variables, and Data Types, In-built Functions and Installing Packages. Importing and Exporting Data (CSV, Excel, JSON, SQL)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Structures in R: Vectors: Logical, Character, Numeric, Integer, Complex, Raw,",
+      "hours": null,
+      "topics": [
+        "Relational Operators and Logical Operations",
+        "Matrices and Arrays",
+        "Lists and Factors",
+        "Data Frames and their manipulations",
+        "Working with missing values and handling outliers"
+      ],
+      "raw_text": "Relational Operators and Logical Operations, Matrices and Arrays, Lists and Factors, Data Frames and their manipulations, Working with missing values and handling outliers"
+    },
+    {
+      "unit_number": 3,
+      "title": "Control Structures and Functions in R: Concept of Hypothesis Testing: Null and Alternative",
+      "hours": null,
+      "topics": [
+        "Hypothesis",
+        "Parametric Tests: t-Test (One-sample, Two-sample, Paired",
+        "ANOVA (One-way, Two- way",
+        "Non-Parametric Tests: Chi-Square Test",
+        "Mann-Whitney U Test",
+        "Kruskal-Wallis Test",
+        "Wilcoxon Signed-Rank Test"
+      ],
+      "raw_text": "Hypothesis, Parametric Tests: t-Test (One-sample, Two-sample, Paired), ANOVA (One-way, Two- way), Non-Parametric Tests: Chi-Square Test, Mann-Whitney U Test, Kruskal-Wallis Test, Wilcoxon Signed-Rank Test"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Manipulation and Processing in R: Data Manipulation using dplyr package, Pipe",
+      "hours": null,
+      "topics": [
+        "(%>%) operator and its applications",
+        "Data Tidying using tidyr package",
+        "Exploratory Data Analysis (EDA) techniques"
+      ],
+      "raw_text": "(%>%) operator and its applications, Data Tidying using tidyr package, , Exploratory Data Analysis (EDA) techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Statistics, and Probability in R: Data visualization using plot(), ggplot2, Generating and",
+      "hours": null,
+      "topics": [
+        "Visualizing Distributions in R",
+        "Central Limit Theorem and Sampling DistributionHistograms",
+        "Boxplots",
+        "Scatter Plots",
+        "Density Plots",
+        "Correlation and Regression (Simple and Multiple Linear Regression"
+      ],
+      "raw_text": "Visualizing Distributions in R, Central Limit Theorem and Sampling DistributionHistograms, Boxplots, Scatter Plots, Density Plots, Correlation and Regression (Simple and Multiple Linear Regression)"
+    }
+  ]
+}

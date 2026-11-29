@@ -1,0 +1,106 @@
+{
+  "course_slug": "applied-physics",
+  "course_code": "24HS05TH0104",
+  "course_name": "Applied Physics",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Laser Physics",
+      "hours": null,
+      "topics": [
+        "Basics of Laser light emission: Spontaneous and stimulated emission of radiations",
+        "thermal equilibrium",
+        "condition for light amplification",
+        "population inversion",
+        "pumping schemes",
+        "optical resonator",
+        "He-Ne Laser/ Ruby Laser",
+        "Laser beam characteristics: Monochromaticity",
+        "Coherence",
+        "Directionality",
+        "Focusibility",
+        "Intensity",
+        "Beam divergence and applications thereof"
+      ],
+      "raw_text": "Basics of Laser light emission: Spontaneous and stimulated emission of radiations, thermal equilibrium, condition for light amplification, population inversion, pumping schemes, optical resonator, He-Ne Laser/ Ruby Laser. Laser beam characteristics: Monochromaticity, Coherence, Directionality, Focusibility, Intensity, Beam divergence and applications thereof."
+    },
+    {
+      "unit_number": 2,
+      "title": "Ultrasonics",
+      "hours": null,
+      "topics": [
+        "Basics of Ultrasonics: Ultrasonic waves",
+        "production and detection of ultrasonic waves",
+        "piezoelectric effect",
+        "properties and types of ultrasonic waves",
+        "measurement of ultrasonic velocity in liquids",
+        "Applications of Ultrasonic waves in the measurement of elastic constants in liquids",
+        "application of ultrasonic waves in drilling",
+        "welding",
+        "soldering",
+        "in non-destructive testing of various materials",
+        "in generating 3D maps"
+      ],
+      "raw_text": "Basics of Ultrasonics: Ultrasonic waves, production and detection of ultrasonic waves, piezoelectric effect, properties and types of ultrasonic waves, measurement of ultrasonic velocity in liquids. Applications of Ultrasonic waves in the measurement of elastic constants in liquids, application of ultrasonic waves in drilling, welding, soldering, in non-destructive testing of various materials, in generating 3D maps."
+    },
+    {
+      "unit_number": 3,
+      "title": "Electromagnetism",
+      "hours": null,
+      "topics": [
+        "Magneto-statics: Lorenz Force",
+        "Biot-Savart and Ampere\u2019s Laws and their applications",
+        "Magnetic vector potential",
+        "force and torque on a magnetic dipole",
+        "and applications",
+        "Electrodynamics: Ohms law",
+        "motional emf",
+        "Faraday\u2019s law",
+        "Lenz\u2019s law",
+        "Mutual induction",
+        "energy storage in magnetic fields",
+        "Maxwell\u2019s equations and applications",
+        "TOTAL 12 0 0 12 Page 9 of 65"
+      ],
+      "raw_text": "Magneto-statics: Lorenz Force, Biot-Savart and Ampere\u2019s Laws and their applications, Magnetic vector potential, force and torque on a magnetic dipole, and applications. Electrodynamics: Ohms law, motional emf, Faraday\u2019s law, Lenz\u2019s law, Mutual induction, energy storage in magnetic fields, Maxwell\u2019s equations and applications. TOTAL 12 0 0 12 Page 9 of 65"
+    },
+    {
+      "unit_number": 4,
+      "title": "Aeronautics Physics",
+      "hours": null,
+      "topics": [
+        "Fluid mechanics for underwater and aerial robotics",
+        "Buoyancy, floatation, stability of floating body",
+        "Hydro- dynamics: Boundary layer concepts of drag",
+        "lift",
+        "its real-world applications to smart skies",
+        "mobile accelerometers",
+        "parachutes",
+        "helicopters",
+        "numerical on drag & lift forces",
+        "parachute design"
+      ],
+      "raw_text": "Fluid mechanics for underwater and aerial robotics. Buoyancy, floatation, stability of floating body. Hydro- dynamics: Boundary layer concepts of drag, lift, its real-world applications to smart skies, mobile accelerometers, parachutes, helicopters, numerical on drag & lift forces, parachute design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensors and Actuators",
+      "hours": null,
+      "topics": [
+        "Design and working principles of Sensors requited for Robotics: Strain",
+        "pressure",
+        "ultrasonic",
+        "piezoelectric",
+        "chemical",
+        "thermal",
+        "optical",
+        "electrical",
+        "etc",
+        "as required for various types of detection",
+        "Semester I"
+      ],
+      "raw_text": "Design and working principles of Sensors requited for Robotics: Strain, pressure, ultrasonic, piezoelectric, chemical, thermal, optical, electrical, etc, as required for various types of detection. Semester I"
+    }
+  ]
+}

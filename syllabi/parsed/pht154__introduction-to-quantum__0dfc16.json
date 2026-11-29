@@ -1,0 +1,104 @@
+{
+  "course_slug": "introduction-to-quantum",
+  "course_code": "PHT154",
+  "course_name": "Introduction to Quantum",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Complex Vector Spaces",
+      "hours": null,
+      "topics": [
+        "Algebra and Geometry of Complex numbers",
+        "Real and Complex Vector Spaces",
+        "definitions",
+        "properties",
+        "basis and dimensions",
+        "Generalization to n-dimensional space"
+      ],
+      "raw_text": "Algebra and Geometry of Complex numbers, Real and Complex Vector Spaces, definitions, properties, basis and dimensions, Generalization to n-dimensional space"
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear Algebra",
+      "hours": null,
+      "topics": [
+        "Inner products",
+        "Hilbert Spaces",
+        "Eigenvalues and Eigenvectors",
+        "Hermitian and Unitary Matrices",
+        "Tensor Product",
+        "Applications of linear algebra in computer graphics",
+        "Geometric transforms",
+        "positioning the virtual camera"
+      ],
+      "raw_text": "Inner products, Hilbert Spaces, Eigenvalues and Eigenvectors, Hermitian and Unitary Matrices, Tensor Product, Applications of linear algebra in computer graphics, Geometric transforms, positioning the virtual camera"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Quantum Theory",
+      "hours": null,
+      "topics": [
+        "Introduction to Quantum mechanics",
+        "Schrodinger's time dependent equation",
+        "Wave nature of Particles",
+        "expectation values",
+        "variance",
+        "standard deviation",
+        "probability density",
+        "Stationary states",
+        "Infinite square well",
+        "Uncertainty principle"
+      ],
+      "raw_text": "Introduction to Quantum mechanics, Schrodinger's time dependent equation, Wave nature of Particles, expectation values, variance, standard deviation, probability density, Stationary states, Infinite square well, Uncertainty principle"
+    },
+    {
+      "unit_number": 4,
+      "title": "Classical and Quantum Systems",
+      "hours": null,
+      "topics": [
+        "Deterministic and Probabilistic Systems",
+        "Quantum Systems",
+        "Observations",
+        "Quantum measurement principles",
+        "Stochastic matrices",
+        "Probabilistic double slit experiment with photons",
+        "Entangled states",
+        "Quantum clocks"
+      ],
+      "raw_text": "Deterministic and Probabilistic Systems, Quantum Systems, Observations, Quantum measurement principles, Stochastic matrices, Probabilistic double slit experiment with photons, Entangled states, Quantum clocks"
+    },
+    {
+      "unit_number": 5,
+      "title": "Architecture",
+      "hours": null,
+      "topics": [
+        "Bits and Qubits",
+        "Classical Gates",
+        "Reversible Gates",
+        "Quantum Gates",
+        "Toffoli and Fradkin Gates",
+        "Bloch Sphere",
+        "Deusch Gate",
+        "No-cloning theorem",
+        "Applications in Cryptography and Quantum teleportation"
+      ],
+      "raw_text": "Bits and Qubits, Classical Gates, Reversible Gates, Quantum Gates, Toffoli and Fradkin Gates, Bloch Sphere, Deusch Gate, No-cloning theorem, Applications in Cryptography and Quantum teleportation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Quantum algorithms",
+      "hours": null,
+      "topics": [
+        "Deutsch's algorithm",
+        "The Deutsch-Jozsa algorithm",
+        "Simon's periodicity algorithm",
+        "Grover's search algorithm",
+        "Shor's factoring algorithm",
+        "Quantum Fourier Transform 24",
+        "P a g e"
+      ],
+      "raw_text": "Deutsch's algorithm, The Deutsch-Jozsa algorithm, Simon's periodicity algorithm, Grover's search algorithm, Shor's factoring algorithm, Quantum Fourier Transform 24 | P a g e"
+    }
+  ]
+}

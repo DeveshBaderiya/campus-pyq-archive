@@ -1,0 +1,82 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET454-2",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MEMS : Benefits of Miniaturization, Types of MEMS: Optical MEMS, Bio- MEMS, RF",
+      "hours": null,
+      "topics": [
+        "MEMS",
+        "Microfludics",
+        "Success Stories",
+        "Pressure sensor",
+        "Accelerometer",
+        "Micro-mirror TV Projector"
+      ],
+      "raw_text": "MEMS, Microfludics, Success Stories, Pressure sensor, Accelerometer, Micro-mirror TV Projector."
+    },
+    {
+      "unit_number": 2,
+      "title": "Micro-fabrication and Micro-machining : Integrated Circuit Processes, Bulk Micro-machining, Isotropic",
+      "hours": null,
+      "topics": [
+        "Etching and Anisotropic Etching",
+        "Wafer Bonding",
+        "High Aspect-Ratio Processes (LIGA",
+        "MEMS Device fabrication using Bulk Micro-machining"
+      ],
+      "raw_text": "Etching and Anisotropic Etching, Wafer Bonding, High Aspect-Ratio Processes (LIGA), MEMS Device fabrication using Bulk Micro-machining."
+    },
+    {
+      "unit_number": 3,
+      "title": "Surface Micro-machining : One or two sacrificial layer processes, Surface micro-machining",
+      "hours": null,
+      "topics": [
+        "requirements",
+        "Device fabrication using Surface Micro-machining example",
+        "Microcantilever fabrication"
+      ],
+      "raw_text": "requirements, Device fabrication using Surface Micro-machining example, Microcantilever fabrication."
+    },
+    {
+      "unit_number": 4,
+      "title": "RF MEMS Devices : Capacitor, Inductor, Switches, and antennas, RF MEMS components in",
+      "hours": null,
+      "topics": [
+        "communications",
+        "space and defence applications. 187 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "communications, space and defence applications. 187 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Physical Micro Sensors : Classification of physical sensors, Integrated, Intelligent, or Smart sensors,",
+      "hours": null,
+      "topics": [
+        "Sensor Principles and Examples: Thermal sensors",
+        "Electrical Sensors",
+        "Mechanical Sensors",
+        "Chemical and Biosensors"
+      ],
+      "raw_text": "Sensor Principles and Examples: Thermal sensors, Electrical Sensors, Mechanical Sensors, Chemical and Biosensors."
+    },
+    {
+      "unit_number": 6,
+      "title": "Microactuators : Classification of microactuators, Electrostatic, Electromagnetic and Thermal",
+      "hours": null,
+      "topics": [
+        "microactuation",
+        "Mechanical design of microactuators",
+        "Microactuator examples",
+        "microvalves",
+        "micropumps",
+        "micromotors"
+      ],
+      "raw_text": "microactuation, Mechanical design of microactuators, Microactuator examples, microvalves, micropumps, micromotors."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "course_slug": "sensors-for-iot",
+  "course_code": "24EE05TH0306",
+  "course_name": "Sensors for IoT",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Sensors and Transducers",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Definitions: Sensor",
+        "Transducer",
+        "Actuator \uf0b7 Classification of sensors and actuators \uf0b7 Based on signal type: Analog/Digital \uf0b7 Based on energy domain: Active/Passive",
+        "Mechanical",
+        "Electrical",
+        "Thermal \uf0b7 Measurement system: block diagram \uf0b7 Static and dynamic characteristics: accuracy",
+        "resolution",
+        "drift",
+        "linearity",
+        "hysteresis \uf0b7 Error sources",
+        "standards",
+        "and calibration procedures"
+      ],
+      "raw_text": "\uf0b7 Definitions: Sensor, Transducer, Actuator \uf0b7 Classification of sensors and actuators \uf0b7 Based on signal type: Analog/Digital \uf0b7 Based on energy domain: Active/Passive, Mechanical, Electrical, Thermal \uf0b7 Measurement system: block diagram \uf0b7 Static and dynamic characteristics: accuracy, resolution, drift, linearity, hysteresis \uf0b7 Error sources, standards, and calibration procedures"
+    },
+    {
+      "unit_number": 2,
+      "title": "Physical Sensing Mechanisms and Sensors",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Mechanical/Displacement Sensors: Potentiometers",
+        "LVDT",
+        "capacitive sensors \uf0b7 Thermal Sensors: Thermistor",
+        "RTD",
+        "Thermocouples \u2013 characteristics and comparison \uf0b7 Pressure/Force Sensors: Strain gauge (resistive",
+        "piezoelectric sensors \uf0b7 Motion and Acceleration: MEMS accelerometers",
+        "gyroscopes \uf0b7 Light and Radiation: LDR",
+        "photodiode",
+        "phototransistor",
+        "photoconductive and photovoltaic sensors \uf0b7 Chemical and Bio-sensors: Gas sensors (MQ series",
+        "pH sensors",
+        "glucose",
+        "ECG",
+        "SpO2 Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 118"
+      ],
+      "raw_text": "\uf0b7 Mechanical/Displacement Sensors: Potentiometers, LVDT, capacitive sensors \uf0b7 Thermal Sensors: Thermistor, RTD, Thermocouples \u2013 characteristics and comparison \uf0b7 Pressure/Force Sensors: Strain gauge (resistive), piezoelectric sensors \uf0b7 Motion and Acceleration: MEMS accelerometers, gyroscopes \uf0b7 Light and Radiation: LDR, photodiode, phototransistor, photoconductive and photovoltaic sensors \uf0b7 Chemical and Bio-sensors: Gas sensors (MQ series), pH sensors, glucose, ECG, SpO2 Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 118"
+    },
+    {
+      "unit_number": 3,
+      "title": "Actuators and Their Operating Principles",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Classification of actuators: mechanical",
+        "electrical",
+        "fluidic \uf0b7 Electromagnetic Actuators: DC motors",
+        "stepper motors",
+        "servo motors \u2013 working and control \uf0b7 Thermal Actuators: Shape memory alloys (SMA",
+        "thermopiles \uf0b7 Piezoelectric Actuators: Operating principle and applications \uf0b7 Hydraulic and Pneumatic Actuators: Force generation and control applications \uf0b7 Signal conditioning and driver circuits (qualitative overview"
+      ],
+      "raw_text": "\uf0b7 Classification of actuators: mechanical, electrical, fluidic \uf0b7 Electromagnetic Actuators: DC motors, stepper motors, servo motors \u2013 working and control \uf0b7 Thermal Actuators: Shape memory alloys (SMA), thermopiles \uf0b7 Piezoelectric Actuators: Operating principle and applications \uf0b7 Hydraulic and Pneumatic Actuators: Force generation and control applications \uf0b7 Signal conditioning and driver circuits (qualitative overview)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Smart Sensors",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Smart sensors: architecture",
+        "on-chip signal processing",
+        "self-calibration \uf0b7 Comparison between conventional and smart sensors \uf0b7 Digital communication protocols: UART",
+        "I2C",
+        "SPI (basics only) \uf0b7 Microelectromechanical Systems (MEMS): basics",
+        "applications in sensing and actuation \uf0b7 Miniaturization and integration trends in sensor-actuator systems"
+      ],
+      "raw_text": "\uf0b7 Smart sensors: architecture, on-chip signal processing, self-calibration \uf0b7 Comparison between conventional and smart sensors \uf0b7 Digital communication protocols: UART, I2C, SPI (basics only) \uf0b7 Microelectromechanical Systems (MEMS): basics, applications in sensing and actuation \uf0b7 Miniaturization and integration trends in sensor-actuator systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensor and Actuator Selection and Applications",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Selection criteria for sensors and actuators: range",
+        "sensitivity",
+        "resolution",
+        "linearity",
+        "power \uf0b7 Case studies in: \uf0b7 Industrial Automation: position sensing",
+        "pressure control \uf0b7 Health Care Systems: wearable sensors",
+        "haptic feedback \uf0b7 Automotive: proximity sensors",
+        "throttle/steering actuators \uf0b7 Consumer Electronics: touch sensors",
+        "vibration motors \uf0b7 Reliability",
+        "environmental considerations",
+        "lifecycle",
+        "cost constraints"
+      ],
+      "raw_text": "\uf0b7 Selection criteria for sensors and actuators: range, sensitivity, resolution, linearity, power \uf0b7 Case studies in: \uf0b7 Industrial Automation: position sensing, pressure control \uf0b7 Health Care Systems: wearable sensors, haptic feedback \uf0b7 Automotive: proximity sensors, throttle/steering actuators \uf0b7 Consumer Electronics: touch sensors, vibration motors \uf0b7 Reliability, environmental considerations, lifecycle, cost constraints"
+    }
+  ]
+}

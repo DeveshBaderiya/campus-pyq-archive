@@ -1,0 +1,99 @@
+{
+  "course_slug": "project-management",
+  "course_code": "MET2990-2",
+  "course_name": "Project Management",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management: Understanding the concept of a project, Differentiating",
+      "hours": null,
+      "topics": [
+        "projects from routine operations",
+        "Historical background and evolution of project management",
+        "Project life cycle phases and their characteristics",
+        "Role of project managers and key stakeholders"
+      ],
+      "raw_text": "projects from routine operations, Historical background and evolution of project management, Project life cycle phases and their characteristics, Role of project managers and key stakeholders"
+    },
+    {
+      "unit_number": 2,
+      "title": "Project Initiation and Planning: Defining project scope, objectives, and deliverables, Stakeholder",
+      "hours": null,
+      "topics": [
+        "identification and analysis",
+        "Conducting feasibility studies and risk assessments",
+        "Developing a project charter and preliminary project plan",
+        "Establishing project management processes and methodologies"
+      ],
+      "raw_text": "identification and analysis, Conducting feasibility studies and risk assessments, Developing a project charter and preliminary project plan, Establishing project management processes and methodologies"
+    },
+    {
+      "unit_number": 3,
+      "title": "Project Execution and Implementation: Creating detailed project plans: Work Breakdown Structure",
+      "hours": null,
+      "topics": [
+        "(WBS",
+        "schedules",
+        "and resource allocation",
+        "Managing project teams: roles",
+        "responsibilities",
+        "and communication",
+        "Procurement and vendor management",
+        "Quality assurance and control",
+        "Handling project changes and deviations"
+      ],
+      "raw_text": "(WBS), schedules, and resource allocation, Managing project teams: roles, responsibilities, and communication, Procurement and vendor management, Quality assurance and control, Handling project changes and deviations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Monitoring and Control: Establishing performance metrics and indicators, Monitoring",
+      "hours": null,
+      "topics": [
+        "project progress and performance",
+        "Identifying and analyzing variances",
+        "Implementing corrective and preventive actions",
+        "Communicating project status to stakeholders"
+      ],
+      "raw_text": "project progress and performance, Identifying and analyzing variances, Implementing corrective and preventive actions, Communicating project status to stakeholders"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Risk Management: Understanding the concept of risk in project management, Risk",
+      "hours": null,
+      "topics": [
+        "identification",
+        "analysis",
+        "and prioritization",
+        "Risk response planning and implementation",
+        "Monitoring and controlling project risks",
+        "Integrating risk management into project planning and execution. 116 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "identification, analysis, and prioritization, Risk response planning and implementation, Monitoring and controlling project risks, Integrating risk management into project planning and execution. 116 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Project Closure and Evaluation: Closing project phases and the entire project, Conducting project",
+      "hours": null,
+      "topics": [
+        "reviews and lessons learned sessions",
+        "Documenting project outcomes and deliverables",
+        "Celebrating project success and acknowledging team contributions",
+        "Handing over project deliverables and resources References: 1",
+        "A Guide to the Project Management Body of Knowledge (PMBOK\u00ae Guide) Author: Project Management Institute (PMI",
+        "Publication Year: 2021",
+        "Publisher: Project Management Institute 2",
+        "Project Management: The Managerial Process Author: Erik W",
+        "Larson, Clifford F",
+        "Gray, Publication Year: 2020, Publisher: McGraw-Hill Education 3",
+        "Project Management for the Unofficial Project Manager Author: Kory Kogon",
+        "Suzette Blakemore",
+        "James Wood",
+        "Publication Year: 2015 Publisher: Wiley 117 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) Semester IV"
+      ],
+      "raw_text": "reviews and lessons learned sessions, Documenting project outcomes and deliverables, Celebrating project success and acknowledging team contributions, Handing over project deliverables and resources References: 1. A Guide to the Project Management Body of Knowledge (PMBOK\u00ae Guide) Author: Project Management Institute (PMI), Publication Year: 2021, Publisher: Project Management Institute 2. Project Management: The Managerial Process Author: Erik W. Larson, Clifford F. Gray, Publication Year: 2020, Publisher: McGraw-Hill Education 3. Project Management for the Unofficial Project Manager Author: Kory Kogon, Suzette Blakemore, James Wood, Publication Year: 2015 Publisher: Wiley 117 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) Semester IV Department of Mechanical Engineering"
+    }
+  ]
+}

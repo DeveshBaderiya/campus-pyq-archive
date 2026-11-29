@@ -1,0 +1,79 @@
+{
+  "course_slug": "data-warehousing-and-mining-pe-ii",
+  "course_code": "CAT6003",
+  "course_name": "Data Warehousing and Mining(PE-II)",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Warehouse, Data Warehouse basic Concepts, Architecture of Data",
+      "hours": null,
+      "topics": [
+        "Warehouse",
+        "Overview of ETL and OLAP OLTP integration \u2013 comparison of OLAP with OLTP systems",
+        "ROLAP",
+        "MOLAP and HOLAP",
+        "Multidimensional modeling",
+        "Data Cube",
+        "Data Cube Computation methods",
+        "Advanced SQL support for OLAP"
+      ],
+      "raw_text": "Warehouse, Overview of ETL and OLAP OLTP integration \u2013 comparison of OLAP with OLTP systems, ROLAP, MOLAP and HOLAP, Multidimensional modeling, Data Cube, Data Cube Computation methods, Advanced SQL support for OLAP"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Cleaning methods, Descriptive Data Summarization, Data Reduction, Data",
+      "hours": null,
+      "topics": [
+        "Discretization",
+        "Data partitions",
+        "and Concept hierarchy generation Space Management in Data warehouse - Schemas for storing data in warehouse using different storage structures",
+        "B-tree index",
+        "hash index",
+        "clusters",
+        "Bitmap index functional index",
+        "domain index"
+      ],
+      "raw_text": "Discretization, Data partitions, and Concept hierarchy generation Space Management in Data warehouse - Schemas for storing data in warehouse using different storage structures, B-tree index, hash index, clusters, Bitmap index functional index, domain index."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction: - What is Data mining? Data Mining on what kind of data, Data mining",
+      "hours": null,
+      "topics": [
+        "Functionalities",
+        "Classification of Data Mining Systems",
+        "Major Issues on Data mining",
+        "KDD Process",
+        "Association Rule mining",
+        "Association Rule Generation",
+        "APRIORI Algorithm",
+        "The Partition Algorithms",
+        "FP-Growth Algorithms"
+      ],
+      "raw_text": "Functionalities, Classification of Data Mining Systems, Major Issues on Data mining, KDD Process, Association Rule mining, Association Rule Generation, APRIORI Algorithm, The Partition Algorithms, FP-Growth Algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Classification and Prediction: - Classification by decision tree induction, Bayesian",
+      "hours": null,
+      "topics": [
+        "Classification",
+        "Rule based Classification",
+        "Associative Classification",
+        "Classification by Back propagation",
+        "Support Vector Machines"
+      ],
+      "raw_text": "Classification, Rule based Classification, Associative Classification, Classification by Back propagation, Support Vector Machines."
+    },
+    {
+      "unit_number": 5,
+      "title": "Clustering: Measuring Data Similarity and Dissimilarity Partition based Clustering,",
+      "hours": null,
+      "topics": [
+        "Hierarchical based clustering, Density based clustering, Grid-Based Clustering"
+      ],
+      "raw_text": "Hierarchical based clustering, Density based clustering, Grid-Based Clustering."
+    }
+  ]
+}

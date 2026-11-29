@@ -1,0 +1,71 @@
+{
+  "course_slug": "manufacturing-engineering",
+  "course_code": "METM81-1",
+  "course_name": "Manufacturing Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction, Classification of manufacturing processes, kinds of production, computers in",
+      "hours": null,
+      "topics": [
+        "manufacturing, selection of manufacturing process.(3"
+      ],
+      "raw_text": "manufacturing, selection of manufacturing process.(3)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Engineering materials and their properties, importance of heat treatment. (5)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Primary manufacturing processes. Introduction to casting, forming ,Rolling ,forging, extrusion and",
+      "hours": null,
+      "topics": [
+        "sheet metal working processes, processing of plastics.(8"
+      ],
+      "raw_text": "sheet metal working processes, processing of plastics.(8)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fabrication processes, classification of welding processes, Soldering, brazing and advanced welding",
+      "hours": null,
+      "topics": [
+        "processes. (6"
+      ],
+      "raw_text": "processes. (6)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Metal cutting, Single and multi-point cutting tools, Cutting tool materials, Tool life, Cutting fluids,",
+      "hours": null,
+      "topics": [
+        "Types of machine tools",
+        "Turning",
+        "Drilling",
+        "Milling and finishing processes",
+        "(8) 250 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Types of machine tools, Turning, Drilling, Milling and finishing processes, (8) 250 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Unconventional and Advanced Machining Processes",
+      "hours": null,
+      "topics": [
+        "Abrasive Jet Machining",
+        "Electrical Discharge Machining",
+        "Electro-chemical machining (ECM",
+        "Laser Beam Machining (LBM",
+        "Electron Beam Machining Introduction to CNC",
+        "FMS",
+        "GT and CIMS. (10"
+      ],
+      "raw_text": "Abrasive Jet Machining, Electrical Discharge Machining, Electro-chemical machining (ECM), Laser Beam Machining (LBM), Electron Beam Machining Introduction to CNC, FMS, GT and CIMS. (10)"
+    }
+  ]
+}

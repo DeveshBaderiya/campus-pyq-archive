@@ -1,0 +1,69 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET451-2",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Urban Hydrological Cycle, Effects of Urbanization on Catchment Hydrology, Need for Urban",
+      "hours": null,
+      "topics": [
+        "Drainage System, Planning Objectives",
+        "Approaches to Urban Drainage",
+        "Urban Wastes and Urban Runoff Options for Waste Disposal",
+        "Separate and Combined Systems open Channels and closed Conduits",
+        "Wastewater and Storm water Reuse",
+        "Data Requirements",
+        "Master Drainage Plans"
+      ],
+      "raw_text": "Drainage System, Planning Objectives. Approaches to Urban Drainage, Urban Wastes and Urban Runoff Options for Waste Disposal, Separate and Combined Systems open Channels and closed Conduits, Wastewater and Storm water Reuse, Data Requirements, Master Drainage Plans."
+    },
+    {
+      "unit_number": 2,
+      "title": "Elements of Drainage System Conveyance Elements, Appurtenances, Overflow Structures, Runoff",
+      "hours": null,
+      "topics": [
+        "Control, Pumping Stations",
+        "Design Parameters",
+        "Design Period",
+        "Catchment",
+        "Physical Parameters",
+        "Process Parameters Rainfall",
+        "Water quality Parameters",
+        "Instrumentation for Data Collection"
+      ],
+      "raw_text": "Control, Pumping Stations. Design Parameters, Design Period, Catchment, Physical Parameters, Process Parameters Rainfall, Water quality Parameters, Instrumentation for Data Collection."
+    },
+    {
+      "unit_number": 3,
+      "title": "Quantity of Storm water, Rainfall Excess and Abstractions, Calculation of Runoff Volume and Peak Flow",
+      "hours": null,
+      "topics": [
+        "Hydraulic Design of elements of Conveyance system",
+        "Design of Appurtenances, Layout of Road Drainage, Layout of Pumping Stations",
+        "Control of Runoff",
+        "On-site Storage and Use of Storm water",
+        "infiltration",
+        "Detention and Retention Facilities for Storm water Treatment",
+        "Erosion Control Measures"
+      ],
+      "raw_text": "Hydraulic Design of elements of Conveyance system. Design of Appurtenances, Layout of Road Drainage, Layout of Pumping Stations. Control of Runoff, On-site Storage and Use of Storm water, infiltration, Detention and Retention Facilities for Storm water Treatment, Erosion Control Measures."
+    },
+    {
+      "unit_number": 4,
+      "title": "Storm",
+      "hours": null,
+      "topics": [
+        "water Management Models",
+        "Operation and Maintenance of Urban Drainage Systems",
+        "Cleansing of Sewers and Drains, Repairs and Maintenance, Planning",
+        "Operation and Maintenance of Urban Drainage Projects",
+        "Administrative Structure for Drainage Planning",
+        "Design and Operation. 132 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "water Management Models. Operation and Maintenance of Urban Drainage Systems. Cleansing of Sewers and Drains, Repairs and Maintenance, Planning. Operation and Maintenance of Urban Drainage Projects, Administrative Structure for Drainage Planning, Design and Operation. 132 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ]
+}

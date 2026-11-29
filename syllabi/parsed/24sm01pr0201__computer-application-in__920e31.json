@@ -1,0 +1,37 @@
+{
+  "course_slug": "computer-application-in",
+  "course_code": "24SM01PR0201",
+  "course_name": "Computer Application in",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: IS: Concepts & Definitions, Classification and types of IS, Definition,",
+      "hours": null,
+      "topics": [
+        "Purpose, Transaction Processing System, DSS, Executive Information system",
+        "Managing Data: Databases & Database Management Systems",
+        "Database Models",
+        "Data Warehousing",
+        "Data Mining Analysis and Data Marts"
+      ],
+      "raw_text": "Purpose, Transaction Processing System, DSS, Executive Information system. Managing Data: Databases & Database Management Systems, Database Models, Data Warehousing, Data Mining Analysis and Data Marts."
+    },
+    {
+      "unit_number": 2,
+      "title": "System Development: Concept of System, Types of Systems - Open, Closed,",
+      "hours": null,
+      "topics": [
+        "Deterministic",
+        "Probabilistic",
+        "etc",
+        "System Development Life Cycle - System Analysis",
+        "Design and Implementation",
+        "Need for System Analysis",
+        "SEO",
+        "Google Analytics"
+      ],
+      "raw_text": "Deterministic, Probabilistic, etc., System Development Life Cycle - System Analysis, Design and Implementation, Need for System Analysis, SEO, Google Analytics."
+    }
+  ]
+}

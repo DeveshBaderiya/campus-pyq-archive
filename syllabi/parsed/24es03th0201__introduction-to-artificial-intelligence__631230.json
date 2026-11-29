@@ -1,0 +1,52 @@
+{
+  "course_slug": "introduction-to-artificial-intelligence",
+  "course_code": "24ES03TH0201",
+  "course_name": "Introduction to Artificial Intelligence",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments,",
+      "hours": null,
+      "topics": [
+        "Structure of Agents"
+      ],
+      "raw_text": "Structure of Agents."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Solving by Search: Uninformed and Informed Search Strategies, Heuristic Functions; Adversarial Search",
+      "hours": null,
+      "topics": [
+        "Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+      ],
+      "raw_text": "Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents, Propositional and First-Order",
+      "hours": null,
+      "topics": [
+        "Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+      ],
+      "raw_text": "Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+    },
+    {
+      "unit_number": 4,
+      "title": "Page 31 of 118",
+      "hours": null,
+      "topics": [
+        "Classical Planning: Algorithms for Planning",
+        "Planning Graphs",
+        "Hierarchical Planning",
+        "Planning and Acting in Nondeterministic Domain",
+        "Multi-Agent Planning",
+        "Knowledge Representation: Ontological Engineering",
+        "Categories and Objects",
+        "Events",
+        "Reasoning with Default Information"
+      ],
+      "raw_text": "Classical Planning: Algorithms for Planning, Planning Graphs, Hierarchical Planning, Planning and Acting in Nondeterministic Domain, Multi-Agent Planning; Knowledge Representation: Ontological Engineering, Categories and Objects, Events, Reasoning with Default Information."
+    }
+  ]
+}

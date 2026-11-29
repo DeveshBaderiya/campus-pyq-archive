@@ -1,0 +1,75 @@
+{
+  "course_slug": "digital-circuits-and-fundamental-of",
+  "course_code": "ECT1001",
+  "course_name": "Digital Circuits and Fundamental of",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Logic families (TTL, ECL) and their characteristics \u2013 Fan-In, Fan-Out, Propagation",
+      "hours": null,
+      "topics": [
+        "Delay",
+        "Power dissipation",
+        "Noise Margin",
+        "Timing issues",
+        "Comparison of different logic families"
+      ],
+      "raw_text": "Delay, Power dissipation, Noise Margin, Timing issues, Comparison of different logic families."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analog v/s Digital systems, Number Systems, Boolean algebra, Boolean identities,",
+      "hours": null,
+      "topics": [
+        "Digital Codes \u2013 Binary",
+        "Gray",
+        "Hex",
+        "ASCII",
+        "BCD",
+        "Self Complimentary",
+        "Conversion",
+        "D Morgan\u201fs laws",
+        "SOP",
+        "POS",
+        "representation of signed numbers",
+        "Logic Gates",
+        "Implementation of Boolean expression using logic gates",
+        "Karnaugh Map",
+        "simplification and Implementation using K-Maps"
+      ],
+      "raw_text": "Digital Codes \u2013 Binary, Gray, Hex, ASCII, BCD, Self Complimentary, Conversion, D Morgan\u201fs laws, SOP, POS, representation of signed numbers, Logic Gates, Implementation of Boolean expression using logic gates, Karnaugh Map, simplification and Implementation using K-Maps."
+    },
+    {
+      "unit_number": 3,
+      "title": "Combinational circuits \u2013 Decoders, Encoders, Multiplexers, Demultiplexers, Adders,",
+      "hours": null,
+      "topics": [
+        "Subtractors, and ALU"
+      ],
+      "raw_text": "Subtractors, and ALU."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Intel\u201fs 8086 Architecture and its description along with functional",
+      "hours": null,
+      "topics": [
+        "pin diagram, organization of Memory in microcomputer system",
+        "Flag structure",
+        "Addressing Scheme and Syllabus Electronics and Communication Engineering (w.e.f",
+        "AY 2023-24) Page 24 Modes & Instruction set of 8086"
+      ],
+      "raw_text": "pin diagram, organization of Memory in microcomputer system. Flag structure, Addressing Scheme and Syllabus Electronics and Communication Engineering (w.e.f. AY 2023-24) Page 24 Modes & Instruction set of 8086."
+    },
+    {
+      "unit_number": 5,
+      "title": "Assembly language Programming and timing diagram of instructions. Concept of",
+      "hours": null,
+      "topics": [
+        "Interrupts and its structure in 8086 & Interrupt service routines",
+        "Min/Max mode of 8086"
+      ],
+      "raw_text": "Interrupts and its structure in 8086 & Interrupt service routines. Min/Max mode of 8086"
+    }
+  ]
+}

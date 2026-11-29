@@ -1,0 +1,62 @@
+{
+  "course_slug": "quantitative-techniques",
+  "course_code": "25SM01TH0404",
+  "course_name": "Quantitative Techniques",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measures of Central Tendency: Mean, median, mode. Measures of dispersion \u2013",
+      "hours": null,
+      "topics": [
+        "Standard Deviation",
+        "Regression and Correlation Analysis- Regression: Method of Least Squares",
+        "Regression Coefficient",
+        "Pearson Coefficient Correlation, Coefficient of Determination"
+      ],
+      "raw_text": "Standard Deviation, Regression and Correlation Analysis- Regression: Method of Least Squares, Regression Coefficient. Pearson Coefficient Correlation, Coefficient of Determination"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Hypothesis Testing: Introduction and meaning of Hypothesis,",
+      "hours": null,
+      "topics": [
+        "Formulation of The Null and Alternative Hypotheses",
+        "Components of Hypothesis",
+        "Procedure",
+        "Limitations of Hypothesis testing",
+        "Decision-Making Risks Type I Error",
+        "Type II Error",
+        "The p-Value Approach to Hypothesis Testing"
+      ],
+      "raw_text": "Formulation of The Null and Alternative Hypotheses, Components of Hypothesis, Procedure, Limitations of Hypothesis testing, Decision-Making Risks Type I Error, Type II Error, The p-Value Approach to Hypothesis Testing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Z-test & t-Test: Z Test: Single Mean and two mean, T-test - About a single, about",
+      "hours": null,
+      "topics": [
+        "difference of means"
+      ],
+      "raw_text": "difference of means"
+    },
+    {
+      "unit_number": 4,
+      "title": "ANOVA and Chi-Square Test: Paired sample, One-way ANOVA, Chi Square",
+      "hours": null,
+      "topics": [
+        "test: Test of independence, Test of Goodness of Fit"
+      ],
+      "raw_text": "test: Test of independence, Test of Goodness of Fit."
+    },
+    {
+      "unit_number": 5,
+      "title": "Non-parametric tests: Wilcoxon test, Rank test, Mann - Whitney test, Kruskal",
+      "hours": null,
+      "topics": [
+        "Wallis H-test"
+      ],
+      "raw_text": "Wallis H-test."
+    }
+  ]
+}

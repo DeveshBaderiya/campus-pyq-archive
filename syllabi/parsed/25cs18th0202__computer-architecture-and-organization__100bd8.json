@@ -1,0 +1,82 @@
+{
+  "course_slug": "computer-architecture-and-organization",
+  "course_code": "25CS18TH0202",
+  "course_name": "Computer Architecture and Organization",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Structure of Computers: Functional units of computer. Instructions set",
+      "hours": null,
+      "topics": [
+        "architecture of a CPU- Instruction sequencing",
+        "addressing modes",
+        "and instruction set classification",
+        "subroutine & parameter passing",
+        "expanding opcode",
+        "RISC and CISC"
+      ],
+      "raw_text": "architecture of a CPU- Instruction sequencing, addressing modes, and instruction set classification, subroutine & parameter passing, expanding opcode, RISC and CISC."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Representation: Signed number representations and their operations, design of",
+      "hours": null,
+      "topics": [
+        "Fast Adders",
+        "Multiplication- shift and add booth's Algorithm",
+        "bit-pair recoding",
+        "Integer Division- restoring and non-restoring division",
+        "Floating point numbers: representation, guard bits and rounding, arithmetic"
+      ],
+      "raw_text": "Fast Adders, Multiplication- shift and add booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division. Floating point numbers: representation, guard bits and rounding, arithmetic."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Processing Unit: Bus architecture, Execution of a Complete Instruction,",
+      "hours": null,
+      "topics": [
+        "sequencing of control signals, Hard wired control, Micro-programmed Control"
+      ],
+      "raw_text": "sequencing of control signals, Hard wired control, Micro-programmed Control."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory System Design: Semiconductor RAM memories, Static and Dynamic",
+      "hours": null,
+      "topics": [
+        "Memories",
+        "ROM",
+        "Higher order memory design and Memory hierarchy",
+        "multi-module memories",
+        "Memory interleaving",
+        "Cache memory",
+        "Mapping functions"
+      ],
+      "raw_text": "Memories, ROM, Higher order memory design and Memory hierarchy, multi-module memories, Memory interleaving, Cache memory, Mapping functions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Input/output Organization: I/O mapped I/O and memories mapped I/O, interrupt and",
+      "hours": null,
+      "topics": [
+        "interrupt handling mechanisms",
+        "vectored interrupts",
+        "synchronous and asynchronous data transfer",
+        "Bus Arbitration",
+        "Direct Memory Access"
+      ],
+      "raw_text": "interrupt handling mechanisms, vectored interrupts, synchronous and asynchronous data transfer, Bus Arbitration, Direct Memory Access."
+    },
+    {
+      "unit_number": 6,
+      "title": "Pipelining and Parallel Computing: Basic concepts of pipelining, throughput and",
+      "hours": null,
+      "topics": [
+        "speedup, Introduction of Parallel Computing: SISD, MISD, SIMD, MIMD",
+        "Introduction to Higher-order Processor"
+      ],
+      "raw_text": "speedup, Introduction of Parallel Computing: SISD, MISD, SIMD, MIMD. Introduction to Higher-order Processor."
+    }
+  ]
+}

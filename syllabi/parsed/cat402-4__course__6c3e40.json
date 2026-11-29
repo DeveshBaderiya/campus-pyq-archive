@@ -1,0 +1,110 @@
+{
+  "course_slug": "course",
+  "course_code": "CAT402-4",
+  "course_name": "Course",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "CAMERAS: Pinhole Cameras, Geometric Camera Models: Elements of Analytical Euclidean",
+      "hours": null,
+      "topics": [
+        "Geometry",
+        "Camera Parameters and the Perspective Projection",
+        "Affine Cameras and Affine Projection Equations",
+        "Geometric Camera Calibration: Least-Squares Parameter Estimation",
+        "A Linear Approach to Camera Calibration",
+        "Taking Radial Distortion into Account",
+        "Analytical Photogrammetry",
+        "An Application: Mobile Robot Localization"
+      ],
+      "raw_text": "Geometry, Camera Parameters and the Perspective Projection, Affine Cameras and Affine Projection Equations, Geometric Camera Calibration: Least-Squares Parameter Estimation, A Linear Approach to Camera Calibration, Taking Radial Distortion into Account, Analytical Photogrammetry, An Application: Mobile Robot Localization"
+    },
+    {
+      "unit_number": 2,
+      "title": "Radiometry \u2013 Measuring Light: Light in Space, Light Surfaces, Important Special Cases,",
+      "hours": null,
+      "topics": [
+        "Sources",
+        "Shadows",
+        "And Shading: Qualitative Radiometry",
+        "Sources and Their Effects",
+        "Local Shading Models",
+        "Application: Photometric Stereo",
+        "Interreflections: Global Shading Models",
+        "Color: The Physics of Color",
+        "Human Color Perception",
+        "Representing Color",
+        "A Model for Image Color",
+        "Surface Color from Image Color"
+      ],
+      "raw_text": "Sources, Shadows, And Shading: Qualitative Radiometry, Sources and Their Effects, Local Shading Models, Application: Photometric Stereo, Interreflections: Global Shading Models, Color: The Physics of Color, Human Color Perception, Representing Color, A Model for Image Color, Surface Color from Image Color."
+    },
+    {
+      "unit_number": 3,
+      "title": "Linear Filters: Linear Filters and Convolution, Shift Invariant Linear Systems, Spatial",
+      "hours": null,
+      "topics": [
+        "Frequency and Fourier Transforms",
+        "Sampling and Aliasing",
+        "Filters as Templates",
+        "Edge Detection: Noise",
+        "Estimating Derivatives",
+        "Detecting Edges",
+        "Texture: Representing Texture",
+        "Analysis (and Synthesis) Using Oriented Pyramids",
+        "Application: Synthesis by Sampling Local Models",
+        "Shape from Texture"
+      ],
+      "raw_text": "Frequency and Fourier Transforms, Sampling and Aliasing, Filters as Templates, Edge Detection: Noise, Estimating Derivatives, Detecting Edges, Texture: Representing Texture, Analysis (and Synthesis) Using Oriented Pyramids, Application: Synthesis by Sampling Local Models, Shape from Texture."
+    },
+    {
+      "unit_number": 4,
+      "title": "The Geometry of Multiple Views: Two Views, Stereopsis: Reconstruction, Human Stereposis,",
+      "hours": null,
+      "topics": [
+        "Binocular Fusion",
+        "Using More Cameras",
+        "Segmentation by Clustering: segmentation",
+        "Human Vision: Grouping and Getstalt",
+        "Applications: Shot Boundary Detection and Background 20",
+        "P a g e Subtraction",
+        "Image Segmentation by Clustering Pixels",
+        "Segmentation by Graph-Theoretic Clustering"
+      ],
+      "raw_text": "Binocular Fusion, Using More Cameras, Segmentation by Clustering: segmentation, Human Vision: Grouping and Getstalt, Applications: Shot Boundary Detection and Background 20 | P a g e Subtraction, Image Segmentation by Clustering Pixels, Segmentation by Graph-Theoretic Clustering"
+    },
+    {
+      "unit_number": 5,
+      "title": "Segmentation by Fitting a Model: The Hough Transform, Fitting Lines, Fitting Curves, Fitting",
+      "hours": null,
+      "topics": [
+        "as a Probabilistic Inference Problem",
+        "Robustness",
+        "Segmentation and Fitting Using Probabilistic Methods: Missing Data Problems",
+        "Fitting",
+        "and Segmentation",
+        "The EM Algorithm in Practice",
+        "Tracking With Linear Dynamic Models: Tracking as an Abstract Inference Problem",
+        "Linear Dynamic Models",
+        "Kalman Filtering",
+        "Data Association",
+        "Applications and Examples"
+      ],
+      "raw_text": "as a Probabilistic Inference Problem, Robustness, Segmentation and Fitting Using Probabilistic Methods: Missing Data Problems, Fitting, and Segmentation, The EM Algorithm in Practice, Tracking With Linear Dynamic Models: Tracking as an Abstract Inference Problem, Linear Dynamic Models, Kalman Filtering, Data Association, Applications and Examples."
+    },
+    {
+      "unit_number": 6,
+      "title": "Model- Based Vision: Initial Assumptions, Obtaining Hypotheses by Pose Consistency,",
+      "hours": null,
+      "topics": [
+        "Obtaining Hypotheses by pose Clustering",
+        "Obtaining Hypotheses Using Invariants",
+        "Verification",
+        "Application: Registration In Medical Imaging Systems",
+        "Curved Surfaces and Alignment"
+      ],
+      "raw_text": "Obtaining Hypotheses by pose Clustering, Obtaining Hypotheses Using Invariants, Verification, Application: Registration In Medical Imaging Systems, Curved Surfaces and Alignment."
+    }
+  ]
+}

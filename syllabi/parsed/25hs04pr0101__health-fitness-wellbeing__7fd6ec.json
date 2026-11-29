@@ -1,0 +1,32 @@
+{
+  "course_slug": "health-fitness-wellbeing",
+  "course_code": "25HS04PR0101",
+  "course_name": "Health-Fitness-Wellbeing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\uf0b7 Health & Wellness: Meaning, Definition and Importance, Dimensions, Influencing",
+      "hours": null,
+      "topics": [
+        "Factors & Enhancing Factors. \uf0b7 Concept of Health-related Fitness & Body Types. \uf0b7 Importance and Assessment of BMI & Pulse Rate. \uf0b7 Healthy Dietary Habits and prevention from Sedentary Lifestyle. \uf0b7 Yoga: Suryanamaskar",
+        "Types of Asana",
+        "Pranayama & Meditation \uf0b7 Causes of Stress & Stress relief through Exercise and Yoga"
+      ],
+      "raw_text": "Factors & Enhancing Factors. \uf0b7 Concept of Health-related Fitness & Body Types. \uf0b7 Importance and Assessment of BMI & Pulse Rate. \uf0b7 Healthy Dietary Habits and prevention from Sedentary Lifestyle. \uf0b7 Yoga: Suryanamaskar, Types of Asana, Pranayama & Meditation \uf0b7 Causes of Stress & Stress relief through Exercise and Yoga"
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7 Current Trends in Sports Science through audio-visual learning",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Competitions & Tournament records. \uf0b7 Sports Current Affairs. \uf0b7 Importance of Warm up & Cool Down. \uf0b7 Safety Measures in Sports and Essential Equipment required for Football",
+        "Volleyball",
+        "Basketball",
+        "Table Tennis & Chess. \uf0b7 Recreational Activities: Types",
+        "Importance and benefits"
+      ],
+      "raw_text": "\uf0b7 Competitions & Tournament records. \uf0b7 Sports Current Affairs. \uf0b7 Importance of Warm up & Cool Down. \uf0b7 Safety Measures in Sports and Essential Equipment required for Football, Volleyball, Basketball, Table Tennis & Chess. \uf0b7 Recreational Activities: Types, Importance and benefits."
+    }
+  ]
+}

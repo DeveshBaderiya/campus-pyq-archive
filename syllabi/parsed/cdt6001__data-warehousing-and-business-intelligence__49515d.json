@@ -1,0 +1,67 @@
+{
+  "course_slug": "data-warehousing-and-business-intelligence",
+  "course_code": "CDT6001",
+  "course_name": "Data Warehousing and Business Intelligence",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Architecture of DW, OLTP vs OLAP, Dimensional modelling : dimensions and facts, Star and",
+      "hours": null,
+      "topics": [
+        "Snowflake schema",
+        "pros & cons of the Star / Snowflake schema",
+        "Types of dimension and facts"
+      ],
+      "raw_text": "Snowflake schema, pros & cons of the Star / Snowflake schema, Types of dimension and facts."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basics of data preprocessing, concepts of data integration and data transformation, data reduction,",
+      "hours": null,
+      "topics": [
+        "data summarization",
+        "introduction to data quality",
+        "data profiling concepts and applications",
+        "Extraction, Transformation, and Load"
+      ],
+      "raw_text": "data summarization, introduction to data quality, data profiling concepts and applications. Extraction, Transformation, and Load."
+    },
+    {
+      "unit_number": 3,
+      "title": "Space management in data warehouses : B-tree indexes, bitmap indexes, clusters, hash indexes,",
+      "hours": null,
+      "topics": [
+        "functional indexes, table partitioning"
+      ],
+      "raw_text": "functional indexes, table partitioning."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to BI, Leveraging Data and knowledge for BI, BI Components, BI Dimensions,",
+      "hours": null,
+      "topics": [
+        "Information Hierarchy, Business Intelligence and Business Analytics",
+        "BI Architecture , BI Life Cycle",
+        "Role of Data Warehousing in BI",
+        "data warehousing building blocks",
+        "Metadata in the data warehouse"
+      ],
+      "raw_text": "Information Hierarchy, Business Intelligence and Business Analytics. BI Architecture , BI Life Cycle. Role of Data Warehousing in BI, data warehousing building blocks, Metadata in the data warehouse"
+    },
+    {
+      "unit_number": 5,
+      "title": "Enterprise Reporting : Introduction to business metrics and KPIs, Basics of Enterprise Reporting",
+      "hours": null,
+      "topics": [
+        "Introduction to enterprise reporting",
+        "concepts of dashboards",
+        "balanced scorecards",
+        "Business Activity Monitoring",
+        "Six Sigma",
+        "Memento Design pattern and its implementation"
+      ],
+      "raw_text": "Introduction to enterprise reporting, concepts of dashboards, balanced scorecards, Business Activity Monitoring, Six Sigma. Memento Design pattern and its implementation"
+    }
+  ]
+}

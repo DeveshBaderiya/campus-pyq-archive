@@ -1,0 +1,70 @@
+{
+  "course_slug": "intrusion-detection-and-prevention-system",
+  "course_code": "25CS18TP0605-2",
+  "course_name": "Intrusion Detection and Prevention System",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Intrusion Detection and Snort: Basics of Network Security and Threats,",
+      "hours": null,
+      "topics": [
+        "Introduction to IDS and Snort",
+        "IDS Components: Sensor",
+        "Console",
+        "Engine",
+        "Role of Open Source Tools in IDS"
+      ],
+      "raw_text": "Introduction to IDS and Snort, IDS Components: Sensor, Console, Engine, Role of Open Source Tools in IDS"
+    },
+    {
+      "unit_number": 2,
+      "title": "Understanding TCP/IP and Packet Capture: Packet Structure: Ethernet, IP, TCP, UDP,",
+      "hours": null,
+      "topics": [
+        "ICMP",
+        "Packet Analysis Tools (tcpdump, Wireshark",
+        "Promiscuous Mode and Libpcap",
+        "Introduction to Packet Filtering"
+      ],
+      "raw_text": "ICMP, Packet Analysis Tools (tcpdump, Wireshark), Promiscuous Mode and Libpcap, Introduction to Packet Filtering"
+    },
+    {
+      "unit_number": 3,
+      "title": "Installing and Running Snort: Installing Snort on Linux and Windows, Running Snort in",
+      "hours": null,
+      "topics": [
+        "Sniffer",
+        "Packet Logger",
+        "and IDS Modes",
+        "Snort Configuration File (snort.conf",
+        "Output Plugins and Logging Options"
+      ],
+      "raw_text": "Sniffer, Packet Logger, and IDS Modes, Snort Configuration File (snort.conf), Output Plugins and Logging Options"
+    },
+    {
+      "unit_number": 4,
+      "title": "Writing and Managing Snort Rules: Rule Structure: Headers and Options, Content",
+      "hours": null,
+      "topics": [
+        "Matching and Rule Actions",
+        "Using Variables",
+        "Preprocessors",
+        "and Rule Optimization",
+        "Custom Rule Creation for Specific Attacks (Port Scan, DoS, Malware"
+      ],
+      "raw_text": "Matching and Rule Actions, Using Variables, Preprocessors, and Rule Optimization, Custom Rule Creation for Specific Attacks (Port Scan, DoS, Malware)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Snort Deployment and Integration: Real-time Alerting and Logging with BASE or Kibana,",
+      "hours": null,
+      "topics": [
+        "Rule Management Tools (PulledPork, Snorby",
+        "Integrating Snort with Firewalls and SIEM",
+        "Performance Tuning and Troubleshooting"
+      ],
+      "raw_text": "Rule Management Tools (PulledPork, Snorby), Integrating Snort with Firewalls and SIEM, Performance Tuning and Troubleshooting."
+    }
+  ]
+}

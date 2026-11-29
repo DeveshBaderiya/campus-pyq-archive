@@ -1,0 +1,95 @@
+{
+  "course_slug": "building-services",
+  "course_code": "24ES01TH0203",
+  "course_name": "Building Services",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Water supply: Introduction, types of sources Domestic water distribution system, reservoirs,",
+      "hours": null,
+      "topics": [
+        "supply system layouts",
+        "Layout of domestic water piping systems",
+        "joints",
+        "fittings and valves",
+        "Cold & hot water lines in buildings",
+        "Water supply to high rise buildings: problems encountered & systems adopted",
+        "Planning of bathrooms",
+        "lavatory blocks and kitchen in domestic and multi-storied buildings",
+        "Preparation of plumbing drawings, symbols commonly used in these drawings",
+        "Introduction to De- centralized water Treatment units",
+        "water drainage and Rain Water Harvesting"
+      ],
+      "raw_text": "supply system layouts, Layout of domestic water piping systems, joints, fittings and valves. Cold & hot water lines in buildings, Water supply to high rise buildings: problems encountered & systems adopted. Planning of bathrooms, lavatory blocks and kitchen in domestic and multi-storied buildings. Preparation of plumbing drawings, symbols commonly used in these drawings. Introduction to De- centralized water Treatment units, water drainage and Rain Water Harvesting."
+    },
+    {
+      "unit_number": 2,
+      "title": "Building Sanitation: Principles of sanitation, collection and disposal of various kinds of refuse",
+      "hours": null,
+      "topics": [
+        "from buildings.House drainage system",
+        "Specifications and installation of sanitary fittings like wash basins",
+        "water closets",
+        "urinals",
+        "bidets",
+        "sinks",
+        "etc in buildings",
+        "Uses of gate valve",
+        "float valve",
+        "flap valve",
+        "ball valve",
+        "flush valve",
+        "etc",
+        "different types of taps",
+        "faucets",
+        "stop cocks",
+        "bib cocks",
+        "\u2018P\u2019",
+        "\u2018Q\u2019",
+        "\u2018S\u2019",
+        "floor/bottle traps used in buildings"
+      ],
+      "raw_text": "from buildings.House drainage system, Specifications and installation of sanitary fittings like wash basins, water closets, urinals, bidets, sinks, etc in buildings. Uses of gate valve, float valve, flap valve, ball valve, flush valve, etc, different types of taps, faucets, stop cocks, bib cocks, \u2018P\u2019, \u2018Q\u2019, \u2018S\u2019, floor/bottle traps used in buildings."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fire control systems; Causes of fire in buildings \u2013 Safety regulations \u2013 NBC 2016 \u2013 Planning",
+      "hours": null,
+      "topics": [
+        "considerations in buildings like non-combustible materials",
+        "staircases and lift lobbies",
+        "fire escapes and A.C. systems",
+        "Heat and smoke detectors \u2013 Fire alarm system"
+      ],
+      "raw_text": "considerations in buildings like non-combustible materials, staircases and lift lobbies, fire escapes and A.C. systems. Heat and smoke detectors \u2013 Fire alarm system."
+    },
+    {
+      "unit_number": 4,
+      "title": "Lifts, Escalators, Freight elevators, Passenger elevators, Hospital elevators",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Basics of electrification in a building\u2013 Single-phase and three-phase supply \u2013 Protective devices",
+      "hours": null,
+      "topics": [
+        "in electrical installations \u2013 Earthing for safety \u2013 Types of earthing \u2013 ISI specifications \u2013 Types of wires",
+        "wiring systems",
+        "and their selection"
+      ],
+      "raw_text": "in electrical installations \u2013 Earthing for safety \u2013 Types of earthing \u2013 ISI specifications \u2013 Types of wires, wiring systems, and their selection."
+    },
+    {
+      "unit_number": 6,
+      "title": "Requirement of good Acoustic, sound absorbing material, Factors to be followed for noise control",
+      "hours": null,
+      "topics": [
+        "in residential building"
+      ],
+      "raw_text": "in residential building."
+    }
+  ]
+}

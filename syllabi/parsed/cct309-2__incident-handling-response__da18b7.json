@@ -1,0 +1,99 @@
+{
+  "course_slug": "incident-handling-response",
+  "course_code": "CCT309-2",
+  "course_name": "Incident Handling & Response",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Preparing for the Inevitable Incident",
+      "hours": null,
+      "topics": [
+        "Real-World Incidents",
+        "IR Management Essentials",
+        "Pre-Incident Preparation",
+        "Incident Handling vs Incident Response",
+        "Security Incident vs Security Event & Breach",
+        "First Responder"
+      ],
+      "raw_text": "Real-World Incidents, IR Management Essentials, Pre-Incident Preparation, Incident Handling vs Incident Response, Security Incident vs Security Event & Breach, First Responder"
+    },
+    {
+      "unit_number": 2,
+      "title": "Incident Response Initiation",
+      "hours": null,
+      "topics": [
+        "Stages of Incident Response",
+        "Security Incident Response Team Members",
+        "Incident Evidence",
+        "Incident Response Tools",
+        "Incident Investigation",
+        "Initial Lead Development",
+        "Incident Scope Discovery"
+      ],
+      "raw_text": "Stages of Incident Response, Security Incident Response Team Members, Incident Evidence, Incident Response Tools, Incident Investigation, Initial Lead Development, Incident Scope Discovery"
+    },
+    {
+      "unit_number": 3,
+      "title": "Role of Forensics",
+      "hours": null,
+      "topics": [
+        "The Forensic Process",
+        "Forensics Team Member Requirements",
+        "Forensics Team Policies and Procedures",
+        "Management of Forensics Evidence Handling",
+        "Forensics Tools",
+        "Legalities of Forensics",
+        "Forensics Team oversight"
+      ],
+      "raw_text": "The Forensic Process, Forensics Team Member Requirements, Forensics Team Policies and Procedures, Management of Forensics Evidence Handling, Forensics Tools, Legalities of Forensics, Forensics Team oversight"
+    },
+    {
+      "unit_number": 4,
+      "title": "Incident Containment, Data Collection & Analysis",
+      "hours": null,
+      "topics": [
+        "Live Data Collection",
+        "Forensic Duplication",
+        "Network Evidence Collection",
+        "Enterprise Services",
+        "Data Analysis Methodology",
+        "Investigating Windows",
+        "Linux and MAC Operating Systems",
+        "Investigating Applications",
+        "Malware Triage"
+      ],
+      "raw_text": "Live Data Collection, Forensic Duplication, Network Evidence Collection, Enterprise Services, Data Analysis Methodology, Investigating Windows, Linux and MAC Operating Systems, Investigating Applications, Malware Triage"
+    },
+    {
+      "unit_number": 5,
+      "title": "Incident Eradication & Post-Incident Activities",
+      "hours": null,
+      "topics": [
+        "Incident Analysis Report Writing",
+        "Remediation Team Forming",
+        "Remediation Plan Design",
+        "Remediation Implementation",
+        "Designing Strategic Recommendations",
+        "Employee Awareness & Training",
+        "Effective Stakeholder Communication"
+      ],
+      "raw_text": "Incident Analysis Report Writing, Remediation Team Forming, Remediation Plan Design, Remediation Implementation, Designing Strategic Recommendations, Employee Awareness & Training, Effective Stakeholder Communication"
+    },
+    {
+      "unit_number": 6,
+      "title": "Incident Response Governance",
+      "hours": null,
+      "topics": [
+        "Incident Response Policies and Procedures",
+        "Legal Requirements and Considerations",
+        "Governmental Laws",
+        "Policies and Procedures",
+        "General Team Management",
+        "Corporate IT- Related Security Relationship with SIR&FT",
+        "Relationship Management"
+      ],
+      "raw_text": "Incident Response Policies and Procedures, Legal Requirements and Considerations, Governmental Laws, Policies and Procedures, General Team Management, Corporate IT- Related Security Relationship with SIR&FT, Relationship Management."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "course_slug": "broadband-communication",
+  "course_code": "ECT452",
+  "course_name": "Broadband Communication",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Broadband-ISDN Services and Protocol",
+      "hours": null,
+      "topics": [
+        "B-ISDN protocols -User plane",
+        "management plane",
+        "control plane",
+        "signaling plane",
+        "other aspects of B-ISDN: Broadcast service aspects",
+        "Network aspects and user network interface aspects",
+        "SONET- An overview",
+        "Unit \u2013II: Introduction to Satellite Communication: Principles and architecture of satellite Communication",
+        "Brief history of Satellite systems",
+        "advantages",
+        "disadvantages",
+        "applications and frequency bands used for satellite communication. 125",
+        "P a g e Unit \u2013III: Orbital Mechanics: Orbital equations",
+        "Kepler's laws",
+        "Apogee and Perigee for an elliptical orbit",
+        "evaluation of velocity",
+        "orbital period",
+        "angular velocity etc. of a satellite",
+        "concepts of Solar day and Sidereal day",
+        "Unit \u2013IV: Satellite sub-systems: Study of Architecture and Roles of various sub-systems of a satellite system such as Telemetry",
+        "tracking",
+        "command and monitoring (TTC & M",
+        "Attitude and orbit control system (AOCS",
+        "Communication sub-system",
+        "power sub-systems etc",
+        "Unit \u2013V: Typical Phenomena in Satellite Communication: Solar Eclipse on satellite",
+        "its effects",
+        "remedies for Eclipse",
+        "Sun Transit Outage phenomena",
+        "its effects and remedies",
+        "Doppler frequency shift phenomena and expression for Doppler shift",
+        "Satellite link budget",
+        "Unit \u2013VI: Flux density and received signal power equations",
+        "Calculation of System noise temperature for satellite receiver",
+        "noise power calculation",
+        "Drafting of satellite link budget and C/N ratio calculations in clear air and rainy conditions"
+      ],
+      "raw_text": "B-ISDN protocols -User plane, management plane, control plane, signaling plane, other aspects of B-ISDN: Broadcast service aspects, Network aspects and user network interface aspects, SONET- An overview. Unit \u2013II: Introduction to Satellite Communication: Principles and architecture of satellite Communication, Brief history of Satellite systems, advantages, disadvantages, applications and frequency bands used for satellite communication. 125 | P a g e Unit \u2013III: Orbital Mechanics: Orbital equations, Kepler's laws, Apogee and Perigee for an elliptical orbit, evaluation of velocity, orbital period, angular velocity etc. of a satellite, concepts of Solar day and Sidereal day. Unit \u2013IV: Satellite sub-systems: Study of Architecture and Roles of various sub-systems of a satellite system such as Telemetry, tracking, command and monitoring (TTC & M), Attitude and orbit control system (AOCS), Communication sub-system, power sub-systems etc. Unit \u2013V: Typical Phenomena in Satellite Communication: Solar Eclipse on satellite, its effects, remedies for Eclipse, Sun Transit Outage phenomena, its effects and remedies, Doppler frequency shift phenomena and expression for Doppler shift, Satellite link budget. Unit \u2013VI: Flux density and received signal power equations, Calculation of System noise temperature for satellite receiver, noise power calculation, Drafting of satellite link budget and C/N ratio calculations in clear air and rainy conditions."
+    }
+  ]
+}

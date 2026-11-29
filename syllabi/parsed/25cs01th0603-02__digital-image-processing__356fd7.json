@@ -1,0 +1,84 @@
+{
+  "course_slug": "digital-image-processing",
+  "course_code": "25CS01TH0603-02",
+  "course_name": "Digital Image Processing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Image processing and Image Transforms: Basic steps of Image",
+      "hours": null,
+      "topics": [
+        "processing system",
+        "Image sensing and acquisition",
+        "sampling and quantization of an Image",
+        "Basic relationship between pixels",
+        "Image representation",
+        "types of images (binary, grayscale, color, indexed",
+        "and Mathematical operations"
+      ],
+      "raw_text": "processing system, Image sensing and acquisition, sampling and quantization of an Image, Basic relationship between pixels, Image representation, types of images (binary, grayscale, color, indexed), and Mathematical operations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement: Spatial Domain methods- Intensity transformations, Histogram",
+      "hours": null,
+      "topics": [
+        "Processing",
+        "Image smoothing and sharpening (linear and nonlinear filters",
+        "Frequency Domain methods- Basics of filtering in frequency domain",
+        "The Fourier transform- 2D Discrete Fourier Transform and its inverse",
+        "Low-pass and high-pass filtering",
+        "Homomorphic filtering, selective filtering"
+      ],
+      "raw_text": "Processing; Image smoothing and sharpening (linear and nonlinear filters) ; Frequency Domain methods- Basics of filtering in frequency domain, The Fourier transform- 2D Discrete Fourier Transform and its inverse, Low-pass and high-pass filtering; Homomorphic filtering, selective filtering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Morphological Image Processing: Erosion, Dilation, Opening, Closing, Hit or Miss",
+      "hours": null,
+      "topics": [
+        "Transformation, Boundary Extraction, Hole Filing",
+        "Image Segmentation: Point, Line, edge detection",
+        "Edge detectors: Sobel, Prewitt, Canny",
+        "boundary detection",
+        "Thresholding techniques: global, local, Otsu\u2019s method",
+        "region-based segmentation"
+      ],
+      "raw_text": "Transformation, Boundary Extraction, Hole Filing. Image Segmentation: Point, Line, edge detection; Edge detectors: Sobel, Prewitt, Canny; boundary detection; Thresholding techniques: global, local, Otsu\u2019s method; region-based segmentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Compression: Image compression fundamentals, coding Redundancy. Compression",
+      "hours": null,
+      "topics": [
+        "models-Huffmann coding",
+        "run length coding",
+        "Bit Plane coding",
+        "and JPEG standards Image restoration: Image degradation and restoration model",
+        "Types of Noise (Eg: Gaussian, salt & pepper, etc",
+        "Noise removal methods \u2013 Mean filter",
+        "Median",
+        "Min",
+        "Max",
+        "Midpoint",
+        "Inverse filter",
+        "Wiener filter",
+        "Adaptive filters etc"
+      ],
+      "raw_text": "models-Huffmann coding, run length coding, Bit Plane coding, and JPEG standards Image restoration: Image degradation and restoration model, Types of Noise (Eg: Gaussian, salt & pepper, etc.); Noise removal methods \u2013 Mean filter, Median, Min, Max, Midpoint, Inverse filter, Wiener filter, Adaptive filters etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Feature Extraction and Object Recognition: Image representation: boundary",
+      "hours": null,
+      "topics": [
+        "descriptors, region descriptors, Texture analysis",
+        "Feature extraction: shape, color, texture features",
+        "Object recognition using template matching and statistical classifiers",
+        "Basics of machine learning and CNNs in image classification"
+      ],
+      "raw_text": "descriptors, region descriptors, Texture analysis; Feature extraction: shape, color, texture features; Object recognition using template matching and statistical classifiers; Basics of machine learning and CNNs in image classification."
+    }
+  ]
+}

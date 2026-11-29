@@ -1,0 +1,111 @@
+{
+  "course_slug": "research-methodology",
+  "course_code": "24SM50TH1277",
+  "course_name": "Research Methodology",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Research",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Nature and Scope of Business Research",
+        "The Research Process",
+        "Types of research, Types of Research Design, Basic principles of experimental Design",
+        "Primary and secondary data",
+        "Data collection methods \u2013 observation",
+        "interview",
+        "schedules",
+        "focus group",
+        "personal interview method",
+        "projective techniques \u2013 sentence completion",
+        "word association",
+        "story completion",
+        "verbal projection tests",
+        "Pictorial techniques",
+        "Socio-metric analysis",
+        "Content analysis"
+      ],
+      "raw_text": "Definition; Nature and Scope of Business Research; The Research Process; Types of research, Types of Research Design, Basic principles of experimental Design. Primary and secondary data, Data collection methods \u2013 observation, interview, schedules, focus group, personal interview method, projective techniques \u2013 sentence completion, word association, story completion, verbal projection tests, Pictorial techniques, Socio-metric analysis, Content analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sampling Techniques and Questionnaire design",
+      "hours": null,
+      "topics": [
+        "Sample Design & Sampling Defining the Universe and Sampling Unit",
+        "Sampling Frame",
+        "Probability and Non-probability Sampling Methods",
+        "Sample Size Determination, Sources of Errors"
+      ],
+      "raw_text": "Sample Design & Sampling Defining the Universe and Sampling Unit; Sampling Frame; Probability and Non-probability Sampling Methods; Sample Size Determination, Sources of Errors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Measurement & Scaling Techniques",
+      "hours": null,
+      "topics": [
+        "Types of measurement scales",
+        "classification of scales",
+        "Scaling and scale construction technique",
+        "Measurement error criteria for good measurement Criteria for questionnaire design",
+        "types of questionnaires",
+        "design procedure",
+        "types of questions",
+        "structure of questionnaire",
+        "reliability and validity of questionnaire",
+        "Formulation of The Null and Alternative Hypotheses",
+        "Components of Hypothesis",
+        "Procedure",
+        "Limitations of Hypothesis testing",
+        "Decision-Making Risks Type: I Error",
+        "Type II Error",
+        "The p-Value Approach to Hypothesis Testing"
+      ],
+      "raw_text": "Types of measurement scales, classification of scales, Scaling and scale construction technique. Measurement error criteria for good measurement Criteria for questionnaire design, types of questionnaires, design procedure, types of questions, structure of questionnaire, reliability and validity of questionnaire. Formulation of The Null and Alternative Hypotheses, Components of Hypothesis, Procedure, Limitations of Hypothesis testing, Decision-Making Risks Type: I Error, Type II Error, The p-Value Approach to Hypothesis Testing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Factor Analysis",
+      "hours": null,
+      "topics": [
+        "Principles and methods of factor analysis",
+        "factor rotation",
+        "exploratory and confirmatory factor analysis",
+        "factor extraction methods (such as Principal Component Analysis and Common Factor Analysis",
+        "factor rotation techniques (like Varimax and oblique rotations",
+        "and methods for interpreting factor loadings and determining the number of factors to retain"
+      ],
+      "raw_text": "Principles and methods of factor analysis, factor rotation, exploratory and confirmatory factor analysis, factor extraction methods (such as Principal Component Analysis and Common Factor Analysis), factor rotation techniques (like Varimax and oblique rotations), and methods for interpreting factor loadings and determining the number of factors to retain."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cluster Analysis",
+      "hours": null,
+      "topics": [
+        "Cluster analysis",
+        "classification based on similarity",
+        "hierarchical and non-hierarchical clustering methods",
+        "K-Means clustering algorithm",
+        "Applications in market segmentation",
+        "biological classification",
+        "and anomaly detection"
+      ],
+      "raw_text": "Cluster analysis, classification based on similarity, hierarchical and non-hierarchical clustering methods, K-Means clustering algorithm, Applications in market segmentation, biological classification, and anomaly detection."
+    },
+    {
+      "unit_number": 6,
+      "title": "Multivariate Techniques",
+      "hours": null,
+      "topics": [
+        "Advanced multivariate techniques such as Multiple Regression",
+        "MANOVA",
+        "and Discriminant Analysis",
+        "Multiple regression analysis",
+        "including handling multicollinearity and evaluating models using R\u00b2 and p-values"
+      ],
+      "raw_text": "Advanced multivariate techniques such as Multiple Regression, MANOVA, and Discriminant Analysis, Multiple regression analysis, including handling multicollinearity and evaluating models using R\u00b2 and p-values."
+    }
+  ]
+}

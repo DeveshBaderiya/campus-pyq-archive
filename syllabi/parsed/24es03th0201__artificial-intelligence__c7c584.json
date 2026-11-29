@@ -1,0 +1,52 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "24ES03TH0201",
+  "course_name": "Artificial Intelligence",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "History and Foundations of AI, Rational Intelligent Agents, Agents and Environments, Nature of Environments,",
+      "hours": null,
+      "topics": [
+        "Structure of Agents"
+      ],
+      "raw_text": "Structure of Agents."
+    },
+    {
+      "unit_number": 2,
+      "title": "Page 23 of 65",
+      "hours": null,
+      "topics": [
+        "Problem Solving by Search: Uninformed and Informed Search Strategies",
+        "Heuristic Functions",
+        "Adversarial Search: Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+      ],
+      "raw_text": "Problem Solving by Search: Uninformed and Informed Search Strategies, Heuristic Functions; Adversarial Search: Games, Optimal Decisions in Games, Alpha-Beta Pruning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Constraint Satisfaction Problems, Inference in CSPs, Backtracking Search; Knowledge-Based Agents,",
+      "hours": null,
+      "topics": [
+        "Propositional and First-Order Logic",
+        "Resolution Theorem Proving",
+        "Unification Forward and Backward Chaining"
+      ],
+      "raw_text": "Propositional and First-Order Logic, Resolution Theorem Proving, Unification Forward and Backward Chaining"
+    },
+    {
+      "unit_number": 4,
+      "title": "Classical Planning: Algorithms for Planning, Planning Graphs, Hierarchical Planning, Planning and Acting in",
+      "hours": null,
+      "topics": [
+        "Nondeterministic Domain, Multi-Agent Planning",
+        "Knowledge Representation: Ontological Engineering",
+        "Categories and Objects",
+        "Events",
+        "Reasoning with Default Information"
+      ],
+      "raw_text": "Nondeterministic Domain, Multi-Agent Planning; Knowledge Representation: Ontological Engineering, Categories and Objects, Events, Reasoning with Default Information."
+    }
+  ]
+}

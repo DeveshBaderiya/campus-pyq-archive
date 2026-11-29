@@ -1,0 +1,83 @@
+{
+  "course_slug": "electronics-in-agriculture",
+  "course_code": "ECT2990",
+  "course_name": "Electronics in Agriculture",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Role of engineering in agricultural sector, Professional responsibilities and professional",
+      "hours": null,
+      "topics": [
+        "ethics",
+        "engineering divisions in agricultural sector",
+        "Environmental issues",
+        "various government policies for research and development under agricultural engineering for productivity enhancement"
+      ],
+      "raw_text": "ethics, engineering divisions in agricultural sector, Environmental issues, various government policies for research and development under agricultural engineering for productivity enhancement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Use of electrical energy in agriculture, electromechanical energy conversion, Electrical",
+      "hours": null,
+      "topics": [
+        "motors",
+        "Selection of motors for different farming applications",
+        "renewable energy sources",
+        "Instrument for measurement: pH",
+        "Electrical conductivity",
+        "gas analysis",
+        "humidity",
+        "leaf area",
+        "chlorophyll content and soil moisture & temperature"
+      ],
+      "raw_text": "motors, Selection of motors for different farming applications, renewable energy sources, Instrument for measurement: pH, Electrical conductivity, gas analysis, humidity, leaf area, chlorophyll content and soil moisture & temperature."
+    },
+    {
+      "unit_number": 3,
+      "title": "Remote Sensing and Application: data acquisitionsystems, Test sites, Common",
+      "hours": null,
+      "topics": [
+        "measurements",
+        "Geologic investigations",
+        "Agriculture and Forestry investigations",
+        "Atmospheric investigation",
+        "visual image interpretation",
+        "digital image processing",
+        "Earth resource satellite",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 100"
+      ],
+      "raw_text": "measurements, Geologic investigations, Agriculture and Forestry investigations, Atmospheric investigation, visual image interpretation, digital image processing, Earth resource satellite . Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 100"
+    },
+    {
+      "unit_number": 4,
+      "title": "Precision Farming:An introduction to precision farming. GIS/GPS positioning system for",
+      "hours": null,
+      "topics": [
+        "precision farming",
+        "Yield monitoring and mapping",
+        "soil sampling and analysis",
+        "Computers and Geographic information systems",
+        "Precision farming-Issues and conditions",
+        "Role of electronics in farm machinery for precision farming"
+      ],
+      "raw_text": "precision farming, Yield monitoring and mapping, soil sampling and analysis, Computers and Geographic information systems, Precision farming-Issues and conditions, Role of electronics in farm machinery for precision farming."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Agricultural Technologies:Difference between traditional and modern agricultural",
+      "hours": null,
+      "topics": [
+        "practices",
+        "Internet of Things (IoT",
+        "Online Marketing of agrobased products",
+        "Information and Communication Technology (ICT",
+        "Mobile Technology",
+        "Agricultural Drones & Robotics",
+        "Artificial Intelligence (AI) based farming"
+      ],
+      "raw_text": "practices; Internet of Things (IoT), Online Marketing of agrobased products, Information and Communication Technology (ICT), Mobile Technology, Agricultural Drones & Robotics, Artificial Intelligence (AI) based farming."
+    }
+  ]
+}

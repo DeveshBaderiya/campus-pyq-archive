@@ -1,0 +1,101 @@
+{
+  "course_slug": "semiconductor-physics",
+  "course_code": "24HS05TH0103",
+  "course_name": "Semiconductor Physics",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Quantum Mechanics",
+      "hours": null,
+      "topics": [
+        "Wave-particle duality",
+        "Heisenberg uncertainty relations",
+        "the quantum state wave function and its probability interpretation",
+        "Schrodinger's equation",
+        "Particle in an infinite potential well",
+        "Quantum tunneling"
+      ],
+      "raw_text": "Wave-particle duality, Heisenberg uncertainty relations, the quantum state wave function and its probability interpretation, Schrodinger's equation, Particle in an infinite potential well, Quantum tunneling."
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronic Materials",
+      "hours": null,
+      "topics": [
+        "Formation of energy bands in solids",
+        "Classification of electronic materials",
+        "Kronig-Penny model",
+        "E-k diagram",
+        "Direct and indirect bandgaps",
+        "Valence and conduction bands",
+        "Density of states",
+        "Fermi-Dirac statistics",
+        "Fermi level",
+        "Effective mass"
+      ],
+      "raw_text": "Formation of energy bands in solids, Classification of electronic materials, Kronig-Penny model, E-k diagram, Direct and indirect bandgaps, Valence and conduction bands, Density of states, Fermi-Dirac statistics, Fermi level, Effective mass."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intrinsic and Extrinsic Semiconductors",
+      "hours": null,
+      "topics": [
+        "Intrinsic and extrinsic semiconductors",
+        "Dependence of Fermi level on carrier-concentration and temperature",
+        "Carrier transport: diffusion and drift"
+      ],
+      "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier-concentration and temperature, Carrier transport: diffusion and drift."
+    },
+    {
+      "unit_number": 4,
+      "title": "Non-Equilibrium Semiconductors",
+      "hours": null,
+      "topics": [
+        "Carrier generation and recombination",
+        "Continuity equation,p-n junction diode",
+        "Zero-applied bias",
+        "forward bias",
+        "reverse bias"
+      ],
+      "raw_text": "Carrier generation and recombination, Continuity equation,p-n junction diode, Zero-applied bias, forward bias, reverse bias."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optoelectronic Devices",
+      "hours": null,
+      "topics": [
+        "Optical absorption in semiconductors",
+        "Light emitting diodes",
+        "Laser diode",
+        "Stimulated emission and photon amplification",
+        "Einstein Coefficients",
+        "Solar Energy Spectrum",
+        "Solar Cells",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 18"
+      ],
+      "raw_text": "Optical absorption in semiconductors, Light emitting diodes, Laser diode, Stimulated emission and photon amplification, Einstein Coefficients, Solar Energy Spectrum, Solar Cells. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 18"
+    },
+    {
+      "unit_number": 6,
+      "title": "Oscillations",
+      "hours": null,
+      "topics": [
+        "Quick review of simple harmonic motion",
+        "mechanical and electrical oscillators",
+        "vector and complex numbers",
+        "Phasor representation",
+        "damped oscillations: under",
+        "critical and over damping",
+        "forced oscillations",
+        "impedance",
+        "energy and power supplied by driving force",
+        "Q- factor",
+        "related numerical/problems"
+      ],
+      "raw_text": "Quick review of simple harmonic motion, mechanical and electrical oscillators, vector and complex numbers, Phasor representation, damped oscillations: under, critical and over damping, forced oscillations, impedance, energy and power supplied by driving force, Q- factor, related numerical/problems."
+    }
+  ]
+}

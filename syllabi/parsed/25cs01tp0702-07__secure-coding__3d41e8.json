@@ -1,0 +1,93 @@
+{
+  "course_slug": "secure-coding",
+  "course_code": "25CS01TP0702-07",
+  "course_name": "Secure Coding",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Secure Coding: Security, CIA Triad, Viruses, Trojans, and Worms In",
+      "hours": null,
+      "topics": [
+        "a Nutshell, Security Concepts- exploit, threat, vulnerability, risk, attack",
+        "Malware Terminology: Rootkits, Trapdoors, Botnets, Keyloggers, Honeypots",
+        "Active and Passive Security Attacks",
+        "IP Spoofing",
+        "Teardrop",
+        "DoS",
+        "DDoS",
+        "XSS",
+        "SQL injection",
+        "Smurf",
+        "Man in middle",
+        "Format String attack",
+        "Types of Security",
+        "Vulnerabilities- buffer overflows",
+        "Invalidated input",
+        "race conditions",
+        "access- control problems",
+        "weaknesses in authentication",
+        "authorization",
+        "or cryptographic practices",
+        "Access Control Problems"
+      ],
+      "raw_text": "a Nutshell, Security Concepts- exploit, threat, vulnerability, risk, attack. Malware Terminology: Rootkits, Trapdoors, Botnets, Keyloggers, Honeypots. Active and Passive Security Attacks. IP Spoofing, Teardrop, DoS, DDoS, XSS, SQL injection, Smurf, Man in middle, Format String attack. Types of Security, Vulnerabilities- buffer overflows, Invalidated input, race conditions, access- control problems, weaknesses in authentication, authorization, or cryptographic practices. Access Control Problems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Need for secure systems: Proactive Security development process, Secure Software",
+      "hours": null,
+      "topics": [
+        "Development Cycle (S-SDLC",
+        "Security issues while writing SRS",
+        "Design phase security",
+        "Development Phase",
+        "Test Phase",
+        "Maintenance Phase",
+        "Writing Secure Code \u2013 Best Practices SD3 (Secure by design, default and deployment",
+        "Security principles and Secure Product Development Timeline"
+      ],
+      "raw_text": "Development Cycle (S-SDLC), Security issues while writing SRS, Design phase security, Development Phase, Test Phase, Maintenance Phase, Writing Secure Code \u2013 Best Practices SD3 (Secure by design, default and deployment), Security principles and Secure Product Development Timeline"
+    },
+    {
+      "unit_number": 3,
+      "title": "Threat modeling process and its benefits: Identifying the Threats by Using Attack",
+      "hours": null,
+      "topics": [
+        "Trees and rating threats using DREAD",
+        "Risk Mitigation Techniques and Security Best Practices",
+        "Security techniques, authentication, authorization",
+        "Defense in Depth and Principle of Least Privilege"
+      ],
+      "raw_text": "Trees and rating threats using DREAD, Risk Mitigation Techniques and Security Best Practices. Security techniques, authentication, authorization. Defense in Depth and Principle of Least Privilege"
+    },
+    {
+      "unit_number": 4,
+      "title": "Secure Coding Techniques: Protection against DoS attacks, Application Failure",
+      "hours": null,
+      "topics": [
+        "Attacks, CPU Starvation Attacks, Insecure Coding Practices In Java Technology",
+        "ARP Spoofing and its countermeasures",
+        "Buffer Overrun- Stack overrun, Heap Overrun, Array Indexing Errors, Format String Bugs",
+        "Security Issues in C Language: String Handling",
+        "Avoiding Integer Overflows and Underflows and Type Conversion Issues- Memory Management Issues",
+        "Code Injection Attacks",
+        "Canary based countermeasures using StackGuard and Propolice",
+        "Socket Security, Avoiding Server Hijacking, Securing RPC, ActiveX and DCOM"
+      ],
+      "raw_text": "Attacks, CPU Starvation Attacks, Insecure Coding Practices In Java Technology. ARP Spoofing and its countermeasures. Buffer Overrun- Stack overrun, Heap Overrun, Array Indexing Errors, Format String Bugs. Security Issues in C Language: String Handling, Avoiding Integer Overflows and Underflows and Type Conversion Issues- Memory Management Issues, Code Injection Attacks, Canary based countermeasures using StackGuard and Propolice. Socket Security, Avoiding Server Hijacking, Securing RPC, ActiveX and DCOM."
+    },
+    {
+      "unit_number": 5,
+      "title": "Database and Web-specific issues: SQL Injection Techniques and Remedies, Race",
+      "hours": null,
+      "topics": [
+        "conditions, Time of Check Versus Time of Use and its protection mechanisms",
+        "Validating Input and Interprocess Communication",
+        "Securing Signal Handlers and File Operations",
+        "XSS scripting attack and its types \u2013 Persistent and Non persistent attack XSS Countermeasures and Bypassing the XSS Filters"
+      ],
+      "raw_text": "conditions, Time of Check Versus Time of Use and its protection mechanisms. Validating Input and Interprocess Communication, Securing Signal Handlers and File Operations. XSS scripting attack and its types \u2013 Persistent and Non persistent attack XSS Countermeasures and Bypassing the XSS Filters"
+    }
+  ]
+}

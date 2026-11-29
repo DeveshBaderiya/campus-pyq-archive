@@ -1,0 +1,67 @@
+{
+  "course_slug": "analog-and-digital-communication",
+  "course_code": "ECT4002",
+  "course_name": "Analog and Digital Communication",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Review of signals and systems, Frequency domain representation of signals, Principles of",
+      "hours": null,
+      "topics": [
+        "Amplitude Modulation Systems \u2013 DSB, SSB and VSB modulations",
+        "Angle Modulation",
+        "Representation of FM and PM signals",
+        "Spectral characteristics of angle modulated signals"
+      ],
+      "raw_text": "Amplitude Modulation Systems \u2013 DSB, SSB and VSB modulations. Angle Modulation, Representation of FM and PM signals, Spectral characteristics of angle modulated signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sources of Noise, Classification of Noise, Effect of Noise in amplitude modulation systems,",
+      "hours": null,
+      "topics": [
+        "Pre-emphasis and De- emphasis"
+      ],
+      "raw_text": "Pre-emphasis and De- emphasis,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Pulse modulation, Sampling process, Pulse Amplitude and Pulse code modulation (PCM),Noise",
+      "hours": null,
+      "topics": [
+        "considerations in PCM",
+        "Differential pulse code modulation",
+        "Delta modulation",
+        "Adaptive delta modulation"
+      ],
+      "raw_text": "considerations in PCM, Differential pulse code modulation, Delta modulation, Adaptive delta modulation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Modulation schemes- BinaryAmplitude Shift Keying, Binary Frequency Shift Keying,",
+      "hours": null,
+      "topics": [
+        "M-ary Frequency Shift Keying",
+        "Minimum Shift Keying",
+        "Binary Phase Shift Keying",
+        "Differential Phase Shift Keying",
+        "Quadrature Phase Shift Keying",
+        "Quadrature Amplitude Modulation"
+      ],
+      "raw_text": "M-ary Frequency Shift Keying, Minimum Shift Keying, Binary Phase Shift Keying, Differential Phase Shift Keying, Quadrature Phase Shift Keying, Quadrature Amplitude Modulation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Convolution Coding, Maximum likelihood sequence detection (Viterbi Detection), Sequential",
+      "hours": null,
+      "topics": [
+        "detection",
+        "Recent trends in modern communication systems Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 91"
+      ],
+      "raw_text": "detection, Recent trends in modern communication systems Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 91"
+    }
+  ]
+}

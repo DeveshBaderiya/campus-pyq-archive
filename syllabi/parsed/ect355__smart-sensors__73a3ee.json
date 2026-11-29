@@ -1,0 +1,78 @@
+{
+  "course_slug": "smart-sensors",
+  "course_code": "ECT355",
+  "course_name": "Smart Sensors",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity,",
+      "hours": null,
+      "topics": [
+        "saturation",
+        "repeatability",
+        "dead band",
+        "resolution",
+        "output impedance",
+        "excitation",
+        "dynamic characteristics",
+        "environmental factors",
+        "reliability and application characteristics"
+      ],
+      "raw_text": "saturation, repeatability, dead band, resolution, output impedance, excitation, dynamic characteristics, environmental factors, reliability and application characteristics."
+    },
+    {
+      "unit_number": 2,
+      "title": "Review of transducers for various parameters like temperature, pressure, flow, level,",
+      "hours": null,
+      "topics": [
+        "humidity, acceleration, vibration etc"
+      ],
+      "raw_text": "humidity, acceleration, vibration etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors fabrication: Design considerations and selection criterion as per standards, Sensor",
+      "hours": null,
+      "topics": [
+        "fabrication techniques, process details, and latest trends in sensor fabrication. 92",
+        "P a g e"
+      ],
+      "raw_text": "fabrication techniques, process details, and latest trends in sensor fabrication. 92 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Smart sensors:Fundamentals, IEEE 1451 standard for smart sensors,Sensor Signals and Systems,",
+      "hours": null,
+      "topics": [
+        "Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing"
+      ],
+      "raw_text": "Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics,",
+      "hours": null,
+      "topics": [
+        "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials",
+        "Overview of Surface Processing technologies"
+      ],
+      "raw_text": "Metals, Ceramics, Glasses, Optical Glasses, Nanomaterials. Overview of Surface Processing technologies."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications of Smart Sensors, Fiber optic sensors (Optical sensor), Accelerometer, Chemical",
+      "hours": null,
+      "topics": [
+        "sensors",
+        "biosensors",
+        "gas sensors",
+        "Industrial Application of Smart Sensors:Overview of automated consumer products: Smart Cars",
+        "Smart Homes",
+        "Smart Domestic Appliances",
+        "Smart Toys etc"
+      ],
+      "raw_text": "sensors, biosensors, gas sensors, Industrial Application of Smart Sensors:Overview of automated consumer products: Smart Cars, Smart Homes, Smart Domestic Appliances, Smart Toys etc."
+    }
+  ]
+}

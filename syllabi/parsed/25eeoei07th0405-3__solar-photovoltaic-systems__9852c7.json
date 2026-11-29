@@ -1,0 +1,79 @@
+{
+  "course_slug": "solar-photovoltaic-systems",
+  "course_code": "25EEOEI07TH0405-3",
+  "course_name": "Solar Photovoltaic Systems",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": 3,
+      "topics": [
+        "Fossil fuel energy usage and global warming",
+        "role of renewable energy in sustainable development",
+        "renewable energy sources",
+        "global potential for solar electrical energy systems"
+      ],
+      "raw_text": "Fossil fuel energy usage and global warming, role of renewable energy in sustainable development, renewable energy sources; global potential for solar electrical energy systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Solar Radiation",
+      "hours": 6,
+      "topics": [
+        "Extra-terrestrial and terrestrial solar spectrum",
+        "clear sky direct-beam radiation",
+        "total clear sky insulation on a collecting surface",
+        "radiation on the collector in tracking systems",
+        "calculation of average monthly insolation from measured data"
+      ],
+      "raw_text": "Extra-terrestrial and terrestrial solar spectrum; clear sky direct-beam radiation; total clear sky insulation on a collecting surface; radiation on the collector in tracking systems; calculation of average monthly insolation from measured data."
+    },
+    {
+      "unit_number": 3,
+      "title": "PV Cells and Modules",
+      "hours": 6,
+      "topics": [
+        "Photovoltaic cell and its simple model",
+        "I-V and P-V characteristics",
+        "PV modules and arrays",
+        "effect of shading, use of bypass and blocking diodes",
+        "influence of temperature",
+        "types of solar cells and their performance"
+      ],
+      "raw_text": "Photovoltaic cell and its simple model; I-V and P-V characteristics; PV modules and arrays; effect of shading, use of bypass and blocking diodes; influence of temperature; types of solar cells and their performance."
+    },
+    {
+      "unit_number": 4,
+      "title": "Maximum Power Point Tracking",
+      "hours": 5,
+      "topics": [
+        "Concept of Maximum Power Point Tracking (MPPT",
+        "Tracking algorithms",
+        "Charge controller: types and function"
+      ],
+      "raw_text": "Concept of Maximum Power Point Tracking (MPPT), Tracking algorithms, Charge controller: types and function."
+    },
+    {
+      "unit_number": 5,
+      "title": "Power Converters in Photovoltaic System",
+      "hours": 4,
+      "topics": [
+        "DC - DC converter: Buck Converter, Boost converter, Buck Boost Converter"
+      ],
+      "raw_text": "DC - DC converter: Buck Converter, Boost converter, Buck Boost Converter"
+    },
+    {
+      "unit_number": 6,
+      "title": "PV System Design and Applications",
+      "hours": 4,
+      "topics": [
+        "Introduction to batteries and its parameters",
+        "Design of PV-powered DC load",
+        "Design of stand- alone system with Battery and AC or DC load",
+        "B.Tech Electrical Engineering Specialization AI and Applications"
+      ],
+      "raw_text": "Introduction to batteries and its parameters, Design of PV-powered DC load, Design of stand- alone system with Battery and AC or DC load. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
+    }
+  ]
+}

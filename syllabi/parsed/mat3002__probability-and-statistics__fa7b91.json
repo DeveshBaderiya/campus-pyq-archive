@@ -1,0 +1,70 @@
+{
+  "course_slug": "probability-and-statistics",
+  "course_code": "MAT3002",
+  "course_name": "Probability and Statistics",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Probability spaces, conditional probability, independence",
+      "hours": 8,
+      "topics": [
+        "Probability spaces, conditional probability, independence",
+        "Discrete random variables",
+        "Binomial distribution",
+        "Poisson distribution",
+        "Normal distribution",
+        "Relation between binomial, Poisson and Normal distributions"
+      ],
+      "raw_text": "Probability spaces, conditional probability, independence; Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution. Relation between binomial, Poisson and Normal distributions."
+    },
+    {
+      "unit_number": 2,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Joint probability function",
+        "Introduction to stochastic process",
+        "random walk",
+        "stationary and auto regressive process",
+        "transition probability Matrix",
+        "Discrete time Markov chain"
+      ],
+      "raw_text": "Joint probability function, Introduction to stochastic process, random walk, stationary and auto regressive process, transition probability Matrix, Discrete time Markov chain."
+    },
+    {
+      "unit_number": 3,
+      "title": "Curve fitting by the method of least squares- fitting of straight line",
+      "hours": 8,
+      "topics": [
+        "Curve fitting by the method of least squares- fitting of straight lines",
+        "second degree parabolas and more general curves",
+        "correlation and regression \u2013 Rank correlation",
+        "Multiple regression and correlation"
+      ],
+      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation, Multiple regression and correlation."
+    },
+    {
+      "unit_number": 4,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Sampling Distributions",
+        "Point and Interval Estimations",
+        "Testing of Hypothesis for single mean and proportion"
+      ],
+      "raw_text": "Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion."
+    },
+    {
+      "unit_number": 5,
+      "title": "(7 Lectures)",
+      "hours": null,
+      "topics": [
+        "Testing of Hypothesis for difference of mean and proportion",
+        "Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes",
+        "maximum likelihood estimation"
+      ],
+      "raw_text": "Testing of Hypothesis for difference of mean and proportion, Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes, maximum likelihood estimation"
+    }
+  ]
+}

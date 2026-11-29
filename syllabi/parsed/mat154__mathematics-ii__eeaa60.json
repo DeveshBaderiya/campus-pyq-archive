@@ -1,0 +1,87 @@
+{
+  "course_slug": "mathematics-ii",
+  "course_code": "MAT154",
+  "course_name": "Mathematics-II",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Differential Calculus",
+      "hours": null,
+      "topics": [
+        "(12hours) Taylor's and Maclaurin's series expansions",
+        "radius of curvature (Cartesian form",
+        "evolutes and involutes",
+        "Limit and continuity of functions of several variables and their partial derivatives",
+        "Eulers Theorem",
+        "chain rule",
+        "total derivative",
+        "Jacobians",
+        "Maxima",
+        "minima and saddle points",
+        "Method of Lagrange multipliers"
+      ],
+      "raw_text": "(12hours) Taylor's and Maclaurin's series expansions; radius of curvature (Cartesian form), evolutes and involutes, Limit and continuity of functions of several variables and their partial derivatives, Eulers Theorem, chain rule, total derivative, Jacobians, Maxima, minima and saddle points; Method of Lagrange multipliers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Integral Calculus",
+      "hours": 6,
+      "topics": [
+        "Evaluation of definite and improper integrals",
+        "Beta and Gamma functions and their properties",
+        "Tracing of curves (Cartesian form"
+      ],
+      "raw_text": "Evaluation of definite and improper integrals; Beta and Gamma functions and their properties; Tracing of curves (Cartesian form)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequences and series",
+      "hours": 7,
+      "topics": [
+        "Convergence of sequence and series",
+        "tests for convergence",
+        "power series",
+        "Fourier series: Half range sine and cosine series",
+        "Parseval's theorem"
+      ],
+      "raw_text": "Convergence of sequence and series, tests for convergence, power series, Fourier series: Half range sine and cosine series, Parseval's theorem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Multiple Integrals",
+      "hours": 10,
+      "topics": [
+        "Multiple Integration: Double and triple integrals (Cartesian and polar",
+        "change of order of integration in double integrals",
+        "Change of variables (Cartesian to polar",
+        "Applications: area",
+        "mass and volume by double integration",
+        "Center of mass and Gravity (basic concepts"
+      ],
+      "raw_text": "Multiple Integration: Double and triple integrals (Cartesian and polar), change of order of integration in double integrals, Change of variables (Cartesian to polar), Applications: area, mass and volume by double integration, Center of mass and Gravity (basic concepts)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Vector Calculus",
+      "hours": 10,
+      "topics": [
+        "Vector Differentiation",
+        "Directional derivatives",
+        "total derivative",
+        "Gradient",
+        "Curl and Divergence",
+        "Vector integration , Theorems of Green, Gauss and Stokes and their applications. 27",
+        "P a g e Topics for self learning Rolle's theorem",
+        "Mean value theorems",
+        "Indeterminate forms",
+        "Maxima and minima for function of one variable",
+        "Geometrical interpretation of Partial Differentiation( Tangent plane and Normal line",
+        "Applications of definite integrals to evaluate perimeter",
+        "area",
+        "surface areas and volumes of revolutions"
+      ],
+      "raw_text": "Vector Differentiation, Directional derivatives, total derivative, Gradient, Curl and Divergence. Vector integration , Theorems of Green, Gauss and Stokes and their applications. 27 | P a g e Topics for self learning Rolle's theorem, Mean value theorems, Indeterminate forms , Maxima and minima for function of one variable, Geometrical interpretation of Partial Differentiation( Tangent plane and Normal line ) , Applications of definite integrals to evaluate perimeter, area, surface areas and volumes of revolutions."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "course_slug": "multimedia-communications",
+  "course_code": "ECT399",
+  "course_name": "Multimedia Communications",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction, multimedia information representation, multimedia networks, multimedia",
+      "hours": null,
+      "topics": [
+        "applications",
+        "media types",
+        "communication modes",
+        "network types",
+        "multipoint conferencing",
+        "network QoS application QoS"
+      ],
+      "raw_text": "applications, media types, communication modes, network types, multipoint conferencing, network QoS application QoS."
+    },
+    {
+      "unit_number": 2,
+      "title": "Multimedia Information Representation: Introduction, digital principles, text, images, audio,",
+      "hours": null,
+      "topics": [
+        "video, Classification of the multimedia services"
+      ],
+      "raw_text": "video, Classification of the multimedia services."
+    },
+    {
+      "unit_number": 3,
+      "title": "Text And Image Compression: Introduction, compression principles, text compression, image",
+      "hours": null,
+      "topics": [
+        "compression, Structure of video content, video sequence, partition of picture. 162",
+        "P a g e"
+      ],
+      "raw_text": "compression, Structure of video content, video sequence, partition of picture. 162 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Audio And Video Compression: Introduction, audio compression, DPCM, ADPCM, APC, LPC,",
+      "hours": null,
+      "topics": [
+        "video compression",
+        "video compression principles",
+        "H.261",
+        "H.263",
+        "MPEG",
+        "MPEG-1",
+        "MPEG-2",
+        "and MPEG-4"
+      ],
+      "raw_text": "video compression, video compression principles, H.261, H.263, MPEG, MPEG-1, MPEG-2, and MPEG-4."
+    },
+    {
+      "unit_number": 5,
+      "title": "Multimedia Information Networks: Introduction, LANs, Ethernet, Token ring, Bridges, FDDI",
+      "hours": null,
+      "topics": [
+        "High-speed LANs, LAN protocol"
+      ],
+      "raw_text": "High-speed LANs, LAN protocol."
+    },
+    {
+      "unit_number": 6,
+      "title": "The Internet: Introduction, IP Datagrams, Fragmentation, IP Address, ARP and RARP, QoS",
+      "hours": null,
+      "topics": [
+        "Support, IPv8"
+      ],
+      "raw_text": "Support, IPv8."
+    }
+  ]
+}

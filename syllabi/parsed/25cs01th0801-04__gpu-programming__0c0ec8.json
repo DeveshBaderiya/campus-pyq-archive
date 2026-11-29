@@ -1,0 +1,59 @@
+{
+  "course_slug": "gpu-programming",
+  "course_code": "25CS01TH0801-04",
+  "course_name": "GPU Programming",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Parallel Computing",
+      "hours": null,
+      "topics": [
+        "Advances in computing architecture and technology \u2013 Motivation and need for parallel computing \u2013 Real-world examples \u2013 Challenges in parallelism \u2013 Flynn\u2019s taxonomy of computer architectures \u2013 Overview of CPU",
+        "GPU",
+        "and multicore systems \u2013 SIMT execution model"
+      ],
+      "raw_text": "Advances in computing architecture and technology \u2013 Motivation and need for parallel computing \u2013 Real-world examples \u2013 Challenges in parallelism \u2013 Flynn\u2019s taxonomy of computer architectures \u2013 Overview of CPU, GPU, and multicore systems \u2013 SIMT execution model."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basics of Parallel Programming with CUDA",
+      "hours": null,
+      "topics": [
+        "Introduction to CUDA C \u2013 GPU architecture and execution model \u2013 Kernel-based data- parallel programming \u2013 CUDA thread hierarchy and execution \u2013 CUDA memory hierarchy (global, shared, constant, texture memory) \u2013 Thread synchronization and atomic operations \u2013 GPU utilisation and memory locality"
+      ],
+      "raw_text": "Introduction to CUDA C \u2013 GPU architecture and execution model \u2013 Kernel-based data- parallel programming \u2013 CUDA thread hierarchy and execution \u2013 CUDA memory hierarchy (global, shared, constant, texture memory) \u2013 Thread synchronization and atomic operations \u2013 GPU utilisation and memory locality."
+    },
+    {
+      "unit_number": 3,
+      "title": "Parallel Programming Paradigms and Performance Modeling",
+      "hours": null,
+      "topics": [
+        "Design of parallel algorithms \u2013 Parallel algorithm paradigms \u2013 Analytical modeling of parallel programs \u2013 Amdahl\u2019s Law and Gustafson\u2019s Law \u2013 Scalability and work optimality \u2013 Message passing vs shared memory architectures \u2013 Concurrency and communication patterns \u2013 Basic operations (broadcast, scatter, gather"
+      ],
+      "raw_text": "Design of parallel algorithms \u2013 Parallel algorithm paradigms \u2013 Analytical modeling of parallel programs \u2013 Amdahl\u2019s Law and Gustafson\u2019s Law \u2013 Scalability and work optimality \u2013 Message passing vs shared memory architectures \u2013 Concurrency and communication patterns \u2013 Basic operations (broadcast, scatter, gather)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced CUDA Programming and Optimization",
+      "hours": null,
+      "topics": [
+        "Data transfer techniques and CUDA streams \u2013 Synchronization and concurrency control \u2013 Floating-point precision and performance considerations \u2013 Efficient implementation of reduction operations and parallel prefix sums \u2013 Optimization strategies for memory access",
+        "execution time",
+        "and resource utilization"
+      ],
+      "raw_text": "Data transfer techniques and CUDA streams \u2013 Synchronization and concurrency control \u2013 Floating-point precision and performance considerations \u2013 Efficient implementation of reduction operations and parallel prefix sums \u2013 Optimization strategies for memory access, execution time, and resource utilization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Parallel Programming Frameworks and Case Studies",
+      "hours": null,
+      "topics": [
+        "OpenMP and OpenACC for shared memory parallelism \u2013 Introduction to OpenCL and GPGPU computing \u2013 Multi-GPU systems \u2013 Interfacing with OpenGL for visualization \u2013 Case studies demonstrating real-world applications in scientific computing",
+        "image processing",
+        "and machine learning"
+      ],
+      "raw_text": "OpenMP and OpenACC for shared memory parallelism \u2013 Introduction to OpenCL and GPGPU computing \u2013 Multi-GPU systems \u2013 Interfacing with OpenGL for visualization \u2013 Case studies demonstrating real-world applications in scientific computing, image processing, and machine learning."
+    }
+  ]
+}

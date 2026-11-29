@@ -1,0 +1,90 @@
+{
+  "course_slug": "data-visualization-through",
+  "course_code": "25SM01TH0602-8",
+  "course_name": "Data Visualization through",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Get started with Power BI: Understanding the fundamentals of Power BI,",
+      "hours": null,
+      "topics": [
+        "Exploring the Power BI ecosystem: Desktop",
+        "Service",
+        "Mobile",
+        "learn about Power BI capabilities",
+        "Import data from different data source: Excel",
+        "SQL",
+        "Dataverse",
+        "Web"
+      ],
+      "raw_text": "Exploring the Power BI ecosystem: Desktop, Service, Mobile, learn about Power BI capabilities, Import data from different data source: Excel, SQL, Dataverse, Web"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Transformation and Data Modelling: Basic transformation: Use the first row",
+      "hours": null,
+      "topics": [
+        "as a header",
+        "remove row",
+        "change type",
+        "add new columns",
+        "add conditional columns",
+        "Unpivot the data",
+        "remove blank/null values",
+        "Learn about best practices for data cleaning",
+        "Start exploring M Query language",
+        "Create relationships between multiple tables"
+      ],
+      "raw_text": "as a header, remove row, change type, add new columns, add conditional columns, Unpivot the data, remove blank/null values, Learn about best practices for data cleaning, Start exploring M Query language, Create relationships between multiple tables"
+    },
+    {
+      "unit_number": 3,
+      "title": "Creating Visualizations and Advanced Visualization Techniques: Building basic",
+      "hours": null,
+      "topics": [
+        "visualizations: charts",
+        "graphs",
+        "tables",
+        "learn formatting tab and design options",
+        "implementing interactive elements using filters and slicers",
+        "Create maps in Power BI",
+        "Use bookmark",
+        "drill- down",
+        "edit interaction",
+        "Mastering the art of storytelling through data"
+      ],
+      "raw_text": "visualizations: charts, graphs, tables, learn formatting tab and design options, implementing interactive elements using filters and slicers, Create maps in Power BI, Use bookmark, drill- down, edit interaction, Mastering the art of storytelling through data,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Power BI Service and Collaboration: Publishing reports to the Power BI service,",
+      "hours": null,
+      "topics": [
+        "Creating and sharing dashboards",
+        "create a workspace and convert the report into a dashboard",
+        "Publish an App using the Power BI report",
+        "Managing data refresh schedules",
+        "Using Quick measures",
+        "Create calculated columns",
+        "Creating calculated measures with DAX",
+        "Understand filter context",
+        "Implementing time intelligence functions"
+      ],
+      "raw_text": "Creating and sharing dashboards, create a workspace and convert the report into a dashboard, Publish an App using the Power BI report, Managing data refresh schedules, Using Quick measures, Create calculated columns, Creating calculated measures with DAX, Understand filter context, Implementing time intelligence functions"
+    },
+    {
+      "unit_number": 5,
+      "title": "Performance Optimization: Looks for best practices, Improve performance by",
+      "hours": null,
+      "topics": [
+        "reducing queries",
+        "Optimizing DAX time with a performance analyser",
+        "Format data",
+        "group the columns",
+        "Custom formatting and grouping selections"
+      ],
+      "raw_text": "reducing queries, Optimizing DAX time with a performance analyser, Format data, group the columns, Custom formatting and grouping selections"
+    }
+  ]
+}

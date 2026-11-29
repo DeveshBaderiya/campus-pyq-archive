@@ -1,0 +1,74 @@
+{
+  "course_slug": "probability-and-statistics",
+  "course_code": "24HS03TH0103",
+  "course_name": "Probability and statistics",
+  "source_file": "RBU_CSE-CYBER-SECURITY-SYLLABUS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measure of central tendency",
+      "hours": 8,
+      "topics": [
+        "Measure of central tendency",
+        "quartile",
+        "inter quartile range and outliers",
+        "Probability spaces",
+        "conditional probability",
+        "independence",
+        "Discrete random variables",
+        "Binomial distribution",
+        "Poisson distribution",
+        "Normal distribution and their applications"
+      ],
+      "raw_text": "Measure of central tendency, quartile, inter quartile range and outliers, Probability spaces, conditional probability, independence, Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution and their applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Joint probability function",
+        "Introduction to stochastic process",
+        "random walk",
+        "stationary and auto regressive process",
+        "transition probability Matrix",
+        "Discrete time Markov chain and its applications in queueing problems"
+      ],
+      "raw_text": "Joint probability function, Introduction to stochastic process, random walk, stationary and auto regressive process, transition probability Matrix, Discrete time Markov chain and its applications in queueing problems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Curve fitting by the method of least squares- fitting of straight line",
+      "hours": 8,
+      "topics": [
+        "Curve fitting by the method of least squares- fitting of straight lines",
+        "second degree parabolas and more general curves",
+        "correlation and regression \u2013 Rank correlation",
+        "Multiple regression and correlation and its application in analysis of data"
+      ],
+      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation, Multiple regression and correlation and its application in analysis of data."
+    },
+    {
+      "unit_number": 4,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Sampling Distributions",
+        "Point and Interval Estimations",
+        "Testing of Hypothesis for single mean and proportion"
+      ],
+      "raw_text": "Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion."
+    },
+    {
+      "unit_number": 5,
+      "title": "(7 Lectures)",
+      "hours": null,
+      "topics": [
+        "Testing of Hypothesis for difference of mean and proportion",
+        "Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes",
+        "maximum likelihood estimation"
+      ],
+      "raw_text": "Testing of Hypothesis for difference of mean and proportion, Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes, maximum likelihood estimation"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "24CS08TH0304",
+  "course_name": "Computer Networks",
+  "source_file": "RBU_CSE-CYBER-SECURITY-SYLLABUS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data communication Components: Representation of data and its flow Networks, Various Connection",
+      "hours": null,
+      "topics": [
+        "Topology",
+        "Protocols and Standards",
+        "OSI model",
+        "Transmission Media",
+        "LAN: Wired LAN",
+        "Wireless LANs",
+        "Techniques for Bandwidth utilization: Multiplexing - Frequency division",
+        "Time division and Wave division"
+      ],
+      "raw_text": "Topology, Protocols and Standards, OSI model, Transmission Media, LAN: Wired LAN, Wireless LANs, Techniques for Bandwidth utilization: Multiplexing - Frequency division, Time division and Wave division"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Link Layer: Error Detection and Error Correction - Fundamentals, Block coding, Hamming",
+      "hours": null,
+      "topics": [
+        "Distance, CRC",
+        "Flow Control and Error control protocols - Stop and Wait",
+        "Go back \u2013 N ARQ",
+        "Selective Repeat ARQ"
+      ],
+      "raw_text": "Distance, CRC; Flow Control and Error control protocols - Stop and Wait, Go back \u2013 N ARQ, Selective Repeat ARQ."
+    },
+    {
+      "unit_number": 3,
+      "title": "Medium Access Sub Layer: Switching, Random Access, Multiple access protocols - Pure ALOHA,",
+      "hours": null,
+      "topics": [
+        "Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols",
+        "Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6",
+        "Address mapping: ARP",
+        "RARP",
+        "BOOTP and DHCP\u2013Delivery",
+        "Forwarding and Unicast Routing protocols"
+      ],
+      "raw_text": "Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols. Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address mapping: ARP, RARP, BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transport Layer: Elements of Transport protocols: Addressing, Connection establishment,",
+      "hours": null,
+      "topics": [
+        "Connection release",
+        "Crash recovery",
+        "User Datagram Protocol (UDP",
+        "Transmission Control Protocol",
+        "(TCP",
+        "TCP Congestion Control",
+        "Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm"
+      ],
+      "raw_text": "Connection release, Crash recovery, User Datagram Protocol (UDP), Transmission Control Protocol, (TCP), TCP Congestion Control; Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm."
+    },
+    {
+      "unit_number": 5,
+      "title": "Application Layer: Domain Name Space (DNS), DDNS, TELNET, EMAIL, File Transfer Protocol",
+      "hours": null,
+      "topics": [
+        "(FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls"
+      ],
+      "raw_text": "(FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls"
+    }
+  ]
+}

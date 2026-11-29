@@ -1,0 +1,92 @@
+{
+  "course_slug": "large-scale-data-analysis",
+  "course_code": "25CS01TH0703-5",
+  "course_name": "Large Scale Data Analysis",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Large Scale Data Analytics and its need; Big Data: Characteristics, Challenges",
+      "hours": null,
+      "topics": [
+        "and applications",
+        "3Vs",
+        "6Vs definition",
+        "Data processing and platforms: stored data and real-time",
+        "Web data analysis: Link Analysis - Page Rank",
+        "Modified page rank",
+        "Search Engine Optimization using page rank"
+      ],
+      "raw_text": "and applications, 3Vs, 6Vs definition, Data processing and platforms: stored data and real-time. Web data analysis: Link Analysis - Page Rank, Modified page rank, Search Engine Optimization using page rank."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Big Data Platforms, Big data computing framework: Hadoop - Introduction to",
+      "hours": null,
+      "topics": [
+        "Hadoop, Overview of Hadoop ecosystem, Hadoop Architecture",
+        "big data storage: Hadoop Distributed File System",
+        "HBase Architecture",
+        "Map Reduce: Introduction",
+        "internal working",
+        "Map reduce way of designing solutions with examples"
+      ],
+      "raw_text": "Hadoop, Overview of Hadoop ecosystem, Hadoop Architecture; big data storage: Hadoop Distributed File System, HBase Architecture, Map Reduce: Introduction, internal working, Map reduce way of designing solutions with examples."
+    },
+    {
+      "unit_number": 3,
+      "title": "System optimization for big data processing, improvements of map-reduce framework",
+      "hours": null,
+      "topics": [
+        "optimization for task scheduling and load balancing of map-reduce",
+        "job scheduling of Hadoop and its improvement",
+        "performance optimization of HDFS",
+        "Visual representations for accessing large data: Tag Clouds",
+        "Information Landscapes like In-SPIRE",
+        "InfoSky or any other for large dataset visualization",
+        "Visualization of Geo-Spatial Information",
+        "topical cluster visualization using ThemeRiver"
+      ],
+      "raw_text": "optimization for task scheduling and load balancing of map-reduce, job scheduling of Hadoop and its improvement, performance optimization of HDFS. Visual representations for accessing large data: Tag Clouds, Information Landscapes like In-SPIRE, InfoSky or any other for large dataset visualization. Visualization of Geo-Spatial Information, topical cluster visualization using ThemeRiver."
+    },
+    {
+      "unit_number": 4,
+      "title": "Database Techniques for large scale data: Databases and their Evolution, Relational databases",
+      "hours": null,
+      "topics": [
+        "Vs NoSQL databases",
+        "NoSQL Solutions for Big Data Management- Consistency Availability Partition Tolerance (CAP",
+        "NoSQL data models: key-value stores",
+        "column-based stores",
+        "graph- based stores",
+        "document-based stores",
+        "Cassandra: Introduction",
+        "Architecture",
+        "Data Replication in Cassandra",
+        "Data model: cluster",
+        "keyspace",
+        "column family",
+        "Cassandra Keyspace Operations",
+        "CURD Operations",
+        "Cassandra CQL: data types",
+        "collections"
+      ],
+      "raw_text": "Vs NoSQL databases, NoSQL Solutions for Big Data Management- Consistency Availability Partition Tolerance (CAP), NoSQL data models: key-value stores, column-based stores, graph- based stores, document-based stores. Cassandra: Introduction, Architecture, Data Replication in Cassandra, Data model: cluster, keyspace, column family, Cassandra Keyspace Operations, CURD Operations, Cassandra CQL: data types, collections."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hadoop Vs Spark, Big data computing framework: Spark \u2013 Introduction, Architecture, Spark\u2019s",
+      "hours": null,
+      "topics": [
+        "Language APIs, Spark concepts like DataFrames, Transformations, RDD, etc",
+        "Spark toolset, Spark SQL, Spark streaming, programming in Spark",
+        "Large-scale machine learning: Introduction",
+        "Machine Learning with MLlib",
+        "Linear and logistic regression",
+        "classification and clustering with Big Data tool like Spark or Hadoop",
+        "cloud-native data analytics"
+      ],
+      "raw_text": "Language APIs, Spark concepts like DataFrames, Transformations, RDD, etc.; Spark toolset, Spark SQL, Spark streaming, programming in Spark. Large-scale machine learning: Introduction, Machine Learning with MLlib, Linear and logistic regression, classification and clustering with Big Data tool like Spark or Hadoop; cloud-native data analytics."
+    }
+  ]
+}

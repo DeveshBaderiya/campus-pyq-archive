@@ -1,0 +1,77 @@
+{
+  "course_slug": "computer-network",
+  "course_code": "CAT205",
+  "course_name": "Computer Network",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data communication Components: Representation of data and its flow Networks, Various Connection",
+      "hours": null,
+      "topics": [
+        "Topology",
+        "Protocols and Standards",
+        "OSI model",
+        "Transmission Media",
+        "LAN: Wired LAN,Wireless LANs",
+        "Techniques for Bandwidth utilization: Multiplexing - Frequency division",
+        "Timedivision and Wave division"
+      ],
+      "raw_text": "Topology, Protocols and Standards, OSI model, Transmission Media, LAN: Wired LAN,Wireless LANs, Techniques for Bandwidth utilization: Multiplexing - Frequency division, Timedivision and Wave division"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Link Layer : Error Detection and Error Correction - Fundamentals, Block coding, Hamming",
+      "hours": null,
+      "topics": [
+        "Distance, CRC",
+        "Flow Control and Error control protocols - Stop and Wait",
+        "Go back \u2013 N ARQ",
+        "SelectiveRepeat ARQ"
+      ],
+      "raw_text": "Distance, CRC; Flow Control and Error control protocols - Stop and Wait, Go back \u2013 N ARQ, SelectiveRepeat ARQ."
+    },
+    {
+      "unit_number": 3,
+      "title": "Medium Access Sub Layer : Switching, Random Access, Multiple access protocols - Pure ALOHA, Slotted",
+      "hours": null,
+      "topics": [
+        "ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols"
+      ],
+      "raw_text": "ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols."
+    },
+    {
+      "unit_number": 4,
+      "title": "Network Layer : Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address mapping: ARP, RARP,",
+      "hours": null,
+      "topics": [
+        "BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols"
+      ],
+      "raw_text": "BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols."
+    },
+    {
+      "unit_number": 5,
+      "title": "Transport Layer : Elements of Transport protocols: Addressing, Connection establishment, Connection",
+      "hours": null,
+      "topics": [
+        "release",
+        "Crash recovery",
+        "User Datagram Protocol (UDP",
+        "Transmission Control Protocol(TCP",
+        "TCP Congestion Control",
+        "Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm"
+      ],
+      "raw_text": "release, Crash recovery, User Datagram Protocol (UDP), Transmission Control Protocol(TCP), TCP Congestion Control; Quality of Service, QoS improving techniques: Leaky Bucket and Token Bucket algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "Application Layer : Domain Name Space (DNS), DDNS, TELNET, EMAIL, File Transfer Protocol",
+      "hours": null,
+      "topics": [
+        "(FTP),WWW, HTTP, SNMP, Bluetooth, Firewalls",
+        "AI in network infrastructure, Self-Healing Networks"
+      ],
+      "raw_text": "(FTP),WWW, HTTP, SNMP, Bluetooth, Firewalls; AI in network infrastructure, Self-Healing Networks"
+    }
+  ]
+}

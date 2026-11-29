@@ -1,0 +1,62 @@
+{
+  "course_slug": "internet-of-things-iot",
+  "course_code": "24CS03TH0401",
+  "course_name": "Internet of Things(IoT)",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT, Sensing, Actuation, Basics of Networking, Communication",
+      "hours": null,
+      "topics": [
+        "Protocols Sensor Networks Machine-to-Machine Communications Interoperability in IoT"
+      ],
+      "raw_text": "Protocols Sensor Networks Machine-to-Machine Communications Interoperability in IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Arduino Programming Integration of Sensors and Actuators with",
+      "hours": null,
+      "topics": [
+        "Arduino Introduction to Raspberry Pi and programming",
+        "Implementation of IoT with Raspberry Pi Introduction to SDN",
+        "SDN for IoT"
+      ],
+      "raw_text": "Arduino Introduction to Raspberry Pi and programming, Implementation of IoT with Raspberry Pi Introduction to SDN, SDN for IoT."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Handling and Analytics, Cloud Computing, and Fog Computing,",
+      "hours": null,
+      "topics": [
+        "Introduction to Industrial IoT"
+      ],
+      "raw_text": "Introduction to Industrial IoT"
+    },
+    {
+      "unit_number": 4,
+      "title": "Preparing the development environment (Arduino IDE), Exploring the Arduino",
+      "hours": null,
+      "topics": [
+        "language (C/C++) syntax",
+        "Coding",
+        "compiling",
+        "and uploading to the microcontroller",
+        "working with Arduino Communication Modules: Bluetooth Modules",
+        "WiFi Modules and I2C and SPI",
+        "Interfacing arduino and Blynk via USB: LED Blinking",
+        "Controlling a Servomotor"
+      ],
+      "raw_text": "language (C/C++) syntax, Coding, compiling, and uploading to the microcontroller, working with Arduino Communication Modules: Bluetooth Modules, WiFi Modules and I2C and SPI, Interfacing arduino and Blynk via USB: LED Blinking, Controlling a Servomotor."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies: Smart Cities and Smart Homes, Connected Vehicles, Smart Grid,",
+      "hours": null,
+      "topics": [
+        "Agriculture, Healthcare, Activity Monitoring"
+      ],
+      "raw_text": "Agriculture, Healthcare, Activity Monitoring"
+    }
+  ]
+}

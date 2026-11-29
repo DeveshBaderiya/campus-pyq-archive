@@ -1,0 +1,67 @@
+{
+  "course_slug": "managerial",
+  "course_code": "25SM50TH1378-8",
+  "course_name": "Managerial",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Employee Engagement: Concept, benefits, activities under employee engagement,",
+      "hours": null,
+      "topics": [
+        "employee engagement towards sustainability",
+        "models of employee engagement",
+        "employee engagement through CSR"
+      ],
+      "raw_text": "employee engagement towards sustainability, models of employee engagement, employee engagement through CSR"
+    },
+    {
+      "unit_number": 2,
+      "title": "Organization Citizenship Behavior: Concept, benefits, antecedents of organization",
+      "hours": null,
+      "topics": [
+        "citizenship behavior",
+        "factors of organization citizenship behavior",
+        "evaluating organization citizenship behavior at the workplace",
+        "and measures to encourage organization citizenship behavior at the workplace"
+      ],
+      "raw_text": "citizenship behavior, factors of organization citizenship behavior, evaluating organization citizenship behavior at the workplace, and measures to encourage organization citizenship behavior at the workplace."
+    },
+    {
+      "unit_number": 3,
+      "title": "Talent Management: Concept, the evolution of talent management, process, best",
+      "hours": null,
+      "topics": [
+        "practices in talent management",
+        "talent management and its relation with succession planning",
+        "HR outsourcing",
+        "high-performance management practices"
+      ],
+      "raw_text": "practices in talent management, talent management and its relation with succession planning, HR outsourcing, high-performance management practices"
+    },
+    {
+      "unit_number": 4,
+      "title": "Organization Health Assessment: Job satisfaction, employee wellbeing/wellness,",
+      "hours": null,
+      "topics": [
+        "Quality of Work Life",
+        "Work Life Balance",
+        "Workplace ostracism",
+        "workplace spirituality",
+        "workplace toxicity",
+        "job embeddedness",
+        "Emotional Intelligence"
+      ],
+      "raw_text": "Quality of Work Life, Work Life Balance, Workplace ostracism, workplace spirituality, workplace toxicity, job embeddedness, Emotional Intelligence"
+    },
+    {
+      "unit_number": 5,
+      "title": "Digital Transformation and HRM: Remote working policy, documentation and its",
+      "hours": null,
+      "topics": [
+        "legality, FOMO versus JOMO, agile HR practices, cyber loafing"
+      ],
+      "raw_text": "legality, FOMO versus JOMO, agile HR practices, cyber loafing"
+    }
+  ]
+}

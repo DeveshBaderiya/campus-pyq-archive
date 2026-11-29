@@ -1,0 +1,77 @@
+{
+  "course_slug": "control-system-for-robotics",
+  "course_code": "24EE07TH0402",
+  "course_name": "Control System for Robotics",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Control Systems and Modeling for Robotics",
+      "hours": null,
+      "topics": [
+        "Introduction to control systems in robotics: open-loop vs closed-loop control",
+        "Feedback and its importance in robotics",
+        "Transfer functions and block diagram reduction",
+        "Mathematical modeling of robotic joints and links (DC motors, gears, inertia",
+        "Modeling of dynamic systems: electrical",
+        "mechanical",
+        "and electromechanical systems"
+      ],
+      "raw_text": "Introduction to control systems in robotics: open-loop vs closed-loop control, Feedback and its importance in robotics, Transfer functions and block diagram reduction, Mathematical modeling of robotic joints and links (DC motors, gears, inertia), Modeling of dynamic systems: electrical, mechanical, and electromechanical systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Time-Domain Analysis and Stability",
+      "hours": null,
+      "topics": [
+        "Time response of first- and second-order systems",
+        "Transient and steady-state response specifications",
+        "Stability of linear systems: Routh-Hurwitz criterion",
+        "Error constants and steady-state errors in tracking",
+        "Application to robotic joint control and actuator dynamics Page 58 of 65"
+      ],
+      "raw_text": "Time response of first- and second-order systems, Transient and steady-state response specifications, Stability of linear systems: Routh-Hurwitz criterion, Error constants and steady-state errors in tracking, Application to robotic joint control and actuator dynamics Page 58 of 65"
+    },
+    {
+      "unit_number": 3,
+      "title": "Root Locus and PID Control for Robots",
+      "hours": null,
+      "topics": [
+        "Root locus concepts and construction rules",
+        "Effects of pole-zero placements on system behaviour",
+        "PID control design: tuning",
+        "implementation",
+        "and effect on robotic manipulators",
+        "Ziegler\u2013Nichols and Cohen\u2013Coon methods for tuning",
+        "Case study: PID control of a robotic arm joint"
+      ],
+      "raw_text": "Root locus concepts and construction rules, Effects of pole-zero placements on system behaviour, PID control design: tuning, implementation, and effect on robotic manipulators, Ziegler\u2013Nichols and Cohen\u2013Coon methods for tuning, Case study: PID control of a robotic arm joint"
+    },
+    {
+      "unit_number": 4,
+      "title": "Frequency Response Analysis",
+      "hours": null,
+      "topics": [
+        "Bode plots and gain/phase margin",
+        "Nyquist criterion and system stability",
+        "Use of frequency response in controller design",
+        "Robotics applications: disturbance rejection",
+        "robustness"
+      ],
+      "raw_text": "Bode plots and gain/phase margin, Nyquist criterion and system stability, Use of frequency response in controller design, Robotics applications: disturbance rejection, robustness"
+    },
+    {
+      "unit_number": 5,
+      "title": "State-Space and Modern Control in Robotics",
+      "hours": null,
+      "topics": [
+        "State-space representation of robotic systems",
+        "Controllability and observability",
+        "Pole placement and state feedback control",
+        "Introduction to observers and Kalman filters in robot sensing and estimation",
+        "Multi-input multi-output (MIMO) control in robot manipulators"
+      ],
+      "raw_text": "State-space representation of robotic systems, Controllability and observability, Pole placement and state feedback control, Introduction to observers and Kalman filters in robot sensing and estimation, Multi-input multi-output (MIMO) control in robot manipulators"
+    }
+  ]
+}

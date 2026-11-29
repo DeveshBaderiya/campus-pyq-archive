@@ -1,0 +1,64 @@
+{
+  "course_slug": "digital-forensics",
+  "course_code": "25CS01TH0704-07",
+  "course_name": "Digital Forensics",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cyber Laws \u2013 In this module the students will get the basic understanding all",
+      "hours": null,
+      "topics": [
+        "the cyber laws that are currently in effect",
+        "Types of cybercrimes \u2013 In this module the students will learn the different types of cybercrimes along with analysis on different case studies"
+      ],
+      "raw_text": "the cyber laws that are currently in effect. Types of cybercrimes \u2013 In this module the students will learn the different types of cybercrimes along with analysis on different case studies."
+    },
+    {
+      "unit_number": 2,
+      "title": "Social Media Investigation \u2013 This module will be a detailed case study analysis module which",
+      "hours": null,
+      "topics": [
+        "will focus on different social media crimes and the way they are investigated"
+      ],
+      "raw_text": "will focus on different social media crimes and the way they are investigated."
+    },
+    {
+      "unit_number": 3,
+      "title": "Communication Device Based Investigation\u2013 In this module the students shall get in depth",
+      "hours": null,
+      "topics": [
+        "knowledge of introduction to the communication devices",
+        "knowledge on laws related to interception",
+        "knowledge on CDR",
+        "CDR formats",
+        "CDR analysis and investigations on VOIP communications using case studies"
+      ],
+      "raw_text": "knowledge of introduction to the communication devices, knowledge on laws related to interception, knowledge on CDR, CDR formats, CDR analysis and investigations on VOIP communications using case studies."
+    },
+    {
+      "unit_number": 4,
+      "title": "Mobile Forensics \u2013 In this module the students will learn about the introduction to mobile",
+      "hours": null,
+      "topics": [
+        "forensics",
+        "types of memories on mobile phones",
+        "techniques of mobile forensics and the investigation process"
+      ],
+      "raw_text": "forensics, types of memories on mobile phones, techniques of mobile forensics and the investigation process."
+    },
+    {
+      "unit_number": 5,
+      "title": "Investigation on Financial Frauds and Cybercrime\u2013 In this module the students will learn about",
+      "hours": null,
+      "topics": [
+        "Introduction to investigation of financial frauds and cybercrime",
+        "steps to follow in case of financial frauds",
+        "Investigation on ATM withdrawal frauds",
+        "online transaction frauds",
+        "bank to bank transfer frauds and about the indicative notice under 91 CrPC issued to the banks"
+      ],
+      "raw_text": "Introduction to investigation of financial frauds and cybercrime, steps to follow in case of financial frauds, Investigation on ATM withdrawal frauds, online transaction frauds, bank to bank transfer frauds and about the indicative notice under 91 CrPC issued to the banks."
+    }
+  ]
+}

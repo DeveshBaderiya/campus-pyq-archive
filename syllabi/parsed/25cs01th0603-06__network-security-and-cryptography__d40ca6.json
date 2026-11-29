@@ -1,0 +1,59 @@
+{
+  "course_slug": "network-security-and-cryptography",
+  "course_code": "25CS01TH0603-06",
+  "course_name": "Network Security and Cryptography",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of Attacks and Software Vulnerabilities, System Security: Buffer overflow and",
+      "hours": null,
+      "topics": [
+        "malicious software, Intrusion detection system, Firewalls",
+        "Mathematics of Cryptography"
+      ],
+      "raw_text": "malicious software, Intrusion detection system, Firewalls. Mathematics of Cryptography."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classical Ciphers, Modern Block ciphers: DES, Triple DES, Blowfish, AES. Block cipher",
+      "hours": null,
+      "topics": [
+        "modes of operation, Asymmetric key ciphers: RSA"
+      ],
+      "raw_text": "modes of operation, Asymmetric key ciphers: RSA."
+    },
+    {
+      "unit_number": 3,
+      "title": "Message Integrity and Authentication: Requirements of Hash functions and MAC, Algorithms",
+      "hours": null,
+      "topics": [
+        "MD5, SHA-1, Whirlpool, HMAC",
+        "Digital Signatures: Algorithms: RSA, DSS, Attacks, variations and applications"
+      ],
+      "raw_text": "MD5, SHA-1, Whirlpool, HMAC. Digital Signatures: Algorithms: RSA, DSS, Attacks, variations and applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Key Management: Symmetric key distribution, Symmetric key agreement, Public key",
+      "hours": null,
+      "topics": [
+        "distribution",
+        "Entity Authentication: Password based",
+        "Challenge Response protocols",
+        "Zero knowledge protocols",
+        "Biometrics"
+      ],
+      "raw_text": "distribution. Entity Authentication: Password based, Challenge Response protocols, Zero knowledge protocols, Biometrics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security protocols at Application layer: PGP, SET, Kerberos",
+      "hours": null,
+      "topics": [
+        "Security protocol at Network layer: IPSec Security protocol at Transport layer: SSL and TLS"
+      ],
+      "raw_text": "Security protocol at Network layer: IPSec Security protocol at Transport layer: SSL and TLS"
+    }
+  ]
+}

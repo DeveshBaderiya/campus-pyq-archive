@@ -1,0 +1,81 @@
+{
+  "course_slug": "warfare-systems",
+  "course_code": "24ES03TH0407",
+  "course_name": "Warfare Systems",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Warfare Systems",
+      "hours": null,
+      "topics": [
+        "Definition and evolution of warfare",
+        "Classifications: Conventional",
+        "Asymmetric",
+        "Cyber",
+        "Electronic",
+        "Nuclear",
+        "Mechanics and dynamics of military engagements",
+        "Mechanical engineering relevance in warfare design"
+      ],
+      "raw_text": "Definition and evolution of warfare, Classifications: Conventional, Asymmetric, Cyber, Electronic, Nuclear, Mechanics and dynamics of military engagements, Mechanical engineering relevance in warfare design"
+    },
+    {
+      "unit_number": 2,
+      "title": "Conventional Weapon Systems",
+      "hours": null,
+      "topics": [
+        "Ballistics and projectile dynamics",
+        "Firearms",
+        "artillery",
+        "and their mechanical subsystems",
+        "Tanks and armored systems \u2013 mobility and firing mechanisms",
+        "Personal protective equipment and soldier systems Page 113 of 118"
+      ],
+      "raw_text": "Ballistics and projectile dynamics, Firearms, artillery, and their mechanical subsystems, Tanks and armored systems \u2013 mobility and firing mechanisms, Personal protective equipment and soldier systems Page 113 of 118"
+    },
+    {
+      "unit_number": 3,
+      "title": "Naval and Submarine Warfare",
+      "hours": null,
+      "topics": [
+        "Structure and propulsion of naval ships and submarines",
+        "Torpedoes",
+        "anti-ship missiles",
+        "and sonar systems",
+        "Stealth technologies and undersea warfare strategies",
+        "Role of materials and mechanics in naval platforms"
+      ],
+      "raw_text": "Structure and propulsion of naval ships and submarines, Torpedoes, anti-ship missiles, and sonar systems, Stealth technologies and undersea warfare strategies, Role of materials and mechanics in naval platforms"
+    },
+    {
+      "unit_number": 4,
+      "title": "Air and Space Warfare",
+      "hours": null,
+      "topics": [
+        "Combat aircraft and missile systems \u2013 design and aerodynamics",
+        "Air defense systems \u2013 RADAR",
+        "AWACS",
+        "SAMs",
+        "Space-based warfare capabilities \u2013 satellites and surveillance",
+        "Anti-satellite weapons and hypersonic threats"
+      ],
+      "raw_text": "Combat aircraft and missile systems \u2013 design and aerodynamics, Air defense systems \u2013 RADAR, AWACS, SAMs, Space-based warfare capabilities \u2013 satellites and surveillance, Anti-satellite weapons and hypersonic threats"
+    },
+    {
+      "unit_number": 5,
+      "title": "Cyber and Electronic Warfare",
+      "hours": null,
+      "topics": [
+        "Electronic warfare systems \u2013 jammers",
+        "decoys",
+        "ECM and ECCM",
+        "Cyber-attacks and defenses \u2013 mechanical system vulnerabilities",
+        "Role of AI",
+        "IoT and robotics in future warfare",
+        "Hybrid warfare and information warfare trends"
+      ],
+      "raw_text": "Electronic warfare systems \u2013 jammers, decoys, ECM and ECCM, Cyber-attacks and defenses \u2013 mechanical system vulnerabilities, Role of AI, IoT and robotics in future warfare, Hybrid warfare and information warfare trends"
+    }
+  ]
+}

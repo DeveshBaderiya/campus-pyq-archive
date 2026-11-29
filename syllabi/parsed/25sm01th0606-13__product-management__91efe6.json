@@ -1,0 +1,84 @@
+{
+  "course_slug": "product-management",
+  "course_code": "25SM01TH0606-13",
+  "course_name": "Product Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Management: Fundamentals of Product Management,",
+      "hours": null,
+      "topics": [
+        "Role and Responsibilities of a Product Manager",
+        "Key Skills: Strategic Thinking",
+        "Problem- Solving",
+        "Communication",
+        "Product vs",
+        "Project Management Case Studies of Successful Product Managers"
+      ],
+      "raw_text": "Role and Responsibilities of a Product Manager, Key Skills: Strategic Thinking, Problem- Solving, Communication, Product vs. Project Management Case Studies of Successful Product Managers"
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Research & Product Strategy: Understanding Customer Needs and",
+      "hours": null,
+      "topics": [
+        "Market Gaps",
+        "Competitive Analysis and Market Positioning",
+        "Customer Segmentation and Persona Development",
+        "Product Vision and Roadmap Planning",
+        "Writing a Product Requirements Document (PRD"
+      ],
+      "raw_text": "Market Gaps, Competitive Analysis and Market Positioning, Customer Segmentation and Persona Development, Product Vision and Roadmap Planning, Writing a Product Requirements Document (PRD)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Product Development & Agile Methodologies: Introduction to Agile, Lean, and",
+      "hours": null,
+      "topics": [
+        "Scrum Frameworks",
+        "Product Development Lifecycle (SDLC",
+        "Working with Engineering and Design Teams",
+        "Building MVPs (Minimum Viable Products",
+        "User Experience (UX) and Wireframing"
+      ],
+      "raw_text": "Scrum Frameworks, Product Development Lifecycle (SDLC), Working with Engineering and Design Teams, Building MVPs (Minimum Viable Products), User Experience (UX) and Wireframing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Product Metrics & Data-Driven Decision Making: Key Performance Indicators",
+      "hours": null,
+      "topics": [
+        "(KPIs) for Products",
+        "User Engagement",
+        "Retention",
+        "and Growth Metrics",
+        "A/B Testing and Experimentation",
+        "Product Analytics Tools (Google Analytics, Mixpanel, Amplitude) Data- Driven Product Enhancements"
+      ],
+      "raw_text": "(KPIs) for Products, User Engagement, Retention, and Growth Metrics, A/B Testing and Experimentation, Product Analytics Tools (Google Analytics, Mixpanel, Amplitude) Data- Driven Product Enhancements"
+    },
+    {
+      "unit_number": 5,
+      "title": "Monetization & Business Models: Different Business Models (Subscription,",
+      "hours": null,
+      "topics": [
+        "Freemium, Transactional",
+        "Pricing Strategies and Revenue Forecasting",
+        "Customer Acquisition",
+        "Conversion",
+        "and Retention Strategies",
+        "Growth Hacking Techniques",
+        "Case Studies of Monetization Success Stories",
+        "Go-To-Market Strategy & Product Launch: Developing a GTM Strategy",
+        "Managing Product Launches and Marketing Plans",
+        "Working with Sales",
+        "Customer Support",
+        "and Other Teams",
+        "Post-Launch Product Maintenance and Continuous Improvement",
+        "Scaling and Expanding Product Offerings"
+      ],
+      "raw_text": "Freemium, Transactional), Pricing Strategies and Revenue Forecasting, Customer Acquisition, Conversion, and Retention Strategies, Growth Hacking Techniques, Case Studies of Monetization Success Stories. Go-To-Market Strategy & Product Launch: Developing a GTM Strategy, Managing Product Launches and Marketing Plans, Working with Sales, Customer Support, and Other Teams, Post-Launch Product Maintenance and Continuous Improvement, Scaling and Expanding Product Offerings"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "course_slug": "defence-platforms",
+  "course_code": "24ES03TH0307",
+  "course_name": "Defence Platforms",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Defense Systems and Platforms",
+      "hours": null,
+      "topics": [
+        "Overview of national defense and security framework",
+        "Classification of defense platforms: Land",
+        "Air",
+        "Naval",
+        "Cyber",
+        "and Space",
+        "Basic technology: weapon systems",
+        "support systems",
+        "communication and control",
+        "Role of mechanical engineers in defense"
+      ],
+      "raw_text": "Overview of national defense and security framework, Classification of defense platforms: Land, Air, Naval, Cyber, and Space, Basic technology: weapon systems, support systems, communication and control, Role of mechanical engineers in defense"
+    },
+    {
+      "unit_number": 2,
+      "title": "Land-Based Platforms",
+      "hours": null,
+      "topics": [
+        "Tracked vehicles: Tanks",
+        "ARVs",
+        "Light Tanks",
+        "Infantry Combat Vehicles (ICVs",
+        "Armoured Personnel Carriers (APCs",
+        "Artillery systems: Towed",
+        "SPG",
+        "ATAGS",
+        "Design principles: mobility",
+        "armour",
+        "firepower",
+        "Logistics and maintenance systems"
+      ],
+      "raw_text": "Tracked vehicles: Tanks, ARVs, Light Tanks, Infantry Combat Vehicles (ICVs), Armoured Personnel Carriers (APCs), Artillery systems: Towed, SPG, ATAGS, Design principles: mobility, armour, firepower, Logistics and maintenance systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Naval Platforms",
+      "hours": null,
+      "topics": [
+        "Design",
+        "structure and classification of vessels",
+        "Warships: Destroyers",
+        "Frigates",
+        "Corvettes",
+        "Submarines",
+        "Propulsion systems: Diesel- electric",
+        "nuclear",
+        "Weaponry and stealth in naval platforms",
+        "Vehicle robotics and underwater drones"
+      ],
+      "raw_text": "Design, structure and classification of vessels, Warships: Destroyers, Frigates, Corvettes, Submarines, Propulsion systems: Diesel- electric, nuclear, Weaponry and stealth in naval platforms, Vehicle robotics and underwater drones"
+    },
+    {
+      "unit_number": 4,
+      "title": "Aerial Platforms",
+      "hours": null,
+      "topics": [
+        "Fighter aircraft types (Tejas, Sukhoi-30 MKI",
+        "UAV/drones: Nishant",
+        "Rustom",
+        "Heron",
+        "Helicopters: LCH",
+        "Dhruv",
+        "Apache",
+        "Aerodynamics",
+        "propulsion",
+        "stealth and avionics",
+        "Future aerial combat systems"
+      ],
+      "raw_text": "Fighter aircraft types (Tejas, Sukhoi-30 MKI), UAV/drones: Nishant, Rustom, Heron, Helicopters: LCH, Dhruv, Apache, Aerodynamics, propulsion, stealth and avionics, Future aerial combat systems"
+    },
+    {
+      "unit_number": 5,
+      "title": "Emerging Technologies in Defense",
+      "hours": null,
+      "topics": [
+        "Network centric warfare and systems",
+        "Artificial Intelligence and decision making",
+        "Directed Energy Weapons",
+        "Unmanned systems: hypersonics",
+        "swarm drones",
+        "directed-energy weapons",
+        "indigenous technology development Books: Understanding Modern Warfare \u2013 David Jordan et al",
+        "Introduction to Defense Acquisition Management \u2013 Defense Acquisition University Weapons: An International Encyclopedia \u2013 Diagram Group Military Vehicle Technology \u2013 David McLellan Jane\u2019s Armour and Artillery \u2013 Jane\u2019s Information Group Evaluation Scheme Component Marks Description Mid Term Test 20+20 Subjective Test Teacher\u2019s Assignment 10 Assignment",
+        "MCQ,Viva End Semester Examination 50 Descriptive 3-hour written exam Page 112 of 118"
+      ],
+      "raw_text": "Network centric warfare and systems, Artificial Intelligence and decision making, Directed Energy Weapons, Unmanned systems: hypersonics, swarm drones, directed-energy weapons, indigenous technology development Books: Understanding Modern Warfare \u2013 David Jordan et al. Introduction to Defense Acquisition Management \u2013 Defense Acquisition University Weapons: An International Encyclopedia \u2013 Diagram Group Military Vehicle Technology \u2013 David McLellan Jane\u2019s Armour and Artillery \u2013 Jane\u2019s Information Group Evaluation Scheme Component Marks Description Mid Term Test 20+20 Subjective Test Teacher\u2019s Assignment 10 Assignment, MCQ,Viva End Semester Examination 50 Descriptive 3-hour written exam Page 112 of 118"
+    }
+  ]
+}

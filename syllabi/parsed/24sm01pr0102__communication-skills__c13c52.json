@@ -1,0 +1,34 @@
+{
+  "course_slug": "communication-skills",
+  "course_code": "24SM01PR0102",
+  "course_name": "Communication Skills",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Communication: Importance Process of Communication, Elements of",
+      "hours": null,
+      "topics": [
+        "communication process",
+        "Forms of Communication",
+        "Barriers",
+        "Essentials of effective communication",
+        "Perception and communications"
+      ],
+      "raw_text": "communication process, Forms of Communication, Barriers, Essentials of effective communication, Perception and communications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Written Communication: 7Cs of Effective Written Communication, Process of Writing,",
+      "hours": null,
+      "topics": [
+        "Writing Styles",
+        "the Style of Writing- Choosing the Right Words",
+        "Writing Effective Sentences",
+        "Developing Logical Paragraphs",
+        "Tone of Writing"
+      ],
+      "raw_text": "Writing Styles, the Style of Writing- Choosing the Right Words, Writing Effective Sentences, Developing Logical Paragraphs, Tone of Writing"
+    }
+  ]
+}

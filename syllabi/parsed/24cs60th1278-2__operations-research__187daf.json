@@ -1,0 +1,89 @@
+{
+  "course_slug": "operations-research",
+  "course_code": "24CS60TH1278-2",
+  "course_name": "Operations Research",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Operations Research (OR): Origin and Development of OR, Nature of OR,",
+      "hours": null,
+      "topics": [
+        "Characteristics of OR",
+        "Classification of Problems in OR",
+        "Models in OR",
+        "Phases of OR",
+        "Uses and Limitations of OR",
+        "Methodologies in OR",
+        "Applications in OR",
+        "Linear Programming \u2013 Concept of Linear Programming Model",
+        "Mathematical Formulation of the Problem",
+        "Graphical solution Methods",
+        "Linear Programming Methods - Simplex Methods",
+        "Big M methods",
+        "Dual Simplex Method",
+        "Two Phase Methods",
+        "Duality Rules",
+        "Formulation of Dual Problem"
+      ],
+      "raw_text": "Characteristics of OR, Classification of Problems in OR, Models in OR, Phases of OR, Uses and Limitations of OR, Methodologies in OR, Applications in OR. Linear Programming \u2013 Concept of Linear Programming Model, Mathematical Formulation of the Problem, Graphical solution Methods. Linear Programming Methods - Simplex Methods, Big M methods, Dual Simplex Method, Two Phase Methods, Duality Rules, Formulation of Dual Problem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Transportation Problem: Mathematical Model for Transportation Problem, Types of",
+      "hours": null,
+      "topics": [
+        "Transportation Problem",
+        "North-West Corner Rule, Least Cost Cell Method, Vogel Approximation Method, MODI Method",
+        "Assignment Problem \u2013 Zero-One programming model for Assignment Problem",
+        "Types of assignment Problem",
+        "Hungarian Method",
+        "Branch and Bound Technique for Assignment Problem",
+        "Travelling Salesman Problem"
+      ],
+      "raw_text": "Transportation Problem. North-West Corner Rule, Least Cost Cell Method, Vogel Approximation Method, MODI Method. Assignment Problem \u2013 Zero-One programming model for Assignment Problem, Types of assignment Problem, Hungarian Method, Branch and Bound Technique for Assignment Problem, Travelling Salesman Problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Decision Theory: Introduction, Decision under Certainty, Decision under Risk, Decision",
+      "hours": null,
+      "topics": [
+        "under Uncertainty, Decision Tree",
+        "Game Theory \u2013 Terminologies of Game Theory",
+        "Two person Zero-Sum Games",
+        "The Maximin-Minimax Principle",
+        "Saddle Point",
+        "Game of Mixed Strategies",
+        "Dominance Property",
+        "Graphical Solution of 2xn and mx2 Games"
+      ],
+      "raw_text": "under Uncertainty, Decision Tree. Game Theory \u2013 Terminologies of Game Theory, Two person Zero-Sum Games, The Maximin-Minimax Principle, Saddle Point, Game of Mixed Strategies, Dominance Property, Graphical Solution of 2xn and mx2 Games."
+    },
+    {
+      "unit_number": 4,
+      "title": "Network Scheduling By CPM/PERT: Introduction, Basic Concept, Constraints in Network,",
+      "hours": null,
+      "topics": [
+        "Critical Path Methods (CPM",
+        "PERT Network",
+        "PERT calculations",
+        "PERTvs.CPM",
+        "Project Cost",
+        "Crashing Algorithm"
+      ],
+      "raw_text": "Critical Path Methods (CPM), PERT Network, PERT calculations, PERTvs.CPM., Project Cost, Crashing Algorithm,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Inventory Control: Introduction, Inventory Control, Selective Control Techniques, Types of",
+      "hours": null,
+      "topics": [
+        "Inventory",
+        "Economic Lot Size Problem",
+        "Problem of EOQ without and with shortage(Purchase and Manufacturing Models",
+        "Inventory Control with Price Breaks"
+      ],
+      "raw_text": "Inventory, Economic Lot Size Problem, Problem of EOQ without and with shortage(Purchase and Manufacturing Models) , Inventory Control with Price Breaks."
+    }
+  ]
+}

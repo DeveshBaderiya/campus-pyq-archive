@@ -1,0 +1,89 @@
+{
+  "course_slug": "it-teaching-scheme-syllabus-2023-24-nep-v-vi",
+  "course_code": null,
+  "course_name": "IT Teaching Scheme Syllabus 2023 24 NEP V VI",
+  "source_file": "IT-Teaching-Scheme-Syllabus_2023-24_NEP-V-VI.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to Compilers: Compilers and Translators",
+        "Phases of compilation and overview",
+        "cross compiler",
+        "Bootstrapping",
+        "Design of Lexical analyzer",
+        "study of Lex / Flex",
+        "Study of Symbol Table Organization"
+      ],
+      "raw_text": "Introduction to Compilers: Compilers and Translators, Phases of compilation and overview, cross compiler, Bootstrapping, Design of Lexical analyzer, study of Lex / Flex. Study of Symbol Table Organization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Parsers",
+      "hours": null,
+      "topics": [
+        "Syntax Analysis: Specification of syntax of programming languages using CFG",
+        "Top-down parser technique",
+        "design of LL (1) parser",
+        "bottom up parsing technique",
+        "LR parsing algorithm",
+        "Design of SLR",
+        "LALR",
+        "CLR parsers",
+        "Study of Yacc / Bison"
+      ],
+      "raw_text": "Syntax Analysis: Specification of syntax of programming languages using CFG, Top-down parser technique, design of LL (1) parser, bottom up parsing technique, LR parsing algorithm, Design of SLR, LALR, CLR parsers. Study of Yacc / Bison."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intermediate Code",
+      "hours": null,
+      "topics": [
+        "Syntax directed translation: Study of syntax directed definitions & syntax directed translation schemes",
+        "implementation of SDTS",
+        "intermediate code notations: postfix",
+        "syntax tree",
+        "TAC",
+        "Using SDTS for translation of expression",
+        "controls structures",
+        "declarations",
+        "procedure calls",
+        "and Array reference"
+      ],
+      "raw_text": "Syntax directed translation: Study of syntax directed definitions & syntax directed translation schemes, implementation of SDTS, intermediate code notations: postfix, syntax tree, TAC. Using SDTS for translation of expression, controls structures, declarations, procedure calls, and Array reference."
+    },
+    {
+      "unit_number": 4,
+      "title": "Code Optimization",
+      "hours": null,
+      "topics": [
+        "Code optimization: Analysis of code using basic blocks",
+        "Important code optimization techniques",
+        "loop optimization",
+        "control flow analysis",
+        "data flow analysis",
+        "Loop invariant computation",
+        "Induction variable removal",
+        "Elimination of Common sub expression"
+      ],
+      "raw_text": "Code optimization: Analysis of code using basic blocks, Important code optimization techniques, loop optimization, control flow analysis, data flow analysis, Loop invariant computation, Induction variable removal, Elimination of Common sub expression."
+    },
+    {
+      "unit_number": 5,
+      "title": "Code Generation",
+      "hours": null,
+      "topics": [
+        "Code generation: Problems in code generation",
+        "Simple code generator",
+        "Register allocation and assignment",
+        "Code generation from DAG",
+        "Peephole optimization",
+        "Runtime Organization- Activation Records",
+        "Automatic Parallelization- Optimizations for Cache Locality and Vectorization"
+      ],
+      "raw_text": "Code generation: Problems in code generation, Simple code generator, Register allocation and assignment, Code generation from DAG, Peephole optimization, Runtime Organization- Activation Records. Automatic Parallelization- Optimizations for Cache Locality and Vectorization,"
+    }
+  ]
+}

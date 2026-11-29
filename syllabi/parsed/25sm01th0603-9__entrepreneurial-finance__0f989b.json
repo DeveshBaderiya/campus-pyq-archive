@@ -1,0 +1,67 @@
+{
+  "course_slug": "entrepreneurial-finance",
+  "course_code": "25SM01TH0603-9",
+  "course_name": "Entrepreneurial Finance",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sources of Finance: Bank Finance \u2013 Term Loan, CC Limit, OD Limit, Loan against",
+      "hours": null,
+      "topics": [
+        "pledge",
+        "Unsecured Loan",
+        "Venture Capital Funding",
+        "Crowd Funding",
+        "Debentures",
+        "Equity Shares",
+        "PE Funding"
+      ],
+      "raw_text": "pledge, Unsecured Loan, Venture Capital Funding, Crowd Funding, Debentures, Equity Shares, PE Funding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Small Scale Industries: Meaning, importance, growth of SSIs, Regulatory",
+      "hours": null,
+      "topics": [
+        "requirements, Special financing needs, issues & implications",
+        "IPO platform for SMEs"
+      ],
+      "raw_text": "requirements, Special financing needs, issues & implications. IPO platform for SMEs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Loan Documentation: Documents for processing of loan \u2013 project report,",
+      "hours": null,
+      "topics": [
+        "constitution details",
+        "promoters",
+        "fixed assets",
+        "material and various sanctions",
+        "approvals and clearances"
+      ],
+      "raw_text": "constitution details, promoters, fixed assets, material and various sanctions, approvals and clearances."
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Financing: Preparation of Project Financing Report \u2013 Components of",
+      "hours": null,
+      "topics": [
+        "Report",
+        "Market",
+        "Technical and Financial Feasibility",
+        "Appraisal of term loans by Financial Institutions"
+      ],
+      "raw_text": "Report, Market, Technical and Financial Feasibility, Appraisal of term loans by Financial Institutions."
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Plan: Preparation of Business Plan \u2013 Feasibility studies, Appraisal of",
+      "hours": null,
+      "topics": [
+        "Business Plan by Venture capital and PE Funds"
+      ],
+      "raw_text": "Business Plan by Venture capital and PE Funds."
+    }
+  ]
+}

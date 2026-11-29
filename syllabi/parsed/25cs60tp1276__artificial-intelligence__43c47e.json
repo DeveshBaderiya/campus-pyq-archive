@@ -1,0 +1,90 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "25CS60TP1276",
+  "course_name": "Artificial Intelligence",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence: Definition and Concepts, History, Overview,",
+      "hours": null,
+      "topics": [
+        "Intelligent Agents",
+        "Performance Measure",
+        "Rationality",
+        "Structure of Agents",
+        "Problem-solving agents",
+        "Problem Formulation",
+        "Uninformed Search Strategies"
+      ],
+      "raw_text": "Intelligent Agents, Performance Measure, Rationality, Structure of Agents, Problem-solving agents, Problem Formulation, Uninformed Search Strategies."
+    },
+    {
+      "unit_number": 2,
+      "title": "Search and Exploration: A* search, Memory bounded heuristic search, Heuristic functions,",
+      "hours": null,
+      "topics": [
+        "inventing admissible heuristic functions",
+        "Local Search algorithms",
+        "Hill-climbing",
+        "Simulated Annealing",
+        "Genetic Algorithms",
+        "Online search",
+        "Constraint Satisfaction Problems: Backtracking Search",
+        "variable and value ordering",
+        "constraint propagation",
+        "intelligent backtracking",
+        "local search for CSPs"
+      ],
+      "raw_text": "inventing admissible heuristic functions, Local Search algorithms, Hill-climbing, Simulated Annealing, Genetic Algorithms, Online search. Constraint Satisfaction Problems: Backtracking Search, variable and value ordering, constraint propagation, intelligent backtracking, local search for CSPs."
+    },
+    {
+      "unit_number": 3,
+      "title": "Adversarial Search: Games, The minimax algorithm, Alpha- Beta pruning",
+      "hours": null,
+      "topics": [
+        "Knowledge and Reasoning: Knowledge Based Agents",
+        "Logic",
+        "Propositional Logic",
+        "Inference",
+        "Equivalence",
+        "Validity and satisfiability",
+        "Resolution",
+        "Forward and Backward Chaining",
+        "Local search algorithms",
+        "First Order Logic: Syntax and Semantics of FOL",
+        "Inference in FOL",
+        "Unification and Lifting",
+        "Forward Chaining",
+        "Backward Chaining"
+      ],
+      "raw_text": "Knowledge and Reasoning: Knowledge Based Agents, Logic, Propositional Logic, Inference, Equivalence, Validity and satisfiability, Resolution, Forward and Backward Chaining, Local search algorithms. First Order Logic: Syntax and Semantics of FOL, Inference in FOL, Unification and Lifting, Forward Chaining, Backward Chaining, Resolution."
+    },
+    {
+      "unit_number": 4,
+      "title": "Learning and Uncertainty: Rote Learning, learning by taking advice, learning in problem",
+      "hours": null,
+      "topics": [
+        "solving",
+        "learning from examples: Induction",
+        "Explanation based learning",
+        "Discovery",
+        "Analogy",
+        "Basic Probability Notations, Axioms of Probability, Baye's Rule and its use"
+      ],
+      "raw_text": "solving, learning from examples: Induction, Explanation based learning, Discovery, Analogy. Basic Probability Notations, Axioms of Probability, Baye's Rule and its use."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of Artificial Intelligence: Introduction to Neural networks-supervised,",
+      "hours": null,
+      "topics": [
+        "unsupervised learning algorithms",
+        "Introduction to Deep Learning",
+        "Introduction to Robotics",
+        "Case studies"
+      ],
+      "raw_text": "unsupervised learning algorithms, Introduction to Deep Learning, Introduction to Robotics, Case studies."
+    }
+  ]
+}

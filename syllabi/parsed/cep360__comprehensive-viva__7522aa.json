@@ -1,0 +1,67 @@
+{
+  "course_slug": "comprehensive-viva",
+  "course_code": "CEP360",
+  "course_name": "Comprehensive Viva",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Civil Engineering : Overview and construction methods for: Elevated and underground Stations;",
+      "hours": null,
+      "topics": [
+        "Viaduct spans and bridges",
+        "Underground tunnels",
+        "Depots",
+        "Commercial and Service buildings",
+        "Initial Surveys & Investigations",
+        "Basics of Construction Planning & Management, Construction Quality & Safety Systems",
+        "Traffic integration, multimodal transfers and pedestrian facilities",
+        "Environmental and social safeguards",
+        "Track systems-permanent way",
+        "Facilities Management"
+      ],
+      "raw_text": "Viaduct spans and bridges; Underground tunnels; Depots; Commercial and Service buildings. Initial Surveys & Investigations; Basics of Construction Planning & Management, Construction Quality & Safety Systems. Traffic integration, multimodal transfers and pedestrian facilities; Environmental and social safeguards; Track systems-permanent way. Facilities Management"
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronics and Communication Engineering : Signaling systems;",
+      "hours": null,
+      "topics": [
+        "Automatic fare collection",
+        "Operation Control Centre",
+        "SCADA and other control systems",
+        "Platform Screen Doors"
+      ],
+      "raw_text": "Automatic fare collection; Operation Control Centre; SCADA and other control systems; Platform Screen Doors."
+    },
+    {
+      "unit_number": 3,
+      "title": "Mechanical & TV + AC : Rolling stock, vehicle dynamics and structure; Tunnel Ventilation systems; Air",
+      "hours": null,
+      "topics": [
+        "conditioning for stations and buildings",
+        "Fire control systems",
+        "Lifts and Escalators"
+      ],
+      "raw_text": "conditioning for stations and buildings; Fire control systems; Lifts and Escalators"
+    },
+    {
+      "unit_number": 4,
+      "title": "Electrical : OHE, Traction Power; Substations- TSS and ASS; Power SCADA; Standby and Back-up",
+      "hours": null,
+      "topics": [
+        "systems",
+        "Green buildings, Carbon credits and clear air mechanics",
+        "References 1",
+        "Manual of specification and standard of Elevated Mass Rapid Transit System. 2",
+        "Code for Practice for Project Management for Construction and Development",
+        "5th Edition Wiley Blackwell by CIOB (The Chartered Institute of Building). 3",
+        "SP 7 : 2016",
+        "National Building Code of India 2016 (NBC 2016",
+        "https://bis.gov.in/index.php/standards/technical-department/national-building-code/ 125 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering) VI Semester"
+      ],
+      "raw_text": "systems; Green buildings, Carbon credits and clear air mechanics. References 1. Manual of specification and standard of Elevated Mass Rapid Transit System. 2. Code for Practice for Project Management for Construction and Development, 5th Edition Wiley Blackwell by CIOB (The Chartered Institute of Building). 3. SP 7 : 2016, National Building Code of India 2016 (NBC 2016), https://bis.gov.in/index.php/standards/technical-department/national-building-code/ 125 Programme Scheme & Syllabi B. Tech. (Civil Engineering) VI Semester Department of Civil Engineering"
+    }
+  ]
+}

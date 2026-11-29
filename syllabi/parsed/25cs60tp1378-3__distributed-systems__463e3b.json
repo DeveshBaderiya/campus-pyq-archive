@@ -1,0 +1,89 @@
+{
+  "course_slug": "distributed-systems",
+  "course_code": "25CS60TP1378-3",
+  "course_name": "Distributed Systems",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction and Models",
+      "hours": null,
+      "topics": [
+        "Examples of Distributed System",
+        "Resource Sharing and the Web-Challenges",
+        "case study on World Wide Web",
+        "System Models: Introduction",
+        "Architectural Models",
+        "Fundamental Models",
+        "Remote Invocation: Remote Procedure Call",
+        "Distributed Operating Systems: Introduction",
+        "Issues",
+        "Inherent Limitation",
+        "Clock Synchronization",
+        "Lamport\u2019s Logical Clock",
+        "Vector Clock"
+      ],
+      "raw_text": "Examples of Distributed System, Resource Sharing and the Web-Challenges, case study on World Wide Web. System Models: Introduction, Architectural Models, Fundamental Models, Remote Invocation: Remote Procedure Call. Distributed Operating Systems: Introduction, Issues, Inherent Limitation, Clock Synchronization, Lamport\u2019s Logical Clock; Vector Clock;"
+    },
+    {
+      "unit_number": 2,
+      "title": "Distributed File Systems",
+      "hours": null,
+      "topics": [
+        "Architecture, Mechanisms, Design Issues, Case Study: Sun Network File System",
+        "Distributed Shared Memory: Architecture",
+        "Algorithms",
+        "Memory Coherence: Protocols",
+        "Design Issues"
+      ],
+      "raw_text": "Architecture, Mechanisms, Design Issues, Case Study: Sun Network File System. Distributed Shared Memory: Architecture, Algorithms, Memory Coherence: Protocols, Design Issues."
+    },
+    {
+      "unit_number": 3,
+      "title": "Distributed Scheduling, Deadlock, Mutual Exclusion",
+      "hours": null,
+      "topics": [
+        "Distributed Scheduling: Issues",
+        "Components",
+        "Load Distributing Algorithms",
+        "Load Sharing Algorithms",
+        "Distributed Deadlock Detection: Issues",
+        "Centralized Deadlock",
+        "Detection Algorithms",
+        "Distributed Deadlock",
+        "Distributed Mutual Exclusion-Non- Token based Algorithms, Token based Algorithms"
+      ],
+      "raw_text": "Distributed Scheduling: Issues, Components, Load Distributing Algorithms, Load Sharing Algorithms. Distributed Deadlock Detection: Issues, Centralized Deadlock, Detection Algorithms, Distributed Deadlock, Detection Algorithms. Distributed Mutual Exclusion-Non- Token based Algorithms, Token based Algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Recovery & Fault Tolerance",
+      "hours": null,
+      "topics": [
+        "Recovery: Introduction",
+        "Basic Concepts",
+        "Classification of Failures",
+        "Backward Error Recovery: Basic Approaches",
+        "Recovery in Concurrent Systems.Fault Tolerance: Introduction",
+        "Issues",
+        "Commit Protocols",
+        "Non-Blocking Commit Protocols",
+        "Voting Protocols",
+        "Dynamic Voting Protocols"
+      ],
+      "raw_text": "Recovery: Introduction, Basic Concepts, Classification of Failures, Backward Error Recovery: Basic Approaches, Recovery in Concurrent Systems.Fault Tolerance: Introduction, Issues, Commit Protocols, Non-Blocking Commit Protocols, Voting Protocols, Dynamic Voting Protocols."
+    },
+    {
+      "unit_number": 5,
+      "title": "Designing Distributed System",
+      "hours": null,
+      "topics": [
+        "Google Case Study: Introducing the Case Study: Google- Overall architecture and Design Paradigm",
+        "Communication Paradigm",
+        "Data Storage and Coordination Services",
+        "Distributed Computation Services"
+      ],
+      "raw_text": "Google Case Study: Introducing the Case Study: Google- Overall architecture and Design Paradigm, Communication Paradigm, Data Storage and Coordination Services, Distributed Computation Services."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "course_slug": "application-security",
+  "course_code": "25CS01TH0603-07",
+  "course_name": "Application Security",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Evolution of mobile apps, Mobile app security, OWASP mobile security project, Mobile",
+      "hours": null,
+      "topics": [
+        "security tools",
+        "Analyzing iOS Applications",
+        "Understanding the Security Model",
+        "Understanding iOS Applications",
+        "Jailbreaking Explained",
+        "Understanding the Data Protection API",
+        "Understanding the iOS Keychain",
+        "Understanding Touch ID",
+        "Reverse Engineering iOS Binaries"
+      ],
+      "raw_text": "security tools, Analyzing iOS Applications, Understanding the Security Model, Understanding iOS Applications, Jailbreaking Explained, Understanding the Data Protection API, Understanding the iOS Keychain, Understanding Touch ID, Reverse Engineering iOS Binaries"
+    },
+    {
+      "unit_number": 2,
+      "title": "Analyzing Android applications, Understanding security model, Reverse engineering",
+      "hours": null,
+      "topics": [
+        "applications",
+        "Attacking Android applications",
+        "Accessing storage and login",
+        "misusing insecure communications",
+        "Tools: Xposed framework",
+        "Cydia substrate"
+      ],
+      "raw_text": "applications, Attacking Android applications, Accessing storage and login, misusing insecure communications, Tools: Xposed framework, Cydia substrate"
+    },
+    {
+      "unit_number": 3,
+      "title": "Identifying and exploiting android implementation issues, reviewing pre- installed apps,",
+      "hours": null,
+      "topics": [
+        "Exploiting devices",
+        "Infiltrating user data",
+        "Writing secure android applications",
+        "Principle of least exposure",
+        "Storing files securely",
+        "Securing WebViews",
+        "Logging"
+      ],
+      "raw_text": "Exploiting devices, Infiltrating user data, Writing secure android applications, Principle of least exposure, Storing files securely, Securing WebViews, Logging"
+    },
+    {
+      "unit_number": 4,
+      "title": "Analyzing Windows Phone Applications, Understanding the Security Model, Understanding",
+      "hours": null,
+      "topics": [
+        "Windows Phone 8.x Applications",
+        "Building a test environment",
+        "Analyzing application binaries",
+        "Attacking Windows Phone Applications",
+        "Attacking Transport Security",
+        "Identifying Interprocess Communication Vulnerabilities",
+        "Patching .NET Assemblies"
+      ],
+      "raw_text": "Windows Phone 8.x Applications, Building a test environment, Analyzing application binaries, Attacking Windows Phone Applications, Attacking Transport Security, Identifying Interprocess Communication Vulnerabilities, Patching .NET Assemblies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Identifying windows phone implementation issues, Identifying Insecure Application Settings",
+      "hours": null,
+      "topics": [
+        "Storage",
+        "Identifying Data Leaks",
+        "Identifying Insecure Data Storage",
+        "Insecure Random Number Generation",
+        "Insecure Cryptography and Password Use",
+        "Writing Secure Windows Phone Applications",
+        "Storing and Encrypting Data Securely",
+        "Securing Data in Memory and Wiping Memory",
+        "Secure XML Parsing",
+        "Avoiding Native Code Bugs"
+      ],
+      "raw_text": "Storage, Identifying Data Leaks, Identifying Insecure Data Storage, Insecure Random Number Generation, Insecure Cryptography and Password Use, Writing Secure Windows Phone Applications, Storing and Encrypting Data Securely, Securing Data in Memory and Wiping Memory, Secure XML Parsing, Avoiding Native Code Bugs"
+    }
+  ]
+}

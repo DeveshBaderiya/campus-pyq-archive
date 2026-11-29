@@ -1,0 +1,113 @@
+{
+  "course_slug": "oscillations-waves-optics",
+  "course_code": "PHT152",
+  "course_name": "Oscillations, Waves, Optics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Oscillations (8L)",
+      "hours": null,
+      "topics": [
+        "Quick review of simple harmonic motion",
+        "mechanical and electrical oscillators",
+        "vector and complex number (phasor) representation",
+        "superposition of many SHMs of equal amplitude and equal succesive phase difference",
+        "Damped oscillations",
+        "under",
+        "critical and over-damping with stress on mechanical oscillators",
+        "problems",
+        "Forced oscillations with focus on mechanical oscillations",
+        "impedance of a mechanical circuit",
+        "forcing frequency dependence of velocity",
+        "displacement in a forced oscillator",
+        "two components of displacement",
+        "energy and power supplied by driving force",
+        "Q factor"
+      ],
+      "raw_text": "Quick review of simple harmonic motion, mechanical and electrical oscillators, vector and complex number (phasor) representation, superposition of many SHMs of equal amplitude and equal succesive phase difference; Damped oscillations, under, critical and over-damping with stress on mechanical oscillators, problems; Forced oscillations with focus on mechanical oscillations, impedance of a mechanical circuit, forcing frequency dependence of velocity, displacement in a forced oscillator, two components of displacement, energy and power supplied by driving force, Q factor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Waves - 1 (5L)",
+      "hours": null,
+      "topics": [
+        "Correlated harmonic oscillations in space and time",
+        "statement and meaning of the wave equation",
+        "general solution",
+        "concept of polarization of waves - transverse and longitudinal waves",
+        "Transverse wave on a string",
+        "characteristic impedance",
+        "reflection and transmission at a string-string boundary",
+        "impedance matching",
+        "insertion of quarter-waveelement"
+      ],
+      "raw_text": "Correlated harmonic oscillations in space and time, statement and meaning of the wave equation, general solution, concept of polarization of waves - transverse and longitudinal waves; Transverse wave on a string, characteristic impedance, reflection and transmission at a string-string boundary, impedance matching, insertion of quarter-waveelement."
+    },
+    {
+      "unit_number": 3,
+      "title": "Waves - 2 (5L)",
+      "hours": null,
+      "topics": [
+        "Group of waves, group velocity, meaning of dispersion, causes of dispersion",
+        "Standing waves, normal modes of vibrating string, energy in modes, standing wave ratio",
+        "Longitudinal waves: sound waves in gases",
+        "statement and meaning of expressions for energy distribution and intensity. 11 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Group of waves, group velocity, meaning of dispersion, causes of dispersion; Standing waves, normal modes of vibrating string, energy in modes, standing wave ratio; Longitudinal waves: sound waves in gases, statement and meaning of expressions for energy distribution and intensity. 11 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Wave Optics - 1 (6L)",
+      "hours": null,
+      "topics": [
+        "Light as a transverse polarized electromagnetic wave in vacuum and in homogeneous isotropicdielectric",
+        "impedance E / H E Poynting vector",
+        "energy",
+        "Reflection and refraction of em wave at dielectric-dielectric boundary",
+        "parallel and perpendicular polarizations",
+        "boundary conditions on Eand H components",
+        "Fresnel equations",
+        "Brewster's angle"
+      ],
+      "raw_text": "Light as a transverse polarized electromagnetic wave in vacuum and in homogeneous isotropicdielectric, impedance E / H E Poynting vector, energy; Reflection and refraction of em wave at dielectric-dielectric boundary, parallel and perpendicular polarizations, boundary conditions on Eand H components, Fresnel equations, Brewster's angle."
+    },
+    {
+      "unit_number": 5,
+      "title": "WaveOptics-2(6L)",
+      "hours": null,
+      "topics": [
+        "Huygens' principle",
+        "superposition",
+        "interference by division of amplitude and wave front",
+        "Young's double- slit",
+        "Newton's rings",
+        "Michels on interferometer",
+        "Single-slit Fraunho fer diffraction",
+        "Ray leigh criterion for resolution",
+        "grating and its resolving power"
+      ],
+      "raw_text": "Huygens' principle, superposition, interference by division of amplitude and wave front, Young's double- slit, Newton's rings, Michels on interferometer; Single-slit Fraunho fer diffraction, Ray leigh criterion for resolution, grating and its resolving power."
+    },
+    {
+      "unit_number": 6,
+      "title": "Matter Waves (8L)",
+      "hours": null,
+      "topics": [
+        "Plank's energy packets",
+        "Wave-particle duality of de Broglie",
+        "Heisenberg uncertainty relations",
+        "Wave function",
+        "\uf0a2\uf049\uf0a2for matter waves and its interpretation",
+        "position and momentum operators",
+        "Hamiltonian operator",
+        "Schrodinger's equation",
+        "One-dimensional single particle systems: Particle in an infinite square well potential (rigid box",
+        "finite square well potential",
+        "Quantum tunneling"
+      ],
+      "raw_text": "Plank's energy packets, Wave-particle duality of de Broglie, Heisenberg uncertainty relations; Wave function, \uf0a2\uf049\uf0a2for matter waves and its interpretation, position and momentum operators, Hamiltonian operator, Schrodinger's equation; One-dimensional single particle systems: Particle in an infinite square well potential (rigid box), finite square well potential; Quantum tunneling."
+    }
+  ]
+}

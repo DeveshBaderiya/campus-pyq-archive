@@ -1,0 +1,58 @@
+{
+  "course_slug": "indian-ethos-and-business",
+  "course_code": "25SM01TH0205",
+  "course_name": "Indian Ethos and Business",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Indian Ethos and Values: Introduction to Indian ethos and its",
+      "hours": null,
+      "topics": [
+        "relevance in management",
+        "principles of self-management",
+        "comparison of Indian and Western management philosophies"
+      ],
+      "raw_text": "relevance in management; principles of self-management; comparison of Indian and Western management philosophies;"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sources of Indian ethos: Vedas, Bhagavad Gita, Ramayana, Mahabharata, and",
+      "hours": null,
+      "topics": [
+        "Arthashastra",
+        "application of Indian values in leadership, motivation, and decision-making",
+        "case studies of Indian companies using traditional values"
+      ],
+      "raw_text": "Arthashastra; application of Indian values in leadership, motivation, and decision-making; case studies of Indian companies using traditional values."
+    },
+    {
+      "unit_number": 3,
+      "title": "Applying Ethical Theories in Business: Ethical theories and framework; Case",
+      "hours": null,
+      "topics": [
+        "studies on ethical decision-making",
+        "Ethical reasoning and moral dilemmas"
+      ],
+      "raw_text": "studies on ethical decision-making; Ethical reasoning and moral dilemmas."
+    },
+    {
+      "unit_number": 4,
+      "title": "CSR Strategies and Practices: CSR frameworks (e.g., ISO 26000, GRI);",
+      "hours": null,
+      "topics": [
+        "Corporate philanthropy vs. strategic CSR"
+      ],
+      "raw_text": "Corporate philanthropy vs. strategic CSR."
+    },
+    {
+      "unit_number": 5,
+      "title": "Future Trends in Ethics and CSR: Emerging issues and debates; Reflection on",
+      "hours": null,
+      "topics": [
+        "personal and professional ethical responsibilities"
+      ],
+      "raw_text": "personal and professional ethical responsibilities."
+    }
+  ]
+}

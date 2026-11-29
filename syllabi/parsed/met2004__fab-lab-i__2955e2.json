@@ -1,0 +1,60 @@
+{
+  "course_slug": "fab-lab-i",
+  "course_code": "MET2004",
+  "course_name": "Fab Lab - I",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to foundries, metal casting, types of sand, introduction to moulding tools & different casting",
+      "hours": null,
+      "topics": [
+        "process"
+      ],
+      "raw_text": "process."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to pattern making for metal casting, different types of carpentry tools, holding devices,",
+      "hours": null,
+      "topics": [
+        "different types of carpentry joints"
+      ],
+      "raw_text": "different types of carpentry joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of metal cutting, Lathe machine specification and operations, metal cutting parameters,",
+      "hours": null,
+      "topics": [
+        "single point cutting tool"
+      ],
+      "raw_text": "single point cutting tool."
+    },
+    {
+      "unit_number": 4,
+      "title": "Smithy and forging, hot working and cold working of metals, forging tools like chisels, hammers, types of",
+      "hours": null,
+      "topics": [
+        "furnaces"
+      ],
+      "raw_text": "furnaces."
+    },
+    {
+      "unit_number": 5,
+      "title": "Fitting operations and associated measuring and marking tools, sheet metal operations",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Metal joining Process, types of welding, mechanics of welding, soldering and brazing",
+      "hours": null,
+      "topics": [
+        "64 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "64 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering)"
+    }
+  ]
+}

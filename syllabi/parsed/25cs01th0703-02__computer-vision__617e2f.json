@@ -1,0 +1,101 @@
+{
+  "course_slug": "computer-vision",
+  "course_code": "25CS01TH0703-02",
+  "course_name": "Computer Vision",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Vision & Image Formation",
+      "hours": null,
+      "topics": [
+        "Introduction to computer vision",
+        "Digital Image Formation and Camera Geometry: Fundamentals of Image Formation",
+        "Transformations in 2D: translation",
+        "rotation",
+        "scaling",
+        "shearing",
+        "affine and rigid transformations",
+        "Transformations in 3D: translation",
+        "rotation about X,Y,Z axis",
+        "rotation about arbitrary axis",
+        "3D affine",
+        "homogeneous coordinates in 2D and 3D",
+        "Concept of pinhole camera",
+        "camera calibration",
+        "Homography",
+        "Stereo Geometry",
+        "Binocular Stereopsis: Camera and Epipolar Geometry",
+        "Depth estimation"
+      ],
+      "raw_text": "Introduction to computer vision, Digital Image Formation and Camera Geometry: Fundamentals of Image Formation, Transformations in 2D: translation, rotation, scaling, shearing; affine and rigid transformations, Transformations in 3D: translation, rotation about X,Y,Z axis, rotation about arbitrary axis, 3D affine, homogeneous coordinates in 2D and 3D, Concept of pinhole camera, camera calibration, Homography, Stereo Geometry, Binocular Stereopsis: Camera and Epipolar Geometry, Depth estimation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Alignment & Feature Detection",
+      "hours": null,
+      "topics": [
+        "Image Alignment: Physically and digitally corresponding points",
+        "Feature detection and description: Line detectors (Hough Transform",
+        "Corners - Harris and Hessian Affine",
+        "SIFT",
+        "SURF",
+        "HOG",
+        "Feature matching and model fitting",
+        "RANSAC",
+        "Control point based image alignment using least squares - derivation for pseudo-inverse",
+        "Applications of image alignment"
+      ],
+      "raw_text": "Image Alignment: Physically and digitally corresponding points, Feature detection and description: Line detectors (Hough Transform), Corners - Harris and Hessian Affine, SIFT, SURF, HOG, Feature matching and model fitting, RANSAC, Control point based image alignment using least squares - derivation for pseudo-inverse, Applications of image alignment."
+    },
+    {
+      "unit_number": 3,
+      "title": "Motion Analysis & Object Tracking",
+      "hours": null,
+      "topics": [
+        "Motion and Optical Flow: Motion Analysis: Background Subtraction and Modeling",
+        "Horn and Shunck method",
+        "Lucas-Kanade algorithm",
+        "Feature Point Tracking",
+        "moving object detection and tracking",
+        "Kalman filter"
+      ],
+      "raw_text": "Motion and Optical Flow: Motion Analysis: Background Subtraction and Modeling, Horn and Shunck method, Lucas-Kanade algorithm, Feature Point Tracking, moving object detection and tracking; Kalman filter"
+    },
+    {
+      "unit_number": 4,
+      "title": "Object Detection & Recognition",
+      "hours": null,
+      "topics": [
+        "Adaboost algorithm: binary classification",
+        "face detection",
+        "Adaboost for Computation of Haar- like features",
+        "Image Segmentation",
+        "Object recognition and shape representation",
+        "Viola Jones algorithm for face detection and Boosting: Features",
+        "Integral images",
+        "Boosting",
+        "cascade",
+        "Activity Recognition in videos"
+      ],
+      "raw_text": "Adaboost algorithm: binary classification, face detection, Adaboost for Computation of Haar- like features; Image Segmentation; Object recognition and shape representation, Viola Jones algorithm for face detection and Boosting: Features, Integral images, Boosting, cascade; Activity Recognition in videos."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pattern Analysis & Dimensionality Reduction",
+      "hours": null,
+      "topics": [
+        "Pattern Analysis: Clustering: K-Means",
+        "K-Medoids",
+        "Classification: Supervised",
+        "Un- supervised",
+        "Semi-supervised",
+        "Classifiers: KNN, ANN models",
+        "Dimensionality Reduction: PCA, LDA",
+        "Non-parametric methods",
+        "deep neural architectures and applications"
+      ],
+      "raw_text": "Pattern Analysis: Clustering: K-Means, K-Medoids, Classification: Supervised, Un- supervised, Semi-supervised; Classifiers: KNN, ANN models. Dimensionality Reduction: PCA, LDA; Non-parametric methods; deep neural architectures and applications."
+    }
+  ]
+}

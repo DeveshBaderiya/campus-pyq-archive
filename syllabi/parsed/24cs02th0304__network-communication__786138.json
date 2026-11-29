@@ -1,0 +1,20 @@
+{
+  "course_slug": "network-communication",
+  "course_code": "24CS02TH0304",
+  "course_name": "Network Communication",
+  "source_file": "RBU-CSE-AIDS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "IoT Communication Protocols: MQTT, CoAP. Evaluation of MQTT vs. CoAP for IoT",
+      "hours": null,
+      "topics": [
+        "Applications",
+        "ML-Based Traffic Prediction in Network Communication",
+        "Comparison of Wireless Protocols: Wi-Fi 6 vs",
+        "Wi-Fi 5"
+      ],
+      "raw_text": "Applications. ML-Based Traffic Prediction in Network Communication. Comparison of Wireless Protocols: Wi-Fi 6 vs. Wi-Fi 5."
+    }
+  ]
+}

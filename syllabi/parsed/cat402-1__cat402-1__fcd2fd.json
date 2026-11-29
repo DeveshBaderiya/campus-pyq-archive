@@ -1,0 +1,95 @@
+{
+  "course_slug": "cat402-1",
+  "course_code": "CAT402-1",
+  "course_name": "CAT402-1",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Evolution of Cloud Computing \u2013Underlying Principles of Parallel and Distributed Computing,",
+      "hours": null,
+      "topics": [
+        "Cloud Fundamentals: Definition",
+        "Evolution",
+        "Architecture",
+        "Cloud Characteristics",
+        "deployment models - Public",
+        "Private and Hybrid Clouds",
+        "and service models Cloud Computing Stack",
+        "Reference Architecture"
+      ],
+      "raw_text": "Cloud Fundamentals: Definition, Evolution, Architecture, Cloud Characteristics, deployment models - Public, Private and Hybrid Clouds, and service models Cloud Computing Stack , Reference Architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "Virtualization: Definition, Understanding and Benefits of Virtualization. Implementation Level",
+      "hours": null,
+      "topics": [
+        "of Virtualization",
+        "Virtualization Structure/Tools and Mechanisms",
+        "virtualization issues",
+        "technologies and architectures",
+        "introduction to virtual machine monitors/Hypervisors and types",
+        "Types of virtualization- hardware",
+        "operating system",
+        "server",
+        "storage- Features of virtualization- Advantages and disadvantages of different types of virtualization",
+        "Data centers",
+        "virtualization of data centers. 9",
+        "P a g e"
+      ],
+      "raw_text": "of Virtualization, Virtualization Structure/Tools and Mechanisms, virtualization issues, technologies and architectures, introduction to virtual machine monitors/Hypervisors and types, Types of virtualization- hardware, operating system, server, storage- Features of virtualization- Advantages and disadvantages of different types of virtualization, Data centers, virtualization of data centers. 9 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Resource Management and Load Balancing: Virtual Infrastructures , Dynamic provisioning and",
+      "hours": null,
+      "topics": [
+        "resource management",
+        "Resource Optimization",
+        "Resource dynamic reconfiguration",
+        "Load Balancing",
+        "types of load balancing algorithms",
+        "various load balancing techniques",
+        "auto-scaling"
+      ],
+      "raw_text": "resource management, Resource Optimization, Resource dynamic reconfiguration, Load Balancing, types of load balancing algorithms, various load balancing techniques, auto-scaling."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interoperability, Migration and Fault Tolerance: Issues with interoperability, Interoperability",
+      "hours": null,
+      "topics": [
+        "approaches",
+        "Broad Aspects of Migration into Cloud",
+        "Type of migration",
+        "Migration of virtual Machines and techniques",
+        "live virtual machine migration- types.Fault Tolerance Mechanisms in cloud computing"
+      ],
+      "raw_text": "approaches, Broad Aspects of Migration into Cloud, Type of migration , Migration of virtual Machines and techniques, live virtual machine migration- types.Fault Tolerance Mechanisms in cloud computing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security: Vulnerability Issues and Security Threats, Data level Security, and Virtual Machine",
+      "hours": null,
+      "topics": [
+        "level Security, Virtualization based security and Multi-tenancy Issues",
+        "Cloud storage: Introduction to Storage Systems",
+        "Cloud Storage Concepts",
+        "Data in the cloud- Cloud file systems"
+      ],
+      "raw_text": "level Security, Virtualization based security and Multi-tenancy Issues. Cloud storage: Introduction to Storage Systems, Cloud Storage Concepts, Data in the cloud- Cloud file systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Cloud Programming and Software Environments: Parallel and Distributed Programming",
+      "hours": null,
+      "topics": [
+        "paradigms",
+        "Programming on real cloud platforms",
+        "Implementation and application requirements in the cloud using open source tools"
+      ],
+      "raw_text": "paradigms, Programming on real cloud platforms, Implementation and application requirements in the cloud using open source tools."
+    }
+  ]
+}

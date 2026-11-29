@@ -1,0 +1,32 @@
+{
+  "course_slug": "managerial-economics",
+  "course_code": "24SM50TH1181",
+  "course_name": "Managerial Economics",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "National Income and Business Cycles : Basic concept-measurement of national",
+      "hours": null,
+      "topics": [
+        "income concept of GDP & GNP \u2013Methods of measuring national income",
+        "Practical Problems on computation of national income",
+        "Business Cycles \u2013 Phases \u2013 Management of Cyclical Fluctuations - Fiscal and Monetary Policies",
+        "Concept of multiplier, accelerator"
+      ],
+      "raw_text": "income concept of GDP & GNP \u2013Methods of measuring national income. Practical Problems on computation of national income. Business Cycles \u2013 Phases \u2013 Management of Cyclical Fluctuations - Fiscal and Monetary Policies. Concept of multiplier, accelerator."
+    },
+    {
+      "unit_number": 6,
+      "title": "Price Stabilization and Macro Economic Environment : Inflation & deflation",
+      "hours": null,
+      "topics": [
+        "types, causes, effects remedial measures",
+        "Macro Economic Environment - Economic Transition in India - A quick Review - Liberalization",
+        "Privatization and Globalization - Business and Government - Public-Private Participation (PPP) - Industrial Finance - Foreign Direct Investment(FDIs",
+        "NB: Numerical shall be based on Unit II, Unit III, Unit IV, Unit V only"
+      ],
+      "raw_text": "types, causes, effects remedial measures. Macro Economic Environment - Economic Transition in India - A quick Review - Liberalization, Privatization and Globalization - Business and Government - Public-Private Participation (PPP) - Industrial Finance - Foreign Direct Investment(FDIs). NB: Numerical shall be based on Unit II, Unit III, Unit IV, Unit V only."
+    }
+  ]
+}

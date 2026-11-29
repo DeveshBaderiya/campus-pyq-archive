@@ -1,0 +1,77 @@
+{
+  "course_slug": "24sm50th1375-9",
+  "course_code": "24SM50TH1375-9",
+  "course_name": "24SM50TH1375-9",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "ERP Concepts &amp; related Technologies: Introduction to ERP &amp; its",
+      "hours": null,
+      "topics": [
+        "Evolution,Various Modules Of ERP, Risk &amp",
+        "Benefits of ERP",
+        "Business Process Reengineering (BPR",
+        "Management Information System (MIS",
+        "Executive Information System (EIS",
+        "Decisionsupport System (DSS",
+        "Supply Chain Management (SCM"
+      ],
+      "raw_text": "Evolution,Various Modules Of ERP, Risk &amp; Benefits of ERP. Business Process Reengineering (BPR), Management Information System (MIS), Executive Information System (EIS), Decisionsupport System (DSS), Supply Chain Management (SCM)"
+    },
+    {
+      "unit_number": 2,
+      "title": "ERP Functional Modules: Introduction, Finance, Sales &amp; Marketing, PPC,",
+      "hours": null,
+      "topics": [
+        "HR,Quality Management, Materials Management"
+      ],
+      "raw_text": "HR,Quality Management, Materials Management"
+    },
+    {
+      "unit_number": 3,
+      "title": "ERP Market: Introduction, SAP AG, Baan Company, Oracle Corporation, People",
+      "hours": null,
+      "topics": [
+        "Soft",
+        "JD Edwards",
+        "System Software Associates Inc. (SSA",
+        "A Comparative Assessment and Selection of ERP Packages and Modules",
+        "Practice on SAP Modules"
+      ],
+      "raw_text": "Soft, JD Edwards, System Software Associates Inc. (SSA), A Comparative Assessment and Selection of ERP Packages and Modules. Practice on SAP Modules"
+    },
+    {
+      "unit_number": 4,
+      "title": "ERP implementation & vendor Selection criteria: Lifecycle, issues in",
+      "hours": null,
+      "topics": [
+        "implementing ERP packages",
+        "pre-evaluation screening",
+        "package evaluation",
+        "project planning phase",
+        "gap analysis",
+        "reengineering",
+        "configuration",
+        "implementation",
+        "team training",
+        "testing",
+        "going live",
+        "end-user training",
+        "post implementation",
+        "Vendors",
+        "Consultants and users selection criteria"
+      ],
+      "raw_text": "implementing ERP packages, pre-evaluation screening, package evaluation, project planning phase, gap analysis, reengineering, configuration, implementation, team training, testing, going live, end-user training, post implementation, Vendors, Consultants and users selection criteria"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sustainable ERP: Real-Time Resource Monitoring, Sustainable Supply Chain",
+      "hours": null,
+      "topics": [
+        "Management, Cloud-Based ERP Solutions, Integration of Advanced Technologies"
+      ],
+      "raw_text": "Management, Cloud-Based ERP Solutions, Integration of Advanced Technologies"
+    }
+  ]
+}

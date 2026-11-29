@@ -1,0 +1,63 @@
+{
+  "course_slug": "internet-of-things",
+  "course_code": "24CS60TH1476-1",
+  "course_name": "Internet of Things",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Things: IoT basics, Connected devices evolution, Introduction to",
+      "hours": null,
+      "topics": [
+        "communication mechanisms in IoT, Challenges with IoT, Applications of IoT",
+        "Hardware in IoT: Introduction to RFID",
+        "Types of RFID",
+        "Simple and programmable Beacons",
+        "Various sensors prominently used in mobile devices"
+      ],
+      "raw_text": "communication mechanisms in IoT, Challenges with IoT, Applications of IoT. Hardware in IoT: Introduction to RFID, Types of RFID, Simple and programmable Beacons, Various sensors prominently used in mobile devices."
+    },
+    {
+      "unit_number": 2,
+      "title": "Communication in IoT: Physical layer protocols used in IoT communication. IP Protocols",
+      "hours": null,
+      "topics": [
+        "used in communication such as HTTP based protocols - CoAP and MQTT",
+        "Specific aspects of protocols covering IoT communication"
+      ],
+      "raw_text": "used in communication such as HTTP based protocols - CoAP and MQTT, Specific aspects of protocols covering IoT communication."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensor networks and M2M Architecture: High level M2M requirements, ETSI M2M services",
+      "hours": null,
+      "topics": [
+        "architecture, ZigBee network and its architecture. 6LoWPAN related standards",
+        "IoT Reference Architecture- Introduction",
+        "Functional View",
+        "Information View",
+        "Deployment and Operational View",
+        "Other Relevant architectural views"
+      ],
+      "raw_text": "architecture, ZigBee network and its architecture. 6LoWPAN related standards. IoT Reference Architecture- Introduction, Functional View, Information View, Deployment and Operational View, Other Relevant architectural views."
+    },
+    {
+      "unit_number": 4,
+      "title": "Real-World Design Constraints- Introduction, Technical Design constraints-hardware is",
+      "hours": null,
+      "topics": [
+        "popular again, Data representation and visualization, Interaction and remote control"
+      ],
+      "raw_text": "popular again, Data representation and visualization, Interaction and remote control."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications of IoT: Case Studies of IoT Applications: IoT in Cities/Transportation, IoT in the",
+      "hours": null,
+      "topics": [
+        "Home, IoT in Retail, IoT in Healthcare and IoT in Sports"
+      ],
+      "raw_text": "Home, IoT in Retail, IoT in Healthcare and IoT in Sports."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "course_slug": "applied-thermodynamics-i-l",
+  "course_code": "MET351",
+  "course_name": "Applied Thermodynamics - I L",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Energy Losses in Steam Turbines, Flow of Steam Through Turbine Blades, Ideal and Actual Reheat",
+      "hours": null,
+      "topics": [
+        "Factors",
+        "Velocity Diagrams",
+        "Graphical and Analytical Methods",
+        "Work",
+        "Done",
+        "Thrust and Power",
+        "Dimensions and Proportioning of the Blades",
+        "Steam Turbine Efficiencies",
+        "Condition for maximum efficiencies",
+        "Reheat and Regenerative Cycles",
+        "Governing of steam Turbines",
+        "Unit\u2013V: Introduction to Steam Condensers: Types of Condensers",
+        "Classification of Condensers Quality of cooling water required",
+        "Design calculations for surface condenser",
+        "Dalton's Law of partial Pressures",
+        "Sources of Air leakages and Air Removal",
+        "Air Ejectors",
+        "Cooling Towers: Wet Cooling Towers, Dry Cooling Towers, Cooling Ponds",
+        "Unit \u2013 VI: Energy conservation opportunities in thermal power plant",
+        "Steam turbine cogeneration system: Need",
+        "Principle",
+        "Technical Options for Cogeneration",
+        "Technical Parameters for Cogeneration"
+      ],
+      "raw_text": "Factors, Velocity Diagrams, Graphical and Analytical Methods, Work, Done, Thrust and Power, Dimensions and Proportioning of the Blades, Steam Turbine Efficiencies, Condition for maximum efficiencies, Reheat and Regenerative Cycles, Governing of steam Turbines. Unit\u2013V: Introduction to Steam Condensers: Types of Condensers, Classification of Condensers Quality of cooling water required, Design calculations for surface condenser, Dalton's Law of partial Pressures, Sources of Air leakages and Air Removal, Air Ejectors. Cooling Towers: Wet Cooling Towers, Dry Cooling Towers, Cooling Ponds. Unit \u2013 VI: Energy conservation opportunities in thermal power plant. Steam turbine cogeneration system: Need, Principle, Technical Options for Cogeneration, Technical Parameters for Cogeneration"
+    }
+  ]
+}

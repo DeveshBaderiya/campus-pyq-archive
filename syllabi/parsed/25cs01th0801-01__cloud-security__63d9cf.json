@@ -1,0 +1,80 @@
+{
+  "course_slug": "cloud-security",
+  "course_code": "25CS01TH0801-01",
+  "course_name": "Cloud Security",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Cloud Security Fundamentals",
+      "hours": null,
+      "topics": [
+        "Shared Responsibility Model (AWS vs Azure",
+        "Zero Trust Security Architecture",
+        "Cloud Compliance & Regulatory Requirements (ISO, HIPAA, PCI-DSS, GDPR",
+        "Security posture management tools",
+        "AWS: AWS Organizations, Trusted Advisor",
+        "Azure: Microsoft Defender for Cloud, Compliance Manager"
+      ],
+      "raw_text": "\u2022 Shared Responsibility Model (AWS vs Azure) \u2022 Zero Trust Security Architecture \u2022 Cloud Compliance & Regulatory Requirements (ISO, HIPAA, PCI-DSS, GDPR) \u2022 Security posture management tools \u2022 AWS: AWS Organizations, Trusted Advisor \u2022 Azure: Microsoft Defender for Cloud, Compliance Manager"
+    },
+    {
+      "unit_number": 2,
+      "title": "Identity and Access Management (IAM)",
+      "hours": null,
+      "topics": [
+        "AWS IAM: Users, Groups, Roles, Policies",
+        "Azure Active Directory (AAD), RBAC, Conditional Access",
+        "Identity Federation and SSO",
+        "MFA and Privileged Access Management (PAM",
+        "Hands-on: Configuring IAM Policies in AWS & Conditional Access in Azure"
+      ],
+      "raw_text": "\u2022 AWS IAM: Users, Groups, Roles, Policies \u2022 Azure Active Directory (AAD), RBAC, Conditional Access \u2022 Identity Federation and SSO \u2022 MFA and Privileged Access Management (PAM) \u2022 Hands-on: Configuring IAM Policies in AWS & Conditional Access in Azure"
+    },
+    {
+      "unit_number": 3,
+      "title": "Infrastructure and Network Security",
+      "hours": null,
+      "topics": [
+        "VPC and Subnet design (AWS), VNet and NSG (Azure",
+        "Security Groups, Network ACLs",
+        "Firewalls: AWS WAF, Azure Firewall",
+        "DDoS Protection: AWS Shield, Azure DDoS Protection",
+        "Bastion Hosts and Just-in-Time Access",
+        "Hands-on: Implement secure VPC/VNet with Firewall rules"
+      ],
+      "raw_text": "\u2022 VPC and Subnet design (AWS), VNet and NSG (Azure) \u2022 Security Groups, Network ACLs \u2022 Firewalls: AWS WAF, Azure Firewall \u2022 DDoS Protection: AWS Shield, Azure DDoS Protection \u2022 Bastion Hosts and Just-in-Time Access \u2022 Hands-on: Implement secure VPC/VNet with Firewall rules"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Protection and Key Management",
+      "hours": null,
+      "topics": [
+        "Encryption at rest and in transit",
+        "Key Management Service (AWS KMS, Azure Key Vault",
+        "S3 Bucket Policies, Blob Storage Security",
+        "Tokenization and Data Masking",
+        "Hands-on: Store and retrieve secrets using Key Vault & KMS"
+      ],
+      "raw_text": "\u2022 Encryption at rest and in transit \u2022 Key Management Service (AWS KMS, Azure Key Vault) \u2022 S3 Bucket Policies, Blob Storage Security \u2022 Tokenization and Data Masking \u2022 Hands-on: Store and retrieve secrets using Key Vault & KMS"
+    },
+    {
+      "unit_number": 5,
+      "title": "Monitoring, Compliance, and Incident Response",
+      "hours": null,
+      "topics": [
+        "AWS CloudTrail, CloudWatch, AWS Config",
+        "Azure Monitor, Log Analytics, Azure Policy",
+        "SIEM Integration: Azure Sentinel, AWS Security Hub",
+        "Incident response automation: Lambda functions / Azure Automation",
+        "Hands-on: Create threat alerts in Security Hub and Azure Sentinel Suggested Labs / Hands-on Exercises",
+        "Identity & Access setup in both AWS and Azure",
+        "VPC/VNet with secure routing and firewall rules",
+        "Encryption and decryption with KMS and Key Vault",
+        "Configure DDoS and WAF protection for web apps",
+        "Monitor and audit logs using AWS CloudTrail and Azure Log Analytics"
+      ],
+      "raw_text": "\u2022 AWS CloudTrail, CloudWatch, AWS Config \u2022 Azure Monitor, Log Analytics, Azure Policy \u2022 SIEM Integration: Azure Sentinel, AWS Security Hub \u2022 Incident response automation: Lambda functions / Azure Automation \u2022 Hands-on: Create threat alerts in Security Hub and Azure Sentinel Suggested Labs / Hands-on Exercises \u2022 Identity & Access setup in both AWS and Azure \u2022 VPC/VNet with secure routing and firewall rules \u2022 Encryption and decryption with KMS and Key Vault \u2022 Configure DDoS and WAF protection for web apps \u2022 Monitor and audit logs using AWS CloudTrail and Azure Log Analytics"
+    }
+  ]
+}

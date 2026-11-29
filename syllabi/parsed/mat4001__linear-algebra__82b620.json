@@ -1,0 +1,53 @@
+{
+  "course_slug": "linear-algebra",
+  "course_code": "MAT4001",
+  "course_name": "Linear Algebra",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Row echelon form, Reduced row echelon form of Matrix, rank of matrix, system of Linear",
+      "hours": null,
+      "topics": [
+        "Equations"
+      ],
+      "raw_text": "Equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Vector space, subspace, properties of subspaces, spanning set, Linearly independent and",
+      "hours": null,
+      "topics": [
+        "dependent vectors, Basis and dimensions of vector space"
+      ],
+      "raw_text": "dependent vectors, Basis and dimensions of vector space."
+    },
+    {
+      "unit_number": 3,
+      "title": "Linear Transformation, range space and null space of Linear Transformation, Rank-Nullity",
+      "hours": null,
+      "topics": [
+        "Theorem, matrix representation of linear transformation"
+      ],
+      "raw_text": "Theorem, matrix representation of linear transformation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Inner Product Spaces, Norm; Orthonormal Sets, Gram Schmidt orthogonalisation process,",
+      "hours": null,
+      "topics": [
+        "projections, positive definite matrices, QR decomposition"
+      ],
+      "raw_text": "projections, positive definite matrices, QR decomposition."
+    },
+    {
+      "unit_number": 5,
+      "title": "Eigen values and eigenvectors, diagonalization, spectral theorem of Matrix, Singular value",
+      "hours": null,
+      "topics": [
+        "decomposition, Least square method and introduction to PCA"
+      ],
+      "raw_text": "decomposition, Least square method and introduction to PCA."
+    }
+  ]
+}

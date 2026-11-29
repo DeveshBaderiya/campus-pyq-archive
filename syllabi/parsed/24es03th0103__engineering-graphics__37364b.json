@@ -1,0 +1,57 @@
+{
+  "course_slug": "engineering-graphics",
+  "course_code": "24ES03TH0103",
+  "course_name": "Engineering Graphics",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing and Engineering Curves: Principles of Engineering Graphics and their significance,",
+      "hours": null,
+      "topics": [
+        "usage of drawing instruments",
+        "Lettering and dimensioning",
+        "Engineering Curves - Conic sections",
+        "Cycloid and Involute etc"
+      ],
+      "raw_text": "usage of drawing instruments, Lettering and dimensioning, Engineering Curves - Conic sections, Cycloid and Involute etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthographic Projections: Theory of Projections, Concept of Projection, and First & Third angle projection methods",
+      "hours": null,
+      "topics": [
+        "Conversion of given 3-dimensional view to 2-dimensional representation"
+      ],
+      "raw_text": "Conversion of given 3-dimensional view to 2-dimensional representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Lines and Planes: Projections of lines (line inclined to both planes), Projections of planes (inclined to both the",
+      "hours": null,
+      "topics": [
+        "planes), Concept of auxiliary plane method for projections of the plane"
+      ],
+      "raw_text": "planes), Concept of auxiliary plane method for projections of the plane."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sections of Solids and Development of Surfaces: Theory of sectioning, sections of prism, pyramid, cylinder and cone,",
+      "hours": null,
+      "topics": [
+        "Development of lateral surfaces of solids",
+        "Real-world applications of surface development"
+      ],
+      "raw_text": "Development of lateral surfaces of solids, Real-world applications of surface development."
+    },
+    {
+      "unit_number": 5,
+      "title": "Isometric Projections: Principles of Isometric projection - Isometric Scale, Isometric View, and Conversion of Orthographic",
+      "hours": null,
+      "topics": [
+        "views to Isometric Views / Projection"
+      ],
+      "raw_text": "views to Isometric Views / Projection."
+    }
+  ]
+}

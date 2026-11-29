@@ -1,0 +1,72 @@
+{
+  "course_slug": "program-elective-iii-web-intelligence-and-big-data",
+  "course_code": "CST422-3",
+  "course_name": "Program Elective-III: Web Intelligence and Big Data",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Information and Language, Web Data Mining, Mining Data Streams, Web Scraping for information",
+      "hours": null,
+      "topics": [
+        "extraction",
+        "Importance of Words- TF",
+        "IDF",
+        "TF-IDF",
+        "Analyzing Sentiment and Intent Load",
+        "Mutual information",
+        "Na\u00efve bayes classifier and Bayesian networks"
+      ],
+      "raw_text": "extraction, Importance of Words- TF, IDF, TF-IDF, Analyzing Sentiment and Intent Load, Mutual information, Na\u00efve bayes classifier and Bayesian networks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Recommender system - long tail problem, content-based recommendations, Collaborative filtering-Item",
+      "hours": null,
+      "topics": [
+        "based and user based",
+        "Frequent Itemsets",
+        "Graph based clustering",
+        "mining social network graphs",
+        "UNIT \u2013 IV Introduction to Big Data- Characteristics, Challenges and applications",
+        "Introduction to Big Data Stack",
+        "Introduction to Big Data Platforms",
+        "Hadoop: Features",
+        "advantages",
+        "Hadoop 1.0 - Hadoop2.0",
+        "overview of hadoop ecosystems",
+        "Hadoop Distributed File System (HDFS",
+        "HBase Architecture",
+        "Introduction to Map Reduce",
+        "Internal working of Map - Reduce",
+        "Map-reduce way of designing solutions with examples",
+        "UNIT \u2013 V Consistency Availability Partition Tolerance (CAP",
+        "Eventual Consistency",
+        "Consistency Trade-O-s",
+        "Basically Available Soft State Eventual Consistency (BASE",
+        "Introduction to Cassandra: Architecture",
+        "Data Replication in Cassandra",
+        "Data model: cluster",
+        "keyspace",
+        "column family",
+        "Cassandra Keyspace Operations",
+        "CURD Operations",
+        "Cassandra CQL: data types",
+        "collections"
+      ],
+      "raw_text": "based and user based, Frequent Itemsets, Graph based clustering, mining social network graphs. UNIT \u2013 IV Introduction to Big Data- Characteristics, Challenges and applications; Introduction to Big Data Stack, Introduction to Big Data Platforms, Hadoop: Features, advantages, Hadoop 1.0 - Hadoop2.0, overview of hadoop ecosystems, Hadoop Distributed File System (HDFS), HBase Architecture, Introduction to Map Reduce, Internal working of Map - Reduce, Map-reduce way of designing solutions with examples. UNIT \u2013 V Consistency Availability Partition Tolerance (CAP), Eventual Consistency, Consistency Trade-O-s, Basically Available Soft State Eventual Consistency (BASE), Introduction to Cassandra: Architecture, Data Replication in Cassandra, Data model: cluster, keyspace, column family, Cassandra Keyspace Operations, CURD Operations, Cassandra CQL: data types, collections."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Big Data Applications (Machine Learning), Overview of Big Data Machine Learning,",
+      "hours": null,
+      "topics": [
+        "Mahout Introduction",
+        "Introduction to Machine Learning with MLlib",
+        "Linear and logistic regression",
+        "Course Outcomes"
+      ],
+      "raw_text": "Mahout Introduction, Introduction to Machine Learning with MLlib, Linear and logistic regression, Course Outcomes"
+    }
+  ]
+}

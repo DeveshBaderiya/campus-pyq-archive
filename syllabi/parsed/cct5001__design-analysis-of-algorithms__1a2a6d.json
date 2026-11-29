@@ -1,0 +1,78 @@
+{
+  "course_slug": "design-analysis-of-algorithms",
+  "course_code": "CCT5001",
+  "course_name": "Design & Analysis of Algorithms",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical foundations for arithmetic and geometric series, Recurrence relations and their solutions,",
+      "hours": null,
+      "topics": [
+        "Principles of designing algorithms and complexity calculation",
+        "Asymptotic notations for analysis of algorithms",
+        "worst case and average case analysis",
+        "amortized analysis and its applications"
+      ],
+      "raw_text": "Principles of designing algorithms and complexity calculation, Asymptotic notations for analysis of algorithms, worst case and average case analysis, amortized analysis and its applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer- basic strategy, Binary Search, Quick sort, Merge sort, Strassen's matrix",
+      "hours": null,
+      "topics": [
+        "multiplication",
+        "Maximum sub-array problem",
+        "Closest pair of points problem",
+        "convex hull problem"
+      ],
+      "raw_text": "multiplication, Maximum sub-array problem, Closest pair of points problem, convex hull problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Greedy method \u2013 basic strategy, fractional knapsack problem, Minimum cost spanning trees, Huffman",
+      "hours": null,
+      "topics": [
+        "Coding",
+        "activity selection problem",
+        "find maximum sum possible equal to sum of three stacks",
+        "K Centers Problem"
+      ],
+      "raw_text": "Coding, activity selection problem, find maximum sum possible equal to sum of three stacks, K Centers Problem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic Programming-basic strategy, Bellmen ford algorithm, all pairs shortest path, multistage",
+      "hours": null,
+      "topics": [
+        "graphs",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "String Editing",
+        "Longest Common Subsequence problem and its variations"
+      ],
+      "raw_text": "graphs, optimal binary search trees, traveling salesman problem, String Editing, Longest Common Subsequence problem and its variations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Traversal and Search Techniques, breadth first search and depth first search, connected components",
+      "hours": null,
+      "topics": [
+        "Backtracking basic strategy",
+        "8-Queen's problem",
+        "graph coloring",
+        "Hamiltonian cycles",
+        "sum of subset problem",
+        "Introduction to Approximation algorithm",
+        "NP-hard and NP-complete problems",
+        "basic concepts",
+        "non-deterministic algorithms",
+        "NP-hard and NP complete",
+        "decision and optimization problems",
+        "polynomial reduction",
+        "graph-based problems on NP Principle"
+      ],
+      "raw_text": "Backtracking basic strategy, 8-Queen's problem, graph coloring, Hamiltonian cycles, sum of subset problem, Introduction to Approximation algorithm. NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms, NP-hard and NP complete, decision and optimization problems, polynomial reduction, graph-based problems on NP Principle"
+    }
+  ]
+}

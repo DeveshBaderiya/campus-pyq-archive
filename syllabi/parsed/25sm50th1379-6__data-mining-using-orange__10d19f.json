@@ -1,0 +1,78 @@
+{
+  "course_slug": "data-mining-using-orange",
+  "course_code": "25SM50TH1379-6",
+  "course_name": "Data Mining Using Orange",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Mining and Orange: Overview of Data Mining and its Importance,",
+      "hours": null,
+      "topics": [
+        "Introduction to Orange: Features and Interface",
+        "Installing and Setting Up Orange",
+        "Loading and Exploring Data in Orange",
+        "Understanding Workflows and Widgets in Orange"
+      ],
+      "raw_text": "Introduction to Orange: Features and Interface, Installing and Setting Up Orange, Loading and Exploring Data in Orange, Understanding Workflows and Widgets in Orange"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Preprocessing and Feature Engineering: Data Cleaning and Handling Missing",
+      "hours": null,
+      "topics": [
+        "Values",
+        "Normalization and Standardization Techniques",
+        "Feature Selection and Feature Extraction",
+        "Data Transformation and Attribute Discretization",
+        "Understanding Data Relationships with Visualizations in Orange"
+      ],
+      "raw_text": "Values, Normalization and Standardization Techniques, Feature Selection and Feature Extraction, Data Transformation and Attribute Discretization, Understanding Data Relationships with Visualizations in Orange"
+    },
+    {
+      "unit_number": 3,
+      "title": "Classification and Prediction Models: Introduction to Classification Algorithms, Decision",
+      "hours": null,
+      "topics": [
+        "Trees",
+        "k-Nearest Neighbors (KNN",
+        "Na\u00efve Bayes",
+        "Logistic Regression and Support Vector Machines (SVM",
+        "Model Evaluation: Confusion Matrix",
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1-score",
+        "Implementing and Comparing Classification Models in Orange"
+      ],
+      "raw_text": "Trees, k-Nearest Neighbors (KNN), Na\u00efve Bayes, Logistic Regression and Support Vector Machines (SVM), Model Evaluation: Confusion Matrix, Accuracy, Precision, Recall, F1-score, Implementing and Comparing Classification Models in Orange"
+    },
+    {
+      "unit_number": 4,
+      "title": "Clustering and Association Rule Mining: Introduction to Clustering Techniques, k-Means",
+      "hours": null,
+      "topics": [
+        "and Hierarchical Clustering",
+        "DBSCAN and Density-Based Clustering Methods",
+        "Association Rule Mining: Apriori Algorithm",
+        "Market Basket Analysis",
+        "Hands-on Clustering and Association Rule Mining in Orange"
+      ],
+      "raw_text": "and Hierarchical Clustering, DBSCAN and Density-Based Clustering Methods, Association Rule Mining: Apriori Algorithm, Market Basket Analysis, Hands-on Clustering and Association Rule Mining in Orange"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Data Mining and Real-World Applications: Text Mining and Sentiment",
+      "hours": null,
+      "topics": [
+        "Analysis using Orange",
+        "Dimensionality Reduction Techniques: PCA and t-SNE",
+        "Visual Analytics with Heatmaps",
+        "Scatter Plots",
+        "and Decision Boundaries",
+        "Building End-to-End Data Mining Projects in Orange"
+      ],
+      "raw_text": "Analysis using Orange, Dimensionality Reduction Techniques: PCA and t-SNE, Visual Analytics with Heatmaps, Scatter Plots, and Decision Boundaries, Building End-to-End Data Mining Projects in Orange"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "course_slug": "introduction-to-operating",
+  "course_code": "25CS18TP0402",
+  "course_name": "Introduction to Operating",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction \u2013 Concepts of operating systems, Generations of OS, Types of OS, Operating",
+      "hours": null,
+      "topics": [
+        "system services, system calls",
+        "Case study on Windows and Unix OS"
+      ],
+      "raw_text": "system services, system calls. Case study on Windows and Unix OS."
+    },
+    {
+      "unit_number": 2,
+      "title": "Process: Introduction, Threads, CPU Scheduling algorithms, Inter-process communication,",
+      "hours": null,
+      "topics": [
+        "Critical section problem, Semaphores, Classical process coordination problem"
+      ],
+      "raw_text": "Critical section problem, Semaphores, Classical process coordination problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deadlock: Definition, Necessary and sufficient conditions for Deadlock, Deadlock Prevention,",
+      "hours": null,
+      "topics": [
+        "Deadlock Avoidance, Banker's algorithm, Deadlock detection and Recovery"
+      ],
+      "raw_text": "Deadlock Avoidance, Banker's algorithm, Deadlock detection and Recovery."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory Management: Concept of Fragmentation, Swapping, Paging, Segmentation",
+      "hours": null,
+      "topics": [
+        "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing"
+      ],
+      "raw_text": "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing."
+    },
+    {
+      "unit_number": 5,
+      "title": "File system introduction, Access methods, Allocation methods, Directory system, Disk and",
+      "hours": null,
+      "topics": [
+        "drum scheduling"
+      ],
+      "raw_text": "drum scheduling."
+    }
+  ]
+}

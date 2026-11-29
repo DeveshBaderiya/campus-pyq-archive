@@ -1,0 +1,127 @@
+{
+  "course_slug": "customer-analytics",
+  "course_code": "25SM50TH1379-4",
+  "course_name": "Customer Analytics",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introducing Customer Analytics",
+      "hours": null,
+      "topics": [
+        "Introducing Customer Analytics: Defining Customer Analytics",
+        "The benefits of customer analytics",
+        "Using customer analytics",
+        "Compiling Big and Small Data Planning a Customer Analytics Initiative: A Customer Analytics Initiative Overview",
+        "Defining the Scope and Outcome",
+        "Identifying the Metrics",
+        "Methods",
+        "and Tools",
+        "Setting a Budget",
+        "Determining the Correct Sample Size",
+        "Analyzing and Improving",
+        "Controlling the Results"
+      ],
+      "raw_text": "Introducing Customer Analytics: Defining Customer Analytics. The benefits of customer analytics. Using customer analytics. Compiling Big and Small Data Planning a Customer Analytics Initiative: A Customer Analytics Initiative Overview, Defining the Scope and Outcome, Identifying the Metrics, Methods, and Tools, Setting a Budget, Determining the Correct Sample Size, Analyzing and Improving, Controlling the Results."
+    },
+    {
+      "unit_number": 2,
+      "title": "Identifying Your Customers",
+      "hours": null,
+      "topics": [
+        "Segmenting Customers: Why Segment Customers",
+        "Segmenting by the Five W\u2019s: Who",
+        "Where",
+        "What",
+        "When",
+        "Why",
+        "How",
+        "Analyzing the Data to Segment Your Customers: Tabulate your data",
+        "Cross-Tabbing",
+        "Cluster Analysis",
+        "Estimate the size of each segment",
+        "Estimate the value of each segment",
+        "Creating Customer Personas: Recognizing the Importance of Personas",
+        "Working with personas",
+        "Getting More Personal with Customer Data",
+        "Answering Questions with Personas",
+        "Determining Customer Lifetime Value: Why your CLV is important",
+        "Applying CLV in Business",
+        "Calculating Lifetime Value",
+        "Marketing to profitable customers"
+      ],
+      "raw_text": "Segmenting Customers: Why Segment Customers, Segmenting by the Five W\u2019s: Who, Where, What, When, Why, How. Analyzing the Data to Segment Your Customers: Tabulate your data, Cross-Tabbing, Cluster Analysis, Estimate the size of each segment, Estimate the value of each segment. Creating Customer Personas: Recognizing the Importance of Personas, Working with personas, Getting More Personal with Customer Data, Answering Questions with Personas. Determining Customer Lifetime Value: Why your CLV is important, Applying CLV in Business, Calculating Lifetime Value, Marketing to profitable customers"
+    },
+    {
+      "unit_number": 3,
+      "title": "Analytics for the Customer Journey - I",
+      "hours": null,
+      "topics": [
+        "Mapping the Customer Journey: Working with the Traditional Marketing Funnel",
+        "What Is a Customer Journey Map? Define the Customer Journey",
+        "Determining Brand Awareness and Attitudes: Measuring Brand Awareness",
+        "Measuring Brand Attitude",
+        "Measuring Usage and Intent",
+        "Understanding the Key Drivers of Attitude",
+        "Structuring a Brand Assessment Survey",
+        "Measuring Customer Attitudes: Gauging Customer Satisfaction",
+        "Rating Usability with the SUS and SUPR-Q",
+        "Scoring Brand Affection",
+        "Finding Expectations: Desirability and Luxury",
+        "Measuring Attitude Lift",
+        "Asking for Preferences",
+        "Finding Your Key Drivers of Customer Attitudes",
+        "Writing Effective Customer Attitude Questions"
+      ],
+      "raw_text": "Mapping the Customer Journey: Working with the Traditional Marketing Funnel, What Is a Customer Journey Map? Define the Customer Journey. Determining Brand Awareness and Attitudes: Measuring Brand Awareness, Measuring Brand Attitude, Measuring Usage and Intent, Understanding the Key Drivers of Attitude, Structuring a Brand Assessment Survey. Measuring Customer Attitudes: Gauging Customer Satisfaction, Rating Usability with the SUS and SUPR-Q, Scoring Brand Affection, Finding Expectations: Desirability and Luxury, Measuring Attitude Lift, Asking for Preferences, Finding Your Key Drivers of Customer Attitudes, Writing Effective Customer Attitude Questions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Analytics for the Customer Journey \u2013 II",
+      "hours": null,
+      "topics": [
+        "Quantifying the Consideration and Purchase Phases: Identifying the Consideration Touchpoints",
+        "Measuring the Customer-Driven Touchpoints",
+        "Measuring the Three R\u2019s of Company-Driven Touchpoints",
+        "Tracking Conversions and Purchases",
+        "Measuring Changes through A/ B Testing",
+        "Making the Most of Website Analytics",
+        "Tracking Post-Purchase Behavior: Dealing with Cognitive Dissonance",
+        "Measuring the Post-Purchase Touchpoints",
+        "Finding Problems Using Call Center Analysis",
+        "Finding the Root Cause with Cause-and-Effect Diagrams",
+        "Measuring Customer Loyalty: Measuring Customer Loyalty",
+        "Finding Key Drivers of Loyalty- Valuing positive and negative word of mouth"
+      ],
+      "raw_text": "Quantifying the Consideration and Purchase Phases: Identifying the Consideration Touchpoints, Measuring the Customer-Driven Touchpoints, Measuring the Three R\u2019s of Company-Driven Touchpoints, Tracking Conversions and Purchases, Measuring Changes through A/ B Testing, Making the Most of Website Analytics. Tracking Post-Purchase Behavior: Dealing with Cognitive Dissonance, Measuring the Post-Purchase Touchpoints, Finding Problems Using Call Center Analysis, Finding the Root Cause with Cause-and-Effect Diagrams. Measuring Customer Loyalty: Measuring Customer Loyalty, Finding Key Drivers of Loyalty- Valuing positive and negative word of mouth."
+    },
+    {
+      "unit_number": 5,
+      "title": "Analytics for Product Development",
+      "hours": null,
+      "topics": [
+        "Developing Products That Customers Want: Gathering Input on Product Features",
+        "Finding Customers\u2019 Top Tasks",
+        "Conducting a Gap Analysis",
+        "Mapping Business Needs to Customer Requirements",
+        "Measuring Customer Delight with the Kano Model",
+        "Assessing the Value of Each Combination of Features",
+        "Finding Out Why Problems Occur",
+        "Gaining Insights through a Usability Study: Recognizing the Principles of Usability",
+        "Conducting a Usability Test",
+        "Considering the Different Types of Usability Tests",
+        "Finding and Reporting Usability Problems",
+        "Facilitating a Usability Study",
+        "Measuring Findability and Navigation: Finding Your Areas of Findability",
+        "Identifying What Customers Want",
+        "Prepping for a Findability Test",
+        "Conducting Your Findability Study",
+        "Improving Findability",
+        "Book: 1",
+        "Customer Analytics for Dummies by Jeff Sauro",
+        "Published by: John Wiley & Sons, Inc"
+      ],
+      "raw_text": "Developing Products That Customers Want: Gathering Input on Product Features, Finding Customers\u2019 Top Tasks, Conducting a Gap Analysis, Mapping Business Needs to Customer Requirements, Measuring Customer Delight with the Kano Model, Assessing the Value of Each Combination of Features, Finding Out Why Problems Occur. Gaining Insights through a Usability Study: Recognizing the Principles of Usability, Conducting a Usability Test, Considering the Different Types of Usability Tests, Finding and Reporting Usability Problems, Facilitating a Usability Study. Measuring Findability and Navigation: Finding Your Areas of Findability, Identifying What Customers Want, Prepping for a Findability Test, Conducting Your Findability Study, Improving Findability. Book: 1. Customer Analytics for Dummies by Jeff Sauro. Published by: John Wiley & Sons, Inc."
+    }
+  ]
+}

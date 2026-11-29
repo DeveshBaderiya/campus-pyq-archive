@@ -1,0 +1,93 @@
+{
+  "course_slug": "environmental-engineering-ii",
+  "course_code": "CET5003",
+  "course_name": "Environmental Engineering-II",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Aspects of waste water treatment : Necessity of treatment, classification of waste",
+      "hours": null,
+      "topics": [
+        "water",
+        "grey water and black water",
+        "system of sanitation",
+        "patterns of sewage collection systems",
+        "Estimation of storm water and sanitary waste water",
+        "Conveyance of sewage : Types, shapes, hydraulic design of sewer"
+      ],
+      "raw_text": "water, grey water and black water, system of sanitation, patterns of sewage collection systems. Estimation of storm water and sanitary waste water. Conveyance of sewage : Types, shapes, hydraulic design of sewer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Laying of sewer : Procedure for laying of sewer to grade, testing of sewer line",
+      "hours": null,
+      "topics": [
+        "Sewer Appurtenances : Manhole",
+        "street inlets",
+        "storm water overflows",
+        "inverted syphons",
+        "flushing",
+        "ventilation",
+        "drop manhole",
+        "lamp hole and catch basin",
+        "House plumbing systems : Ideal requirements of HPS",
+        "types of HPS",
+        "types of pipes used in HPS",
+        "traps and its types",
+        "anti-syphonage"
+      ],
+      "raw_text": "Sewer Appurtenances : Manhole, street inlets, storm water overflows, inverted syphons, flushing, ventilation, drop manhole, lamp hole and catch basin. House plumbing systems : Ideal requirements of HPS, types of HPS, types of pipes used in HPS, traps and its types, anti-syphonage."
+    },
+    {
+      "unit_number": 3,
+      "title": "Characteristics of sewage : Physical, chemical and biological characteristics of wastewater and",
+      "hours": null,
+      "topics": [
+        "its significance, BOD rate constant, BOD equation and its application to simple analysis",
+        "Disposal of wastewater : Disposal standards",
+        "disposal by dilution",
+        "disposal by land treatment along with their advantages and disadvantages"
+      ],
+      "raw_text": "its significance, BOD rate constant, BOD equation and its application to simple analysis. Disposal of wastewater : Disposal standards, disposal by dilution, disposal by land treatment along with their advantages and disadvantages."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wastewater treatment : Wastewater treatment flow sheet and its site selection, preliminary and",
+      "hours": null,
+      "topics": [
+        "primary treatment - Screens",
+        "Grit chambers",
+        "Primary Settling Tank (including simple design"
+      ],
+      "raw_text": "primary treatment - Screens, Grit chambers, Primary Settling Tank (including simple design)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Secondary treatment :Types of secondary treatment, principle of biological treatment, aerobic",
+      "hours": null,
+      "topics": [
+        "and anaerobic treatment processes, activated sludge process and trickling filter",
+        "Treatment of sludge :Principle and necessity of sludge treatment",
+        "sludge digestion",
+        "sludge drying beds"
+      ],
+      "raw_text": "and anaerobic treatment processes, activated sludge process and trickling filter. Treatment of sludge :Principle and necessity of sludge treatment, sludge digestion, sludge drying beds."
+    },
+    {
+      "unit_number": 6,
+      "title": "Rural sanitation :Pit privy, aqua privy, twin pit toilets bio-gas recovery. Septic tank including",
+      "hours": null,
+      "topics": [
+        "soak pit",
+        "(including design problem",
+        "sullage (Grey water) collection",
+        "treatment and disposal",
+        "Faecal sludge management",
+        "Introduction to Reuse of Waste Water and Case Studies :Introduction to MBR SBR and constructed wet lands",
+        "General idea about various unit operations and treatment processes"
+      ],
+      "raw_text": "soak pit, (including design problem), sullage (Grey water) collection, treatment and disposal, Faecal sludge management. Introduction to Reuse of Waste Water and Case Studies :Introduction to MBR SBR and constructed wet lands. General idea about various unit operations and treatment processes."
+    }
+  ]
+}

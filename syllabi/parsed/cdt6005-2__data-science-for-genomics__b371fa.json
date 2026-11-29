@@ -1,0 +1,86 @@
+{
+  "course_slug": "data-science-for-genomics",
+  "course_code": "CDT6005-2",
+  "course_name": "Data Science for Genomics",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Genomics & Bioinformatics:Introduction to DNA, RNA, and Proteins, Genome",
+      "hours": null,
+      "topics": [
+        "Organization and Functional Genomics",
+        "Next-Generation Sequencing (NGS) Technologies",
+        "Bioinformatics Databases: NCBI",
+        "Ensembl",
+        "UCSC Genome Browser",
+        "KEGG",
+        "Genome Annotation and Comparative Genomic"
+      ],
+      "raw_text": "Organization and Functional Genomics, Next-Generation Sequencing (NGS) Technologies, Bioinformatics Databases: NCBI, Ensembl, UCSC Genome Browser, KEGG, Genome Annotation and Comparative Genomic"
+    },
+    {
+      "unit_number": 2,
+      "title": "Genomic Data Processing & Analysis:Data Formats in Bioinformatics: FASTA, FASTQ, VCF,",
+      "hours": null,
+      "topics": [
+        "BAM",
+        "GFF",
+        "Sequence Alignment Algorithms: BLAST",
+        "Needleman-Wunsch",
+        "Smith-Waterman",
+        "Genomic Variant Calling: GATK",
+        "SAMtools",
+        "BCFtools",
+        "Quality Control & Preprocessing of NGS Data (FASTQC, Trimmomatic",
+        "Cloud Computing for Genomics (Google Genomics, AWS, Terra.bio"
+      ],
+      "raw_text": "BAM, GFF, Sequence Alignment Algorithms: BLAST, Needleman-Wunsch, Smith-Waterman, Genomic Variant Calling: GATK, SAMtools, BCFtools, Quality Control & Preprocessing of NGS Data (FASTQC, Trimmomatic), Cloud Computing for Genomics (Google Genomics, AWS, Terra.bio)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Statistical & Machine Learning Approaches in Genomics",
+      "hours": null,
+      "topics": [
+        "Statistical Foundations: Bayesian Inference",
+        "Maximum Likelihood Estimation (MLE",
+        "Dimensionality Reduction: PCA",
+        "t-SNE",
+        "UMAP for single-cell RNA sequencing (scRNA-seq",
+        "Supervised Learning: Gene Expression Classification (SVM, Random Forest",
+        "Unsupervised Learning: Clustering of genes (K-Means, Hierarchical Clustering",
+        "Feature Selection & Biomarker Discovery in Genomics"
+      ],
+      "raw_text": "Statistical Foundations: Bayesian Inference, Maximum Likelihood Estimation (MLE), Dimensionality Reduction: PCA, t-SNE, UMAP for single-cell RNA sequencing (scRNA-seq), Supervised Learning: Gene Expression Classification (SVM, Random Forest), Unsupervised Learning: Clustering of genes (K-Means, Hierarchical Clustering), Feature Selection & Biomarker Discovery in Genomics"
+    },
+    {
+      "unit_number": 4,
+      "title": "Deep Learning for Genomic Data",
+      "hours": null,
+      "topics": [
+        "Introduction to Deep Learning: ANN",
+        "CNN",
+        "RNN",
+        "CNNs for DNA Sequence Analysis & Motif Detection",
+        "Transformer Models in Genomics (e.g., DNABERT",
+        "Autoencoders & Variational Autoencoders (VAE) for DNA Data Augmentation",
+        "Hands-on Implementation using TensorFlow/PyTorch"
+      ],
+      "raw_text": "Introduction to Deep Learning: ANN, CNN, RNN, CNNs for DNA Sequence Analysis & Motif Detection, Transformer Models in Genomics (e.g., DNABERT), Autoencoders & Variational Autoencoders (VAE) for DNA Data Augmentation, Hands-on Implementation using TensorFlow/PyTorch"
+    },
+    {
+      "unit_number": 5,
+      "title": "Genome-Wide Association Studies (GWAS) & Variant Analysis",
+      "hours": null,
+      "topics": [
+        "Understanding GWAS: Identifying SNPs associated with traits",
+        "Population Genetics & Linkage Disequilibrium (LD",
+        "Statistical Methods in GWAS: Logistic Regression",
+        "Chi-square test",
+        "Disease Risk Prediction & Polygenic Risk Scores (PRS",
+        "Case Study: GWAS in Cancer Research & Personalized Medicine"
+      ],
+      "raw_text": "Understanding GWAS: Identifying SNPs associated with traits, Population Genetics & Linkage Disequilibrium (LD), Statistical Methods in GWAS: Logistic Regression, Chi-square test, Disease Risk Prediction & Polygenic Risk Scores (PRS), Case Study: GWAS in Cancer Research & Personalized Medicine."
+    }
+  ]
+}

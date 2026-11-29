@@ -1,0 +1,88 @@
+{
+  "course_slug": "fluid-dynamics-and-hydraulic",
+  "course_code": "MET4004",
+  "course_name": "Fluid Dynamics and Hydraulic",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to fluid mechanics: Kinematics & Dynamics of Fluid Flow: Linear Momentum Equation. Euler's",
+      "hours": null,
+      "topics": [
+        "equation, Bernoulli's equation",
+        "Applications of Bernoulli's equation Venturimeter, Orifice, Pitot tube. (Numericals"
+      ],
+      "raw_text": "equation, Bernoulli's equation. Applications of Bernoulli's equation Venturimeter, Orifice, Pitot tube. (Numericals):"
+    },
+    {
+      "unit_number": 2,
+      "title": "Viscous Flow: Introduction to laminar and turbulent flow, Reynolds number and its Significance. Flow of",
+      "hours": null,
+      "topics": [
+        "viscous fluids through pipe",
+        "Boundary layer Boundary Layer Concepts: Definition",
+        "thicknesses",
+        "characteristics along thin plate",
+        "laminar and turbulent boundary layers (No derivation",
+        "Flow Through Pipes: Losses in pipes",
+        "Pipes in series and parallel",
+        "Dimensional analysis: Buckingham's \u03c0- theorem (Numericals"
+      ],
+      "raw_text": "viscous fluids through pipe. Boundary layer Boundary Layer Concepts: Definition, thicknesses, characteristics along thin plate, laminar and turbulent boundary layers (No derivation). Flow Through Pipes: Losses in pipes. Pipes in series and parallel. Dimensional analysis: Buckingham's \u03c0- theorem (Numericals)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Basics of turbo machinery: Impact of jet and jet propulsion: Momentum principle, Dynamic action of jet on",
+      "hours": null,
+      "topics": [
+        "fixed and moving plates",
+        "curved vanes",
+        "series of plates and vanes",
+        "velocity triangles and their analysis",
+        "Introduction to hydroelectric power plant"
+      ],
+      "raw_text": "fixed and moving plates, curved vanes, series of plates and vanes, velocity triangles and their analysis, Introduction to hydroelectric power plant."
+    },
+    {
+      "unit_number": 4,
+      "title": "Classification of water turbines, heads and efficiencies, velocity triangles- Axial, radial and mixed flow",
+      "hours": null,
+      "topics": [
+        "turbines- Pelton wheel",
+        "Francis turbine and Kaplan turbines",
+        "working principles \u2013draft tube- Specific speed",
+        "unit quantities",
+        "performance curves for turbines \u2013 governing of turbines. 109 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "turbines- Pelton wheel, Francis turbine and Kaplan turbines, working principles \u2013draft tube- Specific speed, unit quantities, performance curves for turbines \u2013 governing of turbines. 109 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Theory of Rotodynamic machines \u2013 Various efficiencies , velocity components at entry and exit of the rotor,",
+      "hours": null,
+      "topics": [
+        "velocity triangles \u2013 Centrifugal pumps",
+        "working principle",
+        "work done by the impeller",
+        "performance curves",
+        "concept of NPSH \u2013 (net positive suction head),priming,cavitation in pumps",
+        "Reciprocating pump \u2013 working principle"
+      ],
+      "raw_text": "velocity triangles \u2013 Centrifugal pumps, working principle, work done by the impeller, performance curves , concept of NPSH \u2013 (net positive suction head),priming,cavitation in pumps, Reciprocating pump \u2013 working principle."
+    },
+    {
+      "unit_number": 6,
+      "title": "Hydraulic Machines: Hydraulic press, hydraulic accumulator, hydraulic intensifier, hydraulic crane, hydraulic",
+      "hours": null,
+      "topics": [
+        "jack",
+        "hydraulic lift",
+        "hydraulic ram",
+        "fluid couplings",
+        "fluid torque converter and air lift pump"
+      ],
+      "raw_text": "jack, hydraulic lift, hydraulic ram, fluid couplings, fluid torque converter and air lift pump."
+    }
+  ]
+}

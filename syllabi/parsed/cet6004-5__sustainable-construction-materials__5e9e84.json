@@ -1,0 +1,61 @@
+{
+  "course_slug": "sustainable-construction-materials",
+  "course_code": "CET6004-5",
+  "course_name": "Sustainable Construction Materials",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Sustainability: Definition of Sustainability",
+      "hours": null,
+      "topics": [
+        "Introduction to Sustainability: Definition of Sustainability",
+        "Resources and Reserves in Construction Materials",
+        "Greenhouse Effect and Global Warming",
+        "Carbon Footprint of Materials and Calculations"
+      ],
+      "raw_text": "Introduction to Sustainability: Definition of Sustainability, Resources and Reserves in Construction Materials, Greenhouse Effect and Global Warming, Carbon Footprint of Materials and Calculations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Embodied Energy of Materials and Calculations: Life Cycle Assessment a",
+      "hours": null,
+      "topics": [
+        "Embodied Energy of Materials and Calculations: Life Cycle Assessment and Cost Analysis",
+        "Sustainability Rating Systems"
+      ],
+      "raw_text": "Embodied Energy of Materials and Calculations: Life Cycle Assessment and Cost Analysis, Sustainability Rating Systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sustainability Implications in Construction Materials: Sustainability ",
+      "hours": null,
+      "topics": [
+        "Sustainability Implications in Construction Materials: Sustainability Issues in Cement and Concrete Materials",
+        "Sustainability Issues in Asphalt Materials"
+      ],
+      "raw_text": "Sustainability Implications in Construction Materials: Sustainability Issues in Cement and Concrete Materials, Sustainability Issues in Asphalt Materials."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sustainability Issues in Metals: Sustainability Issues in Wood",
+      "hours": null,
+      "topics": [
+        "Sustainability Issues in Metals: Sustainability Issues in Wood",
+        "Sustainability Issues in Glass",
+        "Sustainability Issues in Masonry"
+      ],
+      "raw_text": "Sustainability Issues in Metals: Sustainability Issues in Wood, Sustainability Issues in Glass, Sustainability Issues in Masonry."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sustainability in Alternate Construction Materials: C& D Waste Managem",
+      "hours": null,
+      "topics": [
+        "Sustainability in Alternate Construction Materials: C& D Waste Management Practices",
+        "Case Studies and Student Presentations"
+      ],
+      "raw_text": "Sustainability in Alternate Construction Materials: C& D Waste Management Practices, Case Studies and Student Presentations."
+    }
+  ]
+}

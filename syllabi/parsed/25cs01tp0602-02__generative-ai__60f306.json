@@ -1,0 +1,101 @@
+{
+  "course_slug": "generative-ai",
+  "course_code": "25CS01TP0602-02",
+  "course_name": "Generative AI",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Generative AI",
+      "hours": null,
+      "topics": [
+        "Generative AI, Overview, history, applications, Generative vs",
+        "Discriminative models",
+        "Latent variables and representation learning",
+        "Types of generative models",
+        "challenges in Generative AI",
+        "Generative Model Lifecycle",
+        "Evaluation metrics: FID",
+        "BLEU",
+        "Perplexity"
+      ],
+      "raw_text": "Generative AI, Overview, history, applications, Generative vs. Discriminative models, Latent variables and representation learning, Types of generative models, challenges in Generative AI, Generative Model Lifecycle, Evaluation metrics: FID, IS, BLEU, Perplexity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Autoencoders and GANs",
+      "hours": null,
+      "topics": [
+        "Autoencoders (AE): basic",
+        "denoising",
+        "and variational (VAE",
+        "Latent space interpretation and reconstruction loss",
+        "GANs: Generator-Discriminator framework",
+        "adversarial training",
+        "Variants: DCGAN",
+        "WGAN",
+        "Conditional GAN",
+        "CycleGAN",
+        "StyleGAN",
+        "Training challenges and stabilization techniques"
+      ],
+      "raw_text": "Autoencoders (AE): basic, denoising, and variational (VAE), Latent space interpretation and reconstruction loss, GANs: Generator-Discriminator framework, adversarial training, Variants: DCGAN, WGAN, Conditional GAN, CycleGAN, StyleGAN, Training challenges and stabilization techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Large Language Models and Transformer Architectures",
+      "hours": null,
+      "topics": [
+        "Introduction to LLMs",
+        "Evolution",
+        "Transformer architecture: self-attention",
+        "encoder-decoder structure",
+        "GPT",
+        "BERT",
+        "LLaMA",
+        "DALL\u00b7E",
+        "fine-tuning paradigms",
+        "Applications: summarization",
+        "translation",
+        "code generation",
+        "chatbots",
+        "challenges and limitations"
+      ],
+      "raw_text": "Introduction to LLMs, Evolution, Transformer architecture: self-attention, encoder-decoder structure, GPT, BERT, T5, LLaMA, DALL\u00b7E, fine-tuning paradigms, Applications: summarization, translation, code generation, chatbots, challenges and limitations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Prompt Engineering",
+      "hours": null,
+      "topics": [
+        "Prompt Engineering basics",
+        "Prompting strategies: zero-shot",
+        "few-shot",
+        "chain-of-thought Self-consistency Meta-prompting",
+        "Key Elements of Effective Prompts",
+        "Prompting in multimodal models: CLIP",
+        "DALL\u00b7E",
+        "Stable Diffusion",
+        "Evaluation of prompts and prompt optimization"
+      ],
+      "raw_text": "Prompt Engineering basics, Prompting strategies: zero-shot, few-shot, chain-of-thought Self-consistency Meta-prompting, Key Elements of Effective Prompts, Prompting in multimodal models: CLIP, DALL\u00b7E, Stable Diffusion, Evaluation of prompts and prompt optimization"
+    },
+    {
+      "unit_number": 5,
+      "title": "Explainable and Responsible Generative AI",
+      "hours": null,
+      "topics": [
+        "Explainable AI basics",
+        "XAI techniques: SHAP",
+        "LIME",
+        "Integrated Gradients",
+        "attention visualization",
+        "Explainability in LLMs and GANs",
+        "Responsible AI: principles",
+        "bias and fairness in generative models",
+        "Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework"
+      ],
+      "raw_text": "Explainable AI basics, XAI techniques: SHAP, LIME, Integrated Gradients, attention visualization, Explainability in LLMs and GANs. Responsible AI: principles, bias and fairness in generative models, Regulatory frameworks and ethical guidelines (EU AI Act, OECD AI Principles, NIST AI Risk Framework)"
+    }
+  ]
+}

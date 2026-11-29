@@ -1,0 +1,73 @@
+{
+  "course_slug": "bio-informatics",
+  "course_code": "25CS01TH0801-03",
+  "course_name": "Bio-informatics",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Bioinformatics: Genome Sequences, ORFs, Genes, Introns, Exons, Splice",
+      "hours": null,
+      "topics": [
+        "Variants",
+        "DNA/RNA Secondary Structure",
+        "Retrieval methods for DNA sequence",
+        "protein sequence",
+        "and protein structure information"
+      ],
+      "raw_text": "Variants, DNA/RNA Secondary Structure, Retrieval methods for DNA sequence, protein sequence, and protein structure information."
+    },
+    {
+      "unit_number": 2,
+      "title": "Databases \u2013 Format and Annotation: Conventions for database indexing and specification of",
+      "hours": null,
+      "topics": [
+        "search terms, as well as Common sequence file formats",
+        "Annotated sequence databases - primary sequence databases",
+        "protein sequence and structure databases",
+        "organism-specific databases",
+        "Data retrieval tools \u2013 Entrez, DBGET and SRS, Submission of (new and revised) data"
+      ],
+      "raw_text": "search terms, as well as Common sequence file formats. Annotated sequence databases - primary sequence databases, protein sequence and structure databases; organism-specific databases. Data retrieval tools \u2013 Entrez, DBGET and SRS, Submission of (new and revised) data."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequence Similarity Searches: Local versus global, Distance metrics, Similarity and homology,",
+      "hours": null,
+      "topics": [
+        "scoring matrices, PAM, BLOSUM, PSSM, Dot Plot",
+        "Dynamic programming algorithms: Needleman-Wunsch and Smith-Waterman",
+        "Heuristic Methods of sequence alignment",
+        "FASTA",
+        "BLAST",
+        "and PSI BLAST"
+      ],
+      "raw_text": "scoring matrices, PAM, BLOSUM, PSSM, Dot Plot. Dynamic programming algorithms: Needleman-Wunsch and Smith-Waterman, Heuristic Methods of sequence alignment, FASTA, BLAST, and PSI BLAST."
+    },
+    {
+      "unit_number": 4,
+      "title": "Multiple Sequence Alignment and software tools for pair-wise and multiple sequence",
+      "hours": null,
+      "topics": [
+        "alignment, ClustalW algorithm - Feng Doolittle algorithm",
+        "Phylogenetic Analysis: Methods of phylogenetic analysis",
+        "UPGMA",
+        "WPGMA",
+        "neighbor joining method",
+        "Fitch/Margoliash method",
+        "Character Based Methods"
+      ],
+      "raw_text": "alignment, ClustalW algorithm - Feng Doolittle algorithm. Phylogenetic Analysis: Methods of phylogenetic analysis, UPGMA, WPGMA, neighbor joining method, Fitch/Margoliash method, Character Based Methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Genome Analysis: Whole genome analysis, existing software tools, Genome Annotation and",
+      "hours": null,
+      "topics": [
+        "Gene Prediction, Comparative genomics, orthologs, paralogs",
+        "Bioinformatics in the Pharmaceutical Industry- Drug discovery"
+      ],
+      "raw_text": "Gene Prediction, Comparative genomics, orthologs, paralogs. Bioinformatics in the Pharmaceutical Industry- Drug discovery."
+    }
+  ]
+}

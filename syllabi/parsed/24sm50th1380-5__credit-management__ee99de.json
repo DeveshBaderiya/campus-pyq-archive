@@ -1,0 +1,54 @@
+{
+  "course_slug": "credit-management",
+  "course_code": "24SM50TH1380-5",
+  "course_name": "Credit Management",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Credit Management: Meaning \u2013 Principles \u2013 Managing Credit to meet Capital",
+      "hours": null,
+      "topics": [
+        "Adequacy Ratio \u2013 Managing Risks in Lending \u2013 RBI guidelines on credit Risk Management \u2013 Role of Information Technology in Credit Management \u2013 Marketing of Credit"
+      ],
+      "raw_text": "Adequacy Ratio \u2013 Managing Risks in Lending \u2013 RBI guidelines on credit Risk Management \u2013 Role of Information Technology in Credit Management \u2013 Marketing of Credit."
+    },
+    {
+      "unit_number": 2,
+      "title": "Credit Delivery System in Banks: Forms of Advances Cash Credit, Overdraft, Bills",
+      "hours": null,
+      "topics": [
+        "financing and Term loans - Priority Sector Lending: Composition \u2013 Targets \u2013 Issues / Problems \u2013 Recent developments - Financial Inclusion \u2013 Agriculture/ MSME financing \u2013 Retail Credit \u2013 Assessment of working capital requirements"
+      ],
+      "raw_text": "financing and Term loans - Priority Sector Lending: Composition \u2013 Targets \u2013 Issues / Problems \u2013 Recent developments - Financial Inclusion \u2013 Agriculture/ MSME financing \u2013 Retail Credit \u2013 Assessment of working capital requirements."
+    },
+    {
+      "unit_number": 3,
+      "title": "Project Financing: Bankable Projects - Project report Preparation \u2013 Credit Appraisal",
+      "hours": null,
+      "topics": [
+        "\u2013 Financial Appraisal \u2013 Technical Appraisal \u2013 Economic Appraisal \u2013 Commercial Appraisal \u2013 Structuring a credit proposal \u2013 Credit Rating: Meaning",
+        "Objectives and Benefits \u2013 Rating Methodology \u2013 Credit Scoring \u2013 Role of CIBIL"
+      ],
+      "raw_text": "\u2013 Financial Appraisal \u2013 Technical Appraisal \u2013 Economic Appraisal \u2013 Commercial Appraisal \u2013 Structuring a credit proposal \u2013 Credit Rating: Meaning, Objectives and Benefits \u2013 Rating Methodology \u2013 Credit Scoring \u2013 Role of CIBIL."
+    },
+    {
+      "unit_number": 4,
+      "title": "Documentation: Meaning \u2013 Importance\u2013 Types of documents - Requisites of",
+      "hours": null,
+      "topics": [
+        "documentation \u2013 Selection of documents \u2013 Stamping of documents- Process of documentation \u2013 Law of Limitation"
+      ],
+      "raw_text": "documentation \u2013 Selection of documents \u2013 Stamping of documents- Process of documentation \u2013 Law of Limitation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Monitoring, Supervision / follow up of advances: Goals of monitoring \u2013 Methods",
+      "hours": null,
+      "topics": [
+        "of Monitoring \u2013 Warning Signals of early problem credit \u2013 Non-Performing Assets \u2013 Legal measures of recovery \u2013 Non-Legal measures of recovery \u2013 RBI\u2019s Scheme for Sustainable Structuring of Stressed Assets (S 4 A scheme) - Process of rehabilitation of sick units"
+      ],
+      "raw_text": "of Monitoring \u2013 Warning Signals of early problem credit \u2013 Non-Performing Assets \u2013 Legal measures of recovery \u2013 Non-Legal measures of recovery \u2013 RBI\u2019s Scheme for Sustainable Structuring of Stressed Assets (S 4 A scheme) - Process of rehabilitation of sick units."
+    }
+  ]
+}

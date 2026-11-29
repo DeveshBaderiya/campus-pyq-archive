@@ -1,0 +1,56 @@
+{
+  "course_slug": "buying-an-existing-business",
+  "course_code": "25SM50TH1381-6",
+  "course_name": "Buying an Existing Business",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Initiating Ventures: Creating new ventures, acquiring an existing venture, personal",
+      "hours": null,
+      "topics": [
+        "preferences, and examination of opportunities"
+      ],
+      "raw_text": "preferences, and examination of opportunities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Evaluating Venture: Advantages of acquiring an existing venture, evaluation, key",
+      "hours": null,
+      "topics": [
+        "questions to ask"
+      ],
+      "raw_text": "questions to ask."
+    },
+    {
+      "unit_number": 3,
+      "title": "Valuation Challenges in Entrepreneurship: Valuation, due diligence, analyzing",
+      "hours": null,
+      "topics": [
+        "the business, methods of valuation, synergy"
+      ],
+      "raw_text": "the business, methods of valuation, synergy."
+    },
+    {
+      "unit_number": 4,
+      "title": "Valuation II: Establishing a firm\u2019s value, additional formats in valuation, avoiding",
+      "hours": null,
+      "topics": [
+        "startup costs, accuracy of projections"
+      ],
+      "raw_text": "startup costs, accuracy of projections."
+    },
+    {
+      "unit_number": 5,
+      "title": "Turnaround Strategies: Industrial sickness, causes of industrial sickness,",
+      "hours": null,
+      "topics": [
+        "strategies",
+        "financial strategies",
+        "product-market strategies",
+        "Assessing and identifying potential sickness- Altman Z score"
+      ],
+      "raw_text": "strategies, financial strategies, product-market strategies, Assessing and identifying potential sickness- Altman Z score."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "course_slug": "basic-nutritional-course",
+  "course_code": "24HS04PR0102-4",
+  "course_name": "Basic Nutritional Course",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\uf0b7",
+      "hours": null,
+      "topics": [
+        "Introduction to Nutrition \u2013 Define Balanced Diet",
+        "Nutrition",
+        "Optimum Nutrition",
+        "Nutrients",
+        "ConceptofHealth,Recommended DietaryAllowances(RDA) \uf0b7 Carbohydrates(sources,functionsanddigestion) \uf0b7 Proteins(sources,functionsanddigestion) \uf0b7 Fats(sources,functionsanddigestion) \uf0b7 Micronutrients(vitaminsandminerals-sources,functionsanddigestion) Practical I \uf0b7 Display of all the foods with the help of students and while demonstrating teacher will again explainroleandimportance ofnutritionindailylife.Deficiencywill leadtochronic diseasesandits preventionisverynecessaryfor thequalityof life"
+      ],
+      "raw_text": "Introduction to Nutrition \u2013 Define Balanced Diet, Nutrition, Optimum Nutrition, Nutrients, ConceptofHealth,Recommended DietaryAllowances(RDA) \uf0b7 Carbohydrates(sources,functionsanddigestion) \uf0b7 Proteins(sources,functionsanddigestion) \uf0b7 Fats(sources,functionsanddigestion) \uf0b7 Micronutrients(vitaminsandminerals-sources,functionsanddigestion) Practical I \uf0b7 Display of all the foods with the help of students and while demonstrating teacher will again explainroleandimportance ofnutritionindailylife.Deficiencywill leadtochronic diseasesandits preventionisverynecessaryfor thequalityof life."
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7",
+      "hours": null,
+      "topics": [
+        "Whatis BodyMassIndex? \uf0b7 WhatisBasal MetabolicRate? \uf0b7 WhatisIdealBodyWeight?(Male/Female) \uf0b7 HowtoreadlabelsonFoodPackets? \uf0b7 How to choose smart food and Concept of Rainbow diet",
+        "My Food Pyramid or My plate given byICMR-NIN",
+        "PracticalII \uf0b7 CalculationofBodyMassIndex,BasalMetabolicRate,IdealBodyWeight(Male/ Female)withtheuseof self-bodymeasurements",
+        "DemonstrationofRainbowdiet,MyFoodPyramidorMyplateinaclass PatternofClasses: Theory Classes \u2013 10 PracticalClasses\u20132"
+      ],
+      "raw_text": "Whatis BodyMassIndex? \uf0b7 WhatisBasal MetabolicRate? \uf0b7 WhatisIdealBodyWeight?(Male/Female) \uf0b7 HowtoreadlabelsonFoodPackets? \uf0b7 How to choose smart food and Concept of Rainbow diet, My Food Pyramid or My plate given byICMR-NIN. PracticalII \uf0b7 CalculationofBodyMassIndex,BasalMetabolicRate,IdealBodyWeight(Male/ Female)withtheuseof self-bodymeasurements. DemonstrationofRainbowdiet,MyFoodPyramidorMyplateinaclass PatternofClasses: Theory Classes \u2013 10 PracticalClasses\u20132"
+    }
+  ]
+}

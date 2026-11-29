@@ -1,0 +1,78 @@
+{
+  "course_slug": "managerial-economics",
+  "course_code": "HUT4003",
+  "course_name": "Managerial Economics",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Managerial Economics",
+      "hours": null,
+      "topics": [
+        "Nature & scope of Managerial Economics: Concepts of Managerial Economics",
+        "Economic theory & Managerial theory",
+        "Role & responsibilities of Managerial Economists"
+      ],
+      "raw_text": "Nature & scope of Managerial Economics: Concepts of Managerial Economics. Economic theory & Managerial theory. Role & responsibilities of Managerial Economists"
+    },
+    {
+      "unit_number": 2,
+      "title": "Micro Economics",
+      "hours": null,
+      "topics": [
+        "Demand Analysis: Individual & market, Law of demand",
+        "Elasticity of demand its meaning and importance",
+        "Price elasticity",
+        "Income elasticity & Cross elasticity Using elasticity in Managerial decisions Supply Analysis: Supply and Stock",
+        "Law of supply",
+        "supply function",
+        "determinants and elasticity of supply",
+        "Equilibrium of Demand and Supply"
+      ],
+      "raw_text": "Demand Analysis: Individual & market, Law of demand. Elasticity of demand its meaning and importance. Price elasticity, Income elasticity & Cross elasticity Using elasticity in Managerial decisions Supply Analysis: Supply and Stock, Law of supply, supply function, determinants and elasticity of supply, Equilibrium of Demand and Supply."
+    },
+    {
+      "unit_number": 3,
+      "title": "Theory of Production, Costs, and Revenue",
+      "hours": null,
+      "topics": [
+        "Meaning of production",
+        "factors of production",
+        "laws of variable proportion",
+        "Economies and diseconomies of scale",
+        "Cost and Revenue concepts"
+      ],
+      "raw_text": "Meaning of production, factors of production, laws of variable proportion, Economies and diseconomies of scale, Cost and Revenue concepts"
+    },
+    {
+      "unit_number": 4,
+      "title": "Market System",
+      "hours": null,
+      "topics": [
+        "Meaning of Market",
+        "Types of market - Perfect Competition Market",
+        "Monopoly and Monopolistic market",
+        "Oligopoly",
+        "Duopoly"
+      ],
+      "raw_text": "Meaning of Market, Types of market - Perfect Competition Market, Monopoly and Monopolistic market, Oligopoly, Duopoly"
+    },
+    {
+      "unit_number": 5,
+      "title": "Macroeconomics for Management",
+      "hours": null,
+      "topics": [
+        "Concepts and Issues: Consumer Price Index",
+        "Wholesale Price Index",
+        "BOP",
+        "Current and Capital account",
+        "GDP",
+        "GNP",
+        "Inflation",
+        "Business cycles",
+        "Monetary policy"
+      ],
+      "raw_text": "Concepts and Issues: Consumer Price Index, Wholesale Price Index, BOP, Current and Capital account, GDP, GNP, PI, Inflation, Business cycles, Monetary policy"
+    }
+  ]
+}

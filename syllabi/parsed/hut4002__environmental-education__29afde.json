@@ -1,0 +1,75 @@
+{
+  "course_slug": "environmental-education",
+  "course_code": "HUT4002",
+  "course_name": "Environmental Education",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Humans and the Environment",
+      "hours": null,
+      "topics": [
+        "(UNIT 4) Great ancient civilizations and the environment",
+        "Indic Knowledge and Culture of sustainability",
+        "Middle Ages and Renaissance",
+        "Industrial revolution and its impact on the environment",
+        "Population growth and natural resource exploitation",
+        "Global environmental change",
+        "emergence of environmentalism"
+      ],
+      "raw_text": "(UNIT 4) Great ancient civilizations and the environment, Indic Knowledge and Culture of sustainability; Middle Ages and Renaissance; Industrial revolution and its impact on the environment; Population growth and natural resource exploitation; Global environmental change; emergence of environmentalism"
+    },
+    {
+      "unit_number": 2,
+      "title": "Natural Resources and Sustainable Development",
+      "hours": null,
+      "topics": [
+        "(4 Hours) Definition of resource",
+        "Classification of natural resources Water resources",
+        "Soil and mineral resources",
+        "Energy resources",
+        "Sustainable Development Goals (SDGs"
+      ],
+      "raw_text": "(4 Hours) Definition of resource; Classification of natural resources Water resources; Soil and mineral resources; Energy resources; Sustainable Development Goals (SDGs)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Environmental Issues: Local, Regional and Global",
+      "hours": null,
+      "topics": [
+        "(6 Hours) Environmental issues and scales",
+        "Pollution",
+        "Land use and Land cover change",
+        "Global change",
+        "case studies/field visit"
+      ],
+      "raw_text": "(6 Hours) Environmental issues and scales, Pollution, Land use and Land cover change, Global change, case studies/field visit"
+    },
+    {
+      "unit_number": 4,
+      "title": "Conservation of Biodiversity and Ecosystems",
+      "hours": null,
+      "topics": [
+        "(6 Hours) Biodiversity and its distribution \u2013 India and the world",
+        "Ecosystems and ecosystem services, Threats to biodiversity and ecosystems",
+        "Major conservation policies and practises, case studies/field visit"
+      ],
+      "raw_text": "(6 Hours) Biodiversity and its distribution \u2013 India and the world; Ecosystems and ecosystem services, Threats to biodiversity and ecosystems; Major conservation policies and practises, case studies/field visit"
+    },
+    {
+      "unit_number": 5,
+      "title": "Environmental Management",
+      "hours": null,
+      "topics": [
+        "(6 Hours) Introduction to environmental laws and regulation",
+        "Concept of Circular Economy",
+        "Life cycle analysis",
+        "Cost- benefit analysis",
+        "Environmental audit and impact assessment",
+        "Concept of 3R (Reduce, Recycle and Reuse) and sustainability",
+        "Ecolabeling /Ecomark scheme, case studies/field visit"
+      ],
+      "raw_text": "(6 Hours) Introduction to environmental laws and regulation, Concept of Circular Economy, Life cycle analysis; Cost- benefit analysis; Environmental audit and impact assessment; Concept of 3R (Reduce, Recycle and Reuse) and sustainability; Ecolabeling /Ecomark scheme, case studies/field visit."
+    }
+  ]
+}

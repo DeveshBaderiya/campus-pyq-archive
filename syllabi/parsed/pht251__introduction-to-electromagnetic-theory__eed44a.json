@@ -1,0 +1,85 @@
+{
+  "course_slug": "introduction-to-electromagnetic-theory",
+  "course_code": "PHT251",
+  "course_name": "Introduction to Electromagnetic Theory",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introductory Mathematical Preliminaries: Introduction to Cartesian, Cylindrical and",
+      "hours": null,
+      "topics": [
+        "Spherical coordinate systems, Divergence, Divergence Theorem"
+      ],
+      "raw_text": "Spherical coordinate systems, Divergence, Divergence Theorem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time Invariant Electric Fields: Electric field intensity, flux density, Gauss\u201fs law& its",
+      "hours": null,
+      "topics": [
+        "Application",
+        "Electric potential and potential gradient",
+        "Materials in the Electric Field",
+        "Interface Conditions",
+        "Capacitance",
+        "Energy in the Electrostatic Field",
+        "Boundary Value Problems: Analytic Methods of Solution",
+        "Laplace & Poisson\u201fs equation"
+      ],
+      "raw_text": "Application, Electric potential and potential gradient, Materials in the Electric Field, Interface Conditions, Capacitance, Energy in the Electrostatic Field, Boundary Value Problems: Analytic Methods of Solution, Laplace & Poisson\u201fs equation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Time Invariant Magnetic Fields: Current density and continuity equation, Biot-Savart\u201fs law,",
+      "hours": null,
+      "topics": [
+        "Ampere\u201fs circuital law and applications",
+        "Magnetic flux and Flux density",
+        "Boundary conditions",
+        "Classification of Magnetic Materials 71",
+        "P a g e"
+      ],
+      "raw_text": "Ampere\u201fs circuital law and applications, Magnetic flux and Flux density, Boundary conditions, Classification of Magnetic Materials 71 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction To Time-Varying Fields: Faraday's law in integral and differential form, Ohm's",
+      "hours": null,
+      "topics": [
+        "law",
+        "Lenz's law",
+        "electromotive force (emf) and work",
+        "inductance (mutual and self",
+        "displacement current"
+      ],
+      "raw_text": "law, Lenz's law, electromotive force (emf) and work, inductance (mutual and self), displacement current."
+    },
+    {
+      "unit_number": 5,
+      "title": "Maxwell's Equations: Maxwell\u201fs equations for steady fields, Maxwell\u201fs equations for time",
+      "hours": null,
+      "topics": [
+        "varying fields",
+        "Interface Conditions for the Electromagnetic Field",
+        "Electromagnetic wave equation",
+        "wave propagation in free space",
+        "in a perfect dielectric and perfect conductor",
+        "skin effect",
+        "Scalar and Vector magnetic potentials"
+      ],
+      "raw_text": "varying fields. Interface Conditions for the Electromagnetic Field, Electromagnetic wave equation, wave propagation in free space, in a perfect dielectric and perfect conductor, skin effect, Scalar and Vector magnetic potentials."
+    },
+    {
+      "unit_number": 6,
+      "title": "Electromagnetic Waves: Poynting vector, Poynting theorem, reflection and refraction of",
+      "hours": null,
+      "topics": [
+        "uniform plane wave at normal incidence plane",
+        "reflection at oblique incident angle",
+        "polarization"
+      ],
+      "raw_text": "uniform plane wave at normal incidence plane, reflection at oblique incident angle, polarization."
+    }
+  ]
+}

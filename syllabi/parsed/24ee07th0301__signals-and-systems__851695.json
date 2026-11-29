@@ -1,0 +1,86 @@
+{
+  "course_slug": "signals-and-systems",
+  "course_code": "24EE07TH0301",
+  "course_name": "Signals and Systems",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Signals and Systems",
+      "hours": 8,
+      "topics": [
+        "Signals and systems as seen in everyday life and in various branches of engineering and science",
+        "Different types and properties of signal and systems",
+        "Some special signals of importance: the unit step",
+        "the unit impulse",
+        "the sinusoid",
+        "the complex exponential",
+        "some special time-limited signals",
+        "continuous and discrete time signals, continuous and discrete amplitude signals"
+      ],
+      "raw_text": "Signals and systems as seen in everyday life and in various branches of engineering and science. Different types and properties of signal and systems. Some special signals of importance: the unit step, the unit impulse, the sinusoid, the complex exponential, some special time-limited signals; continuous and discrete time signals, continuous and discrete amplitude signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Behavior of Continuous and Discrete-Time LTI Systems",
+      "hours": 7,
+      "topics": [
+        "Impulse response and step response",
+        "convolution",
+        "input-output behaviour with aperiodic convergent inputs",
+        "cascade interconnections",
+        "Characterization of causality and stability of LTI systems",
+        "System representation through differential equations and difference equations",
+        "Periodic inputs to an LTI system",
+        "the notion of a frequency response and its relation to the impulse response"
+      ],
+      "raw_text": "Impulse response and step response, convolution, input-output behaviour with aperiodic convergent inputs, cascade interconnections. Characterization of causality and stability of LTI systems. System representation through differential equations and difference equations. Periodic inputs to an LTI system, the notion of a frequency response and its relation to the impulse response"
+    },
+    {
+      "unit_number": 4,
+      "title": "Z-transform",
+      "hours": 7,
+      "topics": [
+        "Z-transform for discrete time signals and systems",
+        "system functions",
+        "poles and zeros of systems and sequences",
+        "z-domain analysis",
+        "various properties of Z-transforms"
+      ],
+      "raw_text": "Z-transform for discrete time signals and systems, system functions, poles and zeros of systems and sequences, z-domain analysis, various properties of Z-transforms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fourier Transform",
+      "hours": 10,
+      "topics": [
+        "Fourier series representation of periodic signals",
+        "Waveform Symmetries",
+        "Calculation of Fourier Coefficients",
+        "Fourier Transform",
+        "convolution/multiplication and their effect in the frequency domain",
+        "magnitude and phase response",
+        "Fourier domain duality",
+        "The Discrete- Time Fourier Transform (DTFT",
+        "the Discrete Fourier Transform (DFT) and Fast Fourier Transform (FFT"
+      ],
+      "raw_text": "Fourier series representation of periodic signals, Waveform Symmetries, Calculation of Fourier Coefficients. Fourier Transform, convolution/multiplication and their effect in the frequency domain, magnitude and phase response, Fourier domain duality. The Discrete- Time Fourier Transform (DTFT), the Discrete Fourier Transform (DFT) and Fast Fourier Transform (FFT)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sampling and Reconstruction",
+      "hours": 6,
+      "topics": [
+        "Sampling Theorem and its implications",
+        "Spectra of sampled signals",
+        "Reconstruction: ideal interpolator, zero- order hold, first-order hold",
+        "Aliasing and its effects",
+        "Relation between continuous and discrete time systems",
+        "Introduction to the applications of signal and system theory: modulation for communication",
+        "filtering",
+        "feedback control systems"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications) Sampling Theorem and its implications. Spectra of sampled signals. Reconstruction: ideal interpolator, zero- order hold, first-order hold. Aliasing and its effects. Relation between continuous and discrete time systems. Introduction to the applications of signal and system theory: modulation for communication, filtering, feedback control systems."
+    }
+  ]
+}

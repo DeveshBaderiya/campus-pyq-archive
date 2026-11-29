@@ -1,0 +1,60 @@
+{
+  "course_slug": "project-management",
+  "course_code": "25SM50TH1181",
+  "course_name": "Project Management",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management: Project Management Concepts, Need for",
+      "hours": null,
+      "topics": [
+        "project management",
+        "Roles of Project Manager",
+        "Project Life Cycle",
+        "Developing a project Plan",
+        "Project Charter & Work Break down Structure"
+      ],
+      "raw_text": "project management, Roles of Project Manager, Project Life Cycle, Developing a project Plan, Project Charter & Work Break down Structure"
+    },
+    {
+      "unit_number": 2,
+      "title": "Scheduling & Network Analysis: Develop a project Network Activities",
+      "hours": null,
+      "topics": [
+        "Sequencing, Duration and Scheduling, CPM/PERT and various floats associated with it"
+      ],
+      "raw_text": "Sequencing, Duration and Scheduling, CPM/PERT and various floats associated with it."
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk Management: Project Risk Management, Risk management Process, Risk",
+      "hours": null,
+      "topics": [
+        "Identification, Risk Assessment, Risk Response & Control"
+      ],
+      "raw_text": "Identification, Risk Assessment, Risk Response & Control"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Cost: Cost Factors Influencing quality of Estimate, Top down & Bottom",
+      "hours": null,
+      "topics": [
+        "up methods of Estimation, Project Cost duration graphs"
+      ],
+      "raw_text": "up methods of Estimation, Project Cost duration graphs"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Performance & Closure: Project Performance, Evaluation & closure",
+      "hours": null,
+      "topics": [
+        "structure of Project Monitoring Information System",
+        "Project Control Process Monitoring Time performance through Gantt Chart",
+        "Types of Project Closure & Wrap-up closure Activities",
+        "Sustainable Project Management"
+      ],
+      "raw_text": "structure of Project Monitoring Information System, Project Control Process Monitoring Time performance through Gantt Chart, Types of Project Closure & Wrap-up closure Activities, Sustainable Project Management"
+    }
+  ]
+}

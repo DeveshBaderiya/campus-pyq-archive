@@ -1,0 +1,66 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "25CS60TP1379-2",
+  "course_name": "Information Retrieval",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Information Retrieval: The nature of structured and semi structured",
+      "hours": null,
+      "topics": [
+        "text, Inverted Index and Boolean Queries",
+        "Dictionary and Postings: Tokenization",
+        "Stemming",
+        "Stop words",
+        "Phrases",
+        "Index Optimization"
+      ],
+      "raw_text": "text, Inverted Index and Boolean Queries. Dictionary and Postings: Tokenization, Stemming, Stop words, Phrases, Index Optimization."
+    },
+    {
+      "unit_number": 2,
+      "title": "Dictionaries and Tolerant Retrieval:Wild Card Queries, Permuterm Index, Bigram",
+      "hours": null,
+      "topics": [
+        "Index, Spelling Correction, Edit Distance",
+        "Term Weighting and Vector Space Model: Term frequency and weighting",
+        "Vector Space model for scoring"
+      ],
+      "raw_text": "Index, Spelling Correction, Edit Distance. Term Weighting and Vector Space Model: Term frequency and weighting, Vector Space model for scoring."
+    },
+    {
+      "unit_number": 3,
+      "title": "Performance Evaluation: Precision, Recall, F-Measure, E-Measure, Normalized recall",
+      "hours": null,
+      "topics": [
+        "Latent Semantic Indexing: Eigenvectors",
+        "Singular Value Decomposition",
+        "Lower rank approximation"
+      ],
+      "raw_text": "Latent Semantic Indexing: Eigenvectors, Singular Value Decomposition, Lower rank approximation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Information Retrieval: Probability ranking principle, The Binary",
+      "hours": null,
+      "topics": [
+        "Independence Model, Bayesian Network for text retrieval",
+        "Text Classification: Introduction to text classification",
+        "Na\u00efve Bayes text classification",
+        "Vector space classification",
+        "Support Vector Machine"
+      ],
+      "raw_text": "Independence Model, Bayesian Network for text retrieval. Text Classification: Introduction to text classification, Na\u00efve Bayes text classification, Vector space classification, Support Vector Machine."
+    },
+    {
+      "unit_number": 5,
+      "title": "Web Information Retrieval: Introduction to web search basics, Web crawling and indexes,",
+      "hours": null,
+      "topics": [
+        "LinkAnalysis"
+      ],
+      "raw_text": "LinkAnalysis."
+    }
+  ]
+}

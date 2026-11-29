@@ -1,0 +1,81 @@
+{
+  "course_slug": "introductions-to-renewable-energy",
+  "course_code": "24EE07TH0309",
+  "course_name": "Introductions to Renewable Energy",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Global and National Energy Scenario",
+      "hours": 4,
+      "topics": [
+        "Over view of conventional & renewable energy sources",
+        "need",
+        "potential & development of renewable energy sources",
+        "Global and Indian Energy scenario",
+        "Energy for sustainable development",
+        "Global climate change",
+        "carbon credits and carbon footprint calculation",
+        "Sem Course Code Course Name L P C Continuous Assessment End Semester/ Internal evaluation Total Duration of End Semester (Hrs) III 24EE07TH0309 Introductions to Renewable Energy Sources 3 0 3 50 50 100 3 IV 24EE07TH0409 EV Architecture and Components 3 0 3 50 50 100 3 V 24EE07TH0509 Energy Storage Systems in E-Mobility 3 0 3 VII 24EE07TH0609 Autonomous Vehicle 3 0 3 50 50 100 3 TOTAL 12 00 12"
+      ],
+      "raw_text": "Over view of conventional & renewable energy sources, need, potential & development of renewable energy sources, Global and Indian Energy scenario, Energy for sustainable development, Global climate change, carbon credits and carbon footprint calculation. Sem Course Code Course Name L P C Continuous Assessment End Semester/ Internal evaluation Total Duration of End Semester (Hrs) III 24EE07TH0309 Introductions to Renewable Energy Sources 3 0 3 50 50 100 3 IV 24EE07TH0409 EV Architecture and Components 3 0 3 50 50 100 3 V 24EE07TH0509 Energy Storage Systems in E-Mobility 3 0 3 VII 24EE07TH0609 Autonomous Vehicle 3 0 3 50 50 100 3 TOTAL 12 00 12 Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Solar Energy",
+      "hours": 6,
+      "topics": [
+        "Global and Indian solar energy potential",
+        "Types of solar energy: Thermal and Photovoltaic",
+        "Basic principles of solar radiation",
+        "Solar constant",
+        "solar spectrum",
+        "Extraterrestrial and terrestrial radiation",
+        "Solar time",
+        "solar angle",
+        "sun-path diagrams",
+        "Tilt angle",
+        "tracking systems",
+        "Solar radiation data and modeling"
+      ],
+      "raw_text": "Global and Indian solar energy potential, Types of solar energy: Thermal and Photovoltaic, Basic principles of solar radiation, Solar constant, solar spectrum, Extraterrestrial and terrestrial radiation, Solar time, solar angle, sun-path diagrams, Tilt angle, tracking systems, Solar radiation data and modeling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Solar PV Fundaments Introduction to photovoltaic solar cell,",
+      "hours": null,
+      "topics": [
+        "characteristics and its connections",
+        "Concept of Maximum Power Point tracking",
+        "Different PV topologies"
+      ],
+      "raw_text": "characteristics and its connections, Concept of Maximum Power Point tracking, Different PV topologies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Wind Energy",
+      "hours": 6,
+      "topics": [
+        "Wind Energy Conversion",
+        "Potential",
+        "Nature of the wind",
+        "Types of wind turbines",
+        "Wind- Electric Generation"
+      ],
+      "raw_text": "Wind Energy Conversion, Potential, Nature of the wind, Types of wind turbines, Wind- Electric Generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Other Renewable Sources",
+      "hours": 8,
+      "topics": [
+        "Introduction to hydel-power generation",
+        "tidal energy",
+        "biomass energy",
+        "geothermal energy",
+        "Other renewable Energy Sources"
+      ],
+      "raw_text": "Introduction to hydel-power generation, tidal energy, biomass energy, geothermal energy, Other renewable Energy Sources"
+    }
+  ]
+}

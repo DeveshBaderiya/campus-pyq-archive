@@ -1,0 +1,79 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "CCT204",
+  "course_name": "Computer Networks",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\uf0b7 Data communication Components: Representation of data and its flow Networks,",
+      "hours": null,
+      "topics": [
+        "Various Connection Topology",
+        "Protocols and Standards",
+        "OSI model",
+        "Transmission Media",
+        "LAN: Wired LAN",
+        "Wireless LANs",
+        "Techniques for Bandwidth utilization: Multiplexing - Frequency division",
+        "Time division and Wave division"
+      ],
+      "raw_text": "Various Connection Topology, Protocols and Standards, OSI model, Transmission Media, LAN: Wired LAN, Wireless LANs, Techniques for Bandwidth utilization: Multiplexing - Frequency division, Time division and Wave division"
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7 Data Link Layer: Error Detection and Error Correction - Fundamentals, Block",
+      "hours": null,
+      "topics": [
+        "coding, Hamming Distance, CRC",
+        "Flow Control and Error control protocols - Stop and Wait",
+        "Go back \u2013 N ARQ",
+        "Selective Repeat ARQ"
+      ],
+      "raw_text": "coding, Hamming Distance, CRC; Flow Control and Error control protocols - Stop and Wait, Go back \u2013 N ARQ, Selective Repeat ARQ."
+    },
+    {
+      "unit_number": 3,
+      "title": "\uf0b7 Medium Access Sub Layer: Switching, Random Access, Multiple access protocols",
+      "hours": null,
+      "topics": [
+        "Pure ALOHA, Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols"
+      ],
+      "raw_text": "- Pure ALOHA, Slotted ALOHA, CSMA/CD, CDMA/CA, IEEE 802 standard protocols."
+    },
+    {
+      "unit_number": 4,
+      "title": "\uf0b7 Network Layer: Internet Protocol (IP) \u2013 Logical Addressing: IPV4, IPV6; Address",
+      "hours": null,
+      "topics": [
+        "mapping: ARP, RARP, BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols"
+      ],
+      "raw_text": "mapping: ARP, RARP, BOOTP and DHCP\u2013Delivery, Forwarding and Unicast Routing protocols."
+    },
+    {
+      "unit_number": 5,
+      "title": "\uf0b7 Transport Layer: Elements of Transport protocols: Addressing, Connection",
+      "hours": null,
+      "topics": [
+        "establishment",
+        "\uf0b7 Connection release",
+        "Crash recovery",
+        "User Datagram Protocol (UDP",
+        "Transmission Control Protocol \uf0b7 (TCP",
+        "TCP Congestion Control",
+        "Quality of Service",
+        "QoS improving techniques: Leaky Bucket and \uf0b7 Token Bucket algorithm"
+      ],
+      "raw_text": "establishment, \uf0b7 Connection release, Crash recovery, User Datagram Protocol (UDP), Transmission Control Protocol \uf0b7 (TCP), TCP Congestion Control; Quality of Service, QoS improving techniques: Leaky Bucket and \uf0b7 Token Bucket algorithm."
+    },
+    {
+      "unit_number": 6,
+      "title": "\uf0b7 Application Layer: Domain Name Space (DNS), DDNS, TELNET, EMAIL, File",
+      "hours": null,
+      "topics": [
+        "Transfer Protocol (FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls"
+      ],
+      "raw_text": "Transfer Protocol (FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls"
+    }
+  ]
+}

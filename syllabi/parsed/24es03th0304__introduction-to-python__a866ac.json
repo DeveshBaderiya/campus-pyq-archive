@@ -1,0 +1,111 @@
+{
+  "course_slug": "introduction-to-python",
+  "course_code": "24ES03TH0304",
+  "course_name": "Introduction to Python",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Python Basics and Fundamentals",
+      "hours": null,
+      "topics": [
+        "This unit introduces students to the Python programming environment",
+        "including installation of Python and the use of integrated development environments (IDEs) such as IDLE or Visual Studio Code",
+        "Students will learn about the basic syntax of Python",
+        "keywords",
+        "identifiers",
+        "and how to write simple Python programs",
+        "The unit also covers variables",
+        "data types",
+        "type casting",
+        "input and output functions",
+        "and the use of basic arithmetic and logical operators"
+      ],
+      "raw_text": "This unit introduces students to the Python programming environment, including installation of Python and the use of integrated development environments (IDEs) such as IDLE or Visual Studio Code. Students will learn about the basic syntax of Python, keywords, identifiers, and how to write simple Python programs. The unit also covers variables, data types, type casting, input and output functions, and the use of basic arithmetic and logical operators."
+    },
+    {
+      "unit_number": 2,
+      "title": "Control Structures",
+      "hours": null,
+      "topics": [
+        "This unit focuses on the fundamental control flow mechanisms in Python",
+        "Students will learn how to use conditional statements such as if",
+        "elif",
+        "and else to make decisions within programs",
+        "Additionally",
+        "the unit introduces loop structures including for and while loops",
+        "loop control statements like break",
+        "continue",
+        "and pass",
+        "and how these constructs are used to implement iteration and repetitive tasks"
+      ],
+      "raw_text": "This unit focuses on the fundamental control flow mechanisms in Python. Students will learn how to use conditional statements such as if, elif, and else to make decisions within programs. Additionally, the unit introduces loop structures including for and while loops, loop control statements like break, continue, and pass, and how these constructs are used to implement iteration and repetitive tasks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Functions and Modular Programming",
+      "hours": null,
+      "topics": [
+        "In this unit",
+        "students will understand the concept of modular programming using functions",
+        "They will learn how to define and call functions",
+        "use parameters and return values",
+        "and understand variable scope (local and global variables",
+        "The unit emphasizes the importance of writing reusable and organized code through the creation of user-defined functions"
+      ],
+      "raw_text": "In this unit, students will understand the concept of modular programming using functions. They will learn how to define and call functions, use parameters and return values, and understand variable scope (local and global variables). The unit emphasizes the importance of writing reusable and organized code through the creation of user-defined functions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Structures \u2013 Strings, Lists, Tuples, Dictionaries, and Sets",
+      "hours": null,
+      "topics": [
+        "This unit covers the built-in data structures in Python",
+        "including strings and their manipulation using built-in methods",
+        "as well as lists",
+        "tuples",
+        "dictionaries",
+        "and sets",
+        "Students will learn how to create",
+        "access",
+        "modify",
+        "and iterate through these data structures",
+        "Emphasis is placed on using appropriate data types for solving computational problems efficiently"
+      ],
+      "raw_text": "This unit covers the built-in data structures in Python, including strings and their manipulation using built-in methods, as well as lists, tuples, dictionaries, and sets. Students will learn how to create, access, modify, and iterate through these data structures. Emphasis is placed on using appropriate data types for solving computational problems efficiently."
+    },
+    {
+      "unit_number": 5,
+      "title": "File Handling and Exception Management",
+      "hours": null,
+      "topics": [
+        "Students will be introduced to file operations in Python",
+        "including reading from and writing to text files",
+        "and working with structured data in formats like CSV",
+        "The unit also explores exception handling techniques using try",
+        "except",
+        "finally",
+        "and raise",
+        "helping students write more robust and error-resilient programs"
+      ],
+      "raw_text": "Students will be introduced to file operations in Python, including reading from and writing to text files, and working with structured data in formats like CSV. The unit also explores exception handling techniques using try, except, finally, and raise, helping students write more robust and error-resilient programs."
+    },
+    {
+      "unit_number": 6,
+      "title": "Libraries, Data Handling, and Project Development",
+      "hours": null,
+      "topics": [
+        "In the final unit",
+        "students are introduced to the use of Python libraries such as math",
+        "random",
+        "and datetime",
+        "followed by a basic introduction to numpy and pandas for simple data handling tasks",
+        "The unit concludes with Page 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design",
+        "implement",
+        "and demonstrate complete Python applications",
+        "Semester III"
+      ],
+      "raw_text": "In the final unit, students are introduced to the use of Python libraries such as math, random, and datetime, followed by a basic introduction to numpy and pandas for simple data handling tasks. The unit concludes with Page 54 of 65 the development of mini projects where students apply the knowledge and skills gained from previous units to design, implement, and demonstrate complete Python applications. Semester III"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "course_slug": "data-storage-and-network-in-cloud",
+  "course_code": "25CS01TP0604-01",
+  "course_name": "Data Storage and Network in cloud",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Storage",
+      "hours": null,
+      "topics": [
+        "Concepts in Cloud Storage",
+        "Types of Storage: Object Storage",
+        "Block Storage",
+        "File Storage",
+        "Differences among the different types of storage"
+      ],
+      "raw_text": "Concepts in Cloud Storage, Types of Storage: Object Storage, Block Storage, File Storage, Differences among the different types of storage."
+    },
+    {
+      "unit_number": 2,
+      "title": "Storage Services in AWS",
+      "hours": null,
+      "topics": [
+        "Simple Storage Service (S3",
+        "Elastic Block Store (EBS",
+        "Elastic File Store (EFS",
+        "FSX",
+        "FSX Lustre",
+        "AWS Snowball",
+        "Snowmobile etc",
+        "Features of different storage services in AWS",
+        "perform various operations through the different storage services in AWS"
+      ],
+      "raw_text": "Simple Storage Service (S3), Elastic Block Store (EBS), Elastic File Store (EFS), FSX, FSX Lustre, AWS Snowball, Snowmobile etc., Features of different storage services in AWS, perform various operations through the different storage services in AWS."
+    },
+    {
+      "unit_number": 3,
+      "title": "Storage Services in Ms Azure",
+      "hours": null,
+      "topics": [
+        "Binary Large Objects (Blobs), Block Blob, Page Blob, Append Blob",
+        "Azure Disks",
+        "Azure File Share etc",
+        "Features of different storage services in Azure",
+        "perform various operations through the different storage services in Azure"
+      ],
+      "raw_text": "Binary Large Objects (Blobs), Block Blob, Page Blob, Append Blob; Azure Disks, Azure File Share etc., Features of different storage services in Azure, perform various operations through the different storage services in Azure."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Networks in Cloud",
+      "hours": null,
+      "topics": [
+        "Designing the Networks in On Premises environment",
+        "Concept of CIDR blocks",
+        "Subnet Masks etc",
+        "Designing the Networks in Cloud environment",
+        "Designing a custom Virtual Private Cloud (VPC) in AWS",
+        "Designing a custom Virtual Network in Ms Azure"
+      ],
+      "raw_text": "Designing the Networks in On Premises environment, Concept of CIDR blocks, Subnet Masks etc. Designing the Networks in Cloud environment, Designing a custom Virtual Private Cloud (VPC) in AWS, Designing a custom Virtual Network in Ms Azure."
+    },
+    {
+      "unit_number": 5,
+      "title": "Virtual Private Cloud (VPC) in AWS and Virtual Networks in Ms Azure",
+      "hours": null,
+      "topics": [
+        "Introduction to VPC",
+        "Features of default and custom VPC",
+        "Subnets",
+        "Creating a VPC along with multiple Subnets",
+        "Route Tables",
+        "Internet Gateway",
+        "NAT Gateway",
+        "NAT Instances etc",
+        "Concept on Public and Private subnets",
+        "VPC Peering",
+        "Introduction to VNET",
+        "Features of default and custom VNETs",
+        "Creating a VNET along with multiple Subnets",
+        "VNET Peering",
+        "VPN Gateway"
+      ],
+      "raw_text": "Introduction to VPC, Features of default and custom VPC, Subnets, Creating a VPC along with multiple Subnets, Route Tables, Internet Gateway, NAT Gateway, NAT Instances etc., Concept on Public and Private subnets, VPC Peering. Introduction to VNET, Features of default and custom VNETs, Subnets, Creating a VNET along with multiple Subnets, VNET Peering, VPN Gateway."
+    }
+  ]
+}

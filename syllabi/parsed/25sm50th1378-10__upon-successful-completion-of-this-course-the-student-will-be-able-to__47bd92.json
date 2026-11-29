@@ -1,0 +1,60 @@
+{
+  "course_slug": "upon-successful-completion-of-this-course-the-student-will-be-able-to",
+  "course_code": "25SM50TH1378-10",
+  "course_name": "Upon Successful completion of this course, the student will be able to \u2013",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Introduction to OD : Definition, growth & relevance of OD,",
+      "hours": null,
+      "topics": [
+        "history of OD",
+        "nature of planned change",
+        "lewin's force field model",
+        "action research model",
+        "positive model & general model of planned change"
+      ],
+      "raw_text": "history of OD, nature of planned change, lewin's force field model, action research model, positive model & general model of planned change."
+    },
+    {
+      "unit_number": 2,
+      "title": "OD process : entering & contracting, diagnosing organization, open",
+      "hours": null,
+      "topics": [
+        "system diagnostic model",
+        "collecting & analyzing information",
+        "diagnosing information",
+        "designing interventions"
+      ],
+      "raw_text": "system diagnostic model, collecting & analyzing information, diagnosing information, designing interventions."
+    },
+    {
+      "unit_number": 3,
+      "title": "Interventions I - Human process interventions, organization process",
+      "hours": null,
+      "topics": [
+        "interventions"
+      ],
+      "raw_text": "interventions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interventions II - Restructuring organization, Employee Involvement, Work",
+      "hours": null,
+      "topics": [
+        "Design"
+      ],
+      "raw_text": "Design."
+    },
+    {
+      "unit_number": 5,
+      "title": "Interventions III - Human resource management interventions, strategic",
+      "hours": null,
+      "topics": [
+        "change interventions"
+      ],
+      "raw_text": "change interventions."
+    }
+  ]
+}

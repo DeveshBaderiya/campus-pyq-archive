@@ -1,0 +1,100 @@
+{
+  "course_slug": "ect2990",
+  "course_code": "ECT2990",
+  "course_name": "ECT2990",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Telecommunication Engineering",
+      "hours": null,
+      "topics": [
+        "Definition of Telecommunication",
+        "Examples of telecommunications and evolution",
+        "various types of telecommunication systems such as telephone network",
+        "Radio broadcasting system",
+        "Computer networks",
+        "Internet etc",
+        "General Block schematic of communication system",
+        "Communication channels",
+        "Analog versus digital communication systems",
+        "Need of modulation",
+        "Types of analog modulation such as AM and FM",
+        "Types of digital modulation such as Pulse code modulation",
+        "delta modulation",
+        "Continuous wave modulation such as ASK",
+        "FSK",
+        "PSK"
+      ],
+      "raw_text": "Definition of Telecommunication, Examples of telecommunications and evolution, various types of telecommunication systems such as telephone network, Radio broadcasting system, Computer networks, Internet etc., General Block schematic of communication system, Communication channels, Analog versus digital communication systems, Need of modulation, Types of analog modulation such as AM and FM, Types of digital modulation such as Pulse code modulation, delta modulation, Continuous wave modulation such as ASK, FSK, PSK."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Optical Fiber Communication",
+      "hours": null,
+      "topics": [
+        "Use of optical fiber in communication",
+        "Principle and working of OFC system",
+        "Block diagram",
+        "Types of optical fibers",
+        "various elements required in designing OFC system",
+        "Applications such as long distance transmission links",
+        "Computer communication networks etc"
+      ],
+      "raw_text": "Use of optical fiber in communication, Principle and working of OFC system, Block diagram, Types of optical fibers, various elements required in designing OFC system, Applications such as long distance transmission links, Computer communication networks etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Satellite Communication",
+      "hours": null,
+      "topics": [
+        "Use of satellite in telecommunications",
+        "Launching of Satellite from earth station",
+        "Types of satellite orbits",
+        "Classification of satellite according to applications",
+        "Satellite communication link block diagram",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 102"
+      ],
+      "raw_text": "Use of satellite in telecommunications, Launching of Satellite from earth station, Types of satellite orbits, Classification of satellite according to applications, Satellite communication link block diagram. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 102"
+    },
+    {
+      "unit_number": 4,
+      "title": "Concepts in Wireless communications",
+      "hours": null,
+      "topics": [
+        "Wireless Standards: Overview of 2G and 3G",
+        "4G cellular standards",
+        "Multiple access schemes-FDMA",
+        "TDMA",
+        "CDMA and OFDM",
+        "Modulation schemes \u2013 BPSK",
+        "QPSK",
+        "GSM, Wi-Fi & Wi-Max, Bluetooth"
+      ],
+      "raw_text": "Wireless Standards: Overview of 2G and 3G, 4G cellular standards, Multiple access schemes-FDMA, TDMA, CDMA and OFDM, Modulation schemes \u2013 BPSK, QPSK. GSM, Wi-Fi & Wi-Max, Bluetooth,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Basics of Mobile Communication",
+      "hours": null,
+      "topics": [
+        "Cellular concepts- Cell structure",
+        "frequency reuse",
+        "cell splitting",
+        "channel assignment",
+        "handoff",
+        "interference",
+        "capacity",
+        "power control",
+        "Signal propagation-Propagation mechanism- reflection",
+        "refraction",
+        "diffraction and scattering",
+        "large scale signal propagation",
+        "Antennas for mobile terminal- monopole antennas",
+        "base station antennas and arrays"
+      ],
+      "raw_text": "Cellular concepts- Cell structure, frequency reuse, cell splitting, channel assignment, handoff, interference, capacity, power control; Signal propagation-Propagation mechanism- reflection, refraction, diffraction and scattering, large scale signal propagation, Antennas for mobile terminal- monopole antennas, base station antennas and arrays."
+    }
+  ]
+}

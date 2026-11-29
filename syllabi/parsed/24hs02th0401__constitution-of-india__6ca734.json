@@ -1,0 +1,65 @@
+{
+  "course_slug": "constitution-of-india",
+  "course_code": "24HS02TH0401",
+  "course_name": "Constitution of India",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to the Constitution",
+      "hours": 4,
+      "topics": [
+        "Meaning of the constitution law and constitutionalism Historical perspective of the Constitution of India Salient features and characteristics of the Constitution of India"
+      ],
+      "raw_text": "Meaning of the constitution law and constitutionalism Historical perspective of the Constitution of India Salient features and characteristics of the Constitution of India."
+    },
+    {
+      "unit_number": 2,
+      "title": "Constitutional Rights and Duties",
+      "hours": 4,
+      "topics": [
+        "Scheme of the Fundamental Rights The scheme of the Fundamental Duties and its legal status The Directive Principles of State Policy \u2013Its importance and implementation"
+      ],
+      "raw_text": "Scheme of the Fundamental Rights The scheme of the Fundamental Duties and its legal status The Directive Principles of State Policy \u2013Its importance and implementation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Federalism in Indian Constitution",
+      "hours": 8,
+      "topics": [
+        "Federal structure and distribution of legislative and financial powers between the Union and the States",
+        "Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of India",
+        "Emergency Provisions: National Emergency",
+        "President Rule",
+        "Financial Emergency Union Executive: structure",
+        "functions",
+        "Judiciary: Structure",
+        "role with special reference to PIL",
+        "writ petitions",
+        "strengthening of democracy & social Justice"
+      ],
+      "raw_text": "Federal structure and distribution of legislative and financial powers between the Union and the States. Parliamentary Form of Government in India \u2013 The constitution powers and status of the President of India. Emergency Provisions: National Emergency, President Rule, Financial Emergency Union Executive: structure, functions. Judiciary: Structure, role with special reference to PIL, writ petitions, strengthening of democracy & social Justice."
+    },
+    {
+      "unit_number": 4,
+      "title": "Amendments and their procedure in the Constitution",
+      "hours": 6,
+      "topics": [
+        "Amendment of the Constitutional Powers and Procedure",
+        "Major and latest amendments in the constitution based on case laws (any 10 amendments can be taken for the discussion"
+      ],
+      "raw_text": "Amendment of the Constitutional Powers and Procedure. Major and latest amendments in the constitution based on case laws (any 10 amendments can be taken for the discussion). Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Bureaucracy and Local Self-governance",
+      "hours": 4,
+      "topics": [
+        "Local Self Government \u2013 Constitutional Scheme in India Provisions of civil services: Characteristics",
+        "functions",
+        "merits and demerits"
+      ],
+      "raw_text": "Local Self Government \u2013 Constitutional Scheme in India Provisions of civil services: Characteristics, functions, merits and demerits"
+    }
+  ]
+}

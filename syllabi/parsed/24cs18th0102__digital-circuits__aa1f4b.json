@@ -1,0 +1,105 @@
+{
+  "course_slug": "digital-circuits",
+  "course_code": "24CS18TH0102",
+  "course_name": "Digital Circuits",
+  "source_file": "2024-2028-BCA-Course-Book_07.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of number Systems and operations",
+      "hours": null,
+      "topics": [
+        "Introduction to digital systems and their applications",
+        "number systems (binary, decimal, octal, hexadecimal",
+        "Binary Codes: BCD",
+        "Excess-3",
+        "Gray",
+        "Arithmetic Operations",
+        "Signed Number Representation"
+      ],
+      "raw_text": "Introduction to digital systems and their applications, number systems (binary, decimal, octal, hexadecimal), Binary Codes: BCD, Excess-3, Gray, Arithmetic Operations, Signed Number Representation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Minimization Techniques and Switching Circuits",
+      "hours": null,
+      "topics": [
+        "Boolean Algebra",
+        "Boolean Algebraic Theorems",
+        "Representation of Boolean functions",
+        "Logic simplification techniques: Karnaugh maps up to five variables",
+        "Quine-McCluskey method",
+        "Map manipulation-essential prime implicants",
+        "non-essential prime implicants",
+        "Basic, Universal and Special Purpose Gates, Realization of logic using universal gates"
+      ],
+      "raw_text": "Boolean Algebra, Boolean Algebraic Theorems, Representation of Boolean functions, Logic simplification techniques: Karnaugh maps up to five variables, Quine-McCluskey method, Map manipulation-essential prime implicants, non-essential prime implicants. Basic, Universal and Special Purpose Gates, Realization of logic using universal gates."
+    },
+    {
+      "unit_number": 3,
+      "title": "Combinational Logic Circuits",
+      "hours": null,
+      "topics": [
+        "Design Procedure of Combinational Circuit",
+        "Arithmetic Circuits: Adder (Half, Full, Parallel, Carry look-ahead, Serial, BCD, Excess-3",
+        "Subtractor",
+        "Non-Arithmetic Circuits: Code Converter",
+        "Magnitude Comparator",
+        "Multiplexer",
+        "Decoder",
+        "De-Multiplexer",
+        "Encoder",
+        "Parity Generators/Checkers",
+        "Hazards"
+      ],
+      "raw_text": "Design Procedure of Combinational Circuit, Arithmetic Circuits: Adder (Half, Full, Parallel, Carry look-ahead, Serial, BCD, Excess-3), Subtractor, Non-Arithmetic Circuits: Code Converter, Magnitude Comparator, Multiplexer, Decoder, De-Multiplexer, Encoder, Parity Generators/Checkers, Hazards."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuit-I",
+      "hours": null,
+      "topics": [
+        "Latches and flip-flops: Triggering",
+        "SR-latch",
+        "D and T Flip Flop",
+        "Race Around Condition: Master Slave Flip-flop",
+        "Conversion of FFs",
+        "Analysis \u2013Setup Time",
+        "Hold Time",
+        "Characteristics equations",
+        "State table",
+        "Excitation table",
+        "Introduction to memory: Radom access memory",
+        "Read only memory",
+        "Programmable Logic Devices"
+      ],
+      "raw_text": "Latches and flip-flops: Triggering, SR-latch, JK, D and T Flip Flop, Race Around Condition: Master Slave Flip-flop, Conversion of FFs, Analysis \u2013Setup Time, Hold Time, Characteristics equations, State table, Excitation table, Introduction to memory: Radom access memory, Read only memory, Programmable Logic Devices."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequential Circuit-II",
+      "hours": null,
+      "topics": [
+        "Asynchronous/ripple counter",
+        "synchronous counter",
+        "Synchronous counter Design",
+        "State diagram and State table",
+        "Shift registers and applications",
+        "Mealey & Moore Finite State Machines"
+      ],
+      "raw_text": "Asynchronous/ripple counter, synchronous counter, Synchronous counter Design, State diagram and State table, Shift registers and applications, Mealey & Moore Finite State Machines."
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamentals of 8085 Microprocessor",
+      "hours": null,
+      "topics": [
+        "Microprocessor Architecture",
+        "Addressing Modes",
+        "Instruction set",
+        "Assembly language programming"
+      ],
+      "raw_text": "Microprocessor Architecture, Addressing Modes, Instruction set, Assembly language programming."
+    }
+  ]
+}

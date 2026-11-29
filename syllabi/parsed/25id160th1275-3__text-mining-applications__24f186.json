@@ -1,0 +1,60 @@
+{
+  "course_slug": "text-mining-applications",
+  "course_code": "25ID160TH1275-3",
+  "course_name": "Text Mining Applications",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Text mining and text pre-processing. Web Crawler to collect data, unique words",
+      "hours": null,
+      "topics": [
+        "and counts",
+        "Handling numbers",
+        "Punctuation",
+        "stop words",
+        "incorrect spelling",
+        "Lemmatization and Term-Documentation computation"
+      ],
+      "raw_text": "and counts. Handling numbers, Punctuation, stop words, incorrect spelling, Lemmatization and Term-Documentation computation"
+    },
+    {
+      "unit_number": 2,
+      "title": "Unstructured vs semi-structured data, Fundamentals of Information retrieval",
+      "hours": null,
+      "topics": [
+        "Properties of words, Vector Space models, Similarity measures"
+      ],
+      "raw_text": "Properties of words, Vector Space models, Similarity measures"
+    },
+    {
+      "unit_number": 3,
+      "title": "Low-level processes (Sentence splitting, Tokenization, Part of speech Tagging, Stemming,",
+      "hours": null,
+      "topics": [
+        "Chunking"
+      ],
+      "raw_text": "Chunking)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Text Classification and feature selection, Application using Na\u00efve Bayes classifier for text",
+      "hours": null,
+      "topics": [
+        "Classification"
+      ],
+      "raw_text": "Classification"
+    },
+    {
+      "unit_number": 5,
+      "title": "Evaluation systems on the accuracy of text mining",
+      "hours": null,
+      "topics": [
+        "Application of Sentimental Analysis and Natural Language Analysis Recommended on line book materials",
+        "1. http://hadoop.apache.org 2. http://spark.apache.org 3. http://graphlab.org/projects/index.html SYLLABUS OF SEMESTER - III",
+        "MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning"
+      ],
+      "raw_text": "Application of Sentimental Analysis and Natural Language Analysis Recommended on line book materials; 1. http://hadoop.apache.org 2. http://spark.apache.org 3. http://graphlab.org/projects/index.html SYLLABUS OF SEMESTER - III, MCA (MASTER OF COMPUTER APPLICATIONS) (Artificial Intelligence and Machine Learning)"
+    }
+  ]
+}

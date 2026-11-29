@@ -1,0 +1,77 @@
+{
+  "course_slug": "cloud-security",
+  "course_code": "24CS18TP0803-1",
+  "course_name": "Cloud Security",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Cloud Computing: Introduction, Definitions and Characteristics, Cloud Service",
+      "hours": null,
+      "topics": [
+        "Models, Cloud Deployment Models, Cloud Service Platforms, Challenges Ahead",
+        "Introduction to Cloud Security: Introduction",
+        "Cloud Security Concepts",
+        "CSA Cloud ReferenceModel",
+        "NIST Cloud Reference Model"
+      ],
+      "raw_text": "Models, Cloud Deployment Models, Cloud Service Platforms, Challenges Ahead. Introduction to Cloud Security: Introduction, Cloud Security Concepts, CSA Cloud ReferenceModel, NIST Cloud Reference Model, NIST Cloud Reference Model."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Security and Privacy Issues: Introduction, Cloud Security Goals/Concepts, Cloud",
+      "hours": null,
+      "topics": [
+        "Security Issues, Security Requirements for Privacy, Privacy Issues in Cloud",
+        "Infrastructure Security: The Network Level",
+        "the Host Level",
+        "the Application Level",
+        "SaaS Application Security",
+        "PaaS Application Security",
+        "IaaS Application Security"
+      ],
+      "raw_text": "Security Issues, Security Requirements for Privacy, Privacy Issues in Cloud. Infrastructure Security: The Network Level, the Host Level, the Application Level, SaaS Application Security, PaaS Application Security, IaaS Application Security."
+    },
+    {
+      "unit_number": 3,
+      "title": "Threat Model and Cloud Attacks: Introduction, Threat Model- Type of attack entities, Attack",
+      "hours": null,
+      "topics": [
+        "surfaces with attack scenarios",
+        "A Taxonomy of Attacks",
+        "Attack Tools-Network-level attack tools",
+        "VM- level attack tools",
+        "VMM attack tools",
+        "Security Tools",
+        "VMM security tools"
+      ],
+      "raw_text": "surfaces with attack scenarios, A Taxonomy of Attacks, Attack Tools-Network-level attack tools, VM- level attack tools, VMM attack tools, Security Tools, VMM security tools."
+    },
+    {
+      "unit_number": 4,
+      "title": "Information Security Basic Concepts, an Example of a Security Attack, Cloud Software",
+      "hours": null,
+      "topics": [
+        "Security Requirements, Rising Security Threats",
+        "Data Security and Storage: Aspects of Data Security",
+        "Data Security Mitigation",
+        "Provider Data and Its Security",
+        "UNIT \u2013 V Evolution of Security Considerations",
+        "Security Concerns of Cloud Operating Models",
+        "Identity Authentication",
+        "Secure Transmissions",
+        "Secure Storage and Computation",
+        "Security Using Encryption Keys",
+        "Challenges of Using Standard Security Algorithms",
+        "Variations and Special Cases for Security Issues with Cloud Computing",
+        "Side Channel Security Attacks in the Cloud Security Management in the Cloud- Security Management Standards",
+        "Availability Management",
+        "Access Control",
+        "Security Vulnerability",
+        "Patch",
+        "and Configuration Management"
+      ],
+      "raw_text": "Security Requirements, Rising Security Threats. Data Security and Storage: Aspects of Data Security, Data Security Mitigation, Provider Data and Its Security. UNIT \u2013 V Evolution of Security Considerations, Security Concerns of Cloud Operating Models, Identity Authentication, Secure Transmissions, Secure Storage and Computation, Security Using Encryption Keys, Challenges of Using Standard Security Algorithms, Variations and Special Cases for Security Issues with Cloud Computing, Side Channel Security Attacks in the Cloud Security Management in the Cloud- Security Management Standards, Availability Management, Access Control, Security Vulnerability, Patch, and Configuration Management ."
+    }
+  ]
+}

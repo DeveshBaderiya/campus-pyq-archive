@@ -1,0 +1,98 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET462-1",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Productivity& Work Study : Concept and objectives of Productivity, Types of Productivity, factors",
+      "hours": null,
+      "topics": [
+        "affecting Productivity",
+        "Tools & Techniques for Productivity Improvement, Measurement of Productivity",
+        "Omax Model",
+        "Concept of work content",
+        "reasons for excess work content",
+        "Work study and Method study: Definitions",
+        "objectives",
+        "steps in method study",
+        "process charts",
+        "string diagram",
+        "motion study",
+        "micro motion study",
+        "SIMO Chart"
+      ],
+      "raw_text": "affecting Productivity. Tools & Techniques for Productivity Improvement, Measurement of Productivity. Omax Model. Concept of work content, reasons for excess work content, Work study and Method study: Definitions, objectives, steps in method study, process charts, string diagram, motion study, micro motion study, SIMO Chart."
+    },
+    {
+      "unit_number": 2,
+      "title": "Work Measurement : Techniques of Work Measurement including Estimating, Stopwatch Time Study,",
+      "hours": null,
+      "topics": [
+        "Predetermined Time Standards, Synthetic Estimates of Work Times, MOST, Activity Sampling",
+        "Computation of Standard Time",
+        "Performance Rating",
+        "Allowances",
+        "Need for Allowances",
+        "Types of Allowances. 215 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Predetermined Time Standards, Synthetic Estimates of Work Times, MOST, Activity Sampling. Computation of Standard Time, Performance Rating, Allowances, Need for Allowances, Types of Allowances. 215 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 3,
+      "title": "Ergonomics : Objectives, Human factors in Engg. Man machine system, Display design, design controls",
+      "hours": null,
+      "topics": [
+        "Principles of motion economy, work place design",
+        "Human factors in Mechanization, Automation and Automated Systems, Anthropometry"
+      ],
+      "raw_text": "Principles of motion economy, work place design. Human factors in Mechanization, Automation and Automated Systems, Anthropometry."
+    },
+    {
+      "unit_number": 4,
+      "title": "Plant layout & Material Handling : Objectives, Principles, Types of plant layout, Material handling,",
+      "hours": null,
+      "topics": [
+        "Objectives",
+        "Principles and selection of material handling equipments",
+        "Unit load concept",
+        "material flow pattern",
+        "Materials management",
+        "Introduction to Supply chain management"
+      ],
+      "raw_text": "Objectives, Principles and selection of material handling equipments, Unit load concept, material flow pattern. Materials management. Introduction to Supply chain management"
+    },
+    {
+      "unit_number": 5,
+      "title": "Techniques for Improving Organisational performance : Value Analysis and Value Engineering",
+      "hours": null,
+      "topics": [
+        "Introduction to 5S",
+        "Kaizen",
+        "Quality Circles",
+        "Quality Function Deployment",
+        "SMED",
+        "Lean manufacturing",
+        "Kanban"
+      ],
+      "raw_text": "Introduction to 5S, Kaizen., Quality Circles, Quality Function Deployment, SMED, Lean manufacturing, Kanban,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Maintenance Management : Objectives, Types of maintenance, preventive, predictive, break down",
+      "hours": null,
+      "topics": [
+        "maintenance",
+        "Reliability and maintainability analysis Failure data analysis",
+        "reliability",
+        "MTBT",
+        "MTTR",
+        "Bath tub curve",
+        "series parallel and stand by system.TPM"
+      ],
+      "raw_text": "maintenance. Reliability and maintainability analysis Failure data analysis, reliability, MTBT, MTTR, Bath tub curve, series parallel and stand by system.TPM"
+    }
+  ]
+}

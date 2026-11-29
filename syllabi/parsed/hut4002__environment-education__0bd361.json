@@ -1,0 +1,132 @@
+{
+  "course_slug": "environment-education",
+  "course_code": "HUT4002",
+  "course_name": "Environment Education",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Humans and the Environment",
+      "hours": null,
+      "topics": [
+        "Great ancient civilizations and the environment",
+        "Indic Knowledge and Culture of sustainability",
+        "Middle Ages and Renaissance",
+        "Industrial revolution and its impact on the environment",
+        "Population growth and natural resource exploitation",
+        "Global environmental change",
+        "emergence of environmentalism"
+      ],
+      "raw_text": "Great ancient civilizations and the environment, Indic Knowledge and Culture of sustainability; Middle Ages and Renaissance; Industrial revolution and its impact on the environment; Population growth and natural resource exploitation; Global environmental change; emergence of environmentalism"
+    },
+    {
+      "unit_number": 2,
+      "title": "Natural Resources and Sustainable Development",
+      "hours": null,
+      "topics": [
+        "Definition of resource",
+        "Classification of natural resources Water resources",
+        "Soil and mineral resources",
+        "Energy resources",
+        "Sustainable Development Goals (SDGs"
+      ],
+      "raw_text": "Definition of resource; Classification of natural resources Water resources; Soil and mineral resources; Energy resources; Sustainable Development Goals (SDGs)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Environmental Issues: Local, Regional and Global",
+      "hours": null,
+      "topics": [
+        "Environmental issues and scales",
+        "Pollution",
+        "Land use and Land cover change",
+        "Global change",
+        "case studies/field visit"
+      ],
+      "raw_text": "Environmental issues and scales, Pollution, Land use and Land cover change, Global change, case studies/field visit"
+    },
+    {
+      "unit_number": 4,
+      "title": "Conservation of Biodiversity and Ecosystems",
+      "hours": null,
+      "topics": [
+        "Biodiversity and its distribution \u2013 India and the world",
+        "Ecosystems and ecosystem services, Threats to biodiversity and ecosystems",
+        "Major conservation policies and practises, case studies/field visit"
+      ],
+      "raw_text": "Biodiversity and its distribution \u2013 India and the world; Ecosystems and ecosystem services, Threats to biodiversity and ecosystems; Major conservation policies and practises, case studies/field visit"
+    },
+    {
+      "unit_number": 5,
+      "title": "Environmental Management",
+      "hours": null,
+      "topics": [
+        "Introduction to environmental laws and regulation",
+        "Concept of Circular Economy",
+        "Life cycle analysis",
+        "Cost-benefit analysis",
+        "Environmental audit and impact assessment",
+        "Concept of 3R (Reduce, Recycle and Reuse) and sustainability",
+        "Ecolabeling /Ecomark scheme, case studies/field visit",
+        "Books 1",
+        "Fisher",
+        "Michael H. (2018) An Environmental History of India- From Earliest Times to the Twenty-First Century",
+        "Cambridge University Press. 2",
+        "Headrick",
+        "Daniel R. (2020) Humans versus Nature- A Global Environmental History",
+        "Oxford University Press. 3",
+        "Simmons, I",
+        "G. (2008",
+        "Global Environmental History: 10,000 BC to AD 2000",
+        "Edinburgh University Press 4",
+        "Singh, J.S., Singh, S.P. &amp",
+        "Gupta, S.R. 2006",
+        "Ecology, Environment and Resource Conservation",
+        "Anamaya Publications https://sdgs.un.org/goals 5",
+        "Harris, Frances (2012) Global Environmental Issues, 2nd Edition",
+        "Wiley- Blackwell. 6",
+        "Rajagopalan, R. (2011",
+        "Environmental Studies: From Crisis to Cure",
+        "India: Oxford University Press. 7",
+        "Krishnamurthy, K.V. (2003) Textbook of Biodiversity, Science Publishers, Plymouth, UK 8",
+        "Singh",
+        "Kartar and Anil Shishodia (2007) \u2018Environmental Economics: Theory and Applications\u201d",
+        "Sage",
+        "Karpagam",
+        "M (2019) Environmental Economics: A textbook, Sterling 10",
+        "J\u00f8rgensen",
+        "Sven Marques",
+        "Erik Jo\u00e3o Carlos and Nielsen",
+        "S\u00f8ren Nors (2016) Integrated Environmental Management",
+        "A transdisciplinary Approach",
+        "CRC Press. 11",
+        "Theodore, M",
+        "K. and Theodore, Louis (2021) Introduction to Environmental Management, 2ndEdition",
+        "CRC Press. 12",
+        "Barrow, C",
+        "J. (1999",
+        "Environmental management: Principles and practice",
+        "Routledge. 13",
+        "Tiefenbacher",
+        "J (ed.) (2022",
+        "Environmental Management - Pollution",
+        "Habitat",
+        "Ecology",
+        "and Sustainability",
+        "Intech Open",
+        "London. 10.5772/ 14",
+        "Richard A",
+        "Marcantonio, Marc Lame (2022",
+        "Environmental Management: Concepts and Practical Skills",
+        "Cambridge University Press. 15",
+        "Mani (2020) Environmental Economics, New NC Century 16",
+        "Subhashini Muthukrishnan (2015) Economics of Environment, PHI 17",
+        "Rabindra N",
+        "Bhattacharya (2001) Environmental Economics: An Indian Perspective",
+        "Oxford University press Syllabus for Semester IV",
+        "Tech - Computer Science & Engineering (Artificial Intelligence and Machine Learning"
+      ],
+      "raw_text": "Introduction to environmental laws and regulation, Concept of Circular Economy, Life cycle analysis; Cost-benefit analysis; Environmental audit and impact assessment; Concept of 3R (Reduce, Recycle and Reuse) and sustainability; Ecolabeling /Ecomark scheme, case studies/field visit. Books 1. Fisher, Michael H. (2018) An Environmental History of India- From Earliest Times to the Twenty-First Century, Cambridge University Press. 2. Headrick, Daniel R. (2020) Humans versus Nature- A Global Environmental History, Oxford University Press. 3. Simmons, I. G. (2008). Global Environmental History: 10,000 BC to AD 2000. Edinburgh University Press 4. Singh, J.S., Singh, S.P. &amp; Gupta, S.R. 2006. Ecology, Environment and Resource Conservation. Anamaya Publications https://sdgs.un.org/goals 5. Harris, Frances (2012) Global Environmental Issues, 2nd Edition. Wiley- Blackwell. 6. Rajagopalan, R. (2011). Environmental Studies: From Crisis to Cure. India: Oxford University Press. 7. Krishnamurthy, K.V. (2003) Textbook of Biodiversity, Science Publishers, Plymouth, UK 8. Singh, Kartar and Anil Shishodia (2007) \u2018Environmental Economics: Theory and Applications\u201d, Sage, 9. Karpagam. M (2019) Environmental Economics: A textbook, Sterling 10. J\u00f8rgensen, Sven Marques, Erik Jo\u00e3o Carlos and Nielsen, S\u00f8ren Nors (2016) Integrated Environmental Management, A transdisciplinary Approach. CRC Press. 11. Theodore, M. K. and Theodore, Louis (2021) Introduction to Environmental Management, 2ndEdition. CRC Press. 12. Barrow, C. J. (1999). Environmental management: Principles and practice. Routledge. 13. Tiefenbacher, J (ed.) (2022), Environmental Management - Pollution, Habitat, Ecology, and Sustainability, Intech Open, London. 10.5772/ 14. Richard A. Marcantonio, Marc Lame (2022). Environmental Management: Concepts and Practical Skills. Cambridge University Press. 15. N. Mani (2020) Environmental Economics, New NC Century 16. Subhashini Muthukrishnan (2015) Economics of Environment, PHI 17. Rabindra N. Bhattacharya (2001) Environmental Economics: An Indian Perspective, Oxford University press Syllabus for Semester IV, B. Tech - Computer Science & Engineering (Artificial Intelligence and Machine Learning)"
+    }
+  ]
+}

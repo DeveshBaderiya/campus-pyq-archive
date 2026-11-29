@@ -1,0 +1,64 @@
+{
+  "course_slug": "project-management",
+  "course_code": "MET398-1",
+  "course_name": "Project Management",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Project Management, Classification of Projects, Project Management Growth: Concepts",
+      "hours": null,
+      "topics": [
+        "and Definitions, Organizational Structures used in Project Management"
+      ],
+      "raw_text": "and Definitions, Organizational Structures used in Project Management"
+    },
+    {
+      "unit_number": 2,
+      "title": "Organizing and Staffing the Project Office, Team Management Functions in a Project Environment,",
+      "hours": null,
+      "topics": [
+        "the Project Organizational Chart, Management of time and stress conflicts"
+      ],
+      "raw_text": "the Project Organizational Chart, Management of time and stress conflicts"
+    },
+    {
+      "unit_number": 3,
+      "title": "Special Topics in Project Management, Working With Executives, Performance Measurement, Financial",
+      "hours": null,
+      "topics": [
+        "Compensation and Rewards",
+        "Effective Project Management in the Small Business Organization"
+      ],
+      "raw_text": "Compensation and Rewards, Effective Project Management in the Small Business Organization"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Planning, the Statement of Work, Project Specifications, Milestone Schedules, Work Breakdown",
+      "hours": null,
+      "topics": [
+        "Structure",
+        "WBS Decomposition Problems",
+        "Role of the Executive in Project Selection 86 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Structure, WBS Decomposition Problems, Role of the Executive in Project Selection 86 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Network Scheduling Techniques, Project Graphics",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction, Understanding Control, the Operating Cycle, Budgets, Variance and Earned Value,",
+      "hours": null,
+      "topics": [
+        "Status the Bathtub Period, Methodology for Trade-off Analysis, Contracts"
+      ],
+      "raw_text": "Status the Bathtub Period, Methodology for Trade-off Analysis, Contracts"
+    }
+  ]
+}

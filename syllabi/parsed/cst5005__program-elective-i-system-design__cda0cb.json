@@ -1,0 +1,63 @@
+{
+  "course_slug": "program-elective-i-system-design",
+  "course_code": "CST5005",
+  "course_name": "Program Elective-I: System Design",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to System Design, System Design fundamentals, System Design Life Cycle, components of",
+      "hours": null,
+      "topics": [
+        "System Design",
+        "Trade-offs in system design",
+        "scalability vs. performance",
+        "availability vs. consistency",
+        "CAP theorem"
+      ],
+      "raw_text": "System Design, Trade-offs in system design, scalability vs. performance, availability vs. consistency, CAP theorem."
+    },
+    {
+      "unit_number": 2,
+      "title": "Scalability techniques, vertical scaling, horizontal scaling, load balancing strategies, database replication",
+      "hours": null,
+      "topics": [
+        "System design patterns"
+      ],
+      "raw_text": "System design patterns."
+    },
+    {
+      "unit_number": 3,
+      "title": "Databases in Designing Systems: Relational databases, non-relational databases, How to choose a database,",
+      "hours": null,
+      "topics": [
+        "Database sharding and partitioning, Database indexing"
+      ],
+      "raw_text": "Database sharding and partitioning, Database indexing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Distributed system basics: Distributed system fundamentals, Distributed system",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "High level Design (HLD) + LLD (Low Level Design), Event management, message passing, log file , Scalable",
+      "hours": null,
+      "topics": [
+        "web applications",
+        "DNS and load balancing",
+        "N-tier applications",
+        "HTTP and REST",
+        "Stream processing",
+        "Caching",
+        "Machine learning and System Design",
+        "Containerization and System Design",
+        "The cloud and System Design"
+      ],
+      "raw_text": "web applications, DNS and load balancing, N-tier applications, HTTP and REST, Stream processing, Caching, Machine learning and System Design, Containerization and System Design, The cloud and System Design"
+    }
+  ]
+}

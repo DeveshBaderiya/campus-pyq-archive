@@ -1,0 +1,55 @@
+{
+  "course_slug": "business-tax-planning",
+  "course_code": "25SM01TH0603-8",
+  "course_name": "Business Tax Planning",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Forms of Organization: Sole Proprietorship, Partnership, Limited liability",
+      "hours": null,
+      "topics": [
+        "partnership, Joint Stock company",
+        "Rules, regulations and benefits related to different forms of organisations"
+      ],
+      "raw_text": "partnership, Joint Stock company; Rules, regulations and benefits related to different forms of organisations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Income from Business & Profession: Provisions relating to computation of",
+      "hours": null,
+      "topics": [
+        "Income under the head Business / Profession"
+      ],
+      "raw_text": "Income under the head Business / Profession."
+    },
+    {
+      "unit_number": 3,
+      "title": "Income exempt from Tax and Assessment: Deductions. Set off and carry forward",
+      "hours": null,
+      "topics": [
+        "of losses, TDS, Self -Assessment tax, Filing of return"
+      ],
+      "raw_text": "of losses, TDS, Self -Assessment tax, Filing of return."
+    },
+    {
+      "unit_number": 4,
+      "title": "GST: Concept \u2013 IGST, CGST, SGST; Territorial Jurisdiction, Taxable Event,",
+      "hours": null,
+      "topics": [
+        "Consideration, Levy and Collection of GST"
+      ],
+      "raw_text": "Consideration, Levy and Collection of GST."
+    },
+    {
+      "unit_number": 5,
+      "title": "Provisions of GST: Definition of Goods & Services, Place & Time of supply,",
+      "hours": null,
+      "topics": [
+        "Valuation rules",
+        "Job Work, eCommerce"
+      ],
+      "raw_text": "Valuation rules. Job Work, eCommerce."
+    }
+  ]
+}

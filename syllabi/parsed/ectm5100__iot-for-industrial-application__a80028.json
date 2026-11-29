@@ -1,0 +1,85 @@
+{
+  "course_slug": "iot-for-industrial-application",
+  "course_code": "ECTM5100",
+  "course_name": "IoT for Industrial Application",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and applications,",
+      "hours": null,
+      "topics": [
+        "Overview of Networking and protocols applicable to IoT"
+      ],
+      "raw_text": "Overview of Networking and protocols applicable to IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Exploring the platforms/ hardware for IoT: Getting Started with Raspberry Pi, Basic and",
+      "hours": null,
+      "topics": [
+        "functionality of the Raspberry Pi board and its Processor",
+        "setting and configuring the board",
+        "differentiating Raspberry Pi from other platform like Arduino",
+        "Over-clocking",
+        "Component overview"
+      ],
+      "raw_text": "functionality of the Raspberry Pi board and its Processor, setting and configuring the board, differentiating Raspberry Pi from other platform like Arduino, Over-clocking, Component overview."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Linux: Implications of an operating system on the behaviour of the Raspberry",
+      "hours": null,
+      "topics": [
+        "Overview of Linux and its terminal command",
+        "apt-get-update",
+        "apt-get-upgrade",
+        "navigating the file system and managing processes",
+        "text-based user interface through the shell",
+        "overview of graphic user interface",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 161"
+      ],
+      "raw_text": "Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 161"
+    },
+    {
+      "unit_number": 4,
+      "title": "Programming the Raspberry Pi: Python: Introduction to Python programming language",
+      "hours": null,
+      "topics": [
+        "Python Programming Environment",
+        "Python Expressions",
+        "Strings",
+        "Functions",
+        "Function Arguments",
+        "Lists",
+        "List Methods",
+        "Control Flow",
+        "Numpy",
+        "PIP (Python Installation Package) and customized libraries"
+      ],
+      "raw_text": "Python Programming Environment, Python Expressions, Strings, Functions, Function Arguments, Lists, List Methods, Control Flow, Numpy, PIP (Python Installation Package) and customized libraries."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT,",
+      "hours": null,
+      "topics": [
+        "Wired and Wireless communication",
+        "Communication facilities on raspberry Pi (I2C, SPI, UART",
+        "working with RPi",
+        "GPIO library, Communication Using Raspberry Pi for IoT applications"
+      ],
+      "raw_text": "Wired and Wireless communication, Communication facilities on raspberry Pi (I2C, SPI, UART), working with RPi. GPIO library, Communication Using Raspberry Pi for IoT applications."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications of IoT: case studies based on Commercial products, Applications / Product",
+      "hours": null,
+      "topics": [
+        "Development of IoT based application"
+      ],
+      "raw_text": "Development of IoT based application"
+    }
+  ]
+}

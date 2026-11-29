@@ -1,0 +1,103 @@
+{
+  "course_slug": "met454-3",
+  "course_code": "MET454-3",
+  "course_name": "MET454-3",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Definition & Scope of Finance Function, financing of Engineering Enterprises, ownership & borrowed",
+      "hours": null,
+      "topics": [
+        "capital",
+        "equity shares",
+        "preferential share",
+        "debentures",
+        "bonds etc. individual ownership. partnership. joint stock company",
+        "concept of start-ups",
+        "company formation",
+        "introduction to capital market",
+        "stock markets - objectives & operations"
+      ],
+      "raw_text": "capital, equity shares, preferential share, debentures, bonds etc. individual ownership. partnership. joint stock company, concept of start-ups, company formation, introduction to capital market, stock markets - objectives & operations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Engineering economy, principles of money -time relationship, the nature & purpose of engineering",
+      "hours": null,
+      "topics": [
+        "economy",
+        "simple interest",
+        "compound interest",
+        "discounted cash flow diagram",
+        "present",
+        "future & annual worth",
+        "nominal and effective interest rates",
+        "compounding more often than once per year",
+        "gradient series"
+      ],
+      "raw_text": "economy, simple interest, compound interest, discounted cash flow diagram, present, future & annual worth, nominal and effective interest rates, compounding more often than once per year, gradient series"
+    },
+    {
+      "unit_number": 3,
+      "title": "Applications of engineering economy, methods of making engineering economy studies, basic",
+      "hours": null,
+      "topics": [
+        "concepts",
+        "study period (equal & unequal",
+        "equivalent worth methods",
+        "rate of return methods",
+        "payback period methods",
+        "mutually exclusive investment alternatives in terms of combination of projects",
+        "depreciation",
+        "methods of depreciation",
+        "189 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "concepts, study period (equal & unequal), equivalent worth methods, rate of return methods, payback period methods, mutually exclusive investment alternatives in terms of combination of projects, depreciation, methods of depreciation, 189 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Elements of accounting, preparation and interpretation of profit and loss accounts and balance sheet,",
+      "hours": null,
+      "topics": [
+        "analysis of financial statements",
+        "use of ratios",
+        "index analysis",
+        "common size analysis",
+        "trend analysis",
+        "Du-Pont chart",
+        "exposure to one of the standard financial accounting software package"
+      ],
+      "raw_text": "analysis of financial statements, use of ratios, index analysis, common size analysis, trend analysis, Du-Pont chart, exposure to one of the standard financial accounting software package."
+    },
+    {
+      "unit_number": 5,
+      "title": "Costing : Cost concepts, classification of cost, material, labour and overhead costs, overhead",
+      "hours": null,
+      "topics": [
+        "allocations and absorption",
+        "Costing Systems",
+        "Job Costing",
+        "Batch Costing",
+        "process costing with normal & abnormal losses & gains",
+        "standard costing & variance analysis"
+      ],
+      "raw_text": "allocations and absorption, Costing Systems, Job Costing, Batch Costing, process costing with normal & abnormal losses & gains, standard costing & variance analysis."
+    },
+    {
+      "unit_number": 6,
+      "title": "Management accounting, marginal costing, break even analysis - CVP analysis, application of costing to",
+      "hours": null,
+      "topics": [
+        "decision making like make or buy",
+        "add or drop",
+        "operate or shut down etc",
+        "budget & budgetary controls",
+        "concepts of budgeting",
+        "advantages & limitations of fixed & flexible budget"
+      ],
+      "raw_text": "decision making like make or buy, add or drop, operate or shut down etc., budget & budgetary controls, concepts of budgeting, advantages & limitations of fixed & flexible budget."
+    }
+  ]
+}

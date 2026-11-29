@@ -1,0 +1,77 @@
+{
+  "course_slug": "ethics-and-corporate-social-responsibility",
+  "course_code": "25SM50TH1280",
+  "course_name": "Ethics and Corporate Social Responsibility",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Ethics and its Relevance in India: Definition and scope",
+      "hours": null,
+      "topics": [
+        "of business ethics",
+        "Ethical theories: Utilitarianism",
+        "Deontology",
+        "Virtue Ethics",
+        "Cultural dimensions of business ethics",
+        "Ethical issues in Indian business contexts",
+        "Case study"
+      ],
+      "raw_text": "of business ethics, Ethical theories: Utilitarianism, Deontology, Virtue Ethics, Cultural dimensions of business ethics, Ethical issues in Indian business contexts, Case study"
+    },
+    {
+      "unit_number": 2,
+      "title": "Corporate Governance: Principles and significance of corporate governance,",
+      "hours": null,
+      "topics": [
+        "Regulatory framework in India: SEBI",
+        "Companies Act",
+        "Board of Directors: Composition",
+        "roles",
+        "and responsibilities",
+        "Corporate social responsibility (CSR) practices in India"
+      ],
+      "raw_text": "Regulatory framework in India: SEBI, Companies Act, Board of Directors: Composition, roles, and responsibilities, Corporate social responsibility (CSR) practices in India"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sustainability Practices in Indian Businesses: Understanding sustainability",
+      "hours": null,
+      "topics": [
+        "Environmental",
+        "social",
+        "and economic dimensions",
+        "Sustainable development goals (SDGs) and India's commitments",
+        "green initiatives and environmental stewardship in Indian companies",
+        "Economic sustainability: Inclusive growth",
+        "fair trade practices",
+        "Monitoring and reporting sustainability performance"
+      ],
+      "raw_text": "Environmental, social, and economic dimensions, Sustainable development goals (SDGs) and India's commitments, green initiatives and environmental stewardship in Indian companies, Economic sustainability: Inclusive growth, fair trade practices, Monitoring and reporting sustainability performance."
+    },
+    {
+      "unit_number": 4,
+      "title": "Ethical Leadership and Decision Making: Ethical decision-making models",
+      "hours": null,
+      "topics": [
+        "Kohlberg's stages",
+        "Rest's Four Component Model",
+        "Role of leadership in fostering an ethical culture",
+        "Case studies on ethical leadership in Indian business leaders"
+      ],
+      "raw_text": "Kohlberg's stages, Rest's Four Component Model, Role of leadership in fostering an ethical culture, Case studies on ethical leadership in Indian business leaders"
+    },
+    {
+      "unit_number": 5,
+      "title": "Ethical Issues in Specific Industries in India: Ethical challenges in sectors such as",
+      "hours": null,
+      "topics": [
+        "pharmaceuticals",
+        "finance",
+        "and manufacturing",
+        "Case studies on ethical dilemmas in specific industries"
+      ],
+      "raw_text": "IT, pharmaceuticals, finance, and manufacturing, Case studies on ethical dilemmas in specific industries"
+    }
+  ]
+}

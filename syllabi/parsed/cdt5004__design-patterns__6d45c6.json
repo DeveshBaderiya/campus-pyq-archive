@@ -1,0 +1,82 @@
+{
+  "course_slug": "design-patterns",
+  "course_code": "CDT5004",
+  "course_name": "Design Patterns",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Elements of Design Pattern, Describing Design Pattern, Design Pattern Classification, Role of",
+      "hours": null,
+      "topics": [
+        "design patterns in software design",
+        "Selection and usage of Design Patterns",
+        "Example implementation of design pattern using UML",
+        "Case Study: Designing a Document Editor"
+      ],
+      "raw_text": "design patterns in software design, Selection and usage of Design Patterns, Example implementation of design pattern using UML, Case Study: Designing a Document Editor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Creational Patterns: Introduction, Role of Creational patterns, Creational Pattern types: Factory",
+      "hours": null,
+      "topics": [
+        "method",
+        "Abstract Factory",
+        "Builder",
+        "Prototype",
+        "Singleton",
+        "Comparative study of creational patterns",
+        "and examples based on real life applications"
+      ],
+      "raw_text": "method, Abstract Factory, Builder, Prototype, Singleton, Comparative study of creational patterns, and examples based on real life applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Structural Design Patterns: Introduction, Role of Structural patterns, Encapsulating complex",
+      "hours": null,
+      "topics": [
+        "structures to simplify interactions between components",
+        "Decoupling Components",
+        "Structural Pattern types: Adapter",
+        "Bridge",
+        "Composite",
+        "Decorator",
+        "Fa\u00e7ade",
+        "Proxy",
+        "Comparative study of structural patterns",
+        "and examples based on real life applications"
+      ],
+      "raw_text": "structures to simplify interactions between components, Decoupling Components, Structural Pattern types: Adapter, Bridge, Composite, Decorator, Fa\u00e7ade, Proxy, Comparative study of structural patterns, and examples based on real life applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Behavioral Patterns-I: Introduction, Role of Behavioral pattern, Encapsulation of Behavior,",
+      "hours": null,
+      "topics": [
+        "Behavioral Pattern types: Chain of Responsibility",
+        "Template Method",
+        "State",
+        "Strategy",
+        "and Iterator"
+      ],
+      "raw_text": "Behavioral Pattern types: Chain of Responsibility, Template Method, State, Strategy, and Iterator."
+    },
+    {
+      "unit_number": 5,
+      "title": "Behavioral Patterns-II: Effect of single object on set of objects, Analysis of mutual behavior of",
+      "hours": null,
+      "topics": [
+        "classes and object\u2019s state",
+        "Reference control between objects",
+        "Behavioral Pattern types: Observer",
+        "Mediator",
+        "Memento",
+        "Interpreter",
+        "Comparative study of Behavioral patterns",
+        "and examples based on real life applications"
+      ],
+      "raw_text": "classes and object\u2019s state, Reference control between objects, Behavioral Pattern types: Observer, Mediator, Memento, Interpreter, Comparative study of Behavioral patterns, and examples based on real life applications."
+    }
+  ]
+}

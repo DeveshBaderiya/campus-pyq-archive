@@ -1,0 +1,89 @@
+{
+  "course_slug": "radio-frequency-circuit-design",
+  "course_code": "ECTH51",
+  "course_name": "Radio Frequency Circuit Design",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of radio frequency design, frequency spectrum, RF behavior of passive components",
+      "hours": null,
+      "topics": [
+        "High frequency resistors",
+        "capacitors & inductors",
+        "Chip components and Circuit board considerations: Chip resistors",
+        "chip capacitors",
+        "surface mounted inductors",
+        "Examples of transmission Lines \u2013 2 wire lines",
+        "Coaxial lines and Microstrip lines"
+      ],
+      "raw_text": "High frequency resistors, capacitors & inductors, Chip components and Circuit board considerations: Chip resistors, chip capacitors, surface mounted inductors, Examples of transmission Lines \u2013 2 wire lines, Coaxial lines and Microstrip lines"
+    },
+    {
+      "unit_number": 2,
+      "title": "The Smith Chart- Reflection coefficient in Phasor form, Normalized Impedance equation,",
+      "hours": null,
+      "topics": [
+        "Parametric reflection coefficient equation",
+        "graphical representation",
+        "Impedance transformation for general load",
+        "Standing wave ratio",
+        "Special transformation conditions",
+        "Admittance Transformations: Parametric admittance equation",
+        "Parallel and series Connections: Parallel connections of R and L connections",
+        "Parallel connections of R and C connections",
+        "Series connections of R and L connections",
+        "Series connections of R and C connections",
+        "Example of a T Network. 172",
+        "P a g e"
+      ],
+      "raw_text": "Parametric reflection coefficient equation, graphical representation, Impedance transformation for general load, Standing wave ratio, Special transformation conditions, Admittance Transformations: Parametric admittance equation, Parallel and series Connections: Parallel connections of R and L connections, Parallel connections of R and C connections, Series connections of R and L connections, Series connections of R and C connections, Example of a T Network. 172 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "RF Filter Design: Filter types and parameters, Low pass filter, High pass filter, Bandpass and",
+      "hours": null,
+      "topics": [
+        "bandstop filter",
+        "Insertion Loss",
+        "Special Filter Realizations: Butterworth type filter",
+        "Chebyshev type filters",
+        "Denormalization of standard low pass design",
+        "Filter Implementation: Unit Elements",
+        "Kuroda's Identities and Examples of Microstrip Filter Design"
+      ],
+      "raw_text": "bandstop filter, Insertion Loss, Special Filter Realizations: Butterworth type filter, Chebyshev type filters, Denormalization of standard low pass design, Filter Implementation: Unit Elements, Kuroda's Identities and Examples of Microstrip Filter Design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Active RF Components and Biasing Networks: SiGe MOSFET, GaAs pHEMT, HBT and",
+      "hours": null,
+      "topics": [
+        "MESFET, PIN diode",
+        "Device parameters and their impact on circuit performance",
+        "Matching Network",
+        "Microstrip lines Matching Network: From discrete component to Microstrip line",
+        "Stub Matching Networks"
+      ],
+      "raw_text": "MESFET, PIN diode. Device parameters and their impact on circuit performance. Matching Network, Microstrip lines Matching Network: From discrete component to Microstrip line, Stub Matching Networks"
+    },
+    {
+      "unit_number": 5,
+      "title": "RF transistor amplifier: Amplifier Characteristics, Power relations, Stability considerations,",
+      "hours": null,
+      "topics": [
+        "Gain, Noise figure, Broadband, High power multistage amplifiers"
+      ],
+      "raw_text": "Gain, Noise figure, Broadband, High power multistage amplifiers."
+    },
+    {
+      "unit_number": 6,
+      "title": "Analog communication circuits: Mixers, phase-locked loops, oscillators, Transreceiver",
+      "hours": null,
+      "topics": [
+        "Architecture and performance specification, Recent Trends/Developments"
+      ],
+      "raw_text": "Architecture and performance specification, Recent Trends/Developments."
+    }
+  ]
+}

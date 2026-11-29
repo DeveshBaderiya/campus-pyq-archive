@@ -1,0 +1,52 @@
+{
+  "course_slug": "design-of-concrete-structure",
+  "course_code": "CET6004-1",
+  "course_name": "Design of Concrete Structure",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design of RCC two way slab with various end conditions using with IS code coefficient",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Design of RCC retaining wall (Cantilever / Counterfort)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Analysis and design of columns subjected to biaxial moments, design of long columns",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of isolated footings for uniaxial and biaxial bending for square, rectangular and circular",
+      "hours": null,
+      "topics": [
+        "columns"
+      ],
+      "raw_text": "columns"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of combined footing (Rectangular footing / Trapezoidal footing)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of raft foundation",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ]
+}

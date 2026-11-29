@@ -1,0 +1,71 @@
+{
+  "course_slug": "dynamics-of-machinery",
+  "course_code": "MET366-4",
+  "course_name": "Dynamics of Machinery",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Turning moment Vs crank angle diagram for single cylinder and multiple-cylinder engines, concept of",
+      "hours": null,
+      "topics": [
+        "Flywheel and its working",
+        "coefficient of fluctuation of energy and speed",
+        "energy stored in a flywheel",
+        "punching machines",
+        "riveting machines etc"
+      ],
+      "raw_text": "Flywheel and its working, coefficient of fluctuation of energy and speed, energy stored in a flywheel, punching machines, riveting machines etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Dynamic force analysis of planar linkages such as four bar chain and reciprocating mechanism by",
+      "hours": null,
+      "topics": [
+        "graphical method, virtual work method, cam dynamics and jump-off phenomenon"
+      ],
+      "raw_text": "graphical method, virtual work method, cam dynamics and jump-off phenomenon"
+    },
+    {
+      "unit_number": 3,
+      "title": "Governors, Speed governors, centrifugal and inertia type, Watt, Portal, Proell, Hartnell governors,",
+      "hours": null,
+      "topics": [
+        "operating characteristics of governors, sensitiveness stability, Hunting etc"
+      ],
+      "raw_text": "operating characteristics of governors, sensitiveness stability, Hunting etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Derivation of equation of motion for vibratory system, Free vibration of single-degree of freedom",
+      "hours": null,
+      "topics": [
+        "system with and without damping",
+        "Logarithmic decrement and damping estimationForced vibration of single degree of freedom and vibration isolation",
+        "whirling of shaft and critical speed of rotors. 131 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "system with and without damping. Logarithmic decrement and damping estimationForced vibration of single degree of freedom and vibration isolation, whirling of shaft and critical speed of rotors. 131 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Equation of motion for two-degree-of-freedom system, Natural frequencies and mode shapes",
+      "hours": null,
+      "topics": [
+        "vibration absorber",
+        "Torsional oscillations of two-disc and three-disc rotors with varying cross-sections and gear ratio",
+        "Introduction to FFT Analyzer for vibration measurements"
+      ],
+      "raw_text": "vibration absorber. Torsional oscillations of two-disc and three-disc rotors with varying cross-sections and gear ratio. Introduction to FFT Analyzer for vibration measurements"
+    },
+    {
+      "unit_number": 6,
+      "title": "Determination of natural frequencies and mode shapes, Dunkerley's formula, Rayleigh's method,",
+      "hours": null,
+      "topics": [
+        "Holzer's method, Matrix Iteration Method etc"
+      ],
+      "raw_text": "Holzer's method, Matrix Iteration Method etc."
+    }
+  ]
+}

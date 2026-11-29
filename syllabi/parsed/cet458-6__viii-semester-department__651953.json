@@ -1,0 +1,52 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET458-6",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solar energy fundamentals & practices in building design- solar astronomical relations and radiation",
+      "hours": null,
+      "topics": [
+        "physics and measurements",
+        "Elements of design of energy efficient building",
+        "Climate responsive process of design"
+      ],
+      "raw_text": "physics and measurements. Elements of design of energy efficient building, Climate responsive process of design, Climate responsive process of design."
+    },
+    {
+      "unit_number": 2,
+      "title": "Heating and ventilation design : Human thermal comfort, climatological factors, material",
+      "hours": null,
+      "topics": [
+        "specifications and heat transfer principles Heat loss from buildings",
+        "design of insulators",
+        "Norms of Energy Conservation Building Code Thermal performance evaluation for energy efficient materials",
+        "Design of artificial ventilation system"
+      ],
+      "raw_text": "specifications and heat transfer principles Heat loss from buildings, design of insulators, Norms of Energy Conservation Building Code Thermal performance evaluation for energy efficient materials. Design of artificial ventilation system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy efficient lighting system design : Basic terminologies and standards, Day lighting and artificial",
+      "hours": null,
+      "topics": [
+        "lighting design, auditing"
+      ],
+      "raw_text": "lighting design, auditing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Renewable energy sources : Solar and wind. Simple design calculations",
+      "hours": null,
+      "topics": [
+        "Advances in computational energy conservation- implementation of computer energy simulation programs into building designs. e.g",
+        "TRNSYS",
+        "Design Builder etc. 194 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Advances in computational energy conservation- implementation of computer energy simulation programs into building designs. e.g. TRNSYS, Design Builder etc. 194 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ]
+}

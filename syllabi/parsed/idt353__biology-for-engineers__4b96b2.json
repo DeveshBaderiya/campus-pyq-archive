@@ -1,0 +1,82 @@
+{
+  "course_slug": "biology-for-engineers",
+  "course_code": "IDT353",
+  "course_name": "Biology for Engineers",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Engineering perspective of Biological Sciences, Fundamental differences between science and",
+      "hours": null,
+      "topics": [
+        "Engineering- case studies",
+        "Hierarchy and classification of life forms",
+        "Levels of organization of life- cell",
+        "tissues",
+        "organs",
+        "system and organism",
+        "Anatomy and physiology"
+      ],
+      "raw_text": "Engineering- case studies; Hierarchy and classification of life forms, Levels of organization of life- cell, tissues, organs, system and organism, Anatomy and physiology."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bio molecules and Enzymes: Bio molecules as basic building block of all forms of life, structure",
+      "hours": null,
+      "topics": [
+        "and function of carbohydrates ,proteins and Amino acids",
+        "Lipids",
+        "Nucleic acids ,Vitamins and Minerals",
+        "Enzymology- Introduction ,classification and mechanism of action 114",
+        "P a g e"
+      ],
+      "raw_text": "and function of carbohydrates ,proteins and Amino acids, Lipids, Nucleic acids ,Vitamins and Minerals, Enzymology- Introduction ,classification and mechanism of action 114 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Metabolism /Bioenergetics: Fundamental principles of energy transactions (Thermo dynamics)",
+      "hours": null,
+      "topics": [
+        "as applied to biology",
+        "Entropy changes in biological systems",
+        "free energy",
+        "equilibrium",
+        "process of synthesis and breakdown of glucose"
+      ],
+      "raw_text": "as applied to biology, Entropy changes in biological systems, free energy, equilibrium, process of synthesis and breakdown of glucose."
+    },
+    {
+      "unit_number": 4,
+      "title": "Genetics: Introduction to Genetics, genetic codes, Expression and Transmission of genetic",
+      "hours": null,
+      "topics": [
+        "Information, concept of DNA cloning, single gene disorders in humans"
+      ],
+      "raw_text": "Information, concept of DNA cloning, single gene disorders in humans."
+    },
+    {
+      "unit_number": 5,
+      "title": "Bioelectric signals and devices : Resting and action potential, propagation of bioelectric signals,",
+      "hours": null,
+      "topics": [
+        "various bioelectric signals- ECG,EEG,EMG"
+      ],
+      "raw_text": "various bioelectric signals- ECG,EEG,EMG."
+    },
+    {
+      "unit_number": 6,
+      "title": "Biosensors \u2013 Introduction to Biosensors, transducers, amplifiers",
+      "hours": null,
+      "topics": [
+        "Overview of Bio imaging- Brief introduction to medical imaging and different medical Imaging modalities",
+        "Electro Physiological Signal Analysis",
+        "Diagnostic Devices- Overview of Radiography",
+        "Nuclear Medical Imaging",
+        "Ultrasound Imaging.Therapeutic Devices- Overview of Diagnostic application of LASERs",
+        "High frequency heat therapy",
+        "Automatic Drug delivery Systems"
+      ],
+      "raw_text": "Overview of Bio imaging- Brief introduction to medical imaging and different medical Imaging modalities, Electro Physiological Signal Analysis. Diagnostic Devices- Overview of Radiography, Nuclear Medical Imaging, Ultrasound Imaging.Therapeutic Devices- Overview of Diagnostic application of LASERs, High frequency heat therapy, Automatic Drug delivery Systems."
+    }
+  ]
+}

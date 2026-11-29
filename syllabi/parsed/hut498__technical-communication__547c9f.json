@@ -1,0 +1,80 @@
+{
+  "course_slug": "technical-communication",
+  "course_code": "HUT498",
+  "course_name": "Technical Communication",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Technical communication: Definition, Barriers of Communication, Objectives of technical",
+      "hours": null,
+      "topics": [
+        "communication, Writing Process at work, Audience recognition and involvement"
+      ],
+      "raw_text": "communication, Writing Process at work, Audience recognition and involvement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Workplace correspondence: Letters: Job application, Job Description and Resume, Sales,",
+      "hours": null,
+      "topics": [
+        "enquiry",
+        "complaint",
+        "order",
+        "follow-up letters",
+        "email etiquettes,Notice",
+        "Agenda",
+        "Minutes of the Meetings",
+        "Instant and text messages at work"
+      ],
+      "raw_text": "enquiry, complaint, order, follow-up letters, email etiquettes,Notice, Agenda, Minutes of the Meetings, Instant and text messages at work"
+    },
+    {
+      "unit_number": 3,
+      "title": "Grammar and Editing",
+      "hours": null,
+      "topics": [
+        "Editing for grammar: Sentence fragments",
+        "comma splices",
+        "subject-verb agreement pronoun- antecedent agreement",
+        "Editing for punctuations",
+        "Editing for Mechanics 166",
+        "P a g e"
+      ],
+      "raw_text": "Editing for grammar: Sentence fragments, comma splices, subject-verb agreement pronoun- antecedent agreement; Editing for punctuations; Editing for Mechanics 166 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Report",
+      "hours": null,
+      "topics": [
+        "writing: Criteria for report writing",
+        "types of reports: Trip",
+        "Progress",
+        "Feasibility/Recommendation",
+        "Annual",
+        "project/research"
+      ],
+      "raw_text": "writing: Criteria for report writing, types of reports: Trip, Progress, Feasibility/Recommendation, Annual, project/research"
+    },
+    {
+      "unit_number": 5,
+      "title": "Visual appeal and document design: Document design: Importance, methods;Visual aid",
+      "hours": null,
+      "topics": [
+        "Importance, types",
+        "User manuals, Brochures, Fliers"
+      ],
+      "raw_text": "Importance, types; User manuals, Brochures, Fliers"
+    },
+    {
+      "unit_number": 6,
+      "title": "Orientation in Research: Writing proposals, writing articles for journals and conferences, thesis",
+      "hours": null,
+      "topics": [
+        "writing, case study evaluation, Statement of Purpose for higher studies"
+      ],
+      "raw_text": "writing, case study evaluation, Statement of Purpose for higher studies."
+    }
+  ]
+}

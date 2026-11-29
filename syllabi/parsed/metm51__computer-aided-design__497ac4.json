@@ -1,0 +1,38 @@
+{
+  "course_slug": "computer-aided-design",
+  "course_code": "METM51",
+  "course_name": "Computer Aided Design",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 3,
+      "title": "CO3 : Two dimensional geometric and co-ordinate transformations like scaling, translation,",
+      "hours": null,
+      "topics": [
+        "rotation, reflection, and shear",
+        "Concept of homogeneous representation and concatenated transformations",
+        "Inverse transformations. (Enumeration of entity on graph paper) Unit \u2013 IV: CO4 : Three dimensional geometric and co-ordinate transformation like scaling",
+        "translation",
+        "rotation and reflection",
+        "Bezier Curve (for 4 Control points).Introduction to surfaces, surface of revolution",
+        "Wire frame modeling, solid modeling of basic entities like box, cone, cylinder",
+        "CSG & B-rep technique",
+        "Unit \u2013 V: CO5 : Fundamental Concept of Finite Element Method",
+        "historical background and applications",
+        "Concept of stress analysis",
+        "Plain Stress and Strain",
+        "Compatibility condition",
+        "Minimum potential energy principle",
+        "Raleigh-Ritz method",
+        "Saint Venant's principle",
+        "sky line approach. 244 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) Unit \u2013 VI: CO6 : Analysis of one dimensional bar and spring element",
+        "Displacement function",
+        "shape functions for linear & quadratic bar element",
+        "Stiffness matrix, Force Matrix",
+        "Analysis of two- dimensional trusses"
+      ],
+      "raw_text": "rotation, reflection, and shear. Concept of homogeneous representation and concatenated transformations. Inverse transformations. (Enumeration of entity on graph paper) Unit \u2013 IV: CO4 : Three dimensional geometric and co-ordinate transformation like scaling, translation, rotation and reflection. Bezier Curve (for 4 Control points).Introduction to surfaces, surface of revolution. Wire frame modeling, solid modeling of basic entities like box, cone, cylinder. CSG & B-rep technique. Unit \u2013 V: CO5 : Fundamental Concept of Finite Element Method, historical background and applications. Concept of stress analysis, Plain Stress and Strain, Compatibility condition, Minimum potential energy principle. Raleigh-Ritz method, Saint Venant's principle, sky line approach. 244 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) Unit \u2013 VI: CO6 : Analysis of one dimensional bar and spring element, Displacement function, shape functions for linear & quadratic bar element. Stiffness matrix, Force Matrix. Analysis of two- dimensional trusses."
+    }
+  ]
+}

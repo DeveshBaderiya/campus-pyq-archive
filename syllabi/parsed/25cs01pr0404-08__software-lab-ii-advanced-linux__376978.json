@@ -1,0 +1,98 @@
+{
+  "course_slug": "software-lab-ii-advanced-linux",
+  "course_code": "25CS01PR0404-08",
+  "course_name": "Software Lab-II Advanced Linux",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Linux Fundamentals and Host Administration",
+      "hours": null,
+      "topics": [
+        "Linux installation",
+        "basic command-line usage",
+        "vi editor operations",
+        "software package management",
+        "user and group management",
+        "file permissions",
+        "bootloader (GRUB) configuration",
+        "hard disk partitioning and mounting",
+        "process monitoring and control",
+        "core system services",
+        "and kernel compilation"
+      ],
+      "raw_text": "Linux installation, basic command-line usage, vi editor operations, software package management, user and group management, file permissions, bootloader (GRUB) configuration, hard disk partitioning and mounting, process monitoring and control, core system services, and kernel compilation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Shell Scripting and Linux Programming",
+      "hours": null,
+      "topics": [
+        "Shell scripting basics",
+        "loops",
+        "conditionals",
+        "functions",
+        "system automation using scripts",
+        "introduction to Linux system programming",
+        "use of libipq",
+        "libnet",
+        "and libpcap libraries",
+        "packet handling",
+        "network control",
+        "and packet capture"
+      ],
+      "raw_text": "Shell scripting basics, loops, conditionals, functions, system automation using scripts, introduction to Linux system programming, use of libipq, libnet, and libpcap libraries, packet handling, network control, and packet capture."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intranet Services Configuration",
+      "hours": null,
+      "topics": [
+        "Linux networking fundamentals",
+        "DHCP server configuration",
+        "NFS server setup",
+        "Samba server setup",
+        "NIS server configuration",
+        "LDAP server installation and integration"
+      ],
+      "raw_text": "Linux networking fundamentals, DHCP server configuration, NFS server setup, Samba server setup, NIS server configuration, LDAP server installation and integration."
+    },
+    {
+      "unit_number": 4,
+      "title": "Internet Services and Security",
+      "hours": null,
+      "topics": [
+        "FTP server configuration",
+        "SSH server setup",
+        "DNS configuration using BIND",
+        "web server deployment using Apache and Nginx",
+        "Squid proxy server setup",
+        "mail server configuration using Postfix and Dovecot",
+        "firewall configuration using iptables",
+        "VPN server deployment"
+      ],
+      "raw_text": "FTP server configuration, SSH server setup, DNS configuration using BIND, web server deployment using Apache and Nginx, Squid proxy server setup, mail server configuration using Postfix and Dovecot, firewall configuration using iptables, VPN server deployment."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Linux Kernel Programming",
+      "hours": null,
+      "topics": [
+        "Kernel architecture",
+        "system call implementation",
+        "process management using task_struct",
+        "CPU scheduling",
+        "context switching",
+        "interrupt handling with softirqs and tasklets",
+        "synchronization using spinlocks and semaphores",
+        "timer management",
+        "page table and memory allocation",
+        "VFS internals",
+        "block layer",
+        "NVMe storage",
+        "TCP/IP networking stack"
+      ],
+      "raw_text": "Kernel architecture, system call implementation, process management using task_struct, CPU scheduling, context switching, interrupt handling with softirqs and tasklets, synchronization using spinlocks and semaphores, timer management, page table and memory allocation, VFS internals, block layer, NVMe storage, TCP/IP networking stack."
+    }
+  ]
+}

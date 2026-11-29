@@ -1,0 +1,78 @@
+{
+  "course_slug": "principles-of-management",
+  "course_code": "24SM01TH0106",
+  "course_name": "Principles of Management",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management Nature - Function - Definition - Importance of",
+      "hours": null,
+      "topics": [
+        "Management - Elements of Management-Scope of Management - Is management a science or art? - Management Functions and skills - Development of Management Thought (Contribution of Taylor, Fayol, Hawthorne experiments"
+      ],
+      "raw_text": "Management - Elements of Management-Scope of Management - Is management a science or art? - Management Functions and skills - Development of Management Thought (Contribution of Taylor, Fayol, Hawthorne experiments)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning Concept - Nature - Importance - Types of Planning - Strategic and Operational",
+      "hours": null,
+      "topics": [
+        "Plans Policy",
+        "Procedures",
+        "Methods",
+        "Rules",
+        "Budget",
+        "Mission",
+        "Objectives - Process of Planning - Barriers to effective planning - Making Planning effective - Planning Premises (Concept &amp",
+        "types"
+      ],
+      "raw_text": "Plans Policy, Procedures, Methods, Rules, Budget, Mission, Objectives - Process of Planning - Barriers to effective planning - Making Planning effective - Planning Premises (Concept &amp; types)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Organizing Concept - Principles involved - Types of organization structure",
+      "hours": null,
+      "topics": [
+        "Combining Jobs: Departmentalization",
+        "Span of Control",
+        "Delegation of Authority",
+        "Centralization and decentralization of authority and the pros and cons of each - Span of control - Pros and cons of narrow and wide spans of control"
+      ],
+      "raw_text": "Combining Jobs: Departmentalization, Span of Control, Delegation of Authority, Centralization and decentralization of authority and the pros and cons of each - Span of control - Pros and cons of narrow and wide spans of control."
+    },
+    {
+      "unit_number": 4,
+      "title": "Decision Making Concept - Types - Approaches to Problem Solving - Steps involved",
+      "hours": null,
+      "topics": [
+        "methods of decision making -Individual vs",
+        "Group Decision Making, Managing diverse teams and cultures effectively"
+      ],
+      "raw_text": "methods of decision making -Individual vs. Group Decision Making, Managing diverse teams and cultures effectively."
+    },
+    {
+      "unit_number": 5,
+      "title": "Coordination & Directing, Importance and need for coordination - Principles of",
+      "hours": null,
+      "topics": [
+        "coordination - Methods of achieving effective coordination Concept of Direction - Importance - Principles - Effective supervision - Quality of work life - Morale Building - Concept of Leadership - Leadership Styles - Leadership development"
+      ],
+      "raw_text": "coordination - Methods of achieving effective coordination Concept of Direction - Importance - Principles - Effective supervision - Quality of work life - Morale Building - Concept of Leadership - Leadership Styles - Leadership development."
+    },
+    {
+      "unit_number": 6,
+      "title": "Control: Concept - Planning and Control relationship - Types of control ((a) Feed",
+      "hours": null,
+      "topics": [
+        "forward control (b) Concurrent Control (c) Feedback Control) - Process of Control - Problems of Control Process -Requirements of Effective control",
+        "A Comparative study of main features of Japanese Management and Z culture of American Companies",
+        "Integrate sustainability",
+        "diversity",
+        "and inclusion into control processes",
+        "ensuring alignment with organizational values for effective performance"
+      ],
+      "raw_text": "forward control (b) Concurrent Control (c) Feedback Control) - Process of Control - Problems of Control Process -Requirements of Effective control. A Comparative study of main features of Japanese Management and Z culture of American Companies. Integrate sustainability, diversity, and inclusion into control processes, ensuring alignment with organizational values for effective performance."
+    }
+  ]
+}

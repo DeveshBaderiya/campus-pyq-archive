@@ -1,0 +1,56 @@
+{
+  "course_slug": "energy-storage-systems",
+  "course_code": "25EEOEI07TH0405-2",
+  "course_name": "Energy Storage Systems",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": 6,
+      "topics": [
+        "Energy availability",
+        "Demand and storage",
+        "Need for energy storage",
+        "Different types of energy storage"
+      ],
+      "raw_text": "Energy availability, Demand and storage, Need for energy storage, Different types of energy storage."
+    },
+    {
+      "unit_number": 2,
+      "title": "Battery technology",
+      "hours": 8,
+      "topics": [
+        "Battery definitions",
+        "terms and terminology",
+        "Lithium ion battery types and their properties",
+        "battery management system",
+        "SoC estimation techniques",
+        "applications in EV",
+        "Module E III: Fuel Cells (05 Hours) Introduction to fuel cells",
+        "components of fuel cells",
+        "Types of fuel cells",
+        "working principle of fuel cell",
+        "efficiency of fuel cell",
+        "fuel cell stack",
+        "fuel cell cars and buses"
+      ],
+      "raw_text": "Battery definitions, terms and terminology, Lithium ion battery types and their properties, battery management system, SoC estimation techniques, applications in EV. Module E III: Fuel Cells (05 Hours) Introduction to fuel cells, components of fuel cells, Types of fuel cells, working principle of fuel cell, efficiency of fuel cell, fuel cell stack, fuel cell cars and buses."
+    },
+    {
+      "unit_number": 4,
+      "title": "Supercapacitor",
+      "hours": 6,
+      "topics": [
+        "Construction",
+        "working principle",
+        "types",
+        "advantages and disadvantages",
+        "application in electric vehicle",
+        "Introduction to Advanced Flywheel",
+        "Introduction to Hybrid Energy storage systems: configurations and applications"
+      ],
+      "raw_text": "Construction, working principle, types, advantages and disadvantages, application in electric vehicle. Introduction to Advanced Flywheel, Introduction to Hybrid Energy storage systems: configurations and applications."
+    }
+  ]
+}

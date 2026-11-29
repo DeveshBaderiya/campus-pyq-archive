@@ -309,7 +309,11 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_ingest_syllabi(args: argparse.Namespace, config: PipelineConfig) -> int:
-    parsed = ingest_syllabi_directory(config.syllabi_raw_dir, config.syllabi_parsed_dir)
+    parsed = ingest_syllabi_directory(
+        config.syllabi_raw_dir,
+        config.syllabi_parsed_dir,
+        ocr_scanned=bool(getattr(args, "ocr_scanned", False)),
+    )
     print(f"Parsed {len(parsed)} syllabus course entries into {config.syllabi_parsed_dir}")
     return 0
 
@@ -367,7 +371,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_merge = sub.add_parser("merge-shards", help="Merge shard outputs into state/manifest.json")
     p_merge.add_argument("--shards-dir", default="state/shards")
 
-    sub.add_parser("ingest-syllabi", help="Parse all raw syllabus files into syllabi/parsed/")
+    p_syl = sub.add_parser("ingest-syllabi", help="Parse all raw syllabus files into syllabi/parsed/")
+    p_syl.add_argument("--ocr-scanned", action="store_true", help="Run OCR on image-only syllabus PDFs")
 
     sub.add_parser("build-web", help="Build sharded frontend JSON + Pagefind stubs")
     return parser

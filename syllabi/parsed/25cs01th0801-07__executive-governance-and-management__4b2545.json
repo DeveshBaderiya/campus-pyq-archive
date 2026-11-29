@@ -1,0 +1,76 @@
+{
+  "course_slug": "executive-governance-and-management",
+  "course_code": "25CS01TH0801-07",
+  "course_name": "Executive Governance and Management",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Information Security Strategy: Evolution of Information Security, Organization",
+      "hours": null,
+      "topics": [
+        "Historical Perspective",
+        "Understand the External Environment",
+        "The Internal Company Culture",
+        "Prior Security Incidents",
+        "Audits",
+        "Security Strategy Development Techniques"
+      ],
+      "raw_text": "Historical Perspective, Understand the External Environment, The Internal Company Culture, Prior Security Incidents, Audits, Security Strategy Development Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Security Management Organization Structure: Relevance of Security Leadership",
+      "hours": null,
+      "topics": [
+        "Roles",
+        "Security Leader Titles",
+        "Techie versus Leader",
+        "The Security Leaders Library",
+        "Security Leadership Defined",
+        "Security Leader Soft Skills",
+        "Security Functions"
+      ],
+      "raw_text": "Roles, Security Leader Titles, Techie versus Leader, The Security Leaders Library, Security Leadership Defined, Security Leader Soft Skills, Security Functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Managing the Risk: Accepting Organizational Risk, Risk Ownership Management,",
+      "hours": null,
+      "topics": [
+        "Qualitative vs Quantitative Risk Analysis",
+        "Risk Management Process",
+        "Risk Mitigation Options"
+      ],
+      "raw_text": "Qualitative vs Quantitative Risk Analysis, Risk Management Process, Risk Mitigation Options"
+    },
+    {
+      "unit_number": 4,
+      "title": "Creation of Information Security Policies: Importance of Information Security",
+      "hours": null,
+      "topics": [
+        "Policies",
+        "Canned Security Policies",
+        "Standards",
+        "Guidelines Definitions",
+        "Approach for Developing Information Security Policies",
+        "Policy Review Process"
+      ],
+      "raw_text": "Policies, Canned Security Policies, Policies, Standards, Guidelines Definitions, Approach for Developing Information Security Policies, Policy Review Process"
+    },
+    {
+      "unit_number": 5,
+      "title": "Security Compliance & Control Frameworks: Security Control Frameworks and",
+      "hours": null,
+      "topics": [
+        "Standard Examples",
+        "Existence of Standards",
+        "Integration of Standards and Control Frameworks",
+        "Auditing Compliance",
+        "Adoption Rate of Standards",
+        "The Standards/Framework Value Proposition Security Controls & Incidents"
+      ],
+      "raw_text": "Standard Examples, Existence of Standards, Integration of Standards and Control Frameworks, Auditing Compliance, Adoption Rate of Standards, The Standards/Framework Value Proposition Security Controls & Incidents"
+    }
+  ]
+}

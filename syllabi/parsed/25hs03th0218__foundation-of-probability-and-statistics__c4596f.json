@@ -1,0 +1,87 @@
+{
+  "course_slug": "foundation-of-probability-and-statistics",
+  "course_code": "25HS03TH0218",
+  "course_name": "Foundation of Probability and Statistics",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Probability of an event",
+      "hours": 8,
+      "topics": [
+        "Probability of an event",
+        "addition and multiplication theorems of probability",
+        "conditional probability",
+        "independent events",
+        "Baye\u2019s theorem",
+        "random variable",
+        "types of random variable and probability distribution of a random variable"
+      ],
+      "raw_text": "Probability of an event, addition and multiplication theorems of probability, conditional probability, independent events, Baye\u2019s theorem, random variable, types of random variable and probability distribution of a random variable."
+    },
+    {
+      "unit_number": 2,
+      "title": "Expectation",
+      "hours": 8,
+      "topics": [
+        "Expectation",
+        "Variance",
+        "standard deviation",
+        "bernoulli trials",
+        "binomial distribution",
+        "poisson distribution and Normal (Gaussian) distribution"
+      ],
+      "raw_text": "Expectation, Variance, standard deviation, bernoulli trials, binomial distribution, poisson distribution and Normal (Gaussian) distribution."
+    },
+    {
+      "unit_number": 3,
+      "title": "( 8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Calculation of mean",
+        "median",
+        "mode of grouped and ungrouped data calculation of standard deviation",
+        "variance and mean deviation for grouped and ungrouped data",
+        "quartile",
+        "interquartile range and methods for finding outliers"
+      ],
+      "raw_text": "Calculation of mean, median, mode of grouped and ungrouped data calculation of standard deviation, variance and mean deviation for grouped and ungrouped data, quartile, interquartile range and methods for finding outliers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Curve fitting by the method of least squares- fitting of straight line",
+      "hours": 8,
+      "topics": [
+        "Curve fitting by the method of least squares- fitting of straight lines",
+        "second degree parabolas and more general curves",
+        "correlation and regression \u2013 Rank correlation"
+      ],
+      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation."
+    },
+    {
+      "unit_number": 5,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Sampling Distributions",
+        "Point and Interval Estimations",
+        "Testing of Hypothesis for single mean and proportion",
+        "Text / Reference Books: 1",
+        "M R",
+        "Spiegal , Theory and Problems of probability and statistics :,2nded :,Schaum series 2",
+        "Ross, A First Course in Probability, 6th Ed., Pearson Education India, 2002. 3",
+        "Maurtis Kaptein",
+        "Statistics for data science",
+        "An introduction to probability",
+        "statistics and Data Analysis",
+        "Springer 2022. 4",
+        "Jay L Devore",
+        "Probability and Statistics for Engineering and sciences",
+        "8th edition",
+        "Cenage learning",
+        "Syllabus for Semester II, Bachelor of Computer Application"
+      ],
+      "raw_text": "Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion. Text / Reference Books: 1. M R. Spiegal , Theory and Problems of probability and statistics :,2nded :,Schaum series 2. S. Ross, A First Course in Probability, 6th Ed., Pearson Education India, 2002. 3. Maurtis Kaptein, Statistics for data science, An introduction to probability, statistics and Data Analysis, Springer 2022. 4. Jay L Devore, Probability and Statistics for Engineering and sciences, 8th edition, Cenage learning. Syllabus for Semester II, Bachelor of Computer Application"
+    }
+  ]
+}

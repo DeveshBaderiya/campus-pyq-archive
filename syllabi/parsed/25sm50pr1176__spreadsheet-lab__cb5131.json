@@ -1,0 +1,40 @@
+{
+  "course_slug": "spreadsheet-lab",
+  "course_code": "25SM50PR1176",
+  "course_name": "Spreadsheet Lab",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Excel Function",
+      "hours": null,
+      "topics": [
+        "Basic time saving tips and tricks (Shortcut keys",
+        "Count Function",
+        "Basic Chart types",
+        "Creating charts",
+        "Hyperlinks",
+        "Sort & filter",
+        "Text to Columns",
+        "Logical functions",
+        "Conditional Formatting",
+        "Cell Referencing"
+      ],
+      "raw_text": "Basic time saving tips and tricks (Shortcut keys), Count Function, Basic Chart types, Creating charts, Hyperlinks, Sort & filter, Text to Columns, Logical functions, Conditional Formatting, Cell Referencing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Advance Excel Function",
+      "hours": null,
+      "topics": [
+        "Lookup Functions",
+        "What if Analysis",
+        "Remove Duplicates",
+        "Data validation",
+        "PIVOT functions",
+        "Macro Recording"
+      ],
+      "raw_text": "Lookup Functions, What if Analysis, Remove Duplicates, Data validation, PIVOT functions, Macro Recording."
+    }
+  ]
+}

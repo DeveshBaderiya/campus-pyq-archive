@@ -1,0 +1,83 @@
+{
+  "course_slug": "electronics-in-agriculture",
+  "course_code": "ECT398",
+  "course_name": "Electronics in Agriculture",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Role of engineering in agricultural sector, Professional responsibilities and professional ethics,",
+      "hours": null,
+      "topics": [
+        "engineering divisions in agricultural sector",
+        "Environmental issues",
+        "various government policies for research and development under agricultural engineering for productivity enhancement"
+      ],
+      "raw_text": "engineering divisions in agricultural sector, Environmental issues, various government policies for research and development under agricultural engineering for productivity enhancement."
+    },
+    {
+      "unit_number": 2,
+      "title": "Use of electrical energy in agriculture, electromechanical energy conversion, Electrical motors,",
+      "hours": null,
+      "topics": [
+        "Selection of motors for different farming applications, renewable energy sources"
+      ],
+      "raw_text": "Selection of motors for different farming applications, renewable energy sources."
+    },
+    {
+      "unit_number": 3,
+      "title": "Instrument for measurement: pH, Electrical conductivity, gas analysis, humidity, leaf area,",
+      "hours": null,
+      "topics": [
+        "chlorophyll content and soil moisture & temperature"
+      ],
+      "raw_text": "chlorophyll content and soil moisture & temperature."
+    },
+    {
+      "unit_number": 4,
+      "title": "158 | P a g e",
+      "hours": null,
+      "topics": [
+        "Remote Sensing and Application: data acquisitionsystems",
+        "Test sites",
+        "Common measurements",
+        "Geologic investigations",
+        "Agriculture and Forestry investigations",
+        "Atmospheric investigation",
+        "visual image interpretation",
+        "digital image processing",
+        "Earth resource satellite"
+      ],
+      "raw_text": "Remote Sensing and Application: data acquisitionsystems, Test sites, Common measurements, Geologic investigations, Agriculture and Forestry investigations, Atmospheric investigation, visual image interpretation, digital image processing, Earth resource satellite ."
+    },
+    {
+      "unit_number": 5,
+      "title": "Precision Farming: An introduction to precision farming. GIS/GPS positioning system for",
+      "hours": null,
+      "topics": [
+        "precision farming",
+        "Yield monitoring and mapping",
+        "soil sampling and analysis",
+        "Computers and Geographic information systems",
+        "Precision farming-Issues and conditions",
+        "Role of electronics in farm machinery for precision farming"
+      ],
+      "raw_text": "precision farming, Yield monitoring and mapping, soil sampling and analysis, Computers and Geographic information systems, Precision farming-Issues and conditions, Role of electronics in farm machinery for precision farming."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Agricultural Technologies: Difference between traditional and modern agricultural",
+      "hours": null,
+      "topics": [
+        "practices",
+        "Internet of Things (IoT",
+        "Online Marketing of agrobased products",
+        "Information and Communication Technology (ICT",
+        "Mobile Technology",
+        "Agricultural Drones & Robotics",
+        "Artificial Intelligence (AI) based farming"
+      ],
+      "raw_text": "practices; Internet of Things (IoT), Online Marketing of agrobased products, Information and Communication Technology (ICT), Mobile Technology, Agricultural Drones & Robotics, Artificial Intelligence (AI) based farming."
+    }
+  ]
+}

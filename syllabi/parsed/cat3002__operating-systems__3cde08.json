@@ -1,0 +1,112 @@
+{
+  "course_slug": "operating-systems",
+  "course_code": "CAT3002",
+  "course_name": "Operating Systems",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems,",
+      "hours": null,
+      "topics": [
+        "Types of Operating Systems",
+        "OS Services",
+        "System Calls",
+        "Structure of an OS - Layered",
+        "Monolithic",
+        "Microkernel Operating Systems",
+        "Concept of Virtual Machine",
+        "File Management: File System structure",
+        "Allocation methods",
+        "Free-space management",
+        "and case study on File Systems in LINUX operating System",
+        "Disk Management: Disk structure",
+        "Disk scheduling - FCFS",
+        "SSTF",
+        "SCAN",
+        "C-SCAN",
+        "LOOK",
+        "C-LOOK"
+      ],
+      "raw_text": "Types of Operating Systems, OS Services, System Calls, Structure of an OS - Layered, Monolithic, Microkernel Operating Systems, Concept of Virtual Machine. File Management: File System structure, Allocation methods, Free-space management, and case study on File Systems in LINUX operating System. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Processes: Definition, Process Relationship, Different states of a Process, Process",
+      "hours": null,
+      "topics": [
+        "State transitions, Process Control Block (PCB), Context switching",
+        "Threads: Definition",
+        "Various states",
+        "Benefits of threads",
+        "Types of threads",
+        "Concept of multi threads",
+        "Process Scheduling: Foundation and Scheduling objectives",
+        "Types of Schedulers",
+        "Scheduling criteria: CPU utilization",
+        "Throughput",
+        "Turnaround Time",
+        "Waiting Time",
+        "Response Time",
+        "Scheduling algorithms: Pre-emptive and Non-pre-emptive",
+        "FCFS",
+        "SRTF",
+        "Priority",
+        "Case study on Process Management in LINUX Operating System"
+      ],
+      "raw_text": "State transitions, Process Control Block (PCB), Context switching. Threads: Definition, Various states, Benefits of threads, Types of threads, Concept of multi threads. Process Scheduling: Foundation and Scheduling objectives, Types of Schedulers, Scheduling criteria: CPU utilization, Throughput, Turnaround Time, Waiting Time, Response Time; Scheduling algorithms: Pre-emptive and Non-pre-emptive, FCFS, SRTF, Priority, RR, Case study on Process Management in LINUX Operating System."
+    },
+    {
+      "unit_number": 3,
+      "title": "Inter-process Communication: Critical Section, Race Conditions, Mutual",
+      "hours": null,
+      "topics": [
+        "Exclusion",
+        "Peterson's solution",
+        "Hardware Solution",
+        "Semaphores",
+        "Monitors",
+        "Message Passing",
+        "Classical IPC Problems: Producer- Consumer Problem",
+        "Reader-Writer Problem",
+        "Dining Philosopher Problem etc"
+      ],
+      "raw_text": "Exclusion, Peterson's solution, Hardware Solution, Semaphores, Monitors, Message Passing, Classical IPC Problems: Producer- Consumer Problem, Reader-Writer Problem, Dining Philosopher Problem etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Deadlocks: Definition, Necessary and sufficient conditions for Deadlock,",
+      "hours": null,
+      "topics": [
+        "Deadlock Prevention",
+        "Deadlock Avoidance: Banker's algorithm",
+        "Deadlock Detection and Recovery"
+      ],
+      "raw_text": "Deadlock Prevention, Deadlock Avoidance: Banker's algorithm, Deadlock Detection and Recovery."
+    },
+    {
+      "unit_number": 5,
+      "title": "Memory Management: Basic concept, Logical and Physical address mapping,",
+      "hours": null,
+      "topics": [
+        "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition",
+        "Internal and External fragmentation and Compaction",
+        "Paging: Principle of operation \u2013 Page allocation",
+        "Hardware support for paging",
+        "Protection and sharing",
+        "Advantages and Disadvantages of paging",
+        "Virtual Memory: Basics of Virtual Memory",
+        "Hardware and control structures",
+        "Locality of reference",
+        "Page fault",
+        "Dirty page/ Dirty bit",
+        "Demand paging",
+        "Page Replacement",
+        "algorithms: First in First Out (FIFO",
+        "Least Recently used (LRU",
+        "and Optimal"
+      ],
+      "raw_text": "Memory allocation: Contiguous Memory allocation \u2013 Fixed and variable partition, Internal and External fragmentation and Compaction, Paging: Principle of operation \u2013 Page allocation, Hardware support for paging, Protection and sharing, Advantages and Disadvantages of paging. Virtual Memory: Basics of Virtual Memory, Hardware and control structures, Locality of reference, Page fault, Dirty page/ Dirty bit, Demand paging; Page Replacement, algorithms: First in First Out (FIFO), Least Recently used (LRU), and Optimal."
+    }
+  ]
+}

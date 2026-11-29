@@ -1,0 +1,66 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "25SM01PR0202",
+  "course_name": "Business Communication",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Understanding communication types, flow, and importance",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Barriers in communication (physical, psychological, semantic)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Active Listening in the Workplace",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Body Language & Para-linguistics",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Email Etiquette & Professional Email Writing",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Memo, Notice, Agenda & Minutes",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 7,
+      "title": "Business Report Writing",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 8,
+      "title": "Interpersonal Communication-I: Tone, empathy, non-verbal cues, and",
+      "hours": null,
+      "topics": [
+        "professionalism in interactions Module 9: Interpersonal Communication-II: Giving Feedback & Difficult Conversations Module 10: Crisis Communication in Business"
+      ],
+      "raw_text": "professionalism in interactions Module 9: Interpersonal Communication-II: Giving Feedback & Difficult Conversations Module 10: Crisis Communication in Business"
+    }
+  ]
+}

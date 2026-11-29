@@ -1,0 +1,72 @@
+{
+  "course_slug": "distributed-and-parallel-computing",
+  "course_code": "CDT6004-3",
+  "course_name": "Distributed and Parallel Computing",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of parallel processing landscape: why and how, types of parallelism, Flynn\u2019s taxonomy",
+      "hours": null,
+      "topics": [
+        "and brief overview of parallel architectures",
+        "practical demonstration of CCR as an example HPC center",
+        "Basic concepts in parallel processing: formal definition of parallelism",
+        "concepts of work",
+        "speedup",
+        "efficiency",
+        "overhead",
+        "strong and weak scaling (Amdahl\u2019s law, Gustafson\u2019s law",
+        "practical considerations using parallel reduction and parallel prefix"
+      ],
+      "raw_text": "and brief overview of parallel architectures, practical demonstration of CCR as an example HPC center. Basic concepts in parallel processing: formal definition of parallelism, concepts of work, speedup, efficiency, overhead, strong and weak scaling (Amdahl\u2019s law, Gustafson\u2019s law), practical considerations using parallel reduction and parallel prefix."
+    },
+    {
+      "unit_number": 2,
+      "title": "Multi-core programming: shared memory and shared address space, data and task parallelism,",
+      "hours": null,
+      "topics": [
+        "summary of available APIs (OpenMP, TBB",
+        "Practical examples using OpenMP and parallel merge sort",
+        "pointer jumping",
+        "parallel BFS and basic linear algebra"
+      ],
+      "raw_text": "summary of available APIs (OpenMP, TBB). Practical examples using OpenMP and parallel merge sort, pointer jumping, parallel BFS and basic linear algebra."
+    },
+    {
+      "unit_number": 3,
+      "title": "Distributed memory programming: Message Passing Interface, latency + bandwidth model,",
+      "hours": null,
+      "topics": [
+        "distributed hashing",
+        "sample sort",
+        "parallel BFS",
+        "and basic linear algebra (matrix-vector, maxtrix- matrix products) with relation to graph algorithms"
+      ],
+      "raw_text": "distributed hashing, sample sort, parallel BFS, and basic linear algebra (matrix-vector, maxtrix- matrix products) with relation to graph algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Higher-level programming models: stateless programming in Map/Reduce, Apache Spark and",
+      "hours": null,
+      "topics": [
+        "fault-tolerance via Resilient Distributed Datasets",
+        "Triangle counting, connected components, single source shortest path using Spark"
+      ],
+      "raw_text": "fault-tolerance via Resilient Distributed Datasets. Triangle counting, connected components, single source shortest path using Spark"
+    },
+    {
+      "unit_number": 5,
+      "title": "Many-core programming: SIMD parallelism and massively parallel GPGPU accelerators. Brief",
+      "hours": null,
+      "topics": [
+        "overview of available APIs (OpenACC, oneAPI, OpenCL, SYCL",
+        "Programing GPUs in NVIDIA CUDA: data movement and organization",
+        "1D/2D stencils",
+        "parallel prefix",
+        "matrix-matrix product"
+      ],
+      "raw_text": "overview of available APIs (OpenACC, oneAPI, OpenCL, SYCL). Programing GPUs in NVIDIA CUDA: data movement and organization, 1D/2D stencils, parallel prefix, matrix-matrix product."
+    }
+  ]
+}

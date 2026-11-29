@@ -1,0 +1,77 @@
+{
+  "course_slug": "ecs-2025-26-ibm-ecs-updated-on-8th-aug",
+  "course_code": null,
+  "course_name": "RBU ECS 2025 26 IBM ECS updated on 8th Aug",
+  "source_file": "RBU_ECS_2025_26_-IBM_ECS-updated-on-8th-Aug.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic circuit elements and RLC Circuit: circuit elements resistor, inductor and capacitor, Ohm's Law and",
+      "hours": null,
+      "topics": [
+        "Kirchhoff\u2019s Laws",
+        "Analysis of series, parallel circuits excited by independent voltage sources",
+        "energy sources, dependent sources, star- delta transformation"
+      ],
+      "raw_text": "Kirchhoff\u2019s Laws; Analysis of series, parallel circuits excited by independent voltage sources; energy sources, dependent sources, star- delta transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Semiconductors and p-n junction diode: Intrinsic and extrinsic semiconductors, Dependence of Fermi level",
+      "hours": null,
+      "topics": [
+        "on carrier-concentration and temperature",
+        "Current flow in semiconductors",
+        "diffusion and drift",
+        "p-n junction diode",
+        "forward bias",
+        "reverse bias",
+        "Application of diode",
+        "Introduction to Bipolar Junction Transistors"
+      ],
+      "raw_text": "on carrier-concentration and temperature, Current flow in semiconductors, diffusion and drift, p-n junction diode, forward bias, reverse bias, Application of diode, Introduction to Bipolar Junction Transistors"
+    },
+    {
+      "unit_number": 3,
+      "title": "MOSFET Transistors and Biasing: MOSFET construction and working principle, VI characteristics,",
+      "hours": null,
+      "topics": [
+        "AC/DC load line concept",
+        "Operating Point Analysis",
+        "need of biasing",
+        "biasing techniques",
+        "bias stabilization",
+        "compensation techniques",
+        "Application of MOSFET as Amplifier"
+      ],
+      "raw_text": "AC/DC load line concept, Operating Point Analysis, need of biasing, biasing techniques, bias stabilization, compensation techniques, Application of MOSFET as Amplifier."
+    },
+    {
+      "unit_number": 4,
+      "title": "Computer Basics: Introduction to Computer: Generation of Computer, Computer Architecture: Input /Output",
+      "hours": null,
+      "topics": [
+        "devices",
+        "CPU",
+        "Memory: Primary and secondary",
+        "Basic data encoding",
+        "Software: System",
+        "Application",
+        "Driver",
+        "Ports in Computer: Display",
+        "Ethernet",
+        "USB"
+      ],
+      "raw_text": "devices, CPU, Memory: Primary and secondary, Basic data encoding, Software: System, Application, Driver, Ports in Computer: Display, Ethernet, USB."
+    },
+    {
+      "unit_number": 5,
+      "title": "Network Fundamentals: Network Topologies, Types of networks: LAN, WAN, MAN, Network Standards",
+      "hours": null,
+      "topics": [
+        "OSI and TCP/IP models"
+      ],
+      "raw_text": ",OSI and TCP/IP models."
+    }
+  ]
+}

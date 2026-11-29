@@ -1,0 +1,38 @@
+{
+  "course_slug": "environmental-science",
+  "course_code": "24HS01TH0202",
+  "course_name": "Environmental Science",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Sustainability Engineering",
+      "hours": null,
+      "topics": [
+        "Multidisciplinary nature of Environmental Science, air and water pollution",
+        "solid waste management",
+        "local and global environmental challenges",
+        "climate change",
+        "sustainable cities",
+        "sustainable sources of energy",
+        "Introduction to the idea of sustainability and its relevance",
+        "environment-related legislation",
+        "Green Chemistry"
+      ],
+      "raw_text": "Multidisciplinary nature of Environmental Science, air and water pollution; solid waste management; local and global environmental challenges; climate change; sustainable cities; sustainable sources of energy, Introduction to the idea of sustainability and its relevance; environment-related legislation; Green Chemistry"
+    },
+    {
+      "unit_number": 2,
+      "title": "E-Waste and Green Computing",
+      "hours": null,
+      "topics": [
+        "E-waste Management: Sources, Legislation, Prevention, Control, Recent developments",
+        "Waste due to Nano-materials and Micro-Plastics",
+        "Green Computing: Green Computing",
+        "Computing in Environment and Research",
+        "Green devices and green data Servers"
+      ],
+      "raw_text": "E-waste Management: Sources, Legislation, Prevention, Control, Recent developments. Waste due to Nano-materials and Micro-Plastics. Green Computing: Green Computing, Computing in Environment and Research, Green devices and green data Servers."
+    }
+  ]
+}

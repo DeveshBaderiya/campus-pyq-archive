@@ -1,0 +1,99 @@
+{
+  "course_slug": "operating-systems-cst353-computer-networks",
+  "course_code": "CST255",
+  "course_name": "Operating Systems, CST353 - Computer Networks",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Traditional server concept: pros and cons. Need of Virtualized Technology, Benefits of",
+      "hours": null,
+      "topics": [
+        "Virtualization",
+        "Hypervisors",
+        "Types of Hypervisors",
+        "Full Virtualization",
+        "Para Virtualization",
+        "Hardware Assisted Virtualization",
+        "Types of virtualizations: Various forms of virtualization: Desktop",
+        "Application",
+        "Server",
+        "Hardware",
+        "Storage",
+        "Memory and I/O virtualization",
+        "Virtualization at different levels",
+        "Virtualization Vs Containerization, Concept of Containers, Container Orchestration"
+      ],
+      "raw_text": "Virtualization. Hypervisors, Types of Hypervisors, Full Virtualization, Para Virtualization, Hardware Assisted Virtualization, Types of virtualizations: Various forms of virtualization: Desktop, Application, Server, Hardware, Storage, Memory and I/O virtualization. Virtualization at different levels. Virtualization Vs Containerization, Concept of Containers, Container Orchestration."
+    },
+    {
+      "unit_number": 2,
+      "title": "Virtualization Technologies: Software Virtualization, Hardware Virtualization, Application Virtualization,",
+      "hours": null,
+      "topics": [
+        "Storage Virtualization, OS Virtualization",
+        "Accomplishing Virtualization",
+        "High availability of Data Centers",
+        "Planned and unplanned maintenance activities in a datacenter",
+        "Migration: Migration consideration",
+        "Things to do before migration of servers- Discovery",
+        "Assessment and Migration",
+        "Concepts of Networking: CIDR Blocks, Subnet Mask, Designing a network"
+      ],
+      "raw_text": "Storage Virtualization, OS Virtualization. Accomplishing Virtualization. High availability of Data Centers, Planned and unplanned maintenance activities in a datacenter. Migration: Migration consideration, Things to do before migration of servers- Discovery, Assessment and Migration. Concepts of Networking: CIDR Blocks, Subnet Mask, Designing a network."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Computing Fundamental: Cloud deployment models, Cloud service models. Benefits and challenges",
+      "hours": null,
+      "topics": [
+        "of cloud computing",
+        "Regions, Availability zones, Edge locations",
+        "Fundamentals of pricing: Total cost of ownership (TCO) and monthly calculator"
+      ],
+      "raw_text": "of cloud computing. Regions, Availability zones, Edge locations. Fundamentals of pricing: Total cost of ownership (TCO) and monthly calculator."
+    },
+    {
+      "unit_number": 4,
+      "title": "Amazon Web services (AWS): AWS core services: Storage: Simple Storage service (S3), Elastic Block Store",
+      "hours": null,
+      "topics": [
+        "(EBS",
+        "Elastic File Store (EFS",
+        "Content Delivery Network (CDN",
+        "Cloudfront",
+        "Snowball",
+        "Snowmobile",
+        "Route53"
+      ],
+      "raw_text": "(EBS), Elastic File Store (EFS), Content Delivery Network (CDN), Cloudfront, Snowball, Snowmobile, Route53."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Microsoft Azure, Subscription, Resource Group, Resource Deployment Models, Different",
+      "hours": null,
+      "topics": [
+        "methods of creating resources: Azure portal",
+        "Cloud shell",
+        "ARM templates",
+        "Virtual Networking in cloud. 67",
+        "P a g e"
+      ],
+      "raw_text": "methods of creating resources: Azure portal, Cloud shell, ARM templates, Virtual Networking in cloud. 67 | P a g e"
+    },
+    {
+      "unit_number": 6,
+      "title": "Compute Services in AWS and Azure: Elastic Compute Cloud (EC2) in AWS and VMs in Azure, Virtual",
+      "hours": null,
+      "topics": [
+        "Machine creation in Windows and Linux platform",
+        "Remote Desktop Protocol (RDP",
+        "Secure Shell (SSH) protocol",
+        "Security Groups",
+        "Load balancer",
+        "Auto scaling"
+      ],
+      "raw_text": "Machine creation in Windows and Linux platform, Remote Desktop Protocol (RDP), Secure Shell (SSH) protocol, Security Groups, Load balancer, Auto scaling."
+    }
+  ]
+}

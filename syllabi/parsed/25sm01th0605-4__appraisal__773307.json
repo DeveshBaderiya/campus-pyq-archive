@@ -1,0 +1,71 @@
+{
+  "course_slug": "appraisal",
+  "course_code": "25SM01TH0605-4",
+  "course_name": "Appraisal",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Conceptual Approach to Performance Management: Introduction to Performance",
+      "hours": null,
+      "topics": [
+        "Management",
+        "Process for Managing Performance",
+        "Implications for Performance Management",
+        "principles of performance Management",
+        "benefits of performance Management",
+        "Performance Management strategies",
+        "Performance Appraisal & Potential Appraisal: Meaning of Performance appraisal",
+        "methods and approaches to performance appraisal",
+        "Obstacles in appraisal",
+        "Potential Appraisal"
+      ],
+      "raw_text": "Management, Process for Managing Performance, Implications for Performance Management, principles of performance Management, benefits of performance Management, Performance Management strategies. Performance Appraisal & Potential Appraisal: Meaning of Performance appraisal, methods and approaches to performance appraisal, Obstacles in appraisal, Potential Appraisal."
+    },
+    {
+      "unit_number": 2,
+      "title": "Measuring Performance: Criteria for performance measures, classification of",
+      "hours": null,
+      "topics": [
+        "measures",
+        "Types of measures: organizational (Balance score-card, EFQM, EVA",
+        "Team",
+        "Individual",
+        "Guidelines for defining performance measures, Performance reviews"
+      ],
+      "raw_text": "measures, Types of measures: organizational (Balance score-card, EFQM, EVA), Team, Individual; Guidelines for defining performance measures, Performance reviews."
+    },
+    {
+      "unit_number": 3,
+      "title": "Performance Management Application & Improvement: Performance",
+      "hours": null,
+      "topics": [
+        "Management in practice, Performance Management in Manufacturing and Service sectors",
+        "Strategies for improving performance",
+        "Analysing performance problems",
+        "Performance counselling and coaching: Concept",
+        "Principles and Skills"
+      ],
+      "raw_text": "Management in practice, Performance Management in Manufacturing and Service sectors. Strategies for improving performance. Analysing performance problems, Performance counselling and coaching: Concept, Principles and Skills."
+    },
+    {
+      "unit_number": 4,
+      "title": "Industrial Restructing- Reward System and Employee Productivity, Performance",
+      "hours": null,
+      "topics": [
+        "Counselling",
+        "Performance Evaluation and Monitoring- Methods of Performance Evaluation \u2013 Performance Management in Multi National Corporations"
+      ],
+      "raw_text": "Counselling, Performance Evaluation and Monitoring- Methods of Performance Evaluation \u2013 Performance Management in Multi National Corporations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Indian and Western Thoughts- Performance Management in the perspective of",
+      "hours": null,
+      "topics": [
+        "Indian Ethos- Ethical Issues and Dilemmas in Performance Management"
+      ],
+      "raw_text": "Indian Ethos- Ethical Issues and Dilemmas in Performance Management."
+    }
+  ]
+}

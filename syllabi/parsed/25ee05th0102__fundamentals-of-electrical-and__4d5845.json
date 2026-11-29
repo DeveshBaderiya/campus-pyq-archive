@@ -1,0 +1,102 @@
+{
+  "course_slug": "fundamentals-of-electrical-and",
+  "course_code": "25EE05TH0102",
+  "course_name": "Fundamentals of Electrical and",
+  "source_file": "EC_RBU_2025-26_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_05-August-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "DC Circuits: circuit elements resistor",
+      "hours": 6,
+      "topics": [
+        "DC Circuits: circuit elements resistor",
+        "inductor and capacitor",
+        "Ohm's Law and Kirchhoff\u201fs Laws",
+        "Analysis of series, parallel circuits excited by independent voltage sources",
+        "energy sources, dependent sources, star- delta transformation"
+      ],
+      "raw_text": "DC Circuits: circuit elements resistor, inductor and capacitor, Ohm's Law and Kirchhoff\u201fs Laws; Analysis of series, parallel circuits excited by independent voltage sources; energy sources, dependent sources, star- delta transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "A.C",
+      "hours": 8,
+      "topics": [
+        "A.C",
+        "Circuits: Generation of sinusoidal voltage",
+        "basic terminologies associated with AC quantity",
+        "phasor representation of alternating quantities",
+        "Real power",
+        "reactive power",
+        "apparent power and power factor",
+        "Analysis of basic series and parallel AC circuit",
+        "Three Phase A.C",
+        "Circuits: Basic concepts",
+        "Relationship between line and phase values of balanced star and delta connections",
+        "Power in balanced three phase circuits"
+      ],
+      "raw_text": "A.C. Circuits: Generation of sinusoidal voltage, basic terminologies associated with AC quantity, phasor representation of alternating quantities, Real power, reactive power, apparent power and power factor, Analysis of basic series and parallel AC circuit. Three Phase A.C. Circuits: Basic concepts; Relationship between line and phase values of balanced star and delta connections; Power in balanced three phase circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Single Phase Transformer: Basic principle and construction of single-p",
+      "hours": 8,
+      "topics": [
+        "Single Phase Transformer: Basic principle and construction of single-phase transformer",
+        "Operation under no load and load condition",
+        "equivalent circuit",
+        "voltage regulation and efficiency"
+      ],
+      "raw_text": "Single Phase Transformer: Basic principle and construction of single-phase transformer; Operation under no load and load condition, equivalent circuit, voltage regulation and efficiency."
+    },
+    {
+      "unit_number": 4,
+      "title": "Induction Motors: Construction",
+      "hours": 6,
+      "topics": [
+        "Induction Motors: Construction",
+        "working principle and applications of single-phase motors",
+        "Working principle of three phase induction motor",
+        "Introduction to BLDC motors: working principle, construction with its applications"
+      ],
+      "raw_text": "Induction Motors: Construction, working principle and applications of single-phase motors. Working principle of three phase induction motor; Introduction to BLDC motors: working principle, construction with its applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "PN diode operation: forward bias and reverse bias",
+      "hours": 6,
+      "topics": [
+        "PN diode operation: forward bias and reverse bias",
+        "Volt-Ampere characteristics of p-n diode",
+        "Temperature dependence of VI characteristics",
+        "Current components in p-n diode",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 22 Diode equation",
+        "Transition and Diffusion capacitances",
+        "Breakdown Mechanisms in Semiconductor diodes",
+        "Rectifiers: half wave and full wave",
+        "Wave shaping circuits"
+      ],
+      "raw_text": "PN diode operation: forward bias and reverse bias , Volt-Ampere characteristics of p-n diode, Temperature dependence of VI characteristics, Current components in p-n diode, Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 22 Diode equation, Transition and Diffusion capacitances, Breakdown Mechanisms in Semiconductor diodes, Rectifiers: half wave and full wave, Wave shaping circuits"
+    },
+    {
+      "unit_number": 6,
+      "title": "Special Purpose diodes and their applications: Zener diode characteris",
+      "hours": 6,
+      "topics": [
+        "Special Purpose diodes and their applications: Zener diode characteristics and application",
+        "Tunnel Diode",
+        "LED",
+        "LDR",
+        "Varactor",
+        "Photo diode",
+        "PIN diode",
+        "Schottky diode",
+        "LASER",
+        "Applications"
+      ],
+      "raw_text": "Special Purpose diodes and their applications: Zener diode characteristics and application, Tunnel Diode, LED, LDR, Varactor, Photo diode, PIN diode, Schottky diode, LASER, Applications."
+    }
+  ]
+}

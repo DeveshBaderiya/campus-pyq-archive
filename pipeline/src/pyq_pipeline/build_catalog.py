@@ -24,6 +24,15 @@ def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus])
     return None
 
 
+def _canonical_course_id(meta: dict, syllabi_map: dict[str, ParsedSyllabus]) -> str:
+    """Group papers with the same syllabus course code (fixes singular/typo filename variants)."""
+    code = (meta.get("course_code") or "").upper()
+    if code and code in syllabi_map:
+        syl = syllabi_map[code]
+        return f"{meta['program_slug']}__{syl.course_slug}"
+    return meta["course_id"]
+
+
 def build_web_bundle(
     manifest: dict,
     config: PipelineConfig,
@@ -62,14 +71,16 @@ def build_web_bundle(
         meta = rec.get("metadata")
         if not meta:
             continue
-        course_id = meta["course_id"]
+        course_id = _canonical_course_id(meta, syllabi_map)
         subject_slug = course_id.split("__", 1)[-1]
+        matched_syl = syllabi_map.get((meta.get("course_code") or "").upper()) or syllabi_map.get(subject_slug)
+        display_name = matched_syl.course_name if (matched_syl and len(matched_syl.course_name) >= 4 and not matched_syl.course_name.upper().startswith("COURSE")) else meta["course_name"]
         bucket = courses_grouped.setdefault(
             course_id,
             {
                 "course_id": course_id,
                 "subject_slug": subject_slug,
-                "course_name": meta["course_name"],
+                "course_name": display_name,
                 "program": meta["program"],
                 "branches": set(),
                 "semesters": set(),

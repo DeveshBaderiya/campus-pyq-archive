@@ -1,0 +1,113 @@
+{
+  "course_slug": "operating-systems",
+  "course_code": "24CS01TH0204",
+  "course_name": "Operating Systems",
+  "source_file": "RBU-CSE-AIDS-2024-25_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Concept of Operating Systems, Generations of Operating systems, Types of",
+      "hours": null,
+      "topics": [
+        "Operating Systems",
+        "OS Services",
+        "System Calls Process Management: Different states of a Process",
+        "Process State transitions",
+        "Process Control Block (PCB",
+        "Context switching",
+        "Types of Schedulers and their role",
+        "Scheduling criteria: CPU utilization",
+        "Throughput",
+        "Turnaround Time",
+        "Waiting Time",
+        "Response Time",
+        "Scheduling algorithms: Pre-emptive and Non-pre-emptive",
+        "FCFS",
+        "SRTF",
+        "Priority",
+        "Multilevel queue and multilevel feedback queue"
+      ],
+      "raw_text": "Operating Systems, OS Services, System Calls Process Management: Different states of a Process, Process State transitions, Process Control Block (PCB), Context switching, Types of Schedulers and their role, Scheduling criteria: CPU utilization, Throughput, Turnaround Time, Waiting Time, Response Time. Scheduling algorithms: Pre-emptive and Non-pre-emptive, FCFS, SRTF, Priority, RR, Multilevel queue and multilevel feedback queue."
+    },
+    {
+      "unit_number": 2,
+      "title": "Threads: difference between a process and a thread, Benefits of threads, Types of threads,",
+      "hours": null,
+      "topics": [
+        "Concept of multithreads",
+        "Inter-process Synchronization: Critical Section",
+        "Race Conditions",
+        "Mutual Exclusion",
+        "Peterson\u2019s solution for synchronization",
+        "Hardware Solutions",
+        "Semaphores",
+        "Monitors",
+        "Classical synchronization Problems: Producer-Consumer Problem",
+        "Reader-Writer Problem",
+        "Dinning Philosopher Problem"
+      ],
+      "raw_text": "Concept of multithreads. Inter-process Synchronization: Critical Section, Race Conditions, Mutual Exclusion, Peterson\u2019s solution for synchronization, Hardware Solutions, Semaphores, Monitors, Classical synchronization Problems: Producer-Consumer Problem, Reader-Writer Problem, Dinning Philosopher Problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deadlocks: Necessary and sufficient conditions for Deadlock, Deadlock Prevention,",
+      "hours": null,
+      "topics": [
+        "Deadlock Avoidance: Banker\u2019s algorithm, Deadlock Detection and Recovery"
+      ],
+      "raw_text": "Deadlock Avoidance: Banker\u2019s algorithm, Deadlock Detection and Recovery."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory Management: Basic concept, Address binding, Dynamic loading, Dynamic Linking,",
+      "hours": null,
+      "topics": [
+        "Swapping",
+        "Logical and Physical address mapping",
+        "Contiguous Memory allocation \u2013 Fixed and variable partition",
+        "internal and external fragmentation",
+        "Compaction",
+        "Non- contiguous Memory allocation: Segmentation: principle of operation",
+        "Segment Map table",
+        "protection and sharing",
+        "Paging: Principle of operation \u2013 Page Map table",
+        "Hardware support for paging",
+        "Structure of Page Map table",
+        "Virtual Memory: Concept of Virtual Memory",
+        "Instruction Interruptibility",
+        "Locality of reference",
+        "Demand paging: Page fault",
+        "Dirty bit",
+        "valid-invalid bit",
+        "Page Replacement algorithms: First in First Out",
+        "Optimal",
+        "Least Recently used",
+        "LRU approximation algorithms",
+        "counting based page replacement",
+        "Page Buffering algorithms",
+        "Local Vs Global algorithms",
+        "Thrashing",
+        "Page allocation strategies to overcome trashing: Working set model and Page Fault Frequency"
+      ],
+      "raw_text": "Swapping, Logical and Physical address mapping, Contiguous Memory allocation \u2013 Fixed and variable partition, internal and external fragmentation, Compaction, Non- contiguous Memory allocation: Segmentation: principle of operation, Segment Map table, protection and sharing, Paging: Principle of operation \u2013 Page Map table, Hardware support for paging, Protection and sharing, Structure of Page Map table. Virtual Memory: Concept of Virtual Memory, Instruction Interruptibility, Locality of reference, Demand paging: Page fault, Dirty bit, valid-invalid bit, Page Replacement algorithms: First in First Out, Optimal, Least Recently used, LRU approximation algorithms, counting based page replacement, Page Buffering algorithms, Local Vs Global algorithms, Thrashing, Page allocation strategies to overcome trashing: Working set model and Page Fault Frequency"
+    },
+    {
+      "unit_number": 5,
+      "title": "File Management: Concept of File, Access methods, File types, File operations, Directory",
+      "hours": null,
+      "topics": [
+        "structure, File System structure, Allocation methods, Free-space management",
+        "Disk Management: Disk structure",
+        "Disk scheduling - FCFS",
+        "SSTF",
+        "SCAN",
+        "C-SCAN",
+        "LOOK",
+        "C-LOOK",
+        "Boot block",
+        "Bad blocks"
+      ],
+      "raw_text": "structure, File System structure, Allocation methods, Free-space management. Disk Management: Disk structure, Disk scheduling - FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, Boot block, Bad blocks."
+    }
+  ]
+}

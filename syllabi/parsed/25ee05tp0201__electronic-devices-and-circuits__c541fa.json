@@ -1,0 +1,61 @@
+{
+  "course_slug": "electronic-devices-and-circuits",
+  "course_code": "25EE05TP0201",
+  "course_name": "Electronic Devices and Circuits",
+  "source_file": "EC_RBU_2025-26_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_05-August-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Transistors and Biasing:AC/DC load line concept, Operating Point Analysis, need of biasing, biasing",
+      "hours": null,
+      "topics": [
+        "techniques",
+        "bias stabilization",
+        "compensation techniques",
+        "Application of BJT as Amplifier",
+        "Introduction to h-parameters",
+        "Introduction JFET and MOSFET"
+      ],
+      "raw_text": "techniques, bias stabilization, compensation techniques, Application of BJT as Amplifier, Introduction to h-parameters, Introduction JFET and MOSFET"
+    },
+    {
+      "unit_number": 2,
+      "title": "Feedback Amplifiers: Feedback Topologies, effect of feedback on bandwidth, gain, stability",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Multistage Amplifiers",
+      "hours": null,
+      "topics": [
+        "Calculation of Gain",
+        "Methods of Coupling \u2013 RC Coupling",
+        "Transformer Coupling",
+        "Direct Coupling",
+        "Techniques of improving input impedance \u2013 Darlington transistors and Bootstrapping",
+        "Frequency response of RC Coupled transistor amplifier"
+      ],
+      "raw_text": "Calculation of Gain, Methods of Coupling \u2013 RC Coupling, Transformer Coupling, Direct Coupling, Techniques of improving input impedance \u2013 Darlington transistors and Bootstrapping, Frequency response of RC Coupled transistor amplifier."
+    },
+    {
+      "unit_number": 4,
+      "title": "Power amplifiers: Class A, B, AB, C amplifiers, Operation and Analysis, Merits and Demerits, Push-pull",
+      "hours": null,
+      "topics": [
+        "amplifier configurations"
+      ],
+      "raw_text": "amplifier configurations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Power Electronics Devices: Characteristics and working principle of Power devices such as SCR, UJT,",
+      "hours": null,
+      "topics": [
+        "TRIAC, DIAC"
+      ],
+      "raw_text": "TRIAC, DIAC."
+    }
+  ]
+}

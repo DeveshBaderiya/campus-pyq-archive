@@ -1,0 +1,56 @@
+{
+  "course_slug": "social-entrepreneurship",
+  "course_code": "25SM01TH0603-11",
+  "course_name": "Social Entrepreneurship",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Social Entrepreneurship: Features of Social entrepreneurship,",
+      "hours": null,
+      "topics": [
+        "Difference between social and Business entrepreneurship",
+        "Difference between social entrepreneurship and Activism",
+        "Relationship of social enterprises to other companies",
+        "government agencies and markets"
+      ],
+      "raw_text": "Difference between social and Business entrepreneurship. Difference between social entrepreneurship and Activism, Relationship of social enterprises to other companies, government agencies and markets."
+    },
+    {
+      "unit_number": 2,
+      "title": "Legal setup: legal setup for \u2018Not for Profit\u2019 organization and \u2018For Profit\u2019 social",
+      "hours": null,
+      "topics": [
+        "enterprise, Forms of Organization"
+      ],
+      "raw_text": "enterprise, Forms of Organization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Social innovation and entrepreneurship in India: Education, Agriculture,",
+      "hours": null,
+      "topics": [
+        "Healthcare, Renewable Energy, Manufacturing, and Skill Development"
+      ],
+      "raw_text": "Healthcare, Renewable Energy, Manufacturing, and Skill Development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Challenges: Financial constraints: Funding, Incubation and Micro Financing. Social",
+      "hours": null,
+      "topics": [
+        "challenges"
+      ],
+      "raw_text": "challenges."
+    },
+    {
+      "unit_number": 5,
+      "title": "Wealth Creation: Economic value, social innovation and sustainability. Case",
+      "hours": null,
+      "topics": [
+        "studies"
+      ],
+      "raw_text": "studies."
+    }
+  ]
+}

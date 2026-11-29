@@ -1,0 +1,61 @@
+{
+  "course_slug": "project-management",
+  "course_code": "24SM01TH0305",
+  "course_name": "Project Management",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management: Project Management Concepts, Project",
+      "hours": null,
+      "topics": [
+        "characteristics",
+        "need for project management",
+        "Roles of project manager",
+        "Project Management Environment",
+        "Project Life Cycle",
+        "developing a project Plan",
+        "Project Charter & Work Break down Structure"
+      ],
+      "raw_text": "characteristics, need for project management, Roles of project manager, Project Management Environment, Project Life Cycle, developing a project Plan, Project Charter & Work Break down Structure"
+    },
+    {
+      "unit_number": 2,
+      "title": "Scheduling & Network Analysis: Develop a project Network Activities: Sequencing,",
+      "hours": null,
+      "topics": [
+        "Duration and Scheduling, CPM/PERT and various floats associated with it"
+      ],
+      "raw_text": "Duration and Scheduling, CPM/PERT and various floats associated with it."
+    },
+    {
+      "unit_number": 3,
+      "title": "Risk Management: Project Risk Management, Risk management Process, Risk",
+      "hours": null,
+      "topics": [
+        "Identification, Risk Assessment, Risk Response & Control"
+      ],
+      "raw_text": "Identification, Risk Assessment, Risk Response & Control"
+    },
+    {
+      "unit_number": 4,
+      "title": "Project Performance & Closure: Project Performance, Evaluation & closure structure",
+      "hours": null,
+      "topics": [
+        "of Project Monitoring Information System",
+        "Monitoring Cost & Time performance for Project",
+        "Project Closure & Wrap-up Activities"
+      ],
+      "raw_text": "of Project Monitoring Information System, Monitoring Cost & Time performance for Project, Project Closure & Wrap-up Activities"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sustainable Project Management: Sustainability Principles, Green Energy initiatives,",
+      "hours": null,
+      "topics": [
+        "Waste Management & Recycling programmes, Sustainable Infrastructure"
+      ],
+      "raw_text": "Waste Management & Recycling programmes, Sustainable Infrastructure"
+    }
+  ]
+}

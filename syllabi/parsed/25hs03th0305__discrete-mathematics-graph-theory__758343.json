@@ -1,0 +1,86 @@
+{
+  "course_slug": "discrete-mathematics-graph-theory",
+  "course_code": "25HS03TH0305",
+  "course_name": "Discrete Mathematics & Graph Theory",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "( 6 Lectures)",
+      "hours": null,
+      "topics": [
+        "Sets : Sets and their representation",
+        "types of sets",
+        "operation on sets",
+        "Product Sets and Partitions"
+      ],
+      "raw_text": "Sets : Sets and their representation, types of sets, operation on sets, Product Sets and Partitions"
+    },
+    {
+      "unit_number": 2,
+      "title": "( 9 Lectures)",
+      "hours": null,
+      "topics": [
+        "Relation and functions: Cartesian product",
+        "Relations",
+        "Graph of relations",
+        "type of Relations",
+        "(equivalence, compatible",
+        "functions",
+        "bijective",
+        "injective",
+        "surjective",
+        "composition of functions",
+        "inverse functions"
+      ],
+      "raw_text": "Relation and functions: Cartesian product, Relations, Graph of relations, type of Relations, (equivalence, compatible ), functions , bijective , injective, surjective, composition of functions, inverse functions."
+    },
+    {
+      "unit_number": 3,
+      "title": "( 9 Lectures)",
+      "hours": null,
+      "topics": [
+        "Logic: Statements",
+        "proposition",
+        "negation",
+        "conjuction",
+        "disjunction",
+        "conditional( converse, inverse, contrapositive",
+        "bi-conditional",
+        "tautology",
+        "contingency and contradiction"
+      ],
+      "raw_text": "Logic: Statements, proposition , negation, conjuction, disjunction, conditional( converse, inverse, contrapositive), bi-conditional , tautology, contingency and contradiction."
+    },
+    {
+      "unit_number": 4,
+      "title": "( 8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Graph Theory: Definition of Graphs",
+        "directed and undirected graph",
+        "simple and multi graph",
+        "degree of vertex(indegree, outdegree",
+        "types of graphs",
+        "matrix representation of graphs",
+        "isomorphism of graphs"
+      ],
+      "raw_text": "Graph Theory: Definition of Graphs, directed and undirected graph, simple and multi graph, degree of vertex(indegree, outdegree), types of graphs, matrix representation of graphs, isomorphism of graphs"
+    },
+    {
+      "unit_number": 5,
+      "title": "( 7 Lectures)",
+      "hours": null,
+      "topics": [
+        "Algebraic structures: Binary operations",
+        "algebraic structure",
+        "semigroups",
+        "monoids ,groups",
+        "abelian groups",
+        "cyclic groups",
+        "subgroups"
+      ],
+      "raw_text": "Algebraic structures: Binary operations, algebraic structure , semigroups, monoids ,groups, abelian groups, cyclic groups, subgroups."
+    }
+  ]
+}

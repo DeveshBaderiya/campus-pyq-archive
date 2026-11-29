@@ -1,0 +1,93 @@
+{
+  "course_slug": "robotics",
+  "course_code": "METH81-2",
+  "course_name": "Robotics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Brief history- Types of Robot\u2013Technology-Robot classifications and specifications -Design and Control issues -Various manipulators \u2013Sensors -work cell -Programming languages"
+      ],
+      "raw_text": "Brief history- Types of Robot\u2013Technology-Robot classifications and specifications -Design and Control issues -Various manipulators \u2013Sensors -work cell -Programming languages."
+    },
+    {
+      "unit_number": 2,
+      "title": "Elements of robots -- joints, links, actuators, and sensors",
+      "hours": null,
+      "topics": [
+        "Position and orientation of a rigid body",
+        "Homogeneous transformations",
+        "Representation of joints",
+        "link representation using D-H parameters",
+        "Examples of D-H parameters and link transforms",
+        "different kinds of actuators \u2013 stepper",
+        "DC servo and brushless motors",
+        "model of a DC servo motor",
+        "Types of transmissions",
+        "Purpose of sensors",
+        "internal and external sensors",
+        "common sensors \u2013 encoders",
+        "tachometers",
+        "strain gauge based force-torque sensors",
+        "proximity and distance measuring sensors",
+        "and vision"
+      ],
+      "raw_text": "Position and orientation of a rigid body, Homogeneous transformations, Representation of joints, link representation using D-H parameters, Examples of D-H parameters and link transforms, different kinds of actuators \u2013 stepper, DC servo and brushless motors, model of a DC servo motor, Types of transmissions, Purpose of sensors, internal and external sensors, common sensors \u2013 encoders, tachometers, strain gauge based force-torque sensors, proximity and distance measuring sensors, and vision."
+    },
+    {
+      "unit_number": 3,
+      "title": "Kinematics of serial robots",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Direct and inverse kinematics problems",
+        "Examples of kinematics of common serial manipulators",
+        "workspace of a serial robot",
+        "Inverse kinematics of constrained and redundant robots"
+      ],
+      "raw_text": "Introduction, Direct and inverse kinematics problems, Examples of kinematics of common serial manipulators, workspace of a serial robot, Inverse kinematics of constrained and redundant robots."
+    },
+    {
+      "unit_number": 4,
+      "title": "Velocity and statics of robot manipulators",
+      "hours": null,
+      "topics": [
+        "Linear and angular velocity of links",
+        "Velocity propagation",
+        "Manipulator Jacobians for serial manipulators",
+        "Singularity analysis for serial manipulators 241 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Linear and angular velocity of links, Velocity propagation, Manipulator Jacobians for serial manipulators, Singularity analysis for serial manipulators 241 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamics of serial robots",
+      "hours": null,
+      "topics": [
+        "Mass and inertia of links",
+        "Lagrangian formulation for equations of motion for serial manipulators",
+        "Generation of symbolic equations of motion using a computer",
+        "Simulation (direct and inverse) of dynamic equations of motion",
+        "Examples of a planar 2R and four-bar mechanism",
+        "Recursive dynamics"
+      ],
+      "raw_text": "Mass and inertia of links, Lagrangian formulation for equations of motion for serial manipulators, Generation of symbolic equations of motion using a computer, Simulation (direct and inverse) of dynamic equations of motion, Examples of a planar 2R and four-bar mechanism, Recursive dynamics."
+    },
+    {
+      "unit_number": 6,
+      "title": "Motion planning and control",
+      "hours": null,
+      "topics": [
+        "Joint and Cartesian space trajectory planning and generation",
+        "Classical control concepts using the example of control of a single link",
+        "Independent joint PID control",
+        "Control of a multi-link manipulator"
+      ],
+      "raw_text": "Joint and Cartesian space trajectory planning and generation, Classical control concepts using the example of control of a single link, Independent joint PID control, Control of a multi-link manipulator."
+    }
+  ]
+}

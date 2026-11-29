@@ -1,0 +1,125 @@
+{
+  "course_slug": "program-elective-vi-bio-informatics",
+  "course_code": "CST427-3",
+  "course_name": "Program Elective-VI: Bio-Informatics",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Virtual Reality",
+      "hours": null,
+      "topics": [
+        "Fundamental Concept and Components of Virtual Reality",
+        "Primary Features and Present Development on Virtual Reality",
+        "Computer graphics",
+        "Real time computer graphics",
+        "Flight Simulation",
+        "requirements of virtual environment",
+        "benefits of virtual reality",
+        "Hardware technologies for 3D user interface: Visual Displays Auditory Displays",
+        "Haptic Displays",
+        "Choosing Output Devices for 3D User Interfaces"
+      ],
+      "raw_text": "Fundamental Concept and Components of Virtual Reality, Primary Features and Present Development on Virtual Reality, Computer graphics, Real time computer graphics, Flight Simulation, requirements of virtual environment, benefits of virtual reality, Hardware technologies for 3D user interface: Visual Displays Auditory Displays, Haptic Displays, Choosing Output Devices for 3D User Interfaces"
+    },
+    {
+      "unit_number": 2,
+      "title": "3D Computer Graphics",
+      "hours": null,
+      "topics": [
+        "The Virtual world space",
+        "the perspective projection",
+        "human vision",
+        "3D clipping",
+        "Colour theory",
+        "Simple 3D modeling",
+        "Illumination models",
+        "Reflection models",
+        "Shading algorithms",
+        "Hidden Surface Removal Multiple Modals of Input and Output Interface in Virtual Reality: Input - Tracker",
+        "Sensor",
+        "Digital Glove",
+        "Movement Capture",
+        "Video-based Input",
+        "3D Menus & 3D Scanner Output - Visual / Auditory / Haptic Devices"
+      ],
+      "raw_text": "The Virtual world space, the perspective projection, human vision, 3D clipping, Colour theory, Simple 3D modeling, Illumination models, Reflection models, Shading algorithms, Hidden Surface Removal Multiple Modals of Input and Output Interface in Virtual Reality: Input - Tracker, Sensor, Digital Glove, Movement Capture, Video-based Input, 3D Menus & 3D Scanner Output - Visual / Auditory / Haptic Devices"
+    },
+    {
+      "unit_number": 3,
+      "title": "Environment Modeling",
+      "hours": null,
+      "topics": [
+        "Geometric Modeling",
+        "behavior simulation",
+        "from 2D to 3D",
+        "3D spaces curves",
+        "3D boundary representation Geometrical Transformations: Frames of reference",
+        "Modeling transformations",
+        "Instances",
+        "Picking",
+        "Flying",
+        "Scaling the VE",
+        "Collision detection Generic VR system: Introduction",
+        "Virtual environment",
+        "Computer environment",
+        "VR technology",
+        "Model of interaction",
+        "VR Systems"
+      ],
+      "raw_text": "Geometric Modeling, behavior simulation, from 2D to 3D, 3D spaces curves, 3D boundary representation Geometrical Transformations: Frames of reference, Modeling transformations, Instances, Picking, Flying, Scaling the VE, Collision detection Generic VR system: Introduction, Virtual environment, Computer environment, VR technology, Model of interaction, VR Systems."
+    },
+    {
+      "unit_number": 4,
+      "title": "Animating the Virtual Environment",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "The dynamics of numbers",
+        "Linear and Nonlinear interpolation",
+        "the animation of objects",
+        "linear and non-linear translation",
+        "free from deformation",
+        "particle system Physical Simulation Introduction",
+        "Objects falling in a gravitational field",
+        "Rotating wheels",
+        "Elastic collisions",
+        "projectiles",
+        "simple pendulum",
+        "springs",
+        "Flight dynamics of an aircraft 99",
+        "P a g e"
+      ],
+      "raw_text": "Introduction, The dynamics of numbers, Linear and Nonlinear interpolation, the animation of objects, linear and non-linear translation, free from deformation, particle system Physical Simulation Introduction, Objects falling in a gravitational field, Rotating wheels, Elastic collisions, projectiles, simple pendulum, springs, Flight dynamics of an aircraft 99 | P a g e"
+    },
+    {
+      "unit_number": 5,
+      "title": "Augmented Reality",
+      "hours": null,
+      "topics": [
+        "Introduction to Augmented reality technology",
+        "technology and features of augmented reality Augmented reality in everyday world",
+        "Types of augmented reality",
+        "The similarities and differences between AR and VR",
+        "Multimodal displays",
+        "Challenges with AR",
+        "AR systems and functionality",
+        "Augmented reality methods",
+        "visualization techniques for augmented reality"
+      ],
+      "raw_text": "Introduction to Augmented reality technology, technology and features of augmented reality Augmented reality in everyday world, Types of augmented reality, The similarities and differences between AR and VR, Multimodal displays, Challenges with AR, AR systems and functionality, Augmented reality methods, visualization techniques for augmented reality"
+    },
+    {
+      "unit_number": 6,
+      "title": "Augmented Reality Applications",
+      "hours": null,
+      "topics": [
+        "Wireless displays in educational augmented reality applications",
+        "mobile projection interfaces",
+        "marker-less tracking for augmented reality",
+        "evaluating AR systems"
+      ],
+      "raw_text": "Wireless displays in educational augmented reality applications, mobile projection interfaces, marker-less tracking for augmented reality, evaluating AR systems."
+    }
+  ]
+}

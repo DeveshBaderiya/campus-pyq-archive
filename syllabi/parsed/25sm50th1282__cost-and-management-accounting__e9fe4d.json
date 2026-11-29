@@ -1,0 +1,65 @@
+{
+  "course_slug": "cost-and-management-accounting",
+  "course_code": "25SM50TH1282",
+  "course_name": "Cost and Management Accounting",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Understand the Meaning, Scope and importance of Management Accounting",
+        "Difference between Financial Accounting & Management Accounting",
+        "role of management accountant",
+        "Cost Determination: Objectives",
+        "classification of Costs",
+        "preparation of statement of cost and quotations (using spreadsheet"
+      ],
+      "raw_text": "Understand the Meaning, Scope and importance of Management Accounting. Difference between Financial Accounting & Management Accounting, role of management accountant. Cost Determination: Objectives, classification of Costs, preparation of statement of cost and quotations (using spreadsheet)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Service Costing",
+      "hours": null,
+      "topics": [
+        "Operating/Service Costing: concept of composite units and identification and analysis of cost of providing services like transport",
+        "hotels etc"
+      ],
+      "raw_text": "Operating/Service Costing: concept of composite units and identification and analysis of cost of providing services like transport, hotels etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Activity Based Costing (ABC)",
+      "hours": null,
+      "topics": [
+        "Overhead allocation using Traditional ( Full Cost) costing",
+        "concept of activity based costing",
+        "uses of ABC",
+        "comparison with traditional costing",
+        "Use of ABC in cost reduction"
+      ],
+      "raw_text": "Overhead allocation using Traditional ( Full Cost) costing, concept of activity based costing, uses of ABC, comparison with traditional costing. Use of ABC in cost reduction."
+    },
+    {
+      "unit_number": 4,
+      "title": "Planning & Decision- Making Techniques",
+      "hours": null,
+      "topics": [
+        "Learning the application of Marginal & Differential costing",
+        "Cost Volume Profit analysis",
+        "BEP analysis and key factor analysis"
+      ],
+      "raw_text": "Learning the application of Marginal & Differential costing, Cost Volume Profit analysis, BEP analysis and key factor analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Understanding the preparation of Budgets",
+      "hours": null,
+      "topics": [
+        "Fixed and Flexible Budget, Cash Budget and the concept of Budgetary control"
+      ],
+      "raw_text": "Fixed and Flexible Budget, Cash Budget and the concept of Budgetary control."
+    }
+  ]
+}

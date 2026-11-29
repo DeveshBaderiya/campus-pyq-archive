@@ -1,0 +1,50 @@
+{
+  "course_slug": "information-retrieval",
+  "course_code": "25CS01TH0703-08",
+  "course_name": "Information Retrieval",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval,",
+      "hours": null,
+      "topics": [
+        "index construction, index compression"
+      ],
+      "raw_text": "index construction, index compression."
+    },
+    {
+      "unit_number": 2,
+      "title": "Scoring, term weighting and the vector space model computing scores in a complete",
+      "hours": null,
+      "topics": [
+        "search system"
+      ],
+      "raw_text": "search system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Evaluation in information retrieval, relevance feedback and query expansion",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic information retrieval, language models for information retrieval",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Text classification and Naive Bayes, Vector space classification, Support vector machines",
+      "hours": null,
+      "topics": [
+        "and machine learning on documents",
+        "Web search basics, Web crawling and indexes, Link analysis"
+      ],
+      "raw_text": "and machine learning on documents. Web search basics, Web crawling and indexes, Link analysis."
+    }
+  ]
+}

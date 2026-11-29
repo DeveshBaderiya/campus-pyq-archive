@@ -1,0 +1,88 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET451-5",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Global energy scenario, status of solar energy utilization in the world, Introduction to electromagnetic",
+      "hours": null,
+      "topics": [
+        "spectrum",
+        "solar spectrum",
+        "estimation of extraterrestrial radiations",
+        "solar constant",
+        "air mass",
+        "attenuation of solar radiations through atmosphere",
+        "solar geometry",
+        "measurement of solar radiations",
+        "empirical equations for predicting availability of terrestrial radiations"
+      ],
+      "raw_text": "spectrum, solar spectrum, estimation of extraterrestrial radiations, solar constant, air mass, attenuation of solar radiations through atmosphere, solar geometry, measurement of solar radiations, empirical equations for predicting availability of terrestrial radiations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Solar thermal energy conversion: Various concentrating and non-concentrating types of solar",
+      "hours": null,
+      "topics": [
+        "collectors",
+        "constructional details",
+        "performance parameters",
+        "solar thermal applications",
+        "case studies",
+        "Design of solar thermal systems for given requirements"
+      ],
+      "raw_text": "collectors, constructional details, performance parameters, solar thermal applications, case studies. Design of solar thermal systems for given requirements"
+    },
+    {
+      "unit_number": 3,
+      "title": "Solar electrical energy conversion: Construction and working of solar cells and PV modules, different PV",
+      "hours": null,
+      "topics": [
+        "technologies",
+        "Photovoltaic system components and different applications",
+        "Design of solar PV systems for the given requirements"
+      ],
+      "raw_text": "technologies, Photovoltaic system components and different applications, Design of solar PV systems for the given requirements."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wind Energy : Basic principle of wind energy conversion system, site selection consideration, basic",
+      "hours": null,
+      "topics": [
+        "components of WECS",
+        "classification of WEC systems",
+        "applications of wind energy",
+        "and various design aspects of WECS. 154 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "components of WECS, classification of WEC systems, applications of wind energy, and various design aspects of WECS. 154 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Biogas : Principle of bio gas generation, constructional details of various biogas plants, factors affecting",
+      "hours": null,
+      "topics": [
+        "generation of biogas and methods of maintaining biogas",
+        "Bio Mass: Introduction",
+        "methods of obtaining energy from biomass",
+        "thermal gasification"
+      ],
+      "raw_text": "generation of biogas and methods of maintaining biogas, Bio Mass: Introduction, methods of obtaining energy from biomass, thermal gasification."
+    },
+    {
+      "unit_number": 6,
+      "title": "Ocean energy : Ocean thermal electric conversion, open and closed cycle of OTEC, basic principles",
+      "hours": null,
+      "topics": [
+        "of tidal power & components of tidal power plants",
+        "single & double basin arrangements",
+        "Energy from ocean waves",
+        "wave energy conversion devices",
+        "Introduction to renewable energy policy framework and various business models"
+      ],
+      "raw_text": "of tidal power & components of tidal power plants, single & double basin arrangements, Energy from ocean waves, wave energy conversion devices. Introduction to renewable energy policy framework and various business models."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_slug": "computer-vision",
+  "course_code": "25CS18TP0802-3",
+  "course_name": "Computer Vision",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer Vision, Definition and applications of computer vision",
+      "hours": null,
+      "topics": [
+        "Image formation and acquisition, Basic concepts of digital image processing"
+      ],
+      "raw_text": "- Image formation and acquisition, Basic concepts of digital image processing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Processing Techniques",
+      "hours": null,
+      "topics": [
+        "Image filtering and enhancement",
+        "Image smoothing and sharpening",
+        "Edge detection: Sobel",
+        "Canny operators"
+      ],
+      "raw_text": "- Image filtering and enhancement, Image smoothing and sharpening, Edge detection: Sobel, Canny operators"
+    },
+    {
+      "unit_number": 3,
+      "title": "Feature Detection and Matching",
+      "hours": null,
+      "topics": [
+        "Corners and blobs: Harris",
+        "SIFT",
+        "SURF",
+        "Feature matching techniques",
+        "Geometric transformations"
+      ],
+      "raw_text": "- Corners and blobs: Harris, SIFT, SURF, Feature matching techniques, Geometric transformations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Object Detection and Recognition",
+      "hours": null,
+      "topics": [
+        "Template matching",
+        "Viola-Jones algorithm for face detection",
+        "Deep learning-based object detection (YOLO, SSD"
+      ],
+      "raw_text": "Template matching, Viola-Jones algorithm for face detection, Deep learning-based object detection (YOLO, SSD)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Tools",
+      "hours": null,
+      "topics": [
+        "Applications in autonomous vehicles",
+        "surveillance",
+        "and healthcare",
+        "Overview of OpenCV and Python for vision tasks",
+        "Introduction to neural networks in computer vision"
+      ],
+      "raw_text": "Applications in autonomous vehicles, surveillance, and healthcare, Overview of OpenCV and Python for vision tasks, Introduction to neural networks in computer vision"
+    }
+  ]
+}

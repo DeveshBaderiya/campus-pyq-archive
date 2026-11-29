@@ -1,0 +1,85 @@
+{
+  "course_slug": "calculus-probability-and-statistics",
+  "course_code": "24HS03TH0101",
+  "course_name": "Calculus, Probability and Statistics",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "First order ordinary differential equations",
+      "hours": 7,
+      "topics": [
+        "Exact",
+        "linear and Bernoulli\u201fs equations",
+        "Euler\u201fs equations",
+        "Equations not of first degree: equations solvable for p",
+        "equations solvable for y",
+        "equations solvable for x and Clairaut\u201fstype",
+        "Applications of First order Differential Equations"
+      ],
+      "raw_text": "Exact, linear and Bernoulli\u201fs equations, Euler\u201fs equations, Equations not of first degree: equations solvable for p, equations solvable for y, equations solvable for x and Clairaut\u201fstype, Applications of First order Differential Equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Ordinary differential equations of higher orders",
+      "hours": 8,
+      "topics": [
+        "Second order linear differential equations with constant and variable coefficients",
+        "method of variation of parameters",
+        "Cauchy-Euler equation",
+        "Applications of Higher order Differential Equations"
+      ],
+      "raw_text": "Second order linear differential equations with constant and variable coefficients, method of variation of parameters, Cauchy-Euler equation. Applications of Higher order Differential Equations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Statistics",
+      "hours": 7,
+      "topics": [
+        "Curve fitting by the method of least squares- fitting of straight lines",
+        "second degree parabolas and more general curves",
+        "correlation and regression \u2013 Rank correlation",
+        "Multiple regression and correlation and its application in Engineering"
+      ],
+      "raw_text": "Curve fitting by the method of least squares- fitting of straight lines, second degree parabolas and more general curves, correlation and regression \u2013 Rank correlation, Multiple regression and correlation and its application in Engineering."
+    },
+    {
+      "unit_number": 4,
+      "title": "Differential Calculus",
+      "hours": 10,
+      "topics": [
+        "Taylor\u201fs and Maclaurin\u201fs series expansions",
+        "radius of curvature (Cartesian form",
+        "evolutes and involutes",
+        "Limit and continuity of functions of several variables and their partial derivatives",
+        "Euler\u201fs Theorem",
+        "chain rule",
+        "total derivative",
+        "Jacobians",
+        "Maxima",
+        "minima and Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 21 saddle points",
+        "Method of Lagrange multipliers"
+      ],
+      "raw_text": "Taylor\u201fs and Maclaurin\u201fs series expansions, radius of curvature (Cartesian form), evolutes and involutes, Limit and continuity of functions of several variables and their partial derivatives, Euler\u201fs Theorem, chain rule, total derivative, Jacobians, Maxima, minima and Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 21 saddle points; Method of Lagrange multipliers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Probability",
+      "hours": 8,
+      "topics": [
+        "Probability spaces",
+        "conditional probability",
+        "independence",
+        "Bay\u201fs Theorem",
+        "Discrete random variables",
+        "Binomial distribution",
+        "Poisson distribution",
+        "Normal distribution",
+        "Relation between binomial, Poisson and Normal distributions"
+      ],
+      "raw_text": "Probability spaces, conditional probability, independence, Bay\u201fs Theorem, Discrete random variables, Binomial distribution, Poisson distribution, Normal distribution. Relation between binomial, Poisson and Normal distributions."
+    }
+  ]
+}

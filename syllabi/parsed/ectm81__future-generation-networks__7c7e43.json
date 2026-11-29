@@ -1,0 +1,61 @@
+{
+  "course_slug": "future-generation-networks",
+  "course_code": "ECTM81",
+  "course_name": "Future Generation Networks",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of wireless communications and systems, Review of digital communications, Cellular",
+      "hours": null,
+      "topics": [
+        "systems from 1G to 3G"
+      ],
+      "raw_text": "systems from 1G to 3G"
+    },
+    {
+      "unit_number": 2,
+      "title": "Wide-area wireless networks (WANs),3G and 4G Wireless Standards- GSM, GPRS, WCDMA",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Long Term Evolution Technologies (LTE), OFDM, MIMO channels, LTE Advanced",
+      "hours": null,
+      "topics": [
+        "189",
+        "P a g e"
+      ],
+      "raw_text": "189 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "OFDM -Introduction, Multicarrier Modulation and Cyclic Prefix, Channel model and SNR",
+      "hours": null,
+      "topics": [
+        "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues"
+      ],
+      "raw_text": "performance, OFDM Issues \u2013 PAPR, Frequency and Timing Offset Issues"
+    },
+    {
+      "unit_number": 5,
+      "title": "MIMO -Introduction, MIMO Channel Capacity, Other Wireless systems IEEE 802.11, WLAN",
+      "hours": null,
+      "topics": [
+        "(Wi-Fi) WiMAX"
+      ],
+      "raw_text": "(Wi-Fi) WiMAX"
+    },
+    {
+      "unit_number": 6,
+      "title": "5G \u2013 Introduction, Architecture, Basics about RAN Architecture, Physical Architecture and 5G",
+      "hours": null,
+      "topics": [
+        "Deployment"
+      ],
+      "raw_text": "Deployment"
+    }
+  ]
+}

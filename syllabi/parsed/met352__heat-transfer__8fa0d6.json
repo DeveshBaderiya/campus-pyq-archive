@@ -1,0 +1,44 @@
+{
+  "course_slug": "heat-transfer",
+  "course_code": "MET352",
+  "course_name": "Heat Transfer",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Radiation, nature of thermal radiation, black body radiation, radiation intensity, laws of",
+      "hours": null,
+      "topics": [
+        "radiation-Kirchoffs",
+        "Planks",
+        "Weins displacement",
+        "Stefen-Boltzmann and Lamberts Cosine law",
+        "Emissivity",
+        "absorptivity",
+        "transmissivity",
+        "reflectivity",
+        "radiosity",
+        "emissive power",
+        "irradiation",
+        "Radiation network",
+        "radiation exchange between surfaces",
+        "idea of shape factor and reciprocity theorem",
+        "radiation between parallel plates",
+        "Cylinder and sphere",
+        "radiation shields",
+        "effect of radiation on temperature measurement",
+        "Unit \u2013 VI : Heat exchanger : classification",
+        "overall heat transfer coefficient",
+        "Fouling factor",
+        "LMTD method of heat exchanger analysis",
+        "Analysis for parallel",
+        "counter flow and cross flow arrangement",
+        "effectiveness-NTU method",
+        "heat exchanger analysis by NTU method",
+        "design aspects of heat exchangers",
+        "introduction to compact heat exchanger"
+      ],
+      "raw_text": "radiation-Kirchoffs, Planks, Weins displacement, Stefen-Boltzmann and Lamberts Cosine law, Emissivity, absorptivity, transmissivity, reflectivity, radiosity, emissive power, irradiation, Radiation network, radiation exchange between surfaces, idea of shape factor and reciprocity theorem, radiation between parallel plates, Cylinder and sphere, radiation shields, effect of radiation on temperature measurement. Unit \u2013 VI : Heat exchanger : classification, overall heat transfer coefficient, Fouling factor, LMTD method of heat exchanger analysis, Analysis for parallel, counter flow and cross flow arrangement, effectiveness-NTU method, heat exchanger analysis by NTU method , design aspects of heat exchangers, introduction to compact heat exchanger."
+    }
+  ]
+}

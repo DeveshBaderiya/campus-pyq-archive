@@ -1,0 +1,64 @@
+{
+  "course_slug": "data-structures",
+  "course_code": "24CS60TH1177",
+  "course_name": "Data Structures",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Structures: Definition, Arrays implementation in memory, Types of",
+      "hours": null,
+      "topics": [
+        "arrays",
+        "Applications of Arrays: Polynomial Representation Using Arrays",
+        "Addition and multiplication of Two Polynomial",
+        "Sorting & Searching: General Background",
+        "Different Sorting & Searching Techniques and their complexities"
+      ],
+      "raw_text": "arrays. Applications of Arrays: Polynomial Representation Using Arrays, Addition and multiplication of Two Polynomial. Sorting & Searching: General Background, Different Sorting & Searching Techniques and their complexities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linked List - Concept of Linked Lists, Types, Operations on Linked lists, concept of Doubly",
+      "hours": null,
+      "topics": [
+        "Linked List, Header Linked List",
+        "Other Operation & Applications: Reversing a Linked List, Concatenation of Two Lists"
+      ],
+      "raw_text": "Linked List, Header Linked List. Other Operation & Applications: Reversing a Linked List, Concatenation of Two Lists."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stacks: Definition and example, primitive operations on Stacks, Arithmetic expressions (Infix,",
+      "hours": null,
+      "topics": [
+        "Postfix and Prefix",
+        "Evaluating postfix expression",
+        "converting an expression from infix to postfix",
+        "Applications of stacks: Tower of Hanoi Problem, Recursion, etc"
+      ],
+      "raw_text": "Postfix and Prefix), Evaluating postfix expression, converting an expression from infix to postfix. Applications of stacks: Tower of Hanoi Problem, Recursion, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Queues: Definition and examples of queues, primitive operations, Types of Queues",
+      "hours": null,
+      "topics": [
+        "Trees: Definition and Basic Terminology of trees",
+        "Binary Tree",
+        "Binary Search Tree",
+        "Tree Traversal"
+      ],
+      "raw_text": "Trees: Definition and Basic Terminology of trees, Binary Tree, Binary Search Tree, Tree Traversal."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hashing: Introduction to Hashing, Different Hashing techniques, Collision handling",
+      "hours": null,
+      "topics": [
+        "mechanisms"
+      ],
+      "raw_text": "mechanisms."
+    }
+  ]
+}

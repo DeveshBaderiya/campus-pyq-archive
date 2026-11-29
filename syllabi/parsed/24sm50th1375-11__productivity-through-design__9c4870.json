@@ -1,0 +1,80 @@
+{
+  "course_slug": "productivity-through-design",
+  "course_code": "24SM50TH1375-11",
+  "course_name": "Productivity through Design",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Work Design and Productivity",
+      "hours": null,
+      "topics": [
+        "Definition and importance of work design",
+        "Evolution of work design theories (Taylorism, Ergonomics, Sociotechnical Systems",
+        "Productivity concepts and measurement",
+        "Factors influencing productivity",
+        "Relationship between work design and efficiency",
+        "Role of technology in modern work design"
+      ],
+      "raw_text": "Definition and importance of work design, Evolution of work design theories (Taylorism, Ergonomics, Sociotechnical Systems), Productivity concepts and measurement, Factors influencing productivity, Relationship between work design and efficiency, Role of technology in modern work design."
+    },
+    {
+      "unit_number": 2,
+      "title": "Methods Engineering and Work Analysis",
+      "hours": null,
+      "topics": [
+        "Introduction to methods engineering",
+        "Process analysis techniques (Flowcharts, Process Mapping",
+        "Principles of motion economy",
+        "Motion study and work simplification",
+        "Lean principles in work design",
+        "Workstation layout optimization",
+        "Human factors and ergonomics in work design",
+        "Case studies on work improvement"
+      ],
+      "raw_text": "Introduction to methods engineering, Process analysis techniques (Flowcharts, Process Mapping), Principles of motion economy, Motion study and work simplification, Lean principles in work design, Workstation layout optimization, Human factors and ergonomics in work design, Case studies on work improvement."
+    },
+    {
+      "unit_number": 3,
+      "title": "Work Measurement Techniques",
+      "hours": null,
+      "topics": [
+        "Time study methods and standard time determination",
+        "Predetermined Motion Time Systems (PMTS) (MTM, MOST, Work Factor",
+        "Work sampling and its applications",
+        "Learning curves and productivity estimation",
+        "Performance rating and allowances",
+        "Integration of work measurement with productivity analysis"
+      ],
+      "raw_text": "Time study methods and standard time determination, Predetermined Motion Time Systems (PMTS) (MTM, MOST, Work Factor), Work sampling and its applications, Learning curves and productivity estimation, Performance rating and allowances, Integration of work measurement with productivity analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Productivity Improvement Strategies",
+      "hours": null,
+      "topics": [
+        "Total Productivity Management (TPM",
+        "Lean and Six Sigma for productivity enhancement",
+        "Job redesign techniques (Job Enlargement, Job Enrichment, Job Rotation",
+        "Automation and Industry 4.0 in productivity improvement",
+        "Workplace motivation and engagement strategies",
+        "Performance benchmarking and key productivity metrics"
+      ],
+      "raw_text": "Total Productivity Management (TPM), Lean and Six Sigma for productivity enhancement, Job redesign techniques (Job Enlargement, Job Enrichment, Job Rotation), Automation and Industry 4.0 in productivity improvement, Workplace motivation and engagement strategies, Performance benchmarking and key productivity metrics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Implementation and Sustainability of Work Design Improvements",
+      "hours": null,
+      "topics": [
+        "Implementation challenges in work design changes",
+        "Change management and employee involvement",
+        "Continuous improvement methodologies (Kaizen, PDCA",
+        "Role of AI and digital tools in work measurement",
+        "Ethical considerations in work measurement",
+        "Future trends in work design and productivity measurement"
+      ],
+      "raw_text": "Implementation challenges in work design changes, Change management and employee involvement, Continuous improvement methodologies (Kaizen, PDCA), Role of AI and digital tools in work measurement, Ethical considerations in work measurement, Future trends in work design and productivity measurement."
+    }
+  ]
+}

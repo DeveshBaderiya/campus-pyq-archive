@@ -1,0 +1,65 @@
+{
+  "course_slug": "fundamentals-of-programming",
+  "course_code": "25CS18TP0101",
+  "course_name": "Fundamentals of Programming",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to components of a computer system, Algorithm and Flowchart for",
+      "hours": null,
+      "topics": [
+        "problem-solving",
+        "Introduction to C language: Keywords",
+        "Constant",
+        "Variable",
+        "Data types",
+        "Operators",
+        "Types of Statements",
+        "Decision Control Statement- if and Conditional operators"
+      ],
+      "raw_text": "problem-solving. Introduction to C language: Keywords, Constant, Variable, Data types, Operators, Types of Statements, Decision Control Statement- if and Conditional operators."
+    },
+    {
+      "unit_number": 2,
+      "title": "Switch case statement, Loops, Pre-processor Directives",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of functions, User defined and Library Functions, parameter passing,",
+      "hours": null,
+      "topics": [
+        "Recursion, Storage class, Pointers"
+      ],
+      "raw_text": "Recursion, Storage class, Pointers."
+    },
+    {
+      "unit_number": 4,
+      "title": "Arrays: 1-D, 2-D, Searching, Basic Sorting Algorithms (Bubble, Insertion and",
+      "hours": null,
+      "topics": [
+        "Selection), Pointers to the array, Command line arguments"
+      ],
+      "raw_text": "Selection), Pointers to the array, Command line arguments."
+    },
+    {
+      "unit_number": 5,
+      "title": "Structures, Simple structures, Array of Structures",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "File handling Streams in C, Types of Files, File Input/ Output Operations: Modes of",
+      "hours": null,
+      "topics": [
+        "file opening, Reading and writing the file, Closing the files, using fflush ("
+      ],
+      "raw_text": "file opening, Reading and writing the file, Closing the files, using fflush ()."
+    }
+  ]
+}

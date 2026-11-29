@@ -1,0 +1,88 @@
+{
+  "course_slug": "management",
+  "course_code": "25SM50TH1375-2",
+  "course_name": "Management",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Role of Supply Chain Management in Economy and Organization",
+      "hours": null,
+      "topics": [
+        "Introduction to supply chain management",
+        "Key concepts",
+        "Enablers of supply chain performance",
+        "Supply chain strategy",
+        "Customer Service & Cost trade-offs",
+        "Supply chain performance measures",
+        "Enhancing supply chain performance"
+      ],
+      "raw_text": "Introduction to supply chain management, Key concepts, Enablers of supply chain performance, Supply chain strategy, Customer Service & Cost trade-offs, Supply chain performance measures, Enhancing supply chain performance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Inventory Management &Transportation: Introduction to inventory",
+      "hours": null,
+      "topics": [
+        "management",
+        "Types of inventory",
+        "Inventory related costs",
+        "managing cycle stock",
+        "managing safety stock",
+        "managing seasonal stock",
+        "Analysing impact of supply chain redesign on the inventory",
+        "managing inventory for short life cycle products",
+        "Multiple-item",
+        "multiple-location inventory management",
+        "Drivers of transportation decisions",
+        "Modes of transportation",
+        "devising a strategy for transportation",
+        "Vehicle scheduling"
+      ],
+      "raw_text": "management, Types of inventory, Inventory related costs, managing cycle stock, managing safety stock, managing seasonal stock, Analysing impact of supply chain redesign on the inventory, managing inventory for short life cycle products, Multiple-item, multiple-location inventory management, Drivers of transportation decisions, Modes of transportation, devising a strategy for transportation, Vehicle scheduling,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Demand Forecasting and the Role of Information Technology in Supply Chain",
+      "hours": null,
+      "topics": [
+        "Management: Role of forecasting",
+        "Qualitative forecasting methods",
+        "Quantitative forecasting methods",
+        "Time series forecasting models",
+        "Enabling SCM through IT",
+        "Strategic management framework for IT adoption in SCM"
+      ],
+      "raw_text": "Management: Role of forecasting, Qualitative forecasting methods, Quantitative forecasting methods, Time series forecasting models, Enabling SCM through IT, Strategic management framework for IT adoption in SCM."
+    },
+    {
+      "unit_number": 4,
+      "title": "Supply Chain Integration and Restructuring: Internal integration, External",
+      "hours": null,
+      "topics": [
+        "integration",
+        "building partnership & trust in a supply chain",
+        "Vendor managed inventory",
+        "CPFR",
+        "Supply chain mapping",
+        "supply chain process restructuring",
+        "Postpone the point of differentiation",
+        "restructuring the supply chain architecture"
+      ],
+      "raw_text": "integration, building partnership & trust in a supply chain, Vendor managed inventory, CPFR, Supply chain mapping, supply chain process restructuring, Postpone the point of differentiation, restructuring the supply chain architecture."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sustainability in supply chain & Revenue Management: supply chain disruptions",
+      "hours": null,
+      "topics": [
+        "and its impact on business",
+        "methodologies for handling disruptions",
+        "Pricing",
+        "Revenue management",
+        "Sustainability in supply chain"
+      ],
+      "raw_text": "and its impact on business, methodologies for handling disruptions, Pricing, Revenue management, Sustainability in supply chain."
+    }
+  ]
+}

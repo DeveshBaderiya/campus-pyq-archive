@@ -1,0 +1,77 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET453-5",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Heat conduction with heat generation : Plane wall and cylinder with uniform heat generation,",
+      "hours": null,
+      "topics": [
+        "applications",
+        "Two-dimensional steady state conduction"
+      ],
+      "raw_text": "applications. Two-dimensional steady state conduction."
+    },
+    {
+      "unit_number": 2,
+      "title": "Transient and multi dimensional heat conduction : Exact solution, use of Heisler and Grober chart,",
+      "hours": null,
+      "topics": [
+        "integrated method"
+      ],
+      "raw_text": "integrated method"
+    },
+    {
+      "unit_number": 3,
+      "title": "Heat Transfer through extended surfaces : Steady state analysis and optimization, radial fins of",
+      "hours": null,
+      "topics": [
+        "rectangular and hyperbolic profiles- longitudinal fin of rectangular profile radiating to free space"
+      ],
+      "raw_text": "rectangular and hyperbolic profiles- longitudinal fin of rectangular profile radiating to free space."
+    },
+    {
+      "unit_number": 4,
+      "title": "Convective Heat Transfer : Forced convection: Introduction, heat transfer in high velocity flow,",
+      "hours": null,
+      "topics": [
+        "empirical relations for pipe and tube flow",
+        "flow across cylinders",
+        "spheres and tube banks",
+        "liquid-metal heat transfer 181 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur Natural Convection : Introduction",
+        "empirical relations for free convection",
+        "free convection from vertical planes",
+        "cylinders",
+        "horizontal cylinders",
+        "horizontal plates",
+        "inclined surfaces",
+        "spheres and enclosed space",
+        "non-newtonian fluids",
+        "combined free and forced convection"
+      ],
+      "raw_text": "empirical relations for pipe and tube flow, flow across cylinders, spheres and tube banks, liquid-metal heat transfer 181 Shri Ramdeobaba College Of Engineering and Management, Nagpur Natural Convection : Introduction, empirical relations for free convection, free convection from vertical planes, cylinders, horizontal cylinders, horizontal plates, inclined surfaces, spheres and enclosed space, non-newtonian fluids, combined free and forced convection"
+    },
+    {
+      "unit_number": 5,
+      "title": "Convection with change of phase : Condensation: Laminar film on a vertical surface, Turbulent film on a",
+      "hours": null,
+      "topics": [
+        "vertical surface",
+        "Film condensation in other configurations",
+        "Drop condensation",
+        "effect of non- condensable gases in condensing equipments Boiling : Pool boiling regimes",
+        "Nucleate boiling and peak heat flux",
+        "Film boiling and minimum heat flux",
+        "Flow boilingUnit-VI Radiation heat transfer : Radiation effect on temperature measurements",
+        "radiation properties of a participating medium",
+        "emissivity and absorptivity of gases and gases mixtures",
+        "heat transfer from the human body",
+        "radiative exchange and overall heat transfer in furnaces"
+      ],
+      "raw_text": "vertical surface, Film condensation in other configurations, Drop condensation, effect of non- condensable gases in condensing equipments Boiling : Pool boiling regimes, Nucleate boiling and peak heat flux, Film boiling and minimum heat flux, Flow boilingUnit-VI Radiation heat transfer : Radiation effect on temperature measurements, radiation properties of a participating medium, emissivity and absorptivity of gases and gases mixtures, heat transfer from the human body, radiative exchange and overall heat transfer in furnaces."
+    }
+  ]
+}

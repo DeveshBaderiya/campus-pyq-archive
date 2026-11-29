@@ -1,0 +1,84 @@
+{
+  "course_slug": "security-policies-and-implementation",
+  "course_code": "CCT5004",
+  "course_name": "Security Policies and Implementation",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The Need for IT Security Policy Frameworks",
+      "hours": null,
+      "topics": [
+        "Introduction to Security Policies",
+        "Information Systems Security",
+        "Information Assurance Information systems Security Policies",
+        "Business Drivers for Information Security Policies"
+      ],
+      "raw_text": "Introduction to Security Policies, Information Systems Security, Information Assurance Information systems Security Policies, Business Drivers for Information Security Policies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Role of Governance and Business",
+      "hours": null,
+      "topics": [
+        "Compliance Laws \u2013 India",
+        "Compliance Laws \u2013 International",
+        "Seven Domains of IT Infrastructure",
+        "Business Challenges & Policies to Mitigate the Risks",
+        "Information Security Policy Implementation Issues"
+      ],
+      "raw_text": "Compliance Laws \u2013 India, Compliance Laws \u2013 International, Seven Domains of IT Infrastructure, Business Challenges & Policies to Mitigate the Risks, Information Security Policy Implementation Issues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Policy Framework & Designing",
+      "hours": null,
+      "topics": [
+        "Program Framework Policy",
+        "Business Considerations for Framework",
+        "Information Assurance Considerations",
+        "IT Security Standards & Frameworks",
+        "How to Design",
+        "Organize",
+        "Implement & Maintain IT Security Policies",
+        "IT Security Policy Framework Approaches"
+      ],
+      "raw_text": "Program Framework Policy, Business Considerations for Framework, Information Assurance Considerations, IT Security Standards & Frameworks, How to Design, Organize, Implement & Maintain IT Security Policies, IT Security Policy Framework Approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of Policies",
+      "hours": null,
+      "topics": [
+        "User Domain Policies",
+        "IT Infrastructure Security Policies",
+        "Data Classification and Handling Policies",
+        "Risk Management Policies",
+        "Incident Response Team (IRT) Policies",
+        "Special Access Policies",
+        "Physical Security Policy",
+        "DLP Policies"
+      ],
+      "raw_text": "User Domain Policies, IT Infrastructure Security Policies, Data Classification and Handling Policies, Risk Management Policies, Incident Response Team (IRT) Policies, Special Access Policies, Physical Security Policy, DLP Policies,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Implementing and Maintaining IT Security Policy Framework",
+      "hours": null,
+      "topics": [
+        "IT Security Policy Implementation",
+        "Employee Awareness & Training",
+        "Using Social Psychology to Implement Security Policies",
+        "IT Security Policy Enforcement",
+        "IT Policy Compliance and Compliance Technologies Additional Learning Module Project - Policy Research & Implementation Project 1 \u2013 Research on Existing and/or Lack of Cybersecurity Polices in Local IT Companies",
+        "Analyse the Results and Generate a Comprehensive & Customised List of Cybersecurity Policies for the Companies Project 2 \u2013Understand Given Scenario of a New Company",
+        "according to the Company Description",
+        "Suggest Necessary Policies",
+        "Design the Policies",
+        "Having Professional Format",
+        "Conduct a Mock Policy Training Session"
+      ],
+      "raw_text": "IT Security Policy Implementation, Employee Awareness & Training, Using Social Psychology to Implement Security Policies, IT Security Policy Enforcement, IT Policy Compliance and Compliance Technologies Additional Learning Module Project - Policy Research & Implementation Project 1 \u2013 Research on Existing and/or Lack of Cybersecurity Polices in Local IT Companies, Analyse the Results and Generate a Comprehensive & Customised List of Cybersecurity Policies for the Companies Project 2 \u2013Understand Given Scenario of a New Company, according to the Company Description, Suggest Necessary Policies, Design the Policies, Having Professional Format, Conduct a Mock Policy Training Session"
+    }
+  ]
+}

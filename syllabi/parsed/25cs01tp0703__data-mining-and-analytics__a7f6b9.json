@@ -1,0 +1,92 @@
+{
+  "course_slug": "data-mining-and-analytics",
+  "course_code": "25CS01TP0703",
+  "course_name": "Data Mining and Analytics",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Mining Introduction",
+      "hours": null,
+      "topics": [
+        "Introduction to Data Mining and Knowledge Discovery Process",
+        "Types of Data: Structured",
+        "Semi-structured",
+        "Unstructured",
+        "Data Preprocessing: Cleaning",
+        "Integration",
+        "Transformation",
+        "Reduction",
+        "Challenges in Data Mining",
+        "Applications in various domains like Healthcare",
+        "E-commerce",
+        "Finance"
+      ],
+      "raw_text": "Introduction to Data Mining and Knowledge Discovery Process, Types of Data: Structured, Semi-structured, Unstructured, Data Preprocessing: Cleaning, Integration, Transformation, Reduction, Challenges in Data Mining, Applications in various domains like Healthcare, E-commerce, Finance"
+    },
+    {
+      "unit_number": 2,
+      "title": "Association and Classification Techniques",
+      "hours": null,
+      "topics": [
+        "Association Rule Mining: Apriori Algorithm",
+        "FP-Growth Algorithm",
+        "Measures of Rule Interestingness Classification Techniques: Decision Trees (ID3, C4.5, CART",
+        "Naive Bayes Classifier",
+        "k-Nearest Neighbors (KNN",
+        "Evaluation Metrics: Confusion Matrix",
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1-score"
+      ],
+      "raw_text": "Association Rule Mining: Apriori Algorithm, FP-Growth Algorithm, Measures of Rule Interestingness Classification Techniques: Decision Trees (ID3, C4.5, CART), Naive Bayes Classifier, k-Nearest Neighbors (KNN), Evaluation Metrics: Confusion Matrix, Accuracy, Precision, Recall, F1-score"
+    },
+    {
+      "unit_number": 3,
+      "title": "Clustering and Outlier Detection",
+      "hours": null,
+      "topics": [
+        "Clustering Techniques: K-Means Clustering",
+        "Hierarchical Clustering (Agglomerative/Divisive",
+        "DBSCAN",
+        "Cluster Evaluation Techniques",
+        "Outlier Detection Methods: Distance-based",
+        "Density-based"
+      ],
+      "raw_text": "Clustering Techniques: K-Means Clustering, Hierarchical Clustering (Agglomerative/Divisive), DBSCAN, Cluster Evaluation Techniques, Outlier Detection Methods: Distance-based, Density-based"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Analytics and Visualization",
+      "hours": null,
+      "topics": [
+        "Data Analytics Lifecycle",
+        "Descriptive",
+        "Predictive",
+        "and Prescriptive Analytics",
+        "Exploratory Data Analysis (EDA",
+        "Data Visualization using",
+        "Python Libraries: Matplotlib",
+        "Seaborn",
+        "Tools: Tableau / Power BI / Orange, Basic Time Series Analysis Concepts"
+      ],
+      "raw_text": "Data Analytics Lifecycle, Descriptive, Predictive, and Prescriptive Analytics, Exploratory Data Analysis (EDA), Data Visualization using:, Python Libraries: Matplotlib, Seaborn. Tools: Tableau / Power BI / Orange, Basic Time Series Analysis Concepts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications, Tools, and Real-life Use Cases",
+      "hours": null,
+      "topics": [
+        "Applications of Data Mining in Real-World Scenarios",
+        "Case Studies: Market Basket Analysis",
+        "Customer Segmentation",
+        "Fraud Detection",
+        "Tools and Platforms Overview: WEKA",
+        "RapidMiner",
+        "Privacy in Data Mining"
+      ],
+      "raw_text": "Applications of Data Mining in Real-World Scenarios, Case Studies: Market Basket Analysis, Customer Segmentation, Fraud Detection, Tools and Platforms Overview: WEKA, RapidMiner, Privacy in Data Mining"
+    }
+  ]
+}

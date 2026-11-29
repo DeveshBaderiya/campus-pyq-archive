@@ -1,0 +1,74 @@
+{
+  "course_slug": "flexible-electronics-and-sensors",
+  "course_code": "25EE51TH0204-01",
+  "course_name": "Flexible Electronics and Sensors",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Flexible Electronics: Background and history, trends, emerging",
+      "hours": null,
+      "topics": [
+        "technologies",
+        "general applications",
+        "Introduction to Semiconductors & Circuit Elements: doping",
+        "band structure",
+        "thin- film electronic devices"
+      ],
+      "raw_text": "technologies, general applications, Introduction to Semiconductors & Circuit Elements: doping, band structure, thin- film electronic devices"
+    },
+    {
+      "unit_number": 2,
+      "title": "Materials for Flexible Electronics: Nanowire and nanoparticle synthesis, metal",
+      "hours": null,
+      "topics": [
+        "oxides",
+        "amorphous thin films",
+        "polymeric semiconductors",
+        "structure and property relationships",
+        "paper-based electronics",
+        "textile substrates",
+        "barrier materials"
+      ],
+      "raw_text": "oxides, amorphous thin films, polymeric semiconductors, structure and property relationships, paper-based electronics, textile substrates, barrier materials,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Thin-film Deposition: Processing Methods for Flexible Devices, CVD, PECVD,",
+      "hours": null,
+      "topics": [
+        "PVD, etching, photolithography, low-temperature process integration"
+      ],
+      "raw_text": "PVD, etching, photolithography, low-temperature process integration"
+    },
+    {
+      "unit_number": 4,
+      "title": "Solution-based Processes: Ink-jet printing, imprint lithography, spray pyrolysis,",
+      "hours": null,
+      "topics": [
+        "gravure",
+        "screen printing",
+        "multilayer patterning",
+        "and film characterization techniques",
+        "design rule considerations Module-5 Contacts and Interfaces: Schottky contacts",
+        "Ohmic contact",
+        "relevant defects",
+        "carrier recombination",
+        "conducting polymers",
+        "Carbon-based electronics",
+        "effect of applied mechanical strain Module 6: Applications of Flexible devices and sensors: Thin Film Transistors: device structure and performance",
+        "electrical characterization methods for rigid and flexible devices",
+        "Displays",
+        "Organic sensors and arrays",
+        "memory devices",
+        "MEMS devices",
+        "lab-on-a-chip devices",
+        "photovoltaic",
+        "wearable sensors",
+        "Body/textile antennas",
+        "Energy Harvesting devices"
+      ],
+      "raw_text": "gravure, screen printing, multilayer patterning, and film characterization techniques, design rule considerations Module-5 Contacts and Interfaces: Schottky contacts, Ohmic contact, relevant defects, carrier recombination, conducting polymers, Carbon-based electronics, effect of applied mechanical strain Module 6: Applications of Flexible devices and sensors: Thin Film Transistors: device structure and performance, electrical characterization methods for rigid and flexible devices, Displays, Organic sensors and arrays, memory devices, MEMS devices, lab-on-a-chip devices, photovoltaic, wearable sensors, Body/textile antennas, Energy Harvesting devices"
+    }
+  ]
+}

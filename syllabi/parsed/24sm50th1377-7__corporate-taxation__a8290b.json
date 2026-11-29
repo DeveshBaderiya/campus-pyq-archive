@@ -1,0 +1,71 @@
+{
+  "course_slug": "corporate-taxation",
+  "course_code": "24SM50TH1377-7",
+  "course_name": "Corporate Taxation",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Forms of Business Organization - Sole Proprietorship, Partnership, Limited Liability",
+      "hours": null,
+      "topics": [
+        "Partnership",
+        "Joint Stock Company",
+        "Rules",
+        "regulations",
+        "and benefits associated with different forms of organizations"
+      ],
+      "raw_text": "Partnership, Joint Stock Company, Rules, regulations, and benefits associated with different forms of organizations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Income from Business and Profession - Computation of income under the head",
+      "hours": null,
+      "topics": [
+        "\"Profits and Gains of Business or Profession\"",
+        "Income exempt from tax Deductions",
+        "set-off and carry forward of losses"
+      ],
+      "raw_text": "\"Profits and Gains of Business or Profession\", Income exempt from tax Deductions, set-off and carry forward of losses"
+    },
+    {
+      "unit_number": 3,
+      "title": "Tax Procedures and Return Filing - Tax Deducted at Source (TDS), Self",
+      "hours": null,
+      "topics": [
+        "assessment tax, Filing of Income Tax Returns, Overview of assessment procedures"
+      ],
+      "raw_text": "assessment tax, Filing of Income Tax Returns, Overview of assessment procedures"
+    },
+    {
+      "unit_number": 4,
+      "title": "Goods and Services Tax (GST) \u2013 Concepts and Structure Introduction to GST",
+      "hours": null,
+      "topics": [
+        "IGST",
+        "CGST",
+        "SGST",
+        "Territorial jurisdiction",
+        "taxable event",
+        "consideration Levy and collection of GST",
+        "Definitions: Goods",
+        "Services",
+        "Job Work",
+        "e-Commerce"
+      ],
+      "raw_text": "IGST, CGST, SGST, Territorial jurisdiction, taxable event, consideration Levy and collection of GST, Definitions: Goods, Services, Job Work, e-Commerce"
+    },
+    {
+      "unit_number": 5,
+      "title": "GST Provisions and Compliance - Place and time of supply, valuation rules GST",
+      "hours": null,
+      "topics": [
+        "registration",
+        "Input Tax Credit (ITC",
+        "payment of tax",
+        "Filing of GST returns and other compliance requirements"
+      ],
+      "raw_text": "registration, Input Tax Credit (ITC), payment of tax, Filing of GST returns and other compliance requirements."
+    }
+  ]
+}

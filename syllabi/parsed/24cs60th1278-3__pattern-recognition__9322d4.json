@@ -1,0 +1,80 @@
+{
+  "course_slug": "pattern-recognition",
+  "course_code": "24CS60TH1278-3",
+  "course_name": "Pattern Recognition",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction - Basics of pattern recognition system, various applications, Machine Perception,",
+      "hours": null,
+      "topics": [
+        "classification of pattern recognition system Statistical Pattern Recognition: Review of probability theory",
+        "Gaussian distribution",
+        "Bayes decision theory and Classifiers",
+        "Optimal solutions for minimum error and minimum risk criteria",
+        "Normal density and discriminant functions",
+        "Decision surfaces"
+      ],
+      "raw_text": "classification of pattern recognition system Statistical Pattern Recognition: Review of probability theory, Gaussian distribution, Bayes decision theory and Classifiers, Optimal solutions for minimum error and minimum risk criteria, Normal density and discriminant functions, Decision surfaces."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bayes Decision Theory: Minimum-error-rate classification. Classifiers, Discriminant",
+      "hours": null,
+      "topics": [
+        "functions, Decision surfaces",
+        "Normal density and discriminant functions",
+        "Discrete features"
+      ],
+      "raw_text": "functions, Decision surfaces. Normal density and discriminant functions. Discrete features."
+    },
+    {
+      "unit_number": 3,
+      "title": "Parameter Estimation Methods - Maximum-Likelihood estimation: Gaussian case",
+      "hours": null,
+      "topics": [
+        "Maximum a Posteriori estimation",
+        "Bayesian estimation: Gaussian case",
+        "Unsupervised learning and clustering - Criterion functions for clustering",
+        "Algorithms for clustering: K-Means, Hierarchical and other methods",
+        "Cluster validation",
+        "Gaussian mixture models",
+        "Sequential Pattern Recognition",
+        "Hidden Markov Models (HMMs",
+        "Discrete HMMs",
+        "Continuous HMMs",
+        "Nonparametric techniques for density estimation"
+      ],
+      "raw_text": "Maximum a Posteriori estimation. Bayesian estimation: Gaussian case. Unsupervised learning and clustering - Criterion functions for clustering. Algorithms for clustering: K-Means, Hierarchical and other methods. Cluster validation. Gaussian mixture models. Sequential Pattern Recognition. Hidden Markov Models (HMMs). Discrete HMMs. Continuous HMMs. Nonparametric techniques for density estimation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dimensionality reduction: Principal component analysis - it relationship to eigen analysis",
+      "hours": null,
+      "topics": [
+        "Fisher discriminant analysis - Generalised eigen analysis",
+        "Eigen vectors/Singular vectors as dictionaries",
+        "Factor Analysis, Total variability space - a dictionary learning methods",
+        "Non negative matrix factorisation - a dictionary learning method",
+        "Linear discriminant functions: Gradient descent procedures",
+        "Perceptron",
+        "Support vector machines - a brief introduction"
+      ],
+      "raw_text": "Fisher discriminant analysis - Generalised eigen analysis. Eigen vectors/Singular vectors as dictionaries. Factor Analysis, Total variability space - a dictionary learning methods. Non negative matrix factorisation - a dictionary learning method. Linear discriminant functions: Gradient descent procedures, Perceptron, Support vector machines - a brief introduction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Artificial neural networks: Multilayer perceptron - feedforwark neural network. A brief",
+      "hours": null,
+      "topics": [
+        "introduction to deep neural networks",
+        "convolutional neural networks",
+        "recurrent neural networks",
+        "Non-metric methods for pattern classification: Non-numeric data or nominal data",
+        "Decision trees: Classification and Regression Trees (CART"
+      ],
+      "raw_text": "introduction to deep neural networks, convolutional neural networks, recurrent neural networks. Non-metric methods for pattern classification: Non-numeric data or nominal data. Decision trees: Classification and Regression Trees (CART)."
+    }
+  ]
+}

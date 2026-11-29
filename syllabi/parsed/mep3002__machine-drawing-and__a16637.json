@@ -1,0 +1,47 @@
+{
+  "course_slug": "machine-drawing-and",
+  "course_code": "MEP3002",
+  "course_name": "Machine Drawing and",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Conventional representations of standard machine elements like: Bolts, Nuts, Washers, Rivets, and Keys &",
+      "hours": null,
+      "topics": [
+        "Couplings",
+        "Selection of standard machine elements",
+        "Thread terminology, Types of Threads & their representations",
+        "Machining Symbols"
+      ],
+      "raw_text": "Couplings. Selection of standard machine elements. Thread terminology, Types of Threads & their representations. Machining Symbols."
+    },
+    {
+      "unit_number": 2,
+      "title": "Limits: Terminology Fits: Types & Applications of fits. Dimensional Tolerance, Geometrical Tolerance",
+      "hours": null,
+      "topics": [
+        "Tolerance Grades & Tolerance Charts, calculations of dimensional tolerance"
+      ],
+      "raw_text": "Tolerance Grades & Tolerance Charts, calculations of dimensional tolerance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Assembly and Dismantling Principles: Study of some Standard Assemblies. Subassembly Drawing, Full",
+      "hours": null,
+      "topics": [
+        "Assembly Drawing, Exploded Views",
+        "Preparation of Bill of material",
+        "Production drawing preparation"
+      ],
+      "raw_text": "Assembly Drawing, Exploded Views. Preparation of Bill of material. Production drawing preparation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Part modeling and assembly",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ]
+}

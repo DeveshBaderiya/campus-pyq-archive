@@ -1,0 +1,87 @@
+{
+  "course_slug": "category-engineering-science-course-esc",
+  "course_code": "CCT2001",
+  "course_name": "Category: Engineering Science Course (ESC)",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation,",
+      "hours": null,
+      "topics": [
+        "Inheritance, polymorphism and late binding",
+        "Programming paradigms, Bytecode, JDK, JRE, JVM",
+        "Concept of a class and object",
+        "ways of representing objects",
+        "access control of members of a class",
+        "instantiating a class",
+        "constructor"
+      ],
+      "raw_text": "Inheritance, polymorphism and late binding. Programming paradigms, Bytecode, JDK, JRE, JVM. Concept of a class and object, ways of representing objects, access control of members of a class, instantiating a class, constructor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of overloading: Constructor Overloading, Function Overloading. Arrays and",
+      "hours": null,
+      "topics": [
+        "Array of objects",
+        "Wrapper classes (Integer, Double etc",
+        "String Class",
+        "creating packages",
+        "importing packages",
+        "Lambda Expressions Introduction, Block, Passing Lambda expression as Argument"
+      ],
+      "raw_text": "Array of objects, Wrapper classes (Integer, Double etc.), String Class, creating packages, importing packages. Lambda Expressions Introduction, Block, Passing Lambda expression as Argument"
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword",
+      "hours": null,
+      "topics": [
+        "in inheritance",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "static and non-static members"
+      ],
+      "raw_text": "in inheritance, run time polymorphism, abstract classes and methods, Interface, implementation of interface, static and non-static members."
+    },
+    {
+      "unit_number": 4,
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using",
+      "hours": null,
+      "topics": [
+        "finally",
+        "throw and throws clause",
+        "user defined exceptions",
+        "Introduction to streams",
+        "byte streams",
+        "character streams",
+        "file handling in Java",
+        "Serialization"
+      ],
+      "raw_text": "finally, throw and throws clause, user defined exceptions, Introduction to streams, byte streams, character streams, file handling in Java, Serialization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generics, generic class with two type parameter, bounded generics. Collection classes",
+      "hours": null,
+      "topics": [
+        "Arraylist, LinkedList, TreeSet, HashMap, Iterator, ListIterator, Comparator, Comparable"
+      ],
+      "raw_text": "Arraylist, LinkedList, TreeSet, HashMap, Iterator, ListIterator, Comparator, Comparable"
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Design Patterns, Need of Design Pattern, Classification of Design Patterns,",
+      "hours": null,
+      "topics": [
+        "Role of Design Pattern in Software design",
+        "Creational Patterns",
+        "Structural Design Patterns and Behavioral Patterns"
+      ],
+      "raw_text": "Role of Design Pattern in Software design, Creational Patterns, Structural Design Patterns and Behavioral Patterns."
+    }
+  ]
+}

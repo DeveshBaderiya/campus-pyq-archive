@@ -1,0 +1,133 @@
+{
+  "course_slug": "physics-for-civil-engineering",
+  "course_code": "24HS05TH0101",
+  "course_name": "Physics for Civil Engineering",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Oscillations",
+      "hours": null,
+      "topics": [
+        "Fundamentals of forces",
+        "Particle Dynamics in One Dimension: Velocity Dependent Force",
+        "Position Dependent Force",
+        "One-dimensional harmonic oscillator",
+        "damped oscillator",
+        "over",
+        "critical and under damping",
+        "Forced oscillator, undamped and damped cases",
+        "Examples, resonance and Q factor",
+        "Structural stability during earthquakes"
+      ],
+      "raw_text": "Fundamentals of forces, Particle Dynamics in One Dimension: Velocity Dependent Force, Position Dependent Force, One-dimensional harmonic oscillator, damped oscillator, over, critical and under damping; Forced oscillator, undamped and damped cases; Examples, resonance and Q factor; Structural stability during earthquakes."
+    },
+    {
+      "unit_number": 2,
+      "title": "Architectural Acoustics",
+      "hours": null,
+      "topics": [
+        "Basics of acoustics of civil structures",
+        "Sound waves Properties",
+        "characteristics",
+        "Sound intensity level-Decibel",
+        "Reverberation time",
+        "Sound absorption",
+        "Reverberation theory",
+        "Determination of sound absorption coefficients",
+        "Materials used for sound absorption",
+        "Factors affecting acoustics of building and their remedies",
+        "acoustic design of hall"
+      ],
+      "raw_text": "Basics of acoustics of civil structures, Sound waves Properties, characteristics, Sound intensity level-Decibel, Reverberation time, Sound absorption, Reverberation theory, Determination of sound absorption coefficients, Materials used for sound absorption, Factors affecting acoustics of building and their remedies, acoustic design of hall."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ultrasonics and Non-destructive testing",
+      "hours": null,
+      "topics": [
+        "Ultrasonic waves",
+        "Piezoelectric Effect",
+        "Production and detection of Ultrasonic Waves",
+        "Properties and types of Ultrasonic Waves",
+        "Cavitations",
+        "Determination of Velocity of Ultrasonic Waves",
+        "Non-Destructive testing methods",
+        "Ultrasonic Testing Methods Use of Ultrasonic waves in Civil Engineering: Non-destructive testing of Concrete",
+        "Steel",
+        "Prediction of concrete strength",
+        "Inspection of concrete structure using ultrasonic scanner"
+      ],
+      "raw_text": "Ultrasonic waves, Piezoelectric Effect, Production and detection of Ultrasonic Waves, Properties and types of Ultrasonic Waves, Cavitations, Determination of Velocity of Ultrasonic Waves, Non-Destructive testing methods, Ultrasonic Testing Methods Use of Ultrasonic waves in Civil Engineering: Non-destructive testing of Concrete, Steel. Prediction of concrete strength, Inspection of concrete structure using ultrasonic scanner."
+    },
+    {
+      "unit_number": 4,
+      "title": "Fibre Optics Sensors",
+      "hours": null,
+      "topics": [
+        "Introduction to Optical Fibre",
+        "Total Internal Reflection",
+        "Numerical Aperture",
+        "Modes of Propagation",
+        "Classification of Optical Fibres",
+        "Materials",
+        "V-Number",
+        "Losses in Optical Fibre",
+        "Fibre Optic Communication",
+        "Sensors: Stress",
+        "Strain and Temperature Sensors",
+        "Applications of Fibre Optic Sensors in Civil Engineering: Crack Monitoring",
+        "Cable and FRP Monitoring",
+        "Bridge Monitoring",
+        "Moisture Monitoring"
+      ],
+      "raw_text": "Introduction to Optical Fibre, Total Internal Reflection, Numerical Aperture, Modes of Propagation, Classification of Optical Fibres, Materials, V-Number, Losses in Optical Fibre, Fibre Optic Communication, Sensors: Stress, Strain and Temperature Sensors, Applications of Fibre Optic Sensors in Civil Engineering: Crack Monitoring, Cable and FRP Monitoring, Bridge Monitoring, Moisture Monitoring"
+    },
+    {
+      "unit_number": 5,
+      "title": "Laser",
+      "hours": null,
+      "topics": [
+        "Fundamentals of lasers",
+        "Components of Laser",
+        "metastable state",
+        "population inversion",
+        "Pumping Methods",
+        "three level and four level laser",
+        "Modes of the Laser Beam",
+        "Types of laser: Ruby laser",
+        "He-Neon laser",
+        "Semiconductor laser",
+        "Laser Beam Characteristics",
+        "Applications of laser in Civil Engineering : 3D Laser Survey in Construction",
+        "Surveying and highways engineering"
+      ],
+      "raw_text": "Fundamentals of lasers, Components of Laser, metastable state, population inversion, Pumping Methods; three level and four level laser, Modes of the Laser Beam, Types of laser: Ruby laser, He-Neon laser, Semiconductor laser, Laser Beam Characteristics, Applications of laser in Civil Engineering : 3D Laser Survey in Construction, Surveying and highways engineering,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Nanotechnology and Nanomaterials",
+      "hours": null,
+      "topics": [
+        "Introduction to nanotechnology, classification of nanomaterials, properties",
+        "Use of nanomaterials in Civil Engineering: construction materials concrete",
+        "steel",
+        "coating",
+        "glass",
+        "insulating materials",
+        "Fullerenes and nanoparticles",
+        "Outline of methods of preparation of nanomaterials",
+        "Elements of electron microscopy",
+        "Characterization techniques for nanomaterials",
+        "Outline of properties of nanomaterials - physical",
+        "thermal",
+        "optical",
+        "electrical",
+        "magnetic",
+        "Quantum size-effects",
+        "Carbon Nanotubes"
+      ],
+      "raw_text": "Introduction to nanotechnology, classification of nanomaterials, properties. Use of nanomaterials in Civil Engineering: construction materials concrete, steel, coating, glass, insulating materials. Fullerenes and nanoparticles; Outline of methods of preparation of nanomaterials; Elements of electron microscopy; Characterization techniques for nanomaterials, Outline of properties of nanomaterials - physical, thermal, optical, electrical, magnetic; Quantum size-effects; Carbon Nanotubes."
+    }
+  ]
+}

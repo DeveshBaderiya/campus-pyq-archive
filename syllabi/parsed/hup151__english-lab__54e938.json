@@ -1,0 +1,85 @@
+{
+  "course_slug": "english-lab",
+  "course_code": "HUP151",
+  "course_name": "English Lab",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Laplace Transform",
+      "hours": null,
+      "topics": [
+        "Laplace Transform",
+        "Properties of Laplace Transform",
+        "Laplace transform of periodic functions",
+        "Finding inverse Laplace transform by different methods, convolution theorem",
+        "Evaluation of integrals by Laplace transform",
+        "solving ODEs and PDEs by Laplace Transform method._"
+      ],
+      "raw_text": "Laplace Transform, Properties of Laplace Transform, Laplace transform of periodic functions. Finding inverse Laplace transform by different methods, convolution theorem. Evaluation of integrals by Laplace transform, solving ODEs and PDEs by Laplace Transform method._"
+    },
+    {
+      "unit_number": 2,
+      "title": "Partial Differential equations",
+      "hours": null,
+      "topics": [
+        "Partial differential equation of first order first degree i.e",
+        "Lagrange's form",
+        "Solution of partial differential equation by separation of variables",
+        "Application to simple problems of vibration of strings & beams"
+      ],
+      "raw_text": "Partial differential equation of first order first degree i.e. Lagrange's form, Solution of partial differential equation by separation of variables, Application to simple problems of vibration of strings & beams."
+    },
+    {
+      "unit_number": 3,
+      "title": "Function of Complex Variables",
+      "hours": null,
+      "topics": [
+        "Functions of a Complex Variable: Analytic function",
+        "Cauchy integral theorem",
+        "Taylor and Laurent series"
+      ],
+      "raw_text": "Functions of a Complex Variable: Analytic function, Cauchy integral theorem, Taylor and Laurent series."
+    },
+    {
+      "unit_number": 4,
+      "title": "Linear Programming",
+      "hours": null,
+      "topics": [
+        "Linear programming problems",
+        "basic theory",
+        "graphical solution method",
+        "the simplex method. 38 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "Linear programming problems, basic theory, graphical solution method, the simplex method. 38 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applied Statistics",
+      "hours": null,
+      "topics": [
+        "Sampling distribution of Means and Proportions, Estimation Theory, Confidence interval",
+        "Testing of hypothesis for Means and Proportions when population standard deviation is known and unknown",
+        "Testing for difference between means (for large and small samples",
+        "Hypothesis concerning one and two variances"
+      ],
+      "raw_text": "Sampling distribution of Means and Proportions, Estimation Theory, Confidence interval. Testing of hypothesis for Means and Proportions when population standard deviation is known and unknown, Testing for difference between means (for large and small samples), Hypothesis concerning one and two variances."
+    },
+    {
+      "unit_number": 6,
+      "title": "Numerical Methods",
+      "hours": null,
+      "topics": [
+        "Errors in numerical calculations, errors in series approximation",
+        "Rounding off errors, solution of algebraic and transcendental equations",
+        "Iteration method, False position method, Newton Raphson method and their convergence",
+        "Solution of system of linear equations, Gauss Seidal method, Crout's method",
+        "Numerical solution of ordinary differential equation by Taylor's series method",
+        "Euler modified method",
+        "Runge- Kutta method"
+      ],
+      "raw_text": "Errors in numerical calculations, errors in series approximation. Rounding off errors, solution of algebraic and transcendental equations. Iteration method, False position method, Newton Raphson method and their convergence. Solution of system of linear equations, Gauss Seidal method, Crout's method. Numerical solution of ordinary differential equation by Taylor's series method, Euler modified method, Runge- Kutta method."
+    }
+  ]
+}

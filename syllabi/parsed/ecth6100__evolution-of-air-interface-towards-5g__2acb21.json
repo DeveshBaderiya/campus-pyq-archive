@@ -1,0 +1,64 @@
+{
+  "course_slug": "evolution-of-air-interface-towards-5g",
+  "course_code": "ECTH6100",
+  "course_name": "Evolution of Air Interface towards 5G",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "OVERVIEW OF 5G COMMUNICATION TECHNOLOGY",
+      "hours": null,
+      "topics": [
+        "Historical Trend for Wireless Communication - Mobile Communications Generations: 1G to 4G \u2013 Evolution of LTE Technology to Beyond 4G \u2013 Standardization Activities -Use cases and Requirements \u2013 System Concept \u2013 Spectrum and Regulations: Spectrum for 4G \u2013 Spectrum Challenges in 5G \u2013 Spectrum Landscape and Requirements \u2013 Spectrum Access Modes and Sharing Scenarios"
+      ],
+      "raw_text": "Historical Trend for Wireless Communication - Mobile Communications Generations: 1G to 4G \u2013 Evolution of LTE Technology to Beyond 4G \u2013 Standardization Activities -Use cases and Requirements \u2013 System Concept \u2013 Spectrum and Regulations: Spectrum for 4G \u2013 Spectrum Challenges in 5G \u2013 Spectrum Landscape and Requirements \u2013 Spectrum Access Modes and Sharing Scenarios"
+    },
+    {
+      "unit_number": 2,
+      "title": "5G ARCHITECTURE AND MILLIMETER WAVE COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "5G Architecture: Software Defined Networking \u2013 Network Function Virtualization \u2013 Basics about RAN Architecture \u2013High-Level Requirements for 5G Architecture \u2013 Functional Architecture and 5G Flexibility \u2013 Physical Architecture and 5G Deployment"
+      ],
+      "raw_text": "5G Architecture: Software Defined Networking \u2013 Network Function Virtualization \u2013 Basics about RAN Architecture \u2013High-Level Requirements for 5G Architecture \u2013 Functional Architecture and 5G Flexibility \u2013 Physical Architecture and 5G Deployment"
+    },
+    {
+      "unit_number": 3,
+      "title": "MILLIMETER WAVE COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "Millimeter Wave Communication: Channel Propagation \u2013 Hardware Technologies for mmW Systems \u2013 Deployment Scenarios \u2013 Architecture and Mobility \u2013 Beamforming \u2013 Physical layer Techniques Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 154"
+      ],
+      "raw_text": "Millimeter Wave Communication: Channel Propagation \u2013 Hardware Technologies for mmW Systems \u2013 Deployment Scenarios \u2013 Architecture and Mobility \u2013 Beamforming \u2013 Physical layer Techniques Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 154"
+    },
+    {
+      "unit_number": 4,
+      "title": "MACHINE TYPE AND D2D COMMUNICATION",
+      "hours": null,
+      "topics": [
+        "MTC: Use cases and Categorization \u2013 MTC Requirements \u2013 Fundamental Techniques for MTC \u2013 Massive MTC \u2013from 4G to 5G \u2013 Radio Resource Management for Mobile Broadband D2D \u2013 Multi-operator D2D Communication"
+      ],
+      "raw_text": "MTC: Use cases and Categorization \u2013 MTC Requirements \u2013 Fundamental Techniques for MTC \u2013 Massive MTC \u2013from 4G to 5G \u2013 Radio Resource Management for Mobile Broadband D2D \u2013 Multi-operator D2D Communication"
+    },
+    {
+      "unit_number": 5,
+      "title": "5G RADIO ACCESS TECHNOLOGIES",
+      "hours": null,
+      "topics": [
+        "Access Design Principles for Multi-user Communications \u2013 Multi-carrier with Filtering \u2013 Nonorthogonal Schemes for Efficient Multiple Access \u2013 Radio Access for Dense Deployments \u2013 Radio Access for V2X Communication \u2013 Radio Access for Massive Machine-type Communication"
+      ],
+      "raw_text": "Access Design Principles for Multi-user Communications \u2013 Multi-carrier with Filtering \u2013 Nonorthogonal Schemes for Efficient Multiple Access \u2013 Radio Access for Dense Deployments \u2013 Radio Access for V2X Communication \u2013 Radio Access for Massive Machine-type Communication."
+    },
+    {
+      "unit_number": 6,
+      "title": "MASSIVE MULTIPLE-INPUT MULTIPLE \u2013OUTPUT SYSTEMS",
+      "hours": null,
+      "topics": [
+        "MIMO in LTE \u2013 Single-user MIMO \u2013 Multi-user MIMO \u2013 Capacity of Massive MIMO \u2013 Pilot Design of Massive MIMO \u2013 Resource Allocation and Transceiver Algorithms for Massive MIMO \u2013 Fundamentals of Baseband and RF Implementation in Massive MIMO \u2013 Channel Models"
+      ],
+      "raw_text": "MIMO in LTE \u2013 Single-user MIMO \u2013 Multi-user MIMO \u2013 Capacity of Massive MIMO \u2013 Pilot Design of Massive MIMO \u2013 Resource Allocation and Transceiver Algorithms for Massive MIMO \u2013 Fundamentals of Baseband and RF Implementation in Massive MIMO \u2013 Channel Models"
+    }
+  ]
+}

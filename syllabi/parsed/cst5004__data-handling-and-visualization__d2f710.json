@@ -1,0 +1,65 @@
+{
+  "course_slug": "data-handling-and-visualization",
+  "course_code": "CST5004",
+  "course_name": "Data Handling and Visualization",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of data analytics and visualization, data preprocessing, Variables and Types of data, Data",
+      "hours": null,
+      "topics": [
+        "collection and sampling techniques",
+        "Understanding different data types and sources",
+        "Ethics",
+        "privacy",
+        "and responsible data handling"
+      ],
+      "raw_text": "collection and sampling techniques, Understanding different data types and sources, Ethics, privacy, and responsible data handling"
+    },
+    {
+      "unit_number": 2,
+      "title": "Measures of central tendency, measures of variation, measures of position, five-number summary, boxplots,",
+      "hours": null,
+      "topics": [
+        "correlation analysis"
+      ],
+      "raw_text": "correlation analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Probability distributions, normal distributions, binomial distribution, other types of distributions, central",
+      "hours": null,
+      "topics": [
+        "limit theorem"
+      ],
+      "raw_text": "limit theorem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Understanding Data Visualization Principles, Mapping Data onto Aesthetics, Visualizing - Distributions,",
+      "hours": null,
+      "topics": [
+        "Proportions, Time Series, Trends and Uncertainty",
+        "Commonly used File Formats and Software"
+      ],
+      "raw_text": "Proportions, Time Series, Trends and Uncertainty; Commonly used File Formats and Software."
+    },
+    {
+      "unit_number": 5,
+      "title": "Creating Stories with Data",
+      "hours": null,
+      "topics": [
+        "Why Planning?",
+        "Creating Interesting Stories with Data \u2013 Reader-driven Narratives",
+        "Author-driven Narratives",
+        "Perceptions and Presentation Methods",
+        "Best Practices in Visualization",
+        "Interactive Visualization",
+        "Event Listeners and Layouts",
+        "Case Studies for Visualization"
+      ],
+      "raw_text": "Why Planning?, Creating Interesting Stories with Data \u2013 Reader-driven Narratives, Author-driven Narratives; Perceptions and Presentation Methods, Best Practices in Visualization, Interactive Visualization, Event Listeners and Layouts, Case Studies for Visualization."
+    }
+  ]
+}

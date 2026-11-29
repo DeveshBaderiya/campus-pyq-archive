@@ -1,0 +1,83 @@
+{
+  "course_slug": "water-transmission-distrubution-system",
+  "course_code": "CET6004-6",
+  "course_name": "Water Transmission &Distrubution System",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Hydraulic Principles: Frictional head loss in pipes, different formulae, minor head",
+      "hours": null,
+      "topics": [
+        "loss in pipes, equivalent pipe",
+        "Reservoir Pumps and Valves: Impounding reservoir",
+        "Service and balancing reservoir",
+        "three reservoir system",
+        "Multi reservoir system",
+        "pumps and pump co-ordinations",
+        "Types of valves",
+        "Analysis of reservoir system with checks valves and pressure reducing valves"
+      ],
+      "raw_text": "loss in pipes, equivalent pipe. Reservoir Pumps and Valves: Impounding reservoir, Service and balancing reservoir, three reservoir system, Multi reservoir system, pumps and pump co-ordinations, Types of valves, Analysis of reservoir system with checks valves and pressure reducing valves."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of Water Distribution Networks: Types and parameters, Parameter relationship,",
+      "hours": null,
+      "topics": [
+        "Analysis of network using Hardy Cross method",
+        "Newton Raphson method and linear theory method",
+        "Introduction of gradient method and Dynamic analysis"
+      ],
+      "raw_text": "Analysis of network using Hardy Cross method, Newton Raphson method and linear theory method, Introduction of gradient method and Dynamic analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Node Flow Analysis (NFA): Difference between Node Head and Node Flow Analysis,",
+      "hours": null,
+      "topics": [
+        "Necessity of NFA",
+        "Bhave\u2019s approach- Node classification",
+        "node category compatibility",
+        "NFA theory",
+        "Introduction to other NFA methods- Germanopolus approach",
+        "Wagner et. al approach",
+        "Gupta and Bhave\u2019s approach"
+      ],
+      "raw_text": "Necessity of NFA, Bhave\u2019s approach- Node classification, node category compatibility, NFA theory. Introduction to other NFA methods- Germanopolus approach, Wagner et. al approach, Gupta and Bhave\u2019s approach."
+    },
+    {
+      "unit_number": 4,
+      "title": "Reservoir capacity: Estimation of minimum required reservoir capacity. Design of pumping",
+      "hours": null,
+      "topics": [
+        "main: Optimal design of pumping main considering pipe diameter as continuous and discrete variable"
+      ],
+      "raw_text": "main: Optimal design of pumping main considering pipe diameter as continuous and discrete variable."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of Water Distribution Networks: Design of single source branching networks using",
+      "hours": null,
+      "topics": [
+        "critical path method",
+        "number of branching",
+        "configuration of looped networks using Graph Theory principles",
+        "selection of branching configuration using path concept and minimum spanning tree concept",
+        "Design of single source looped networks using critical path method"
+      ],
+      "raw_text": "critical path method, number of branching, configuration of looped networks using Graph Theory principles, selection of branching configuration using path concept and minimum spanning tree concept. Design of single source looped networks using critical path method."
+    },
+    {
+      "unit_number": 6,
+      "title": "Optimal Design of Water Distribution Networks: Cost Head Loss Ratio (CHR) method- CHR",
+      "hours": null,
+      "topics": [
+        "criterion",
+        "Problem formulation",
+        "CHE methodology for single source branching networks other optimization methodologies"
+      ],
+      "raw_text": "criterion, Problem formulation, CHE methodology for single source branching networks other optimization methodologies."
+    }
+  ]
+}

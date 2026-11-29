@@ -1,0 +1,85 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET451-4",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theories of earth pressure, general and local states of plastic equilibrium, Active and passive states in",
+      "hours": null,
+      "topics": [
+        "cohesive and cohesion less soils",
+        "Rankine's and Coulomb,s approaches",
+        "effects of wall movement",
+        "uniform surcharge",
+        "wall angle",
+        "wall friction",
+        "back fill slope",
+        "lateral pressure on wall due to concentrated construction, Culmann's method",
+        "earth pressure at rest",
+        "Introduction to seismic design of retaining wall"
+      ],
+      "raw_text": "cohesive and cohesion less soils, Rankine's and Coulomb,s approaches, effects of wall movement, uniform surcharge, wall angle, wall friction, back fill slope; lateral pressure on wall due to concentrated construction, Culmann's method; , earth pressure at rest. Introduction to seismic design of retaining wall."
+    },
+    {
+      "unit_number": 2,
+      "title": "Stability of Earth Retaining Structures",
+      "hours": null,
+      "topics": [
+        "Types of retaining wall, Stability analysis of rigid type and R",
+        "C. cantilever type retaining walls",
+        "introduction of Georeinforce wall",
+        "Gabion wall",
+        "soil nailing"
+      ],
+      "raw_text": "Types of retaining wall, Stability analysis of rigid type and R. C. cantilever type retaining walls, introduction of Georeinforce wall, Gabion wall, soil nailing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sheet pile and cofferdam. Type, material, method of construction, distribution of earth pressure and related",
+      "hours": null,
+      "topics": [
+        "approximation",
+        "Distinction between Sheet Pile and Retaining wall, analysis and design"
+      ],
+      "raw_text": "approximation. Distinction between Sheet Pile and Retaining wall, analysis and design"
+    },
+    {
+      "unit_number": 4,
+      "title": "Historical failures of geotechnical structures (finite and infinite slopes, high embankments such as",
+      "hours": null,
+      "topics": [
+        "earthen dams, tunnels, excavations, Rockfall, landslides and retaining structures etc",
+        "characterization of failures",
+        "Inadequateness of Limit state design",
+        "principles and advantages of Mobilize able strength design.[ case studies on major failures.]"
+      ],
+      "raw_text": "earthen dams, tunnels, excavations, Rockfall, landslides and retaining structures etc.), characterization of failures, Inadequateness of Limit state design, principles and advantages of Mobilize able strength design.[ case studies on major failures.]"
+    },
+    {
+      "unit_number": 5,
+      "title": "Effect of water table on slopes, tension cracks, Stability of earth dams during different stages - during and at",
+      "hours": null,
+      "topics": [
+        "end of construction",
+        "steady seepage",
+        "and sudden draw down",
+        "estimation of pore water pressure use of stability charts 135 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "end of construction, steady seepage, and sudden draw down, estimation of pore water pressure use of stability charts 135 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Braced Cuts : Sheeting and bracing systems in shallow and deep vertical cuts in different types of soils. Failure",
+      "hours": null,
+      "topics": [
+        "modes",
+        "lateral pressure distribution on sheeting",
+        "stability of bottom of excavation Introduction to Methods of tunnelling in soft soils"
+      ],
+      "raw_text": "modes, lateral pressure distribution on sheeting, stability of bottom of excavation Introduction to Methods of tunnelling in soft soils."
+    }
+  ]
+}

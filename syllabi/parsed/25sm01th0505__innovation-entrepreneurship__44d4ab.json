@@ -1,0 +1,63 @@
+{
+  "course_slug": "innovation-entrepreneurship",
+  "course_code": "25SM01TH0505",
+  "course_name": "Innovation, Entrepreneurship",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Innovation: Meaning & significance of innovation; Types of innovation",
+      "hours": null,
+      "topics": [
+        "Meaning and concept of entrepreneurship",
+        "the history of entrepreneurship development",
+        "role of entrepreneurship in economic development",
+        "Types of Entrepreneurs",
+        "Entrepreneurial mindset"
+      ],
+      "raw_text": "Meaning and concept of entrepreneurship, the history of entrepreneurship development, role of entrepreneurship in economic development; Types of Entrepreneurs; Entrepreneurial mindset"
+    },
+    {
+      "unit_number": 2,
+      "title": "Opportunity Identification and Evaluation: Techniques for identifying and evaluating",
+      "hours": null,
+      "topics": [
+        "entrepreneurial opportunities",
+        "Market analysis and customer discovery",
+        "Value proposition and competitive advantage"
+      ],
+      "raw_text": "entrepreneurial opportunities, Market analysis and customer discovery, Value proposition and competitive advantage"
+    },
+    {
+      "unit_number": 3,
+      "title": "Innovative Idea Generation and Refinement: Techniques for generating innovative ideas;",
+      "hours": null,
+      "topics": [
+        "Problem-Solution Fit and idea validation",
+        "Evaluating market feasibility and fit",
+        "Prototyping and iteration",
+        "Techniques for validating market demand"
+      ],
+      "raw_text": "Problem-Solution Fit and idea validation; Evaluating market feasibility and fit; Prototyping and iteration; Techniques for validating market demand"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Model Development: Business model canvas, Revenue models and cost structures",
+      "hours": null,
+      "topics": [
+        "Intellectual property considerations"
+      ],
+      "raw_text": "Intellectual property considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Fundraising for Ventures: Venture financing options: bootstrapping, angel",
+      "hours": null,
+      "topics": [
+        "investors, venture capitalists",
+        "Pitching and presenting to investors"
+      ],
+      "raw_text": "investors, venture capitalists; Pitching and presenting to investors"
+    }
+  ]
+}

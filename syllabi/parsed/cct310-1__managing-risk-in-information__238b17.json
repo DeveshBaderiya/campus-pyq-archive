@@ -1,0 +1,99 @@
+{
+  "course_slug": "managing-risk-in-information",
+  "course_code": "CCT310-1",
+  "course_name": "Managing Risk in Information",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Risk Management",
+      "hours": null,
+      "topics": [
+        "What is Risk? Risk Classification",
+        "Basic Concepts of Risk",
+        "Risk Matrices",
+        "Lie Factors",
+        "Misconceptions",
+        "and Other Obstacles to Measuring Risk",
+        "Risk Identification Techniques",
+        "Risk Management Process",
+        "Risk Handling Strategies"
+      ],
+      "raw_text": "What is Risk? Risk Classification, Basic Concepts of Risk, Risk Matrices, Lie Factors, Misconceptions, and Other Obstacles to Measuring Risk, Risk Identification Techniques, Risk Management Process, Risk Handling Strategies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Risk Management Business Challenges",
+      "hours": null,
+      "topics": [
+        "Managing Risk: Threats",
+        "Vulnerabilities and Exploits",
+        "Understanding and Maintaining Compliance",
+        "Governance and Internal Partner",
+        "Governance and Internal Partnerships: How to Sense",
+        "Interpret",
+        "and Act on Risk",
+        "External Partnerships: The Power of Sharing Information",
+        "People are the Perimeter"
+      ],
+      "raw_text": "Managing Risk: Threats, Vulnerabilities and Exploits, Understanding and Maintaining Compliance, Governance and Internal Partner, Governance and Internal Partnerships: How to Sense, Interpret, and Act on Risk, External Partnerships: The Power of Sharing Information, People are the Perimeter"
+    },
+    {
+      "unit_number": 3,
+      "title": "FAIR Risk",
+      "hours": null,
+      "topics": [
+        "Introduction to FAIR Risk",
+        "FAIR Terminology",
+        "Risk Measurement",
+        "Risk Analysis",
+        "FAIR Interpretation",
+        "Risk Scenarios using FAIR",
+        "Implementing FAIR-based Risk Management Model"
+      ],
+      "raw_text": "Introduction to FAIR Risk, FAIR Terminology, Risk Measurement, Risk Analysis, FAIR Interpretation, Risk Scenarios using FAIR, Implementing FAIR-based Risk Management Model"
+    },
+    {
+      "unit_number": 4,
+      "title": "Risk Management Frameworks & Systems",
+      "hours": null,
+      "topics": [
+        "Enterprise Network Risk Management (ERM) Framework",
+        "NIST Risk Management Framework",
+        "COSO ERM Framework",
+        "COBIT Framework",
+        "Risk Management Information Systems (RMIS",
+        "Developing a Risk Management Plan"
+      ],
+      "raw_text": "Enterprise Network Risk Management (ERM) Framework, NIST Risk Management Framework, COSO ERM Framework, COBIT Framework, Risk Management Information Systems (RMIS), Developing a Risk Management Plan"
+    },
+    {
+      "unit_number": 5,
+      "title": "Risk Mitigation",
+      "hours": null,
+      "topics": [
+        "Defining Risk Assessment Approaches",
+        "Performing Risk Assessment",
+        "Identifying Assets and Activities to be Protected",
+        "Identifying and Analyzing Threats",
+        "Vulnerabilities and Exploits",
+        "Identifying and Analyzing Risk Mitigation Controls",
+        "Planning Risk Mitigation Throughout an Organization"
+      ],
+      "raw_text": "Defining Risk Assessment Approaches, Performing Risk Assessment, Identifying Assets and Activities to be Protected, Identifying and Analyzing Threats, Vulnerabilities and Exploits, Identifying and Analyzing Risk Mitigation Controls, Planning Risk Mitigation Throughout an Organization"
+    },
+    {
+      "unit_number": 6,
+      "title": "Risk Mitigation Plans and Policies",
+      "hours": null,
+      "topics": [
+        "Turning a Risk Assessment into a Risk Mitigation Plan",
+        "Mitigating Risk with a Business Impact Analysis",
+        "Mitigating Risk with a Disaster Recovery Plan",
+        "Mitigating Risk with a Computer Incident Response Plan",
+        "Enterprise Network Risk Management Policy"
+      ],
+      "raw_text": "Turning a Risk Assessment into a Risk Mitigation Plan, Mitigating Risk with a Business Impact Analysis, Mitigating Risk with a Disaster Recovery Plan, Mitigating Risk with a Computer Incident Response Plan, Enterprise Network Risk Management Policy."
+    }
+  ]
+}

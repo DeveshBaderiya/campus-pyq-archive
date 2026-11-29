@@ -1,0 +1,95 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "MET453-6",
+  "course_name": "Course Objective",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to mobile robots",
+      "hours": null,
+      "topics": [
+        "Mobile robot, definition, types of robots, Applications of Mobile Robot",
+        "Robot Hardware Robot locomotion",
+        "Types of locomotion",
+        "hopping robots",
+        "legged robots",
+        "wheeled robots",
+        "stability",
+        "maneuverability",
+        "controllability"
+      ],
+      "raw_text": "Mobile robot, definition, types of robots, Applications of Mobile Robot. Robot Hardware Robot locomotion, Types of locomotion, hopping robots, legged robots, wheeled robots, stability, maneuverability, controllability,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Robot kinematics and dynamics",
+      "hours": null,
+      "topics": [
+        "Forward and inverse kinematics",
+        "holonomic and nonholonomic constraints",
+        "kinematic models of simple car and legged robots",
+        "dynamics simulation of mobile robots"
+      ],
+      "raw_text": "Forward and inverse kinematics, holonomic and nonholonomic constraints, kinematic models of simple car and legged robots, dynamics simulation of mobile robots;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Perception",
+      "hours": null,
+      "topics": [
+        "Sensors Proprioceptive/Exteroceptive and passive/active sensors",
+        "performance measures of sensors",
+        "sensors for mobile robots like global positioning system (GPS",
+        "Doppler effect-based sensors",
+        "vision- based sensors",
+        "uncertainty in sensing",
+        "filtering"
+      ],
+      "raw_text": "Sensors Proprioceptive/Exteroceptive and passive/active sensors, performance measures of sensors, sensors for mobile robots like global positioning system (GPS), Doppler effect-based sensors, vision- based sensors, uncertainty in sensing, filtering;"
+    },
+    {
+      "unit_number": 4,
+      "title": "Localization",
+      "hours": null,
+      "topics": [
+        "Odometric position estimation",
+        "belief representation",
+        "probabilistic mapping",
+        "Markov localization",
+        "Bayesian localization",
+        "Kalman localization",
+        "positioning beacon systems",
+        "183 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "Odometric position estimation, belief representation, probabilistic mapping, Markov localization, Bayesian localization, Kalman localization, positioning beacon systems; 183 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Path Planning and Navigation",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Path Planning",
+        "offline and online path planning",
+        "obstacle avoidance",
+        "pathplanning algorithms based on A-star",
+        "Dijkstra",
+        "Voronoi diagrams",
+        "probabilistic roadmaps (PRM",
+        "Potential field etc"
+      ],
+      "raw_text": "Introduction, Path Planning, offline and online path planning, obstacle avoidance, pathplanning algorithms based on A-star, Dijkstra, Voronoi diagrams, probabilistic roadmaps (PRM), Potential field etc."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Topics",
+      "hours": null,
+      "topics": [
+        "AI based techniques for navigation, Bio Inspired Algorithm, Multiple robot coordination",
+        "Design of intelligent robots"
+      ],
+      "raw_text": "AI based techniques for navigation, Bio Inspired Algorithm, Multiple robot coordination. Design of intelligent robots"
+    }
+  ]
+}

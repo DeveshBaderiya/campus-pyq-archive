@@ -1,0 +1,81 @@
+{
+  "course_slug": "communication-system-analysis",
+  "course_code": "ECTH3100",
+  "course_name": "Communication System Analysis",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Communication Systems",
+      "hours": null,
+      "topics": [
+        "Basic building blocks of communication systems",
+        "overview of Analog and Digital communication systems",
+        "channel types",
+        "channel capacity",
+        "modeling",
+        "noise",
+        "performance indices"
+      ],
+      "raw_text": "Basic building blocks of communication systems, overview of Analog and Digital communication systems, channel types, channel capacity, modeling, noise, performance indices."
+    },
+    {
+      "unit_number": 2,
+      "title": "Signal Analysis",
+      "hours": null,
+      "topics": [
+        "Applications of Fourier Transform",
+        "Properties",
+        "Autocorrelation",
+        "Energy Spectral Density",
+        "Convolution",
+        "Random Variables",
+        "Probability Density Functions in communication systems"
+      ],
+      "raw_text": "Applications of Fourier Transform, Properties, Autocorrelation, Energy Spectral Density, Convolution, Random Variables, Probability Density Functions in communication systems."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Wireless Communication",
+      "hours": null,
+      "topics": [
+        "Basics of Cellular Systems",
+        "Wireless Channel Models",
+        "Large Scale Fading",
+        "Small Scale fading",
+        "Error Performance in AWGN and Fading channel",
+        "Multiple Access techniques",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 149"
+      ],
+      "raw_text": "Basics of Cellular Systems, Wireless Channel Models, Large Scale Fading, Small Scale fading, Error Performance in AWGN and Fading channel, Multiple Access techniques. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 149"
+    },
+    {
+      "unit_number": 4,
+      "title": "Spread Spectrum Communication Systems",
+      "hours": null,
+      "topics": [
+        "Spreading sequences",
+        "Properties of Spreading Sequences",
+        "Pseudo- noise sequence",
+        "Orthogonal Sequences",
+        "Types of spread spectrum systems",
+        "probability of error"
+      ],
+      "raw_text": "Spreading sequences, Properties of Spreading Sequences, Pseudo- noise sequence, Orthogonal Sequences, Types of spread spectrum systems, probability of error."
+    },
+    {
+      "unit_number": 5,
+      "title": "Modern Communication Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to 5G and Beyond",
+        "MIMO Systems and Spatial Diversity",
+        "Software-Defined Radio (SDR",
+        "Cognitive Radio",
+        "Communication System Security and Privacy"
+      ],
+      "raw_text": "Introduction to 5G and Beyond, MIMO Systems and Spatial Diversity, Software-Defined Radio (SDR), Cognitive Radio, Communication System Security and Privacy"
+    }
+  ]
+}

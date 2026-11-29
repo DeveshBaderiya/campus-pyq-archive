@@ -1,0 +1,46 @@
+{
+  "course_slug": "foundational-course-in-universal-human-values",
+  "course_code": "24HS02TH0104",
+  "course_name": "Foundational Course in Universal Human Values",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aspirations and concerns",
+      "hours": null,
+      "topics": [
+        "Page 27 of 118 Need for Value Education: Guidelines and content of value education",
+        "Exploring our aspirations and concerns: Knowing yourself",
+        "Basic human aspirations Need for a holistic perspective",
+        "Role of UHV",
+        "Self-Management: harmony in human being"
+      ],
+      "raw_text": "Page 27 of 118 Need for Value Education: Guidelines and content of value education. Exploring our aspirations and concerns: Knowing yourself, Basic human aspirations Need for a holistic perspective, Role of UHV; Self-Management: harmony in human being"
+    },
+    {
+      "unit_number": 2,
+      "title": "Health",
+      "hours": null,
+      "topics": [
+        "Harmony of the self and Body, Mental and physical health",
+        "Health for family, friends and society"
+      ],
+      "raw_text": "Harmony of the self and Body, Mental and physical health; Health for family, friends and society."
+    },
+    {
+      "unit_number": 3,
+      "title": "Relationships and Society",
+      "hours": null,
+      "topics": [
+        "Harmony in relationships",
+        "Foundational values: Trust",
+        "Respect",
+        "Reverence for excellence",
+        "Gratitude and love",
+        "harmony in society",
+        "harmony with nature"
+      ],
+      "raw_text": "Harmony in relationships, Foundational values: Trust, Respect, Reverence for excellence, Gratitude and love; harmony in society; harmony with nature."
+    }
+  ]
+}

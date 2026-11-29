@@ -1,0 +1,78 @@
+{
+  "course_slug": "microcontrollers-and-peripherals",
+  "course_code": "25EE05TP0304",
+  "course_name": "Microcontrollers and Peripherals",
+  "source_file": "EC_RBU_2025-26_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_05-August-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to microcontroller Intel 8051 architecture, functional pin diagram and its",
+      "hours": null,
+      "topics": [
+        "description",
+        "Organization of internal RAM",
+        "ROM and register banks",
+        "organization SFR and flags",
+        "Ports functionality"
+      ],
+      "raw_text": "description, Organization of internal RAM, ROM and register banks, organization SFR and flags, Ports functionality."
+    },
+    {
+      "unit_number": 2,
+      "title": "Addressing modes, Instruction set of 8051, Organization of hardware interrupt structure,",
+      "hours": null,
+      "topics": [
+        "Vector interrupt table",
+        "External memory interfacing",
+        "and basic assembly/Embedded C language programming concepts with examples for various software routines"
+      ],
+      "raw_text": "Vector interrupt table, External memory interfacing, and basic assembly/Embedded C language programming concepts with examples for various software routines."
+    },
+    {
+      "unit_number": 3,
+      "title": "Counters and timers, serial data communication, input/output devices interfacing and",
+      "hours": null,
+      "topics": [
+        "application development with microcontroller using keyboards",
+        "LEDs",
+        "LCD displays",
+        "pulse measurements",
+        "D/A and A/D conversions",
+        "stepper motor"
+      ],
+      "raw_text": "application development with microcontroller using keyboards, LEDs, LCD displays, pulse measurements, D/A and A/D conversions, stepper motor."
+    },
+    {
+      "unit_number": 4,
+      "title": "ARM Processor architecture: Register Set, Modes of operation and overview of Instructions",
+      "hours": null,
+      "topics": [
+        "and software routine development",
+        "Interrupts and Device Drivers: Exceptions and Interrupt handling Schemes \u2013Context & Periods for Context Switching",
+        "Deadline & interrupt latency",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 89"
+      ],
+      "raw_text": "and software routine development, Interrupts and Device Drivers: Exceptions and Interrupt handling Schemes \u2013Context & Periods for Context Switching, Deadline & interrupt latency. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 89"
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Concepts of RTOS, Hard and Soft Real Time Systems, Tasks \u2013periodic and",
+      "hours": null,
+      "topics": [
+        "aperiodic tasks",
+        "Timing parameters \u2013release time",
+        "execution time",
+        "deadline",
+        "period",
+        "Basic real time Task Scheduling Algorithms",
+        "Resource Contention",
+        "Deadlocks",
+        "Priority Inversion",
+        "Basics of Re-entrancy and Thread Safety in Embedded Software Development"
+      ],
+      "raw_text": "aperiodic tasks, Timing parameters \u2013release time, execution time, deadline, period, Basic real time Task Scheduling Algorithms, Resource Contention, Deadlocks, Priority Inversion, Basics of Re-entrancy and Thread Safety in Embedded Software Development."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "course_slug": "kinematics-and-dynamics-of-machinery",
+  "course_code": "MET261",
+  "course_name": "Kinematics and Dynamics of Machinery",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Mechanisms and Machines",
+      "hours": null,
+      "topics": [
+        "Basic concept of mechanism",
+        "link",
+        "kinematics pairs",
+        "kinematics chain",
+        "mechanism",
+        "machine",
+        "simple & compound chain",
+        "Degree of freedom",
+        "Kutzbach's theory",
+        "Grubber's criterion",
+        "Harding's notations",
+        "Class-I & Class-II mechanisms",
+        "Inversions of four bar chain and slider crank chains",
+        "Limit positions- Mechanical advantage- Transmission angle",
+        "various types of mechanism such as Geneva wheel",
+        "Pawl and ratchet mechanism. (8"
+      ],
+      "raw_text": "Basic concept of mechanism, link, kinematics pairs, kinematics chain, mechanism, machine, simple & compound chain, Degree of freedom, Kutzbach's theory, Grubber's criterion. Harding's notations, Class-I & Class-II mechanisms, Inversions of four bar chain and slider crank chains, Limit positions- Mechanical advantage- Transmission angle, various types of mechanism such as Geneva wheel, Pawl and ratchet mechanism. (8)"
+    },
+    {
+      "unit_number": 2,
+      "title": "kinematic analysis of Mechanisms",
+      "hours": null,
+      "topics": [
+        "Displacement",
+        "velocity and acceleration analysis of simple mechanisms",
+        "graphical velocity analysis using instantaneous centers",
+        "velocity and acceleration analysis using loop closure equations- kinematic analysis of simple mechanisms- slider crank mechanism coincident points- Coriolis 55 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur component of acceleration (8"
+      ],
+      "raw_text": "Displacement, velocity and acceleration analysis of simple mechanisms, graphical velocity analysis using instantaneous centers, velocity and acceleration analysis using loop closure equations- kinematic analysis of simple mechanisms- slider crank mechanism coincident points- Coriolis 55 Shri Ramdeobaba College Of Engineering and Management, Nagpur component of acceleration (8)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cams and Followers",
+      "hours": null,
+      "topics": [
+        "Classification of cams and followers- Terminology and definitions- Displacement diagrams-uniform velocity",
+        "parabolic",
+        "simple harmonic and cycloidal motions- derivatives of follower motions- pressure angle and undercutting",
+        "Introduction to linkage synthesis three position graphical synthesis for motion and path generation (8"
+      ],
+      "raw_text": "Classification of cams and followers- Terminology and definitions- Displacement diagrams-uniform velocity, parabolic, simple harmonic and cycloidal motions- derivatives of follower motions- pressure angle and undercutting, Introduction to linkage synthesis three position graphical synthesis for motion and path generation (8)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Kinematics of Gear and Gear Trains",
+      "hours": null,
+      "topics": [
+        "Involute and cycloidal gear tooth profiles",
+        "gear terminologies",
+        "fundamental law of gearing and conjugate action",
+        "spur gear",
+        "length of path of contact",
+        "length of arc of contact",
+        "contact ratio and interference/undercutting. kinematics of regular and epicyclic gear trains (8"
+      ],
+      "raw_text": "Involute and cycloidal gear tooth profiles, gear terminologies, fundamental law of gearing and conjugate action, spur gear, length of path of contact, length of arc of contact, contact ratio and interference/undercutting. kinematics of regular and epicyclic gear trains (8)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Balancing of Masses",
+      "hours": null,
+      "topics": [
+        "Inertia forces and their balancing for rotating and reciprocating machines",
+        "Balancing of Inline engines",
+        "radial engines",
+        "Free and forced vibration of SDOF system",
+        "whirling speed of shaft",
+        "Introduction to 2 DOF systems",
+        "vibration absorbers (9"
+      ],
+      "raw_text": "Inertia forces and their balancing for rotating and reciprocating machines. Balancing of Inline engines, radial engines, Free and forced vibration of SDOF system, whirling speed of shaft, Introduction to 2 DOF systems, vibration absorbers (9)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Gyroscopic Motion and Static Force Analysis",
+      "hours": null,
+      "topics": [
+        "Rigid body motion in space",
+        "Euler's equation of motion",
+        "simple precession and gyroscopic couple",
+        "Gyroscopic effect on airplane",
+        "ship",
+        "vehicles and grinding mills",
+        "Dynamic force analysis of planar linkages such as four bar chain and reciprocating mechanism by graphical method (9"
+      ],
+      "raw_text": "Rigid body motion in space, Euler's equation of motion, simple precession and gyroscopic couple, Gyroscopic effect on airplane, ship, vehicles and grinding mills, Dynamic force analysis of planar linkages such as four bar chain and reciprocating mechanism by graphical method (9)"
+    }
+  ]
+}

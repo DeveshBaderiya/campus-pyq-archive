@@ -1,0 +1,114 @@
+{
+  "course_slug": "big-data-analytics",
+  "course_code": "25CS01TP0702-06",
+  "course_name": "Big Data Analytics",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Big Data: Introduction to Big Data, its types and characteristics, Big Data",
+      "hours": null,
+      "topics": [
+        "Analytics",
+        "Importance of Big Data Analytics",
+        "Technologies used in Big data Environments",
+        "Few Top Analytical Tools",
+        "NoSQL",
+        "Hadoop",
+        "History of Hadoop",
+        "Apache Hadoop",
+        "Analysing Data with Hadoop",
+        "Hadoop Streaming",
+        "Hadoop Technology Landscape: NoSQL databases: why",
+        "advantages",
+        "Hadoop: Features",
+        "Hadoop1.0-Hadoop2.0",
+        "overview of Hadoop ecosystems"
+      ],
+      "raw_text": "Analytics, Importance of Big Data Analytics, Technologies used in Big data Environments, Few Top Analytical Tools, NoSQL, Hadoop. History of Hadoop, Apache Hadoop, Analysing Data with Hadoop, Hadoop Streaming, Hadoop Technology Landscape: NoSQL databases: why, advantages, Hadoop: Features, advantages, Hadoop1.0-Hadoop2.0, overview of Hadoop ecosystems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Hadoop and MongoDB: Hadoop Distributed File System (HDFS),",
+      "hours": null,
+      "topics": [
+        "HBase, Hadoop Map-Reduce, Map-reduce way of designing solutions with examples",
+        "Managing resources and applications with Hadoop YARN(Yet Another Resource Negotiator",
+        "NoSQL Databases: NoSQL vs",
+        "Relational Database MongoDB: Create Database",
+        "Create Collection",
+        "Document operations like Insert",
+        "update",
+        "query",
+        "delete",
+        "Using JSON",
+        "creating and generating a unique key",
+        "support for dynamic queries",
+        "Data types in MongoDB",
+        "CRUD (Create, Read, Update, Delete",
+        "Aggregation",
+        "Indexing",
+        "Sharding",
+        "Map-Reduce functions"
+      ],
+      "raw_text": "HBase, Hadoop Map-Reduce, Map-reduce way of designing solutions with examples. Managing resources and applications with Hadoop YARN(Yet Another Resource Negotiator). NoSQL Databases: NoSQL vs. Relational Database MongoDB: Create Database, Create Collection, Document operations like Insert, update, query, delete, Using JSON, creating and generating a unique key, support for dynamic queries, Data types in MongoDB, CRUD (Create, Read, Update, Delete), Aggregation, Indexing, Sharding, Map-Reduce functions."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cassandra: Architecture, Data Replication in Cassandra, Data model: cluster, keyspace,",
+      "hours": null,
+      "topics": [
+        "column family",
+        "Cassandra Keyspace Operations: Create",
+        "Alter",
+        "drop",
+        "Table Operations: create",
+        "truncate",
+        "index",
+        "CURD Operations",
+        "Cassandra CQL: data types",
+        "collections"
+      ],
+      "raw_text": "column family, Cassandra Keyspace Operations: Create, Alter, drop, Table Operations: create, alter, drop, truncate, index, CURD Operations, Cassandra CQL: data types, collections."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Hive: What is Hive, Hive Architecture, Hive data types, Hive file formats,",
+      "hours": null,
+      "topics": [
+        "Hive Query Language (HQL), RC File implementation, User Defined Function (UDF",
+        "Introduction to Pig: What is Pig",
+        "Anatomy of Pig",
+        "Pig on Hadoop",
+        "Pig Philosophy",
+        "Use case for Pig",
+        "Pig Latin Overview",
+        "Data types in Pig",
+        "Running Pig",
+        "Execution Modes of Pig",
+        "HDFS Commands",
+        "Relational Operators",
+        "Eval Function",
+        "Complex Data Types",
+        "Piggy Bank",
+        "User Defined Function",
+        "Pig Vs Hive"
+      ],
+      "raw_text": "Hive Query Language (HQL), RC File implementation, User Defined Function (UDF). Introduction to Pig: What is Pig, Anatomy of Pig, Pig on Hadoop, Pig Philosophy, Use case for Pig, Pig Latin Overview, Data types in Pig, Running Pig, Execution Modes of Pig, HDFS Commands, Relational Operators, Eval Function, Complex Data Types, Piggy Bank, User Defined Function, Pig Vs Hive."
+    },
+    {
+      "unit_number": 5,
+      "title": "Spark and Big Data Analytics: Spark, Introduction to Data Analysis with Spark. Text,",
+      "hours": null,
+      "topics": [
+        "Web Content and Link Analytics: Introduction",
+        "Text Mining",
+        "Web Mining",
+        "Web Content and Web Usage Analytics",
+        "Page Rank",
+        "Structure of Web and Analyzing a Web Graph"
+      ],
+      "raw_text": "Web Content and Link Analytics: Introduction, Text Mining, Web Mining, Web Content and Web Usage Analytics, Page Rank, Structure of Web and Analyzing a Web Graph."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "course_slug": "organization-behaviour",
+  "course_code": "25SM50TH1176",
+  "course_name": "Organization Behaviour",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Organization Behaviour: Importance, Fundamental Concepts of",
+      "hours": null,
+      "topics": [
+        "Developing an OB Model",
+        "Challenges and Opportunities",
+        "Foundations of Individual Behaviour"
+      ],
+      "raw_text": "OB, Developing an OB Model, Challenges and Opportunities, Foundations of Individual Behaviour"
+    },
+    {
+      "unit_number": 2,
+      "title": "Personality and Perception",
+      "hours": null,
+      "topics": [
+        "Personality \u2013 Meaning",
+        "Personality Frameworks",
+        "Personality and Situations Perceptions \u2013 Meaning",
+        "Factors Influencing Perception",
+        "Perception Process",
+        "Perceptual Errors"
+      ],
+      "raw_text": "Personality \u2013 Meaning, Personality Frameworks, Personality and Situations Perceptions \u2013 Meaning, Factors Influencing Perception, Perception Process, Perceptual Errors"
+    },
+    {
+      "unit_number": 3,
+      "title": "Attitudes, Motivation, and Values",
+      "hours": null,
+      "topics": [
+        "Attitude \u2013 Components of Attitudes",
+        "Workplace Attitudes: Organizational Commitment",
+        "Job Satisfaction Motivation \u2013 Definition",
+        "Early Theories of Motivation",
+        "Contemporary Theories of Motivation",
+        "Values \u2013 Sources and Types of Values (Values will be for self-study"
+      ],
+      "raw_text": "Attitude \u2013 Components of Attitudes, Workplace Attitudes: Organizational Commitment, Job Satisfaction Motivation \u2013 Definition, Early Theories of Motivation, Contemporary Theories of Motivation, Values \u2013 Sources and Types of Values (Values will be for self-study)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Work Teams and Conflict Management",
+      "hours": null,
+      "topics": [
+        "Concept of Group & Team",
+        "Stages of Group Formation",
+        "Group Properties",
+        "Creating Effective Teams",
+        "Turning individuals into team players Conflict Management: Types and Loci of Conflict",
+        "The Conflict Process"
+      ],
+      "raw_text": "Concept of Group & Team, Stages of Group Formation, Group Properties, Creating Effective Teams, Turning individuals into team players Conflict Management: Types and Loci of Conflict, The Conflict Process"
+    },
+    {
+      "unit_number": 5,
+      "title": "Organization Culture and Organizational Change",
+      "hours": null,
+      "topics": [
+        "Organizational Culture: Purpose of Culture",
+        "How Employees Learn Culture",
+        "Creating and Sustaining Culture",
+        "Influencing Culture Organizational Change: Forces for Change",
+        "Planned Change",
+        "Resistance to Change",
+        "Approaches to Change",
+        "Facilitating Change"
+      ],
+      "raw_text": "Organizational Culture: Purpose of Culture, How Employees Learn Culture, Creating and Sustaining Culture, Influencing Culture Organizational Change: Forces for Change, Planned Change, Resistance to Change, Approaches to Change, Facilitating Change"
+    }
+  ]
+}

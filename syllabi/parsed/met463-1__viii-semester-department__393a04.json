@@ -1,0 +1,94 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "MET463-1",
+  "course_name": "VIII Semester Department",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Automation : Definition, types, reasons for automating, Automation systems and strategies Types of",
+      "hours": null,
+      "topics": [
+        "production",
+        "Methods of work part transport",
+        "Transfer mechanisms",
+        "parts feeding devices",
+        "Production line terminology and analysis"
+      ],
+      "raw_text": "production, Methods of work part transport, Transfer mechanisms, parts feeding devices, Production line terminology and analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analysis of flow lines : Analysis of transfer lines without storage, Storage buffer effectiveness,",
+      "hours": null,
+      "topics": [
+        "automated flow lines with storage buffers",
+        "Line Balancing: methods of line balancing and algorithms"
+      ],
+      "raw_text": "automated flow lines with storage buffers, Line Balancing: methods of line balancing and algorithms."
+    },
+    {
+      "unit_number": 3,
+      "title": "Numerical Control : NC Basic concepts, Machine control unit and NC components, Tape and tape",
+      "hours": null,
+      "topics": [
+        "readers",
+        "DNC and CNC",
+        "Types and classifications of NC systems",
+        "coordinate system and tool motion",
+        "NC part programming features",
+        "manual part programming",
+        "applications of NC. 220 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "readers, DNC and CNC, Types and classifications of NC systems, coordinate system and tool motion, NC part programming features, manual part programming, applications of NC. 220 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Industrial Robotics : Introduction, robot anatomy, robot control systems, accuracy and repeatability and",
+      "hours": null,
+      "topics": [
+        "other specifications",
+        "robot manipulator configurations",
+        "SCARA",
+        "wrist configurations",
+        "types of end effectors",
+        "types of sensors",
+        "Different types of robot applications",
+        "work cell layout",
+        "introduction to robot programming"
+      ],
+      "raw_text": "other specifications, robot manipulator configurations, SCARA, wrist configurations, types of end effectors, types of sensors. Different types of robot applications, work cell layout, introduction to robot programming."
+    },
+    {
+      "unit_number": 5,
+      "title": "Automated material handling & storage : Conveyor systems, Automated Guided Vehicle Systems,",
+      "hours": null,
+      "topics": [
+        "Types",
+        "Vehicle guidance & Routing",
+        "Traffic control & safety",
+        "System management",
+        "Analysis of AGVS systems",
+        "Automated Storage & Retrieval System",
+        "Analysis of AS/ RS",
+        "Carousel storage systems"
+      ],
+      "raw_text": "Types, Vehicle guidance & Routing, Traffic control & safety, System management, Analysis of AGVS systems, Automated Storage & Retrieval System, Analysis of AS/ RS, Carousel storage systems."
+    },
+    {
+      "unit_number": 6,
+      "title": "Group Technology, Part families, parts classification & coding, Opitz and Multiclass classification",
+      "hours": null,
+      "topics": [
+        "systems, Production flow analysis",
+        "Flexible manufacturing systems : Components",
+        "FMS layout configuration data files",
+        "system reports",
+        "FMS planning and benefits",
+        "Automated inspection and types, Coordinate measuring machine, Machine vision system"
+      ],
+      "raw_text": "systems, Production flow analysis. Flexible manufacturing systems : Components, FMS layout configuration data files, system reports, FMS planning and benefits. Automated inspection and types, Coordinate measuring machine, Machine vision system."
+    }
+  ]
+}

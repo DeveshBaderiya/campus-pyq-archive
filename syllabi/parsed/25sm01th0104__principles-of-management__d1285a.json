@@ -1,0 +1,59 @@
+{
+  "course_slug": "principles-of-management",
+  "course_code": "25SM01TH0104",
+  "course_name": "Principles of Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management: Meaning- Definitions \u2013 Nature and Scope - Levels",
+      "hours": null,
+      "topics": [
+        "of Management \u2013 Importance - Management Vs",
+        "Administration \u2013 Management: Science or Art \u2013Evolution of Management Thoughts \u2013 F",
+        "Taylor, Henry Fayol, Peter F",
+        "Drucker, Elton Mayo - Functions of Management - Trends and Challenges of Management",
+        "Managers \u2013 Qualification \u2013 Duties & Responsibilities"
+      ],
+      "raw_text": "of Management \u2013 Importance - Management Vs. Administration \u2013 Management: Science or Art \u2013Evolution of Management Thoughts \u2013 F. W. Taylor, Henry Fayol, Peter F. Drucker, Elton Mayo - Functions of Management - Trends and Challenges of Management. Managers \u2013 Qualification \u2013 Duties & Responsibilities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning: Meaning \u2013 Definitions \u2013 Nature \u2013 Scope and Functions \u2013 Importance",
+      "hours": null,
+      "topics": [
+        "and Elements of Planning \u2013 Types \u2013 Planning Process - Tools and Techniques of Planning \u2013 Decision Making: Meaning \u2013 Characteristics \u2013 Types - Steps in Decision Making \u2013 Forecasting"
+      ],
+      "raw_text": "and Elements of Planning \u2013 Types \u2013 Planning Process - Tools and Techniques of Planning \u2013 Decision Making: Meaning \u2013 Characteristics \u2013 Types - Steps in Decision Making \u2013 Forecasting."
+    },
+    {
+      "unit_number": 3,
+      "title": "Organizing: Meaning - Definitions - Nature and Scope \u2013 Characteristics \u2013",
+      "hours": null,
+      "topics": [
+        "Importance \u2013 Types - Formal and Informal Organization \u2013 Organization Chart \u2013 Organization Structure: Meaning and Types - Departmentalization\u2013 Authority and Responsibility \u2013 Centralization and Decentralization \u2013 Span of Management"
+      ],
+      "raw_text": "Importance \u2013 Types - Formal and Informal Organization \u2013 Organization Chart \u2013 Organization Structure: Meaning and Types - Departmentalization\u2013 Authority and Responsibility \u2013 Centralization and Decentralization \u2013 Span of Management."
+    },
+    {
+      "unit_number": 4,
+      "title": "Staffing: Introduction - Concept of Staffing- Staffing Process \u2013 Recruitment \u2013",
+      "hours": null,
+      "topics": [
+        "Sources of Recruitment \u2013 Modern Recruitment Methods - Selection Procedure \u2013 Test Interview\u2013 Training: Need - Types\u2013 Promotion \u2013Management Games \u2013 Performance Appraisal - Meaning and Methods \u2013Work from Home - Managing Work from Home [WFH]"
+      ],
+      "raw_text": "Sources of Recruitment \u2013 Modern Recruitment Methods - Selection Procedure \u2013 Test Interview\u2013 Training: Need - Types\u2013 Promotion \u2013Management Games \u2013 Performance Appraisal - Meaning and Methods \u2013Work from Home - Managing Work from Home [WFH]."
+    },
+    {
+      "unit_number": 5,
+      "title": "Directing: Motivation \u2013Meaning - Theories \u2013 Communication \u2013 Types - Barriers",
+      "hours": null,
+      "topics": [
+        "to Communications \u2013 Measures to Overcome the Barriers",
+        "Leadership \u2013 Nature - Types and Theories of Leadership \u2013 Styles of Leadership - Qualities of a Good Leader - Co- ordination and Control Co-ordination \u2013 Meaning - Techniques of Co-ordination",
+        "Control - Characteristics - Importance \u2013 Stages in the Control Process - Requisites of Effective Control"
+      ],
+      "raw_text": "to Communications \u2013 Measures to Overcome the Barriers. Leadership \u2013 Nature - Types and Theories of Leadership \u2013 Styles of Leadership - Qualities of a Good Leader - Co- ordination and Control Co-ordination \u2013 Meaning - Techniques of Co-ordination. Control - Characteristics - Importance \u2013 Stages in the Control Process - Requisites of Effective Control."
+    }
+  ]
+}

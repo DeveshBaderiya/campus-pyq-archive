@@ -1,0 +1,62 @@
+{
+  "course_slug": "internet-of-things",
+  "course_code": "CAT6005",
+  "course_name": "Internet of Things",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT, Sensing, Actuation, Basics of Networking, Communication Protocols",
+      "hours": null,
+      "topics": [
+        "Sensor Networks Machine-to-Machine Communications Interoperability in IoT"
+      ],
+      "raw_text": "Sensor Networks Machine-to-Machine Communications Interoperability in IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Arduino Programming Integration of Sensors and Actuators with Arduino",
+      "hours": null,
+      "topics": [
+        "Introduction to Raspberry Pi and programming",
+        "Implementation of IoT with Raspberry Pi Introduction to SDN",
+        "SDN for IoT"
+      ],
+      "raw_text": "Introduction to Raspberry Pi and programming, Implementation of IoT with Raspberry Pi Introduction to SDN, SDN for IoT."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Handling and Analytics, Cloud Computing, and Fog Computing, Introduction to",
+      "hours": null,
+      "topics": [
+        "Industrial IoT"
+      ],
+      "raw_text": "Industrial IoT"
+    },
+    {
+      "unit_number": 4,
+      "title": "Preparing the development environment (Arduino IDE), Exploring the Arduino language",
+      "hours": null,
+      "topics": [
+        "(C/C++) syntax",
+        "Coding",
+        "compiling",
+        "and uploading to the microcontroller",
+        "working with Arduino Communication Modules: Bluetooth Modules",
+        "WiFi Modules and I2C and SPI",
+        "Interfacing arduino and Blynk via USB: LED Blinking",
+        "Controlling a Servomotor"
+      ],
+      "raw_text": "(C/C++) syntax, Coding, compiling, and uploading to the microcontroller, working with Arduino Communication Modules: Bluetooth Modules, WiFi Modules and I2C and SPI, Interfacing arduino and Blynk via USB: LED Blinking, Controlling a Servomotor."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies: Smart Cities and Smart Homes, Connected Vehicles, Smart Grid, Agriculture,",
+      "hours": null,
+      "topics": [
+        "Healthcare, Activity Monitoring"
+      ],
+      "raw_text": "Healthcare, Activity Monitoring"
+    }
+  ]
+}

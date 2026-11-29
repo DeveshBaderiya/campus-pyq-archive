@@ -1,0 +1,33 @@
+{
+  "course_slug": "herbal-home-remedies-a-course-for-self-care",
+  "course_code": "24HS05PR0105",
+  "course_name": "Herbal Home Remedies: A Course for Self-Care",
+  "source_file": "RBU-Civil-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Learn about sustainable foraging and gardening practices",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Understand how to create a herbal home remedy kit",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Developself-careroutines usingherbalremedies",
+      "hours": null,
+      "topics": [
+        "Practical/visitbasedonabovesyllabus",
+        "ExtendedActivities CreatingaPlantCollection,Awareness,Slogan,poemetc",
+        "Syllabus for Semester B.Tech I"
+      ],
+      "raw_text": "Practical/visitbasedonabovesyllabus. ExtendedActivities CreatingaPlantCollection,Awareness,Slogan,poemetc. Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech I"
+    }
+  ]
+}

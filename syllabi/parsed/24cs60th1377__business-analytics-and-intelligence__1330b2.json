@@ -1,0 +1,91 @@
+{
+  "course_slug": "business-analytics-and-intelligence",
+  "course_code": "24CS60TH1377",
+  "course_name": "Business Analytics and Intelligence",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business Analytics and Intelligence: What is Business Analytics? What is",
+      "hours": null,
+      "topics": [
+        "Business Intelligence? The Growing Role of Business Analytics",
+        "Types of analytics: Descriptive",
+        "Diagnostic",
+        "Predictive (excluding ML",
+        "Prescriptive Components and architecture of BI systems",
+        "Business decision-making models",
+        "Role of analytics in business functions (HR, Finance, Marketing, Operations"
+      ],
+      "raw_text": "Business Intelligence? The Growing Role of Business Analytics, Types of analytics: Descriptive, Diagnostic, Predictive (excluding ML), Prescriptive Components and architecture of BI systems, Business decision-making models, Role of analytics in business functions (HR, Finance, Marketing, Operations)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Data and Data Management: Types of business data: structured, semi-structured,",
+      "hours": null,
+      "topics": [
+        "unstructured",
+        "Sources: ERP",
+        "CRM",
+        "Web",
+        "Social-Media (overview only",
+        "Data Warehousing concepts: ETL",
+        "OLAP vs",
+        "OLTP",
+        "Data Quality",
+        "Data Governance",
+        "and Master Data Management (MDM",
+        "Data privacy",
+        "compliance",
+        "and ethical considerations"
+      ],
+      "raw_text": "unstructured, Sources: ERP, CRM, Web, Social-Media (overview only), Data Warehousing concepts: ETL, OLAP vs. OLTP, Data Quality, Data Governance, and Master Data Management (MDM), Data privacy, compliance, and ethical considerations,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Business Reporting and Performance Measurement: Metrics, KPIs, and business dashboards,",
+      "hours": null,
+      "topics": [
+        "Types of reports: Static",
+        "Ad-hoc",
+        "Real-time",
+        "Operational",
+        "Strategic",
+        "Balanced Scorecard and performance monitoring",
+        "Scorecards and heat maps",
+        "Executive Information Systems (EIS"
+      ],
+      "raw_text": "Types of reports: Static, Ad-hoc, Real-time, Operational, Strategic, Balanced Scorecard and performance monitoring, Scorecards and heat maps, Executive Information Systems (EIS)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Tools and Technologies for Business Intelligence: Overview of BI tools: Microsoft Power BI,",
+      "hours": null,
+      "topics": [
+        "Tableau",
+        "QlikView",
+        "SAP BI",
+        "Connecting BI tools to data sources",
+        "Interactive reports and dashboards",
+        "Data visualization principles and best practices",
+        "Collaborative analytics and mobile BI"
+      ],
+      "raw_text": "Tableau, QlikView, SAP BI, Connecting BI tools to data sources, Interactive reports and dashboards, Data visualization principles and best practices, Collaborative analytics and mobile BI."
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Strategy in Business Analytics: Use Cases-Financial analysis, Sales",
+      "hours": null,
+      "topics": [
+        "forecasting",
+        "Customer analysis",
+        "Risk analytics",
+        "Analytics in supply chain and logistics",
+        "Competitive intelligence and market analysis",
+        "Strategy and value creation through analytics",
+        "Organizational challenges and analytics maturity models"
+      ],
+      "raw_text": "forecasting, Customer analysis, Risk analytics, Analytics in supply chain and logistics, Competitive intelligence and market analysis, Strategy and value creation through analytics, Organizational challenges and analytics maturity models"
+    }
+  ]
+}

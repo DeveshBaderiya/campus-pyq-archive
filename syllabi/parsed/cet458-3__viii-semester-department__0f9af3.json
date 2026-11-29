@@ -1,0 +1,63 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET458-3",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction : Evolution of EIA; EIA at project; Regional and policy levels; EIA process in India and other",
+      "hours": null,
+      "topics": [
+        "countries",
+        "EIA methodologies",
+        "Screening and scoping criteria",
+        "Rapid and Comprehensive EIA"
+      ],
+      "raw_text": "countries; EIA methodologies; Screening and scoping criteria; Rapid and Comprehensive EIA"
+    },
+    {
+      "unit_number": 2,
+      "title": "EIA methodologies : Baseline data collection; Prediction and assessment of impacts on physical,",
+      "hours": null,
+      "topics": [
+        "biological and socio-economic environment .Environmental health Impact assessment"
+      ],
+      "raw_text": "biological and socio-economic environment .Environmental health Impact assessment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Methods of Impact Analysis : Environmental clearance procedure in India ,Cost benefit analysis& its",
+      "hours": null,
+      "topics": [
+        "dimensions",
+        "Environmental audit",
+        "Role of GIS in EIA-base line study",
+        "risk assessment & management"
+      ],
+      "raw_text": "dimensions, Environmental audit, Role of GIS in EIA-base line study , risk assessment & management,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Environmental Risk Analysis, Fundamentals of hazards, exposure & risk assessment, Basic Steps in risk",
+      "hours": null,
+      "topics": [
+        "management- hazard identification",
+        "exposure assessment & risk characterization",
+        "Quantified risk assessment for industrial accidents",
+        "Design of risk management program",
+        "Risk assessment application to environment management problems"
+      ],
+      "raw_text": "management- hazard identification, exposure assessment & risk characterization, Quantified risk assessment for industrial accidents, Design of risk management program , Risk assessment application to environment management problems."
+    },
+    {
+      "unit_number": 5,
+      "title": "Life cycle assessment, stages in LCA of a product, energy and resource balance, Environmental",
+      "hours": null,
+      "topics": [
+        "management systems"
+      ],
+      "raw_text": "management systems"
+    }
+  ]
+}

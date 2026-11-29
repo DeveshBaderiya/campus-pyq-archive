@@ -1,0 +1,101 @@
+{
+  "course_slug": "communication-system-analysis",
+  "course_code": "ECTH41",
+  "course_name": "Communication System Analysis",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Spread Spectrum Communications: Spreading sequences- Properties of Spreading Sequences,",
+      "hours": null,
+      "topics": [
+        "Pseudo- noise sequence",
+        "Gold sequences",
+        "Kasami sequences",
+        "Walsh Sequences",
+        "Orthogonal Variable Spreading Factor Sequences",
+        "Barker Sequence",
+        "Complementary Codes Direct sequence spread spectrum \u2013 DS-CDMA Model",
+        "Conventional receiver",
+        "Rake Receiver",
+        "Synchronization in CDMA",
+        "Power Control",
+        "Soft handoff"
+      ],
+      "raw_text": "Pseudo- noise sequence, Gold sequences, Kasami sequences, Walsh Sequences, Orthogonal Variable Spreading Factor Sequences, Barker Sequence, Complementary Codes Direct sequence spread spectrum \u2013 DS-CDMA Model, Conventional receiver, Rake Receiver, Synchronization in CDMA, Power Control, Soft handoff"
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthogonal Frequency Division Multiplexing: Basic Principles of Orthogonality, Single vs",
+      "hours": null,
+      "topics": [
+        "Multicarrier Systems",
+        "OFDM Signal Mathematical Representation",
+        "Selection parameter for Modulation",
+        "Pulse shaping in OFDM Signal and Spectral Efficiency",
+        "Window in OFDM Signal and Spectrum",
+        "Synchronization in OFDM",
+        "Pilot Insert in OFDM Transmission and Channel Estimation 169",
+        "P a g e"
+      ],
+      "raw_text": "Multicarrier Systems, OFDM Signal Mathematical Representation, Selection parameter for Modulation, Pulse shaping in OFDM Signal and Spectral Efficiency, Window in OFDM Signal and Spectrum, Synchronization in OFDM, Pilot Insert in OFDM Transmission and Channel Estimation 169 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "MIMO Systems: Introduction, Space Diversity and System Based on Space Diversity, Smart",
+      "hours": null,
+      "topics": [
+        "Antenna system and MIMO",
+        "MIMO Based System Architecture",
+        "MIMO Exploits Multipath",
+        "Space \u2013 Time Processing",
+        "Antenna Consideration for MIMO",
+        "MIMO Channel Modelling",
+        "MIMO Channel Measurement",
+        "MIMO Channel Capacity",
+        "Cyclic Delay Diversity (CDD",
+        "Space Time Coding",
+        "Advantages and Applications of MIMO in Present Context",
+        "MIMO Applications in 3G Wireless System and Beyond",
+        "MIMO-OFDM"
+      ],
+      "raw_text": "Antenna system and MIMO, MIMO Based System Architecture, MIMO Exploits Multipath, Space \u2013 Time Processing, Antenna Consideration for MIMO, MIMO Channel Modelling, MIMO Channel Measurement, MIMO Channel Capacity, Cyclic Delay Diversity (CDD), Space Time Coding, Advantages and Applications of MIMO in Present Context, MIMO Applications in 3G Wireless System and Beyond, MIMO-OFDM"
+    },
+    {
+      "unit_number": 4,
+      "title": "SONET/SDH: Architecture, SONET Layers, SONET Frames, STS Multiplexing, SONET",
+      "hours": null,
+      "topics": [
+        "Networks, Virtual Tributaries"
+      ],
+      "raw_text": "Networks, Virtual Tributaries."
+    },
+    {
+      "unit_number": 5,
+      "title": "ATM: Overview, Virtual channels, Virtual paths, VP and VC switching, ATM cells, Header",
+      "hours": null,
+      "topics": [
+        "format",
+        "Generic flow control",
+        "Header error control",
+        "Transmission of ATM cells",
+        "Adaptation layer",
+        "AAL services and protocols"
+      ],
+      "raw_text": "format, Generic flow control, Header error control, Transmission of ATM cells, Adaptation layer, AAL services and protocols."
+    },
+    {
+      "unit_number": 6,
+      "title": "ATM Traffic and congestion Control: Requirements for ATM Traffic and Congestion Control,",
+      "hours": null,
+      "topics": [
+        "Cell Delay Variation",
+        "ATM Service Categories",
+        "Traffic and Congestion Control Framework",
+        "Traffic Control",
+        "Congestion Control"
+      ],
+      "raw_text": "Cell Delay Variation, ATM Service Categories, Traffic and Congestion Control Framework, Traffic Control, Congestion Control"
+    }
+  ]
+}

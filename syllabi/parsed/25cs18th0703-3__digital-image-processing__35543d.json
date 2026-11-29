@@ -1,0 +1,66 @@
+{
+  "course_slug": "digital-image-processing",
+  "course_code": "25CS18TH0703-3",
+  "course_name": "Digital Image Processing",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to image processing: Fundamentals Applications Image processing system",
+      "hours": null,
+      "topics": [
+        "components",
+        "Image sensing and acquisition",
+        "Sampling and quantization",
+        "Neighbors of pixel",
+        "adjacency connectivity",
+        "Regions and boundaries Distance measure"
+      ],
+      "raw_text": "components , Image sensing and acquisition, Sampling and quantization, Neighbors of pixel, adjacency connectivity , Regions and boundaries Distance measure ."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement: Frequency and Spatial Domain , Contrast Stretching , Histogram",
+      "hours": null,
+      "topics": [
+        "Equalization, Low pass and High pass filtering"
+      ],
+      "raw_text": "Equalization, Low pass and High pass filtering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Restoration and Reconstruction - Degradation model, Restoration in the Presence of",
+      "hours": null,
+      "topics": [
+        "Noise Only\u2014Spatial domain",
+        "Periodic Noise Reduction by Frequency Domain",
+        "Geometric Mean Filter"
+      ],
+      "raw_text": "Noise Only\u2014Spatial domain, Periodic Noise Reduction by Frequency Domain, Geometric Mean Filter."
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Compression: Fundamentals Models Error free and lossy compression Standards,",
+      "hours": null,
+      "topics": [
+        "Coding Redundancy",
+        "Spatial and Temporal Redundancy",
+        "Image Compression Models",
+        "Huffman Coding",
+        "LZW Coding"
+      ],
+      "raw_text": "Coding Redundancy, Spatial and Temporal Redundancy, Image Compression Models, Huffman Coding, LZW Coding."
+    },
+    {
+      "unit_number": 5,
+      "title": "Image Segmentation : Point, Line,Edge detection-detection of isolated points, thresholding",
+      "hours": null,
+      "topics": [
+        "Basic global thresholding",
+        "Region based segmentation,region growing, region splitting and merging",
+        "Representation and Description - Representation Schemes like Chain Coding"
+      ],
+      "raw_text": "Basic global thresholding; Region based segmentation,region growing, region splitting and merging. Representation and Description - Representation Schemes like Chain Coding"
+    }
+  ]
+}

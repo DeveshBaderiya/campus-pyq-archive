@@ -1,0 +1,67 @@
+{
+  "course_slug": "international-business",
+  "course_code": "25SM50TH1381-4",
+  "course_name": "International Business",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "International business: Introduction, Evolution, Nature of International Business,",
+      "hours": null,
+      "topics": [
+        "stages of Internationalization, International Business Approaches"
+      ],
+      "raw_text": "stages of Internationalization, International Business Approaches"
+    },
+    {
+      "unit_number": 2,
+      "title": "International Business Environment: Social and Cultural Environment,",
+      "hours": null,
+      "topics": [
+        "Technological Environment, Economic environment, Political environment"
+      ],
+      "raw_text": "Technological Environment, Economic environment, Political environment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Modes of Entering International Business: Modes of Entering International",
+      "hours": null,
+      "topics": [
+        "Business International Business Analysis",
+        "Modes of Entry: Exporting",
+        "licensing",
+        "franchising",
+        "contract manufacturing",
+        "management contracts",
+        "turnkey projects",
+        "FDI",
+        "Mergers and Acquisitions",
+        "Joint Ventures"
+      ],
+      "raw_text": "Business International Business Analysis, Modes of Entry: Exporting, licensing, franchising, contract manufacturing, management contracts, turnkey projects, FDI, Mergers and Acquisitions, Joint Ventures."
+    },
+    {
+      "unit_number": 4,
+      "title": "International Business - Size and Growth: Global Economy, Integration of",
+      "hours": null,
+      "topics": [
+        "Global Trade, Trends in Exports, World Import Trend, Global Balance of Trade"
+      ],
+      "raw_text": "Global Trade, Trends in Exports, World Import Trend, Global Balance of Trade."
+    },
+    {
+      "unit_number": 5,
+      "title": "Exchange Rate Management: Basic Concepts \u2013 Balance of Trade, Balance of",
+      "hours": null,
+      "topics": [
+        "Payments",
+        "Exchange Rate Theory (Purchasing Power Parity",
+        "Working of Foreign Exchange Markets",
+        "Determination of Rate of Exchange",
+        "Role of RBI",
+        "Introduction To FEMA"
+      ],
+      "raw_text": "Payments, Exchange Rate Theory (Purchasing Power Parity), Working of Foreign Exchange Markets, Determination of Rate of Exchange, Role of RBI, Introduction To FEMA."
+    }
+  ]
+}

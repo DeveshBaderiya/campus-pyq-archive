@@ -1,0 +1,77 @@
+{
+  "course_slug": "speech-and-audio-processing",
+  "course_code": "ECT359",
+  "course_name": "Speech and Audio Processing",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital speech processing and its applications, production and classification of speech sounds,",
+      "hours": null,
+      "topics": [
+        "lossless tube models, digital models for speech signals",
+        "Analysis and synthesis of pole-zero speech models",
+        "Levinson recursion",
+        "lattice synthesis filter"
+      ],
+      "raw_text": "lossless tube models, digital models for speech signals; Analysis and synthesis of pole-zero speech models, Levinson recursion, lattice synthesis filter."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time dependent processing of speech, pitch period estimation, frequency domain pitch",
+      "hours": null,
+      "topics": [
+        "estimation",
+        "Discrete-time short-time Fourier transform and its application",
+        "phase vocoder",
+        "channel vocoder. 106",
+        "P a g e"
+      ],
+      "raw_text": "estimation; Discrete-time short-time Fourier transform and its application, phase vocoder, channel vocoder. 106 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Homomorphic speech processing, waveform coders, hybrid coders and vector quantization of",
+      "hours": null,
+      "topics": [
+        "speech",
+        "Model based coding: Linear predictive, RELP, MELP, CELP",
+        "Speech synthesis"
+      ],
+      "raw_text": "speech; Model based coding: Linear predictive, RELP, MELP, CELP; Speech synthesis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Principles of speech recognition, spectral distance measures, dynamic time warping, word",
+      "hours": null,
+      "topics": [
+        "recognition using phoneme units",
+        "hidden Markov models and word recognition",
+        "speech recognition systems",
+        "speaker recognition"
+      ],
+      "raw_text": "recognition using phoneme units, hidden Markov models and word recognition, speech recognition systems, speaker recognition."
+    },
+    {
+      "unit_number": 5,
+      "title": "Ear physiology, psychoacoustics, perception model and auditory system as filter bank; Filter",
+      "hours": null,
+      "topics": [
+        "bank design and modified discrete cosine transform algorithm for audio compression in MP3 and AAC coders",
+        "Standards for high-fidelity audio coding"
+      ],
+      "raw_text": "bank design and modified discrete cosine transform algorithm for audio compression in MP3 and AAC coders; Standards for high-fidelity audio coding."
+    },
+    {
+      "unit_number": 6,
+      "title": "Tree-structured filter banks, multicomplementary filter banks; Properties of wavelets and scaling",
+      "hours": null,
+      "topics": [
+        "functions, wavelet transform",
+        "Filter banks and wavelets",
+        "applications of wavelet signal processing in audio and speech coding"
+      ],
+      "raw_text": "functions, wavelet transform; Filter banks and wavelets, applications of wavelet signal processing in audio and speech coding."
+    }
+  ]
+}

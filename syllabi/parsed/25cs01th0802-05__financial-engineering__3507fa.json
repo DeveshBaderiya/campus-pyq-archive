@@ -1,0 +1,69 @@
+{
+  "course_slug": "financial-engineering",
+  "course_code": "25CS01TH0802-05",
+  "course_name": "Financial Engineering",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Elements of Financial Systems and Financial Management Fundamentals of",
+      "hours": null,
+      "topics": [
+        "Financial Systems and Domain Knowledge of Financial Management"
+      ],
+      "raw_text": "Financial Systems and Domain Knowledge of Financial Management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Mathematical Background Introduction to Stochastic Calculus: Wiener processes and Ito\u2019s",
+      "hours": null,
+      "topics": [
+        "lemma",
+        "Stochastic Differential Equations",
+        "Martingales and Measures Numerical procedures: Binomial & trinomial trees",
+        "Monte Carlo simulation",
+        "finite difference methods"
+      ],
+      "raw_text": "lemma, Stochastic Differential Equations, Martingales and Measures Numerical procedures: Binomial & trinomial trees, Monte Carlo simulation; finite difference methods."
+    },
+    {
+      "unit_number": 3,
+      "title": "Options and Futures Markets Forward and futures contracts: Basic definition, Differences",
+      "hours": null,
+      "topics": [
+        "between Forwards & Futures",
+        "Futures & Forwards on Commodities & Currencies",
+        "Valuation of Futures",
+        "Interest Rate Futures"
+      ],
+      "raw_text": "between Forwards & Futures, Futures & Forwards on Commodities & Currencies, Valuation of Futures, Interest Rate Futures."
+    },
+    {
+      "unit_number": 4,
+      "title": "Swaps: Currency Swaps, Interest Rate Swaps Options: Definitions, Payoff Diagrams,",
+      "hours": null,
+      "topics": [
+        "General Arbitrage Relationships",
+        "The Binomial Method",
+        "Applications to Hedging & Speculating",
+        "Delta Hedging",
+        "Arbitraging mis-priced Options",
+        "Pricing of Stock Options on Stock Indices",
+        "Currencies",
+        "and Futures"
+      ],
+      "raw_text": "General Arbitrage Relationships, The Binomial Method, Applications to Hedging & Speculating, Delta Hedging, Arbitraging mis-priced Options, Pricing of Stock Options on Stock Indices, Currencies, and Futures."
+    },
+    {
+      "unit_number": 5,
+      "title": "Financial Risk Management Introduction: Different types of risk; approaches to risk",
+      "hours": null,
+      "topics": [
+        "management",
+        "history of bank regulation",
+        "Greek letters: Definitions and how they are used"
+      ],
+      "raw_text": "management; history of bank regulation. Greek letters: Definitions and how they are used."
+    }
+  ]
+}

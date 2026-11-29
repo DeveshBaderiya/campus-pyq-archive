@@ -1,0 +1,70 @@
+{
+  "course_slug": "bioinformatics",
+  "course_code": "CHT2007",
+  "course_name": "Bioinformatics",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Biomolecules Carbohydrates: Introduction and classification Amino Acid",
+      "hours": null,
+      "topics": [
+        "Chemistry properties and metabolism",
+        "Proteins: primary",
+        "Secondary",
+        "tertiary and quaternary structure",
+        "Lipids: Chemistry",
+        "Metabolism of fatty acids",
+        "Phospholipids",
+        "Cholesterol regulation of metabolism",
+        "Nucleic Acid: Chemistry of DNA and RNA",
+        "Vitamins: Structure and functions of some vitamins"
+      ],
+      "raw_text": "Chemistry properties and metabolism. Proteins: primary, Secondary, tertiary and quaternary structure, Lipids: Chemistry, Metabolism of fatty acids, Phospholipids, Cholesterol regulation of metabolism. Nucleic Acid: Chemistry of DNA and RNA, Vitamins: Structure and functions of some vitamins."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to bioinformatics",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Biological data: Sequence",
+        "gene expression",
+        "pathways and molecular interaction: Data bases: Sequence",
+        "Gene bank",
+        "Dogmass- central and peripheral",
+        "The standard genetic code",
+        "applications"
+      ],
+      "raw_text": "Introduction, Biological data: Sequence, gene expression, pathways and molecular interaction: Data bases: Sequence, Gene bank, Dogmass- central and peripheral, The standard genetic code, applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Drug and Data Bases",
+      "hours": null,
+      "topics": [
+        "Drug and Data bases: Introduction",
+        "classification of drugs",
+        "Drug Solubility/permeability",
+        "Drug Likeness Introduction to metabolic engineering and systems biology",
+        "role of metabolic simulations in drug discovery"
+      ],
+      "raw_text": "Drug and Data bases: Introduction, classification of drugs, Drug Solubility/permeability, Drug Likeness Introduction to metabolic engineering and systems biology, role of metabolic simulations in drug discovery,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Computer Aided Drug Design",
+      "hours": null,
+      "topics": [
+        "Introduction to molecular docking",
+        "rigid docking",
+        "flexible docking",
+        "3D pharmacophore",
+        "3D data base searching and virtual searching",
+        "pharmacophore modelling",
+        "brief introduction about various online tools for drug designing and molecular docking"
+      ],
+      "raw_text": "Introduction to molecular docking, rigid docking, flexible docking, 3D pharmacophore, 3D data base searching and virtual searching, pharmacophore modelling, brief introduction about various online tools for drug designing and molecular docking."
+    }
+  ]
+}

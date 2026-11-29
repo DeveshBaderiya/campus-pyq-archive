@@ -1,0 +1,115 @@
+{
+  "course_slug": "industrial-fluid-power",
+  "course_code": "MET366-2",
+  "course_name": "Industrial Fluid Power",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fluid Power Systems : Components, advantages, applications in the field of M/c tools, material",
+      "hours": null,
+      "topics": [
+        "handling",
+        "hydraulic presses",
+        "mobile & stationary machines",
+        "clamping &indexing devices etc",
+        "Transmission of power at static & dynamic states",
+        "Types of Hydraulic fluids like petroleum based, synthetic & water based",
+        "Properties of fluids",
+        "Selection of fluids",
+        "additives",
+        "effect of temperature & pressure on hydraulic fluids",
+        "Seals",
+        "sealing materials",
+        "selection of seals",
+        "Filters strainers",
+        "sources of contamination of fluid & its control"
+      ],
+      "raw_text": "handling, hydraulic presses, mobile & stationary machines, clamping &indexing devices etc. Transmission of power at static & dynamic states. Types of Hydraulic fluids like petroleum based, synthetic & water based. Properties of fluids, Selection of fluids, additives, effect of temperature & pressure on hydraulic fluids. Seals, sealing materials, selection of seals, Filters strainers, sources of contamination of fluid & its control."
+    },
+    {
+      "unit_number": 2,
+      "title": "Accumulators & Intensifiers : Types & functions of accumulators, Intensifiers, applications, selection",
+      "hours": null,
+      "topics": [
+        "& design procedure",
+        "CONTROL OF FLUID POWER: Necessity of pressure control directional control",
+        "Flow control valves",
+        "Principle of pressure control valves",
+        "direct operated",
+        "pilot operated",
+        "Relief valves pressure reducing valve",
+        "sequence valve & methods of actuation of valves. 127 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "& design procedure. CONTROL OF FLUID POWER: Necessity of pressure control directional control, Flow control valves, Principle of pressure control valves, direct operated, pilot operated, Relief valves pressure reducing valve, sequence valve & methods of actuation of valves. 127 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 3,
+      "title": "Flow Control Valves : Principle of operation, pressure compensated, temp. Compensated flow",
+      "hours": null,
+      "topics": [
+        "control valves, meter in & meter out flow control circuits, bleed off Circuits",
+        "DIRECTION CONTROL VALVES: Check valves",
+        "types of D.C.Valves: Two way two Position",
+        "four way three position",
+        "four way two position valves",
+        "open center",
+        "close center Tandem center valves",
+        "method of actuation of valves",
+        "manually operated solenoid Operated",
+        "pilot operated etc"
+      ],
+      "raw_text": "control valves, meter in & meter out flow control circuits, bleed off Circuits. DIRECTION CONTROL VALVES: Check valves, types of D.C.Valves: Two way two Position, four way three position, four way two position valves, open center, close center Tandem center valves, method of actuation of valves, manually operated solenoid Operated, pilot operated etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Actuators: Linear & Rotary actuators, Hydraulic motors, - Types, vane, gear Piston, radial piston",
+      "hours": null,
+      "topics": [
+        "Calculations of piston velocity thrust under static & dynamic applications",
+        "Design Consideration for cylinders",
+        "Hoses & Pipes: Types, Materials, pressure drop in hoses/pipes",
+        "Hydraulic piping connections"
+      ],
+      "raw_text": "Calculations of piston velocity thrust under static & dynamic applications. Design Consideration for cylinders. Hoses & Pipes: Types, Materials, pressure drop in hoses/pipes. Hydraulic piping connections."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design Of Hydraulic Circuits : Circuit illustrating use of pressure reducing valves, sequencing valves,",
+      "hours": null,
+      "topics": [
+        "counterbalance Valves",
+        "unloading valves with the use of electrical controls",
+        "accumulators etc",
+        "Maintenance, troubleshooting & safety precautions of Hydraulic Circuits",
+        "Methods of control of acceleration"
+      ],
+      "raw_text": "counterbalance Valves, unloading valves with the use of electrical controls, accumulators etc. Maintenance, troubleshooting & safety precautions of Hydraulic Circuits. Methods of control of acceleration"
+    },
+    {
+      "unit_number": 6,
+      "title": "Pneumatics : Introduction to pneumatic power sources, e.g. reciprocating & rotary Compressors,",
+      "hours": null,
+      "topics": [
+        "roots- blower etc",
+        "Comparison of pneumatics with Hydraulic power Transmission",
+        "Air preparation units, filter, regulators & lubricators",
+        "Actuators",
+        "linear Single & double acting rotary actuators",
+        "air motors",
+        "pressure regulating valves",
+        "Directional control valves two way",
+        "three way & four way valves",
+        "solenoid operated",
+        "Push button",
+        "& lever control valves",
+        "Flow control valves",
+        "Check valves methods of Actuation, mechanical, pneumatic & electrical etc",
+        "Pneumatic circuits for industrial applications & automation. e.g",
+        "Feeding clamping, Indexing, picking & placing etc"
+      ],
+      "raw_text": "roots- blower etc. Comparison of pneumatics with Hydraulic power Transmission. Air preparation units, filter, regulators & lubricators. Actuators, linear Single & double acting rotary actuators, air motors, pressure regulating valves. Directional control valves two way, three way & four way valves, solenoid operated, Push button; & lever control valves. Flow control valves. Check valves methods of Actuation, mechanical, pneumatic & electrical etc. Pneumatic circuits for industrial applications & automation. e.g. Feeding clamping, Indexing, picking & placing etc."
+    }
+  ]
+}

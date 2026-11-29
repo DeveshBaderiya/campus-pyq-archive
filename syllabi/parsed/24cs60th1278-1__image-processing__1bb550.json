@@ -1,0 +1,85 @@
+{
+  "course_slug": "image-processing",
+  "course_code": "24CS60TH1278-1",
+  "course_name": "Image Processing",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction - Fundamental steps in Digital Image Processing, Components of an Image",
+      "hours": null,
+      "topics": [
+        "Processing System",
+        "A Simple Image Formation Model",
+        "Image Sampling and Quantization",
+        "Basic relationship between pixels",
+        "Neighbors of pixel",
+        "Adjacency",
+        "Connectivity",
+        "Regions",
+        "Boundaries: Labeling of connected components",
+        "Distance measure",
+        "Application of image processing"
+      ],
+      "raw_text": "Processing System. A Simple Image Formation Model, Image Sampling and Quantization, Basic relationship between pixels, Neighbors of pixel, Adjacency, Connectivity, Regions, Boundaries: Labeling of connected components, Distance measure, Application of image processing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Intensity Transformations and Spatial Filtering -Some Basic Intensity Transformation",
+      "hours": null,
+      "topics": [
+        "Functions",
+        "Histogram equalization and histogram matching",
+        "Fundamentals of Spatial Filtering",
+        "Introduction to Smoothing and Sharpening Spatial Filters",
+        "Filtering in the Frequency Domain, Image Smoothing"
+      ],
+      "raw_text": "Functions, Histogram equalization and histogram matching, Fundamentals of Spatial Filtering, Introduction to Smoothing and Sharpening Spatial Filters. Filtering in the Frequency Domain, Image Smoothing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Image Restoration and Reconstruction - Degradation model, Restoration in the Presence of",
+      "hours": null,
+      "topics": [
+        "Noise Only\u2014Spatial domain",
+        "Periodic Noise Reduction by Frequency Domain",
+        "Geometric Mean Filter",
+        "Image Compression - Coding Redundancy",
+        "Spatial and Temporal Redundancy",
+        "Fidelity Criteria",
+        "Image Compression Models",
+        "Huffman Coding",
+        "LZW Coding",
+        "Lossy Compression"
+      ],
+      "raw_text": "Noise Only\u2014Spatial domain, Periodic Noise Reduction by Frequency Domain, Geometric Mean Filter. Image Compression - Coding Redundancy, Spatial and Temporal Redundancy, Fidelity Criteria, Image Compression Models, Huffman Coding, LZW Coding, Lossy Compression,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Segmentation - Image Segmentation\u2013Detection of Discontinuities, Edge Linking and",
+      "hours": null,
+      "topics": [
+        "Boundary Detection",
+        "Thresholding: Foundation",
+        "Basic Global Thresholding",
+        "Region Growing",
+        "Region Splitting and Merging"
+      ],
+      "raw_text": "Boundary Detection, Thresholding: Foundation, Basic Global Thresholding, Region Growing, Region Splitting and Merging"
+    },
+    {
+      "unit_number": 5,
+      "title": "Representation and Description - Representation Schemes like Chain Coding, Polygonal",
+      "hours": null,
+      "topics": [
+        "Approximation Approaches",
+        "Signatures",
+        "Boundary Segments",
+        "Skeletons",
+        "Boundary Descriptors",
+        "and Regional Descriptors"
+      ],
+      "raw_text": "Approximation Approaches, Signatures, Boundary Segments, Skeletons, Boundary Descriptors, and Regional Descriptors."
+    }
+  ]
+}

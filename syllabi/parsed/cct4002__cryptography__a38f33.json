@@ -1,0 +1,71 @@
+{
+  "course_slug": "cryptography",
+  "course_code": "CCT4002",
+  "course_name": "Cryptography",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cryptography",
+      "hours": null,
+      "topics": [
+        "Introduction to security attacks - services and mechanism",
+        "Mathematics of Cryptography- Integer Arithmetic",
+        "Modular Arithmetic",
+        "introduction to cryptography - Conventional Encryption: Conventional encryption model - classical encryption techniques - substitution ciphers and transposition ciphers \u2013 cryptanalysis \u2013 steganography"
+      ],
+      "raw_text": "Introduction to security attacks - services and mechanism, Mathematics of Cryptography- Integer Arithmetic, Modular Arithmetic, introduction to cryptography - Conventional Encryption: Conventional encryption model - classical encryption techniques - substitution ciphers and transposition ciphers \u2013 cryptanalysis \u2013 steganography"
+    },
+    {
+      "unit_number": 2,
+      "title": "Stream & Block Ciphers",
+      "hours": null,
+      "topics": [
+        "Mathematics of Symmetric-key Cryptography- Algebraic Structures- Groups",
+        "ring & Finite field",
+        "stream and block ciphers - Modern Block Ciphers: Block ciphers principals - Shannon\u2019s theory of confusion and diffusion - fiestal structure - data encryption standard (DES) - strength of DES - block cipher modes of operations - DES \u2013 AES"
+      ],
+      "raw_text": "Mathematics of Symmetric-key Cryptography- Algebraic Structures- Groups, ring & Finite field, stream and block ciphers - Modern Block Ciphers: Block ciphers principals - Shannon\u2019s theory of confusion and diffusion - fiestal structure - data encryption standard (DES) - strength of DES - block cipher modes of operations - DES \u2013 AES."
+    },
+    {
+      "unit_number": 3,
+      "title": "Confidentiality and Modular Arithmetic",
+      "hours": null,
+      "topics": [
+        "Confidentiality using conventional encryption - traffic confidentiality - key distribution",
+        "Mathematics of Asymmetric-key cryptography- random number generation - Introduction to graph",
+        "prime and relative prime numbers - modular arithmetic - Fermat\u2019s and Euler\u2019s theorem - primality testing - Euclid\u2019s Algorithm - - discrete algorithms"
+      ],
+      "raw_text": "Confidentiality using conventional encryption - traffic confidentiality - key distribution, Mathematics of Asymmetric-key cryptography- random number generation - Introduction to graph, prime and relative prime numbers - modular arithmetic - Fermat\u2019s and Euler\u2019s theorem - primality testing - Euclid\u2019s Algorithm - - discrete algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Public key cryptography and Authentication requirements",
+      "hours": null,
+      "topics": [
+        "Principles of public key crypto systems - RSA algorithm - security of RSA - key management \u2013Diffie-Hellman key exchange algorithm - introductory idea of Elliptic curve cryptography \u2013 Elgamal encryption \u2013 Message Authentication and Hash Function: Authentication requirements - authentication functions - message authentication code - hash functions - birthday attacks \u2013 security of hash functions and MACS"
+      ],
+      "raw_text": "Principles of public key crypto systems - RSA algorithm - security of RSA - key management \u2013Diffie-Hellman key exchange algorithm - introductory idea of Elliptic curve cryptography \u2013 Elgamal encryption \u2013 Message Authentication and Hash Function: Authentication requirements - authentication functions - message authentication code - hash functions - birthday attacks \u2013 security of hash functions and MACS."
+    },
+    {
+      "unit_number": 5,
+      "title": "Integrity checks and Authentication algorithms",
+      "hours": null,
+      "topics": [
+        "MD5 message digest algorithm - Secure hash algorithm (SHA) Digital Signatures: Digital Signatures - authentication protocols - digital signature standards (DSS) - proof of digital signature algorithm - Authentication Applications: Kerberos and X.509 - directory authentication service"
+      ],
+      "raw_text": "MD5 message digest algorithm - Secure hash algorithm (SHA) Digital Signatures: Digital Signatures - authentication protocols - digital signature standards (DSS) - proof of digital signature algorithm - Authentication Applications: Kerberos and X.509 - directory authentication service"
+    },
+    {
+      "unit_number": 6,
+      "title": "Application Layer Security, IP Security and Key Management",
+      "hours": null,
+      "topics": [
+        "Electronic mail security-pretty good privacy (PGP",
+        "S/MIME",
+        "IP Security: Architecture - Authentication header - Encapsulating security payloads - combining security associations- key management"
+      ],
+      "raw_text": "Electronic mail security-pretty good privacy (PGP), S/MIME, IP Security: Architecture - Authentication header - Encapsulating security payloads - combining security associations- key management."
+    }
+  ]
+}

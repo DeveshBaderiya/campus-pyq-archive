@@ -1,0 +1,92 @@
+{
+  "course_slug": "foundation-of-data-science",
+  "course_code": "25CS60TP1179",
+  "course_name": "Foundation of Data Science",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Science: What is Data Science? Evolution and scope of Data Science,",
+      "hours": null,
+      "topics": [
+        "Data Science vs",
+        "Data Analytics vs",
+        "Machine Learning vs Business intelligence",
+        "Data Science Lifecycle",
+        "Role of a Data Scientist",
+        "Data Science Platform \u2013 Challenges of Conventional Systems -Intelligent data analysis Tools and technologies used in Data Science",
+        "Real-world applications of data science"
+      ],
+      "raw_text": "Data Science vs. Data Analytics vs. Machine Learning vs Business intelligence, Data Science Lifecycle, Role of a Data Scientist, Data Science Platform \u2013 Challenges of Conventional Systems -Intelligent data analysis Tools and technologies used in Data Science, Real-world applications of data science."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Collection and Preprocessing: Types and sources of data: Structured, Unstructured,",
+      "hours": null,
+      "topics": [
+        "Semi-structured",
+        "Data formats: CSV",
+        "JSON",
+        "XML",
+        "SQL",
+        "APIs",
+        "Handling missing data",
+        "duplicate values",
+        "and outliers Data transformation: encoding",
+        "normalization",
+        "scaling",
+        "Data wrangling and cleaning",
+        "Handling missing data and outliers",
+        "Feature engineering and normalization"
+      ],
+      "raw_text": "Semi-structured, Data formats: CSV, JSON, XML, SQL, APIs, Handling missing data, duplicate values, and outliers Data transformation: encoding, normalization, scaling, Data wrangling and cleaning, Handling missing data and outliers, Feature engineering and normalization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exploratory Data Analysis (EDA) and Visualization: Descriptive statistics: Mean, Median,",
+      "hours": null,
+      "topics": [
+        "Mode",
+        "Variance",
+        "Standard Deviation",
+        "Data distributions and correlations",
+        "Data visualization using histograms",
+        "boxplots",
+        "scatter plots",
+        "and heatmaps",
+        "Introduction to dashboards and storytelling with data",
+        "Concept of model building in data science"
+      ],
+      "raw_text": "Mode, Variance, Standard Deviation, Data distributions and correlations, Data visualization using histograms, boxplots, scatter plots, and heatmaps, Introduction to dashboards and storytelling with data, Concept of model building in data science."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probability and Statistical Inference: Basics of probability theory, Bayes\u2019 Theorem,",
+      "hours": null,
+      "topics": [
+        "Probability distributions: Binomial",
+        "Normal",
+        "Poisson",
+        "Hypothesis testing and confidence intervals",
+        "p-value",
+        "t-tests",
+        "ANOVA",
+        "Central Limit Theorem"
+      ],
+      "raw_text": "Probability distributions: Binomial, Normal, Poisson, Hypothesis testing and confidence intervals, p-value, t-tests, ANOVA, Central Limit Theorem"
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Data Mining : Supervised vs. Unsupervised Learning, Linear Regression,",
+      "hours": null,
+      "topics": [
+        "Multiple Regression and Logistic Regression",
+        "Evaluation of classification methods \u2013 Confusion matrix",
+        "Students T-tests and ROC curves- Decision Tree algorithms",
+        "Clustering algorithms",
+        "Association Mining Algorithms"
+      ],
+      "raw_text": "Multiple Regression and Logistic Regression, Evaluation of classification methods \u2013 Confusion matrix, Students T-tests and ROC curves- Decision Tree algorithms, Clustering algorithms, Association Mining Algorithms."
+    }
+  ]
+}

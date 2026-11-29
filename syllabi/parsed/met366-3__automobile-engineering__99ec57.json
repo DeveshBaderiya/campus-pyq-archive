@@ -1,0 +1,69 @@
+{
+  "course_slug": "automobile-engineering",
+  "course_code": "MET366-3",
+  "course_name": "Automobile Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Transmission and driveline components, friction and fluid clutches, manual and automatic gearbox;",
+      "hours": null,
+      "topics": [
+        "propeller shaft, axles, differential"
+      ],
+      "raw_text": "propeller shaft, axles, differential"
+    },
+    {
+      "unit_number": 3,
+      "title": "Brakes and its types, Comparison and details of components, Brake adjustment, ABS. Steering and",
+      "hours": null,
+      "topics": [
+        "Suspension",
+        "Suspension geometry",
+        "types of suspension",
+        "shock absorbers",
+        "ackermans steering mechanism",
+        "steering ratio",
+        "steering mechanism",
+        "power steering. 129 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Suspension; Suspension geometry, types of suspension, shock absorbers, ackermans steering mechanism, steering ratio, steering mechanism, power steering. 129 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to ground vehicle aerodynamics, streamline flow, concept of drag and lift. diffusers,",
+      "hours": null,
+      "topics": [
+        "spoilers and wings",
+        "Effects of aerodynamics on vehicle performance of race and fleet vehicles"
+      ],
+      "raw_text": "spoilers and wings. Effects of aerodynamics on vehicle performance of race and fleet vehicles."
+    },
+    {
+      "unit_number": 5,
+      "title": "Electrical systems\u2013construction. Operation and maintenance of Batteries, Alternator, starter motor,",
+      "hours": null,
+      "topics": [
+        "Battery Ignition and magneto ignition systems",
+        "Electronic ignition",
+        "Lighting",
+        "Horn",
+        "Side indicator wiper",
+        "Automobile air-conditioning, Panel board instruments",
+        "Maintenance & troubleshooting",
+        "Automotive Lighting, Parking Assistance, Navigational aids, Intelligent Lighting"
+      ],
+      "raw_text": "Battery Ignition and magneto ignition systems, Electronic ignition, Lighting, Horn, Side indicator wiper. Automobile air-conditioning, Panel board instruments. Maintenance & troubleshooting. Automotive Lighting, Parking Assistance, Navigational aids, Intelligent Lighting."
+    },
+    {
+      "unit_number": 6,
+      "title": "Recent Trends: Introduction to electric and hybrid electric vehicles, e- mobility, connected and",
+      "hours": null,
+      "topics": [
+        "autonomous cars and latest developments"
+      ],
+      "raw_text": "autonomous cars and latest developments."
+    }
+  ]
+}

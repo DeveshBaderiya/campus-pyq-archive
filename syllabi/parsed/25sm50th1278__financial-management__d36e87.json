@@ -1,0 +1,77 @@
+{
+  "course_slug": "financial-management",
+  "course_code": "25SM50TH1278",
+  "course_name": "Financial Management",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Management and Time Value of Money",
+      "hours": null,
+      "topics": [
+        "Introduce the concept of business finance",
+        "finance function",
+        "scope",
+        "organization",
+        "Responsibilities of finance executive",
+        "Goals & objectives of financial management",
+        "Sources of financing \u2013 Long \u2013 Term and Short- term",
+        "Introduction to capital markets (Equity + Debt + money markets + MFs + F&O) (Sources of Finance is for Self -Study",
+        "Time Value of Money: Application of Time Value of Money and calculation of Future and Present value of a single cash flow",
+        "multiple cash flows and Annuity"
+      ],
+      "raw_text": "Introduce the concept of business finance, finance function, scope, organization, Responsibilities of finance executive, Goals & objectives of financial management. Sources of financing \u2013 Long \u2013 Term and Short- term. Introduction to capital markets (Equity + Debt + money markets + MFs + F&O) (Sources of Finance is for Self -Study). Time Value of Money: Application of Time Value of Money and calculation of Future and Present value of a single cash flow, multiple cash flows and Annuity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cost of Capital",
+      "hours": null,
+      "topics": [
+        "Understand the Concept, meaning & importance of cost of capital",
+        "Computation of cost of different sources of finance",
+        "weighted average cost of capital & factors affecting cost of capital"
+      ],
+      "raw_text": "Understand the Concept, meaning & importance of cost of capital. Computation of cost of different sources of finance, weighted average cost of capital & factors affecting cost of capital."
+    },
+    {
+      "unit_number": 3,
+      "title": "Capital Structure",
+      "hours": null,
+      "topics": [
+        "Understanding the meaning and concept of optimal capital structure",
+        "Leverages and EBIT-EPS analysis",
+        "Concept of Dividend policies and valuation models- Gordon",
+        "Walter and MM (Self Study- Concept of Dividend, policies and Models"
+      ],
+      "raw_text": "Understanding the meaning and concept of optimal capital structure, Leverages and EBIT-EPS analysis. Concept of Dividend policies and valuation models- Gordon, Walter and MM (Self Study- Concept of Dividend, policies and Models)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Working Capital Management",
+      "hours": null,
+      "topics": [
+        "Concept of working Capital",
+        "significance",
+        "Adequacy of working capital",
+        "Factors affecting working capital needs",
+        "operating cycle",
+        "financing approaches for working capital and estimation of working capital requirements. (Self-Study-Financing approaches for working capital"
+      ],
+      "raw_text": "Concept of working Capital, significance, Adequacy of working capital, Factors affecting working capital needs, operating cycle, financing approaches for working capital and estimation of working capital requirements. (Self-Study-Financing approaches for working capital)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Investment Decision",
+      "hours": null,
+      "topics": [
+        "Capital budgeting-Nature and significance",
+        "techniques of capital budgeting - Pay back Method",
+        "Accounting rate of return",
+        "Internal Rate of Return",
+        "DCF'",
+        "Net Present Value and profitability index"
+      ],
+      "raw_text": "Capital budgeting-Nature and significance, techniques of capital budgeting - Pay back Method, Accounting rate of return, Internal Rate of Return, DCF', Net Present Value and profitability index."
+    }
+  ]
+}

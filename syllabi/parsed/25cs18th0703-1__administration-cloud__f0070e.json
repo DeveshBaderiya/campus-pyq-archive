@@ -1,0 +1,87 @@
+{
+  "course_slug": "administration-cloud",
+  "course_code": "25CS18TH0703-1",
+  "course_name": "Administration Cloud",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Computing",
+      "hours": null,
+      "topics": [
+        "Cloud computing overview",
+        "Evolution of cloud computing",
+        "Service models: IaaS",
+        "PaaS",
+        "SaaS",
+        "Deployment models: Public",
+        "Private",
+        "Hybrid",
+        "Community",
+        "Virtualization concepts and hypervisors",
+        "Cloud architecture and components"
+      ],
+      "raw_text": "Cloud computing overview, Evolution of cloud computing, Service models: IaaS, PaaS, SaaS, Deployment models: Public, Private, Hybrid, Community, Virtualization concepts and hypervisors , Cloud architecture and components."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Service Providers and Interfaces",
+      "hours": null,
+      "topics": [
+        "Overview of AWS",
+        "Microsoft Azure",
+        "and Google Cloud Platform",
+        "Creating and configuring cloud accounts",
+        "Introduction to Cloud Consoles and Command-Line Interfaces",
+        "Cloud billing and pricing models",
+        "Identity and Access Management (IAM"
+      ],
+      "raw_text": "Overview of AWS, Microsoft Azure, and Google Cloud Platform, Creating and configuring cloud accounts, Introduction to Cloud Consoles and Command-Line Interfaces, Cloud billing and pricing models, Identity and Access Management (IAM)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Resource Management",
+      "hours": null,
+      "topics": [
+        "Launching and managing virtual machines (EC2, Azure VM",
+        "Configuring cloud storage: S3",
+        "Blob Storage",
+        "Google Cloud Storage",
+        "Virtual networking and load balancing",
+        "Security groups",
+        "firewalls",
+        "and basic network policies",
+        "Backups and snapshots"
+      ],
+      "raw_text": "Launching and managing virtual machines (EC2, Azure VM), Configuring cloud storage: S3, Blob Storage, Google Cloud Storage, Virtual networking and load balancing, Security groups, firewalls, and basic network policies, Backups and snapshots."
+    },
+    {
+      "unit_number": 4,
+      "title": "Monitoring and Security",
+      "hours": null,
+      "topics": [
+        "Monitoring tools: AWS CloudWatch",
+        "Azure Monitor",
+        "Alerts and notifications",
+        "Encryption",
+        "authentication",
+        "and data protection",
+        "Role-based access control (RBAC",
+        "Managing logs and auditing"
+      ],
+      "raw_text": "Monitoring tools: AWS CloudWatch, Azure Monitor, Alerts and notifications, Encryption, authentication, and data protection, Role-based access control (RBAC), Managing logs and auditing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Automation and Cloud Tools",
+      "hours": null,
+      "topics": [
+        "Automation with scripts (Bash, PowerShell",
+        "Introduction to Infrastructure as Code (IaC) \u2013 basic Terraform or AWS CloudFormation",
+        "Overview of DevOps in the cloud",
+        "Real-world case studies of cloud administration"
+      ],
+      "raw_text": "Automation with scripts (Bash, PowerShell), Introduction to Infrastructure as Code (IaC) \u2013 basic Terraform or AWS CloudFormation, Overview of DevOps in the cloud, Real-world case studies of cloud administration."
+    }
+  ]
+}

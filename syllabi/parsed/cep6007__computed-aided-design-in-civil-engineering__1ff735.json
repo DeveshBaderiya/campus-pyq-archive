@@ -1,0 +1,72 @@
+{
+  "course_slug": "computed-aided-design-in-civil-engineering",
+  "course_code": "CEP6007",
+  "course_name": "Computed Aided Design in Civil Engineering",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Importance of Civil engineering in infrastructure development of the country",
+      "hours": null,
+      "topics": [
+        "Introduction to types of buildings as per NBC",
+        "Selection of site for buildings",
+        "Components of a residential building and their functions",
+        "Introduction to Industrial buildings and types",
+        "Building Planning \u2013 Basic requirements",
+        "elements",
+        "introduction to various building area terms",
+        "computation of plinth area",
+        "carpet area"
+      ],
+      "raw_text": "Introduction to types of buildings as per NBC, Selection of site for buildings, Components of a residential building and their functions, Introduction to Industrial buildings and types. Building Planning \u2013 Basic requirements, elements, introduction to various building area terms, computation of plinth area, carpet area."
+    },
+    {
+      "unit_number": 2,
+      "title": "Building Construction \u2013 Foundations, Classification, Bearing Capacity of Soil and related",
+      "hours": null,
+      "topics": [
+        "terms (definition only",
+        "Masonry Works \u2013 classifications",
+        "definition of different technical terms",
+        "Brick masonry \u2013 types",
+        "bonds",
+        "general principle",
+        "Roofs \u2013 functional requirements",
+        "basic technical terms",
+        "roof covering material",
+        "Floors \u2013 function",
+        "types",
+        "flooring materials (brief discussion",
+        "Plastering and Painting \u2013 objectives",
+        "preparation and procedure of application",
+        "Finishing",
+        "Services and Special constructions Wall Finishes: Plastering",
+        "pointing",
+        "distempering and painting: Purpose",
+        "methods",
+        "defects and their solutions",
+        "Vertical communication: Stairs: Terminology, requirements of good staircase"
+      ],
+      "raw_text": "terms (definition only), Masonry Works \u2013 classifications, definition of different technical terms, Brick masonry \u2013 types, bonds, general principle, Roofs \u2013 functional requirements, basic technical terms, roof covering material, Floors \u2013 function, types, flooring materials (brief discussion), Plastering and Painting \u2013 objectives, types, preparation and procedure of application. Finishing, Services and Special constructions Wall Finishes: Plastering, pointing, distempering and painting: Purpose, methods, defects and their solutions. Vertical communication: Stairs: Terminology, requirements of good staircase,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Other Infrastructure \u2013 Introduction to highway, types of highways, various other modes of",
+      "hours": null,
+      "topics": [
+        "transportation"
+      ],
+      "raw_text": "transportation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Water Supply Engineering \u2013 Introduction, different types of hydraulic structures, dam and weirs,",
+      "hours": null,
+      "topics": [
+        "types of dam, purpose and functions"
+      ],
+      "raw_text": "types of dam, purpose and functions."
+    }
+  ]
+}

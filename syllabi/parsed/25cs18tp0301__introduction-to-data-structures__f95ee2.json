@@ -1,0 +1,64 @@
+{
+  "course_slug": "introduction-to-data-structures",
+  "course_code": "25CS18TP0301",
+  "course_name": "Introduction to Data Structures",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Structures: Definition, Concept of data types, Abstract Data Type. Arrays",
+      "hours": null,
+      "topics": [
+        "implementation in memory, Types of arrays, Applications of Arrays",
+        "Sorting & Searching: General Background",
+        "Different Sorting & Searching Techniques and their complexities"
+      ],
+      "raw_text": "implementation in memory, Types of arrays, Applications of Arrays. Sorting & Searching: General Background, Different Sorting & Searching Techniques and their complexities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linked List - Concept of Linked Lists, Types, Operations on Linked lists, concept of Doubly Linked",
+      "hours": null,
+      "topics": [
+        "List, Header Linked List",
+        "Applications of Linked List: Reversing and Concatenation of Two Linked Lists"
+      ],
+      "raw_text": "List, Header Linked List. Applications of Linked List: Reversing and Concatenation of Two Linked Lists."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stacks: Definition and example, primitive operations on Stacks, Arithmetic expressions - (Infix,",
+      "hours": null,
+      "topics": [
+        "Post-fix and Prefix",
+        "Evaluating post-fix expression",
+        "converting an expression from infix to post-fix",
+        "Applications of Stacks"
+      ],
+      "raw_text": "Post-fix and Prefix), Evaluating post-fix expression, converting an expression from infix to post-fix, Applications of Stacks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Queues - Definition and examples of queues, primitive operations, Types of Queues",
+      "hours": null,
+      "topics": [
+        "Trees: Definition and Basic Terminology of trees",
+        "Binary Tree",
+        "Binary Search Tree",
+        "Tree Traversal"
+      ],
+      "raw_text": "Trees: Definition and Basic Terminology of trees, Binary Tree, Binary Search Tree, Tree Traversal."
+    },
+    {
+      "unit_number": 5,
+      "title": "Graphs and digraphs: Representations and traversals like Depth First Search Technique and",
+      "hours": null,
+      "topics": [
+        "Breadth First Search Technique",
+        "Hashing: Introduction to Hashing",
+        "Different Hashing Techniques and Collision Handling Mechanisms"
+      ],
+      "raw_text": "Breadth First Search Technique. Hashing: Introduction to Hashing, Different Hashing Techniques and Collision Handling Mechanisms."
+    }
+  ]
+}

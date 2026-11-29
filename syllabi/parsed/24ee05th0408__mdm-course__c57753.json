@@ -1,0 +1,91 @@
+{
+  "course_slug": "mdm-course",
+  "course_code": "24EE05TH0408",
+  "course_name": "(MDM Course)",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT and Microcontrollers",
+      "hours": null,
+      "topics": [
+        "\uf0b7 What is IoT? Applications and Ecosystem \uf0b7 Role of microcontrollers in IoT \uf0b7 Comparison: Arduino",
+        "ESP8266",
+        "ESP32",
+        "Raspberry Pi Pico \uf0b7 Introduction to ESP32: Features",
+        "architecture",
+        "GPIO",
+        "memory",
+        "peripherals Lab: Setting up ESP32 with Arduino IDE"
+      ],
+      "raw_text": "\uf0b7 What is IoT? Applications and Ecosystem \uf0b7 Role of microcontrollers in IoT \uf0b7 Comparison: Arduino, ESP8266, ESP32, Raspberry Pi Pico \uf0b7 Introduction to ESP32: Features, architecture, GPIO, memory, peripherals Lab: Setting up ESP32 with Arduino IDE"
+    },
+    {
+      "unit_number": 2,
+      "title": "ESP32 Programming Fundamentals**",
+      "hours": null,
+      "topics": [
+        "\uf0b7 GPIO programming \uf0b7 Digital and analog I/O \uf0b7 Pulse Width Modulation (PWM) \uf0b7 Interrupt handling Lab: Blinking LED",
+        "Button control",
+        "PWM control of LED/Buzzer"
+      ],
+      "raw_text": "\uf0b7 GPIO programming \uf0b7 Digital and analog I/O \uf0b7 Pulse Width Modulation (PWM) \uf0b7 Interrupt handling Lab: Blinking LED, Button control, PWM control of LED/Buzzer"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors and Actuators Interfacing",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Analog sensors: Temperature",
+        "light \uf0b7 Digital sensors: DHT11",
+        "Ultrasonic \uf0b7 Actuators: Relays",
+        "motors \uf0b7 ADC and DAC with ESP32 Lab: Sensor reading and data display on serial monitor or OLED"
+      ],
+      "raw_text": "\uf0b7 Analog sensors: Temperature, light \uf0b7 Digital sensors: DHT11, Ultrasonic \uf0b7 Actuators: Relays, motors \uf0b7 ADC and DAC with ESP32 Lab: Sensor reading and data display on serial monitor or OLED"
+    },
+    {
+      "unit_number": 4,
+      "title": "Communication Interfaces",
+      "hours": null,
+      "topics": [
+        "\uf0b7 I2C and SPI with ESP32 \uf0b7 UART communication \uf0b7 Interfacing external modules like RFID",
+        "OLED",
+        "GPS Lab: I2C OLED display + SPI sensor module integration Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 120"
+      ],
+      "raw_text": "\uf0b7 I2C and SPI with ESP32 \uf0b7 UART communication \uf0b7 Interfacing external modules like RFID, OLED, GPS Lab: I2C OLED display + SPI sensor module integration Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 120"
+    },
+    {
+      "unit_number": 5,
+      "title": "Wireless Communication",
+      "hours": null,
+      "topics": [
+        "\uf0b7 ESP32 Wi-Fi setup and connectivity \uf0b7 Web server creation with HTML/CSS \uf0b7 Bluetooth Classic and BLE communication \uf0b7 MQTT protocol and cloud integration (e.g., ThingSpeak, Blynk, Firebase) Lab: IoT weather station (sensor \u2192 Wi-Fi \u2192 cloud dashboard"
+      ],
+      "raw_text": "\uf0b7 ESP32 Wi-Fi setup and connectivity \uf0b7 Web server creation with HTML/CSS \uf0b7 Bluetooth Classic and BLE communication \uf0b7 MQTT protocol and cloud integration (e.g., ThingSpeak, Blynk, Firebase) Lab: IoT weather station (sensor \u2192 Wi-Fi \u2192 cloud dashboard)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Power Management & Deployment",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Deep sleep modes and power optimization \uf0b7 Battery and solar power options \uf0b7 Flashing",
+        "OTA updates \uf0b7 Case study: Real-world IoT deployments using ESP32 Lab: ESP32 deep sleep + wakeup using timer or sensor Mini Project (Final Assessment) Each student/team will build a basic IoT system (e.g., smart home device, weather station, security alarm) using ESP32",
+        "sensors",
+        "and cloud integration",
+        "Tools and Platforms: Hardware: ESP32 DevKit",
+        "actuators",
+        "breadboard",
+        "jumper wires Software: Arduino IDE",
+        "Blynk/ThingSpeak/Firebase",
+        "MQTT Broker Languages: C/C++ Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 121 MDM COURSES (Communication Engineering Track) Scheme and Syllabus B",
+        "Electronics and Communication Engineering (RBU) Page 122 Syllabus for Semester III",
+        "(MDM \u2013 1 [Communication Engineering Track]"
+      ],
+      "raw_text": "\uf0b7 Deep sleep modes and power optimization \uf0b7 Battery and solar power options \uf0b7 Flashing, OTA updates \uf0b7 Case study: Real-world IoT deployments using ESP32 Lab: ESP32 deep sleep + wakeup using timer or sensor Mini Project (Final Assessment) Each student/team will build a basic IoT system (e.g., smart home device, weather station, security alarm) using ESP32, sensors, and cloud integration. Tools and Platforms: Hardware: ESP32 DevKit, sensors, actuators, breadboard, jumper wires Software: Arduino IDE, Blynk/ThingSpeak/Firebase, MQTT Broker Languages: C/C++ Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 121 MDM COURSES (Communication Engineering Track) Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 122 Syllabus for Semester III, (MDM \u2013 1 [Communication Engineering Track])"
+    }
+  ]
+}

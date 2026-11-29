@@ -1,0 +1,78 @@
+{
+  "course_slug": "engineering-chemistry",
+  "course_code": "25HS01TP0103",
+  "course_name": "Engineering Chemistry",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Nano-material",
+      "hours": 7,
+      "topics": [
+        "Nano-materials: Introduction",
+        "Classification and size dependent properties (surface area, Optical and catalytic properties",
+        "Synthesis of nano-materials (Solution combustion and Sol- gel methods",
+        "Carbon nano-materials: Introduction",
+        "types",
+        "synthesis by modified CVD method",
+        "functionalization and applications of CNT and Graphene",
+        "Applications of Nanomaterials"
+      ],
+      "raw_text": "Nano-materials: Introduction, Classification and size dependent properties (surface area, Optical and catalytic properties). Synthesis of nano-materials (Solution combustion and Sol- gel methods). Carbon nano-materials: Introduction, types, synthesis by modified CVD method, functionalization and applications of CNT and Graphene. Applications of Nanomaterials"
+    },
+    {
+      "unit_number": 2,
+      "title": "Material Characterization using different Spectroscopic Techniques",
+      "hours": 7,
+      "topics": [
+        "Spectroscopy: Fundamentals of spectroscopy",
+        "Interaction of light with matter",
+        "Beer\u2019s- Lambert\u2019s Laws of absorption",
+        "Electronic Spectroscopy: Types of transitions",
+        "Chromophores",
+        "auxochrome",
+        "different type of absorption shifts",
+        "Woodward-Fieser Rule",
+        "Nuclear Magnetic Resonance Spectroscopy: Phenomenon of NMR",
+        "important aspects of NMR",
+        "Prediction of NMR spectrum"
+      ],
+      "raw_text": "Spectroscopy: Fundamentals of spectroscopy, Interaction of light with matter, Beer\u2019s- Lambert\u2019s Laws of absorption. Electronic Spectroscopy: Types of transitions, Chromophores, auxochrome, different type of absorption shifts, Woodward-Fieser Rule. Nuclear Magnetic Resonance Spectroscopy: Phenomenon of NMR, important aspects of NMR, Prediction of NMR spectrum."
+    },
+    {
+      "unit_number": 3,
+      "title": "Energy Storage and conversion devices",
+      "hours": 8,
+      "topics": [
+        "Battery: Fundamentals of electrochemistry",
+        "Introduction to battery",
+        "types",
+        "characteristics",
+        "components/materials",
+        "working and applications of Lead acid battery",
+        "Lithium-cobalt oxide and metal air batteries",
+        "battery aging and battery waste management",
+        "Energy conversion devices: Introduction",
+        "materials",
+        "working and applications of H2-O2 fuel cells",
+        "amorphous Si and quantum dye sensitized solar cells"
+      ],
+      "raw_text": "Battery: Fundamentals of electrochemistry, Introduction to battery, types, characteristics, components/materials, working and applications of Lead acid battery, Lithium-cobalt oxide and metal air batteries, battery aging and battery waste management. Energy conversion devices: Introduction, characteristics, materials, working and applications of H2-O2 fuel cells, amorphous Si and quantum dye sensitized solar cells."
+    },
+    {
+      "unit_number": 4,
+      "title": "Chemical Thermodynamics and Corrosion Science",
+      "hours": 7,
+      "topics": [
+        "Thermodynamic functions: Energy",
+        "work",
+        "entropy",
+        "enthalpy and free energy Corrosion: Introduction",
+        "mechanisms of corrosion",
+        "types of corrosion and its prevention",
+        "B.Tech Electrical Engineering Specialization AI and Applications"
+      ],
+      "raw_text": "Thermodynamic functions: Energy, work, entropy, enthalpy and free energy Corrosion: Introduction, mechanisms of corrosion, types of corrosion and its prevention. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
+    }
+  ]
+}

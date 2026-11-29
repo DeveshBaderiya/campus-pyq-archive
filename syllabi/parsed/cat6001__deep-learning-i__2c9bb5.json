@@ -1,0 +1,92 @@
+{
+  "course_slug": "deep-learning-i",
+  "course_code": "CAT6001",
+  "course_name": "Deep Learning I",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Deep Learning",
+      "hours": null,
+      "topics": [
+        "History of Deep Learning",
+        "McCulloch Pitts Neuron",
+        "Thresholding Logic",
+        "Perceptrons",
+        "Perceptron Learning Algorithm and Convergence",
+        "Multilayer Perceptrons (MLPs",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons"
+      ],
+      "raw_text": "History of Deep Learning, McCulloch Pitts Neuron, Thresholding Logic, Perceptrons,, Perceptron Learning Algorithm and Convergence, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons."
+    },
+    {
+      "unit_number": 2,
+      "title": "Training of Feedforward Neural Networks",
+      "hours": null,
+      "topics": [
+        "Feedforward Neural Networks",
+        "Representation Power of Feedforward Neural Networks",
+        "Training of Feedforward Neural Networks",
+        "Gradient Descent (GD",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam"
+      ],
+      "raw_text": "Feedforward Neural Networks, Representation Power of Feedforward Neural Networks, Training of Feedforward Neural Networks, Gradient Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam"
+    },
+    {
+      "unit_number": 3,
+      "title": "Optimization Algorithm",
+      "hours": null,
+      "topics": [
+        "Activation Function and Initialization Methods: Sigmoid",
+        "Tanh",
+        "ReLU",
+        "Xavier and He Initialization",
+        "Regularization: Bias and Variance",
+        "Overfitting",
+        "Hyperparameters Tuning",
+        "L1 and L2 Regularization",
+        "Data Augmentation and Early Stopping",
+        "Parameter Sharing and Tying"
+      ],
+      "raw_text": "Activation Function and Initialization Methods: Sigmoid, Tanh, ReLU, Xavier and He Initialization, Regularization: Bias and Variance, Overfitting, Hyperparameters Tuning, L1 and L2 Regularization, Data Augmentation and Early Stopping, Parameter Sharing and Tying."
+    },
+    {
+      "unit_number": 4,
+      "title": "Convolutional Neural Network (CNN)",
+      "hours": null,
+      "topics": [
+        "Convolutional Neural Networks",
+        "1D and 2D Convolution",
+        "Visualizing Convolutional Neural Networks",
+        "Guided Backpropagation"
+      ],
+      "raw_text": "Convolutional Neural Networks, 1D and 2D Convolution, Visualizing Convolutional Neural Networks, Guided Backpropagation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Recurrent Neural Network (RNN)",
+      "hours": null,
+      "topics": [
+        "Recurrent Neural Networks",
+        "Backpropagation Through Time (BPTT",
+        "Vanishing and Exploding Gradients",
+        "Long Short-Term Memory (LSTM) Cells",
+        "Gated Recurrent Units (GRUs) variants of CNN and RNN,Encoder-Decoder Models",
+        "Attention Mechanism",
+        "LeNet",
+        "AlexNet",
+        "ZF-Net",
+        "VGGNet",
+        "GoogLeNet",
+        "ResNet"
+      ],
+      "raw_text": "Recurrent Neural Networks, Backpropagation Through Time (BPTT), Vanishing and Exploding Gradients, Long Short-Term Memory (LSTM) Cells, Gated Recurrent Units (GRUs) variants of CNN and RNN,Encoder-Decoder Models, Attention Mechanism, LeNet, AlexNet, ZF-Net, VGGNet, GoogLeNet, ResNet."
+    }
+  ]
+}

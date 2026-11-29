@@ -1,0 +1,95 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET452-4",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction : Nature and Concept, Value Chain, Functions and Contribution, Framework for Supply",
+      "hours": null,
+      "topics": [
+        "Chain Solution",
+        "Overview of Logistics: Introduction",
+        "Logistical Competitive Advantage",
+        "Strategic Logistics Planning Process",
+        "Aggregate Planning",
+        "Demand Forecasting",
+        "Operational Objectives",
+        "Components and functions of Logistics Management",
+        "Integrated Logistics System",
+        "Total Cost Analysis and Trade-off"
+      ],
+      "raw_text": "Chain Solution, Overview of Logistics: Introduction, Logistical Competitive Advantage, Strategic Logistics Planning Process, Aggregate Planning, Demand Forecasting, Operational Objectives, Components and functions of Logistics Management, Integrated Logistics System, Total Cost Analysis and Trade-off."
+    },
+    {
+      "unit_number": 2,
+      "title": "Inventory Control in SCM : Economic Order Quantity Models, Reorder Point Models, Purchase and",
+      "hours": null,
+      "topics": [
+        "Production models of inventory control",
+        "Quantity discount models etc",
+        "MRP",
+        "Vendors",
+        "Vendor rating system in SCM"
+      ],
+      "raw_text": "Production models of inventory control, Quantity discount models etc., MRP, Vendors, Vendor rating system in SCM"
+    },
+    {
+      "unit_number": 3,
+      "title": "Information : Introduction, Positioning of Information in Logistics and SCM, Logistical Information (LIS),",
+      "hours": null,
+      "topics": [
+        "Integrated Information Technology (IT",
+        "Solution for Logistics and SCM",
+        "Emerging Technologies in Logistics and SCM",
+        "Overview of IT tools viz",
+        "MS Excel, Tableau, Power BI etc",
+        "Case study. 167 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "Integrated Information Technology (IT), Solution for Logistics and SCM, Emerging Technologies in Logistics and SCM. Overview of IT tools viz. MS Excel, Tableau, Power BI etc. Case study. 167 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Warehousing and Distribution Centres : Introduction, Concepts of Warehousing, Types of",
+      "hours": null,
+      "topics": [
+        "Warehousing",
+        "Functions of Warehousing",
+        "Warehousing Strategy",
+        "Warehouse Design",
+        "Operational Mechanism of Warehouse"
+      ],
+      "raw_text": "Warehousing, Functions of Warehousing, Warehousing Strategy, Warehouse Design, Operational Mechanism of Warehouse."
+    },
+    {
+      "unit_number": 5,
+      "title": "Transportation : Introduction, Position of Transportation in Logistics and SCM, Elements of",
+      "hours": null,
+      "topics": [
+        "Transportation Cost",
+        "Modes",
+        "Multimodal Transport",
+        "Containerization",
+        "Selection of Transportation Mode",
+        "Indian Transportation Infrastructure Bottleneck",
+        "Transportation Decision (Pricing and Rate",
+        "Transportation Network (Routing and Scheduling"
+      ],
+      "raw_text": "Transportation Cost, Modes, Multimodal Transport, Containerization, Selection of Transportation Mode, Indian Transportation Infrastructure Bottleneck, Transportation Decision (Pricing and Rate), Transportation Network (Routing and Scheduling)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Customer Service& Packaging : Introduction, Nature and Concept, Changing Environment and the",
+      "hours": null,
+      "topics": [
+        "Importance",
+        "Customer Service Costs",
+        "Gaps Analysis for Customer Service Measurement",
+        "Impediments to an Effective Customer Service Strategy",
+        "Protective Packaging: Introduction, Forms of Protective Packaging"
+      ],
+      "raw_text": "Importance, Customer Service Costs, Gaps Analysis for Customer Service Measurement, Impediments to an Effective Customer Service Strategy. Protective Packaging: Introduction, Forms of Protective Packaging."
+    }
+  ]
+}

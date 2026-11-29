@@ -1,0 +1,67 @@
+{
+  "course_slug": "ecth4100",
+  "course_code": "ECTH4100",
+  "course_name": "ECTH4100",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Review of circuit switched digital telephony, signaling and transmission, ISDN, SS7",
+      "hours": null,
+      "topics": [
+        "Evolution of packet switched networks, Internet and LANs",
+        "The TCP/IP protocol stack"
+      ],
+      "raw_text": "Evolution of packet switched networks, Internet and LANs. The TCP/IP protocol stack."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to XoIP, network convergence, Needs of individual users, enterprises and",
+      "hours": null,
+      "topics": [
+        "network operators",
+        "How XoIP is expected to meet all these concerns"
+      ],
+      "raw_text": "network operators. How XoIP is expected to meet all these concerns."
+    },
+    {
+      "unit_number": 3,
+      "title": "Source coding (speech, audio and video coding) PCM, ADPCM, LP coding, CELP, RPE",
+      "hours": null,
+      "topics": [
+        "LTP, adaptive sub-band coding, MPEG standards for audio and video coding"
+      ],
+      "raw_text": "LTP, adaptive sub-band coding, MPEG standards for audio and video coding."
+    },
+    {
+      "unit_number": 4,
+      "title": "Signaling protocols: Review of H.323, MEGACO protocols, Session Initiation Protocol",
+      "hours": null,
+      "topics": [
+        "(SIP), detailed study of SIP, implementation of SIP through Java",
+        "Media Transport: Need of special media transport protocols",
+        "RTP",
+        "RTCP",
+        "RTSP",
+        "QoS issues",
+        "routing",
+        "security etc"
+      ],
+      "raw_text": "(SIP), detailed study of SIP, implementation of SIP through Java. Media Transport: Need of special media transport protocols, RTP, RTCP, RTSP, QoS issues, routing, security etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Modern network technologies: Mobile communication 3G, 4G, IMS, wireless LANs, wired",
+      "hours": null,
+      "topics": [
+        "networks",
+        "New services like IP-TV",
+        "multimedia conference calls",
+        "presence management",
+        "device and access independent services",
+        "VXML based applications"
+      ],
+      "raw_text": "networks. New services like IP-TV, multimedia conference calls, presence management, device and access independent services. VXML based applications"
+    }
+  ]
+}

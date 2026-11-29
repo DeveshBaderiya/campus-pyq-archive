@@ -1,0 +1,88 @@
+{
+  "course_slug": "weapon-systems",
+  "course_code": "24ES03TH0507",
+  "course_name": "Weapon Systems",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Weapon Systems",
+      "hours": null,
+      "topics": [
+        "Definition and classification of weapon systems",
+        "Evolution of weapon systems from ancient to modern era",
+        "Components: launcher",
+        "projectile",
+        "guidance",
+        "fire control",
+        "Role of mechanical engineering in weapon design"
+      ],
+      "raw_text": "Definition and classification of weapon systems, Evolution of weapon systems from ancient to modern era, Components: launcher, projectile, guidance, fire control, Role of mechanical engineering in weapon design"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ballistics and Firing Mechanisms",
+      "hours": null,
+      "topics": [
+        "Internal ballistics \u2013 combustion",
+        "chamber pressure",
+        "recoil",
+        "External ballistics \u2013 trajectory",
+        "drag",
+        "wind effects",
+        "Terminal ballistics \u2013 impact mechanics",
+        "penetration",
+        "Firing mechanisms in rifles",
+        "machine guns",
+        "artillery"
+      ],
+      "raw_text": "Internal ballistics \u2013 combustion, chamber pressure, recoil, External ballistics \u2013 trajectory, drag, wind effects, Terminal ballistics \u2013 impact mechanics, penetration, Firing mechanisms in rifles, machine guns, artillery"
+    },
+    {
+      "unit_number": 3,
+      "title": "Missile and Rocket Systems",
+      "hours": null,
+      "topics": [
+        "Basic structure and classification of missiles and rockets",
+        "Propulsion systems \u2013 solid",
+        "liquid",
+        "hybrid",
+        "Aerodynamics and heat shielding",
+        "Guidance and control mechanisms"
+      ],
+      "raw_text": "Basic structure and classification of missiles and rockets, Propulsion systems \u2013 solid, liquid, hybrid, Aerodynamics and heat shielding, Guidance and control mechanisms"
+    },
+    {
+      "unit_number": 4,
+      "title": "Fire Control and Launch Systems",
+      "hours": null,
+      "topics": [
+        "Fire control systems \u2013 analog/digital",
+        "RADAR integration",
+        "Launch platforms \u2013 mobile",
+        "static",
+        "naval and aerial-based",
+        "Stabilization and recoil mechanisms in launchers"
+      ],
+      "raw_text": "Fire control systems \u2013 analog/digital, RADAR integration, Launch platforms \u2013 mobile, static, naval and aerial-based, Stabilization and recoil mechanisms in launchers"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced and Smart Weapons",
+      "hours": null,
+      "topics": [
+        "Precision-guided munitions (PGMs",
+        "loitering munitions",
+        "Drone-based delivery systems",
+        "Electromagnetic railguns and laser-based weapons",
+        "Indigenous technologies \u2013 BrahMos",
+        "Pinaka",
+        "NAG",
+        "AKASH",
+        "Future trends: hypersonics",
+        "AI-guided weapons"
+      ],
+      "raw_text": "Precision-guided munitions (PGMs), loitering munitions, Drone-based delivery systems, Electromagnetic railguns and laser-based weapons, Indigenous technologies \u2013 BrahMos, Pinaka, NAG, AKASH, Future trends: hypersonics, AI-guided weapons"
+    }
+  ]
+}

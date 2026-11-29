@@ -1,0 +1,96 @@
+{
+  "course_slug": "advanced-databases",
+  "course_code": "24CS60TH1379-3",
+  "course_name": "Advanced Databases",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Database System Architectures",
+      "hours": null,
+      "topics": [
+        "Centralized and Client-Server Architectures",
+        "Server System Architectures: Transaction Servers, Data Servers, Cloud-Based Servers",
+        "Parallel Databases: Introduction",
+        "Speedup and Scale up",
+        "I/O Parallelism",
+        "Interquery & Intraquery parallelism",
+        "Interoperational & Intraoperational parallelism",
+        "Cloud-Based Databases: Data storage systems on cloud",
+        "Data Representation",
+        "Partitioning and Retrieving",
+        "Transactions and Replication",
+        "Challenges"
+      ],
+      "raw_text": "Centralized and Client-Server Architectures. Server System Architectures: Transaction Servers, Data Servers, Cloud-Based Servers. Parallel Databases: Introduction, Speedup and Scale up, I/O Parallelism, Interquery & Intraquery parallelism, Interoperational & Intraoperational parallelism. Cloud-Based Databases: Data storage systems on cloud, Data Representation, Partitioning and Retrieving, Transactions and Replication, Challenges."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Storage for Modern High-Performance Business Applications",
+      "hours": null,
+      "topics": [
+        "Implementing a Relational Database",
+        "Implementing a Key/Value Store",
+        "Implementing a Document Database",
+        "Implementing a Column-Family Database",
+        "Implementing a Graph Database"
+      ],
+      "raw_text": "Implementing a Relational Database, Implementing a Key/Value Store, Implementing a Document Database, Implementing a Column-Family Database, Implementing a Graph Database."
+    },
+    {
+      "unit_number": 3,
+      "title": "Object-Based and Temporal Databases",
+      "hours": null,
+      "topics": [
+        "Object-Based Databases: Overview",
+        "Complex Data Types",
+        "Structures Types and Inheritance in SQL Table Inheritance",
+        "Array and Multiset Types in SQL",
+        "Object-Identity and Reference Types in SQL",
+        "Implementing O-R features",
+        "Object-Relational Mapping",
+        "Object-Oriented versus Object Relational Databases",
+        "Temporal Databases: Time in Databases: Time Specification in SQL",
+        "Temporal Query Languages"
+      ],
+      "raw_text": "Object-Based Databases: Overview, Complex Data Types, Structures Types and Inheritance in SQL Table Inheritance, Array and Multiset Types in SQL, Object-Identity and Reference Types in SQL, Implementing O-R features, Object-Relational Mapping, Object-Oriented versus Object Relational Databases. Temporal Databases: Time in Databases: Time Specification in SQL, Temporal Query Languages."
+    },
+    {
+      "unit_number": 4,
+      "title": "Mobility and Personal Databases",
+      "hours": null,
+      "topics": [
+        "A Model of Mobile Computing",
+        "Routing and Query Processing",
+        "Broadcast Data",
+        "Disconnection and Consistency",
+        "Case studies on Temporal & Mobile Databases"
+      ],
+      "raw_text": "A Model of Mobile Computing, Routing and Query Processing, Broadcast Data, Disconnection and Consistency. Case studies on Temporal & Mobile Databases."
+    },
+    {
+      "unit_number": 5,
+      "title": "NoSQL and Geographic Databases",
+      "hours": null,
+      "topics": [
+        "NoSQL Databases: Introduction",
+        "Differences from Relational Databases",
+        "Basic Schema and Data Types",
+        "Types of NoSQL Databases",
+        "Concepts of Replication",
+        "Distribution",
+        "Sharding",
+        "and Resilience",
+        "Use of NoSQL in Industry",
+        "Spatial and Geographic Data: Representation of Geometric Information",
+        "Design Databases",
+        "Applications of Geographic Data",
+        "Representation of Geographic Data",
+        "Spatial Queries",
+        "Indexing of Spatial Data Multimedia Databases",
+        "Mobility and Personal Databases"
+      ],
+      "raw_text": "NoSQL Databases: Introduction, Differences from Relational Databases, Basic Schema and Data Types, Types of NoSQL Databases, Concepts of Replication, Distribution, Sharding, and Resilience, Use of NoSQL in Industry. Spatial and Geographic Data: Representation of Geometric Information, Design Databases, Applications of Geographic Data, Representation of Geographic Data, Spatial Queries, Indexing of Spatial Data Multimedia Databases, Mobility and Personal Databases."
+    }
+  ]
+}

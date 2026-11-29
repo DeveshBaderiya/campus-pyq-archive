@@ -1,0 +1,76 @@
+{
+  "course_slug": "computer-architecture-and-organization",
+  "course_code": "ECT5004",
+  "course_name": "Computer Architecture and Organization",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Structure of Computers, Functional units, software performance issues, machine",
+      "hours": null,
+      "topics": [
+        "instructions and programs",
+        "Types of instructions",
+        "Instruction sets: Instruction formats",
+        "Assembly language",
+        "Stacks",
+        "Queues",
+        "Subroutines",
+        "Register level design- general characteristics",
+        "Register level combinational and sequential components",
+        "design methods",
+        "Processor level design- components, design techniques"
+      ],
+      "raw_text": "instructions and programs, Types of instructions, Instruction sets: Instruction formats, Assembly language, Stacks, Queues, Subroutines. Register level design- general characteristics, Register level combinational and sequential components, design methods. Processor level design- components, design techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Processor organization, Information representation, number formats. Multiplication &",
+      "hours": null,
+      "topics": [
+        "division algorithms",
+        "Multiplier & divider design",
+        "ALU design",
+        "Floating Point arithmetic",
+        "IEEE 754 floating point formats"
+      ],
+      "raw_text": "division algorithms, Multiplier & divider design, ALU design, Floating Point arithmetic, IEEE 754 floating point formats"
+    },
+    {
+      "unit_number": 3,
+      "title": "Control Design, Instruction sequencing, Interpretation, Hardwired control-Design methods,",
+      "hours": null,
+      "topics": [
+        "and CPU control unit",
+        "Micro programmed Control- Basic concepts",
+        "minimizing microinstruction size",
+        "multiplier control unit",
+        "Micro programmed computers- CPU control unit"
+      ],
+      "raw_text": "and CPU control unit. Micro programmed Control- Basic concepts, minimizing microinstruction size, multiplier control unit. Micro programmed computers- CPU control unit."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory organizations, device characteristics, RAM, ROM, Memory management, Concept",
+      "hours": null,
+      "topics": [
+        "of Cache & associative memories, Virtual memory",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 117"
+      ],
+      "raw_text": "of Cache & associative memories, Virtual memory. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 117"
+    },
+    {
+      "unit_number": 5,
+      "title": "System organization, Input-Output systems, Interrupt, DMA, Standard I/O interfaces,",
+      "hours": null,
+      "topics": [
+        "Concept of parallel processing",
+        "Pipelining",
+        "Forms of parallel processing,RISC & CISC architecture",
+        "Recent Trends/Developments"
+      ],
+      "raw_text": "Concept of parallel processing, Pipelining, Forms of parallel processing,RISC & CISC architecture, Recent Trends/Developments."
+    }
+  ]
+}

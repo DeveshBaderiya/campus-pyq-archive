@@ -1,0 +1,82 @@
+{
+  "course_slug": "applied-econometrics",
+  "course_code": "25SM50TH1379-3",
+  "course_name": "Applied Econometrics",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Econometrics: Nature, meaning and scope of econometrics; Simple and general linear",
+      "hours": null,
+      "topics": [
+        "regression model \u2013 Assumptions",
+        "Estimation (through OLS approach) and properties of estimators",
+        "Gauss - Markov theorem",
+        "Concepts of R-square and adjusted R-square",
+        "Concept and analysis of variance approach and its application in regression analysis",
+        "Estimation of Log-linear models, Semi- log models, and Reciprocal models"
+      ],
+      "raw_text": "regression model \u2013 Assumptions, Estimation (through OLS approach) and properties of estimators; Gauss - Markov theorem; Concepts of R-square and adjusted R-square; Concept and analysis of variance approach and its application in regression analysis; Estimation of Log-linear models, Semi- log models, and Reciprocal models."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problems in Regression Analysis: Multicollinearity: Nature, problem and remedies, Auto",
+      "hours": null,
+      "topics": [
+        "correlation: Nature",
+        "problem and remedies",
+        "Heteroscedasticity: Nature",
+        "Specification error: Nature"
+      ],
+      "raw_text": "correlation: Nature, problem and remedies, Heteroscedasticity: Nature, problem and remedies, Specification error: Nature, problem and remedies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Regressions with Qualitative Independent Variables: Dummy variable technique \u2013 Testing",
+      "hours": null,
+      "topics": [
+        "structural stability of regression models",
+        "Comparing two regressions",
+        "interaction effects",
+        "seasonal analysis",
+        "piecewise linear regression",
+        "use of dummy variables",
+        "Regression with dummy dependent variables",
+        "The LPM, Logit, Probit and Tobit models \u2013 Applications"
+      ],
+      "raw_text": "structural stability of regression models, Comparing two regressions, interaction effects, seasonal analysis, piecewise linear regression, use of dummy variables, Regression with dummy dependent variables. The LPM, Logit, Probit and Tobit models \u2013 Applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Time Series Analysis: Stationarity, Unit roots, co-integration-spurious regression, Dickey",
+      "hours": null,
+      "topics": [
+        "Fuller test",
+        "Engle-Granger test",
+        "Random walk model",
+        "Forecasting with ARIMA modeling Box-Jenkins methodology",
+        "Vector auto regression",
+        "Problems with VAR modeling \u2013Applications"
+      ],
+      "raw_text": "Fuller test, Engle-Granger test, Random walk model, Forecasting with ARIMA modeling Box-Jenkins methodology; Vector auto regression; Problems with VAR modeling \u2013Applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Simultaneous Equation Models: Introduction and examples; the simultaneous equation bias",
+      "hours": null,
+      "topics": [
+        "and inconsistency of OLS estimates",
+        "The identification problem",
+        "Rule of identification \u2013 order and rank Conditions",
+        "Methods of estimating simultaneous equation system",
+        "Recursive methods and OLS",
+        "Indirect least squares (ILS), 2SLS \u2013 Applications",
+        "Panel Data Techniques: Panel data techniques",
+        "Random coefficients model' fix effects model",
+        "Random effect model",
+        "Applications"
+      ],
+      "raw_text": "and inconsistency of OLS estimates; The identification problem; Rule of identification \u2013 order and rank Conditions; Methods of estimating simultaneous equation system; Recursive methods and OLS; Indirect least squares (ILS), 2SLS \u2013 Applications. Panel Data Techniques: Panel data techniques. Random coefficients model' fix effects model; Random effect model. Applications."
+    }
+  ]
+}

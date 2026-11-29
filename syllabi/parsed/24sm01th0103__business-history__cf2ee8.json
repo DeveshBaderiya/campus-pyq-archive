@@ -1,0 +1,76 @@
+{
+  "course_slug": "business-history",
+  "course_code": "24SM01TH0103",
+  "course_name": "Business History",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Business History",
+      "hours": null,
+      "topics": [
+        "Introduction to Business History: Concepts and Approaches",
+        "Evolution of Trade and Commerce: From Ancient Civilizations to the Renaissance",
+        "Emergence of Capitalism: Mercantilism",
+        "Guilds",
+        "and Early Business Organizations"
+      ],
+      "raw_text": "Introduction to Business History: Concepts and Approaches, Evolution of Trade and Commerce: From Ancient Civilizations to the Renaissance, Emergence of Capitalism: Mercantilism, Guilds, and Early Business Organizations,"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Expansion and Globalization",
+      "hours": null,
+      "topics": [
+        "Industrial Revolution and the Rise of Modern Business Enterprises",
+        "Expansion of Global Trade Networks: Colonialism",
+        "Imperialism",
+        "and the Triangular Trade"
+      ],
+      "raw_text": "Industrial Revolution and the Rise of Modern Business Enterprises, Expansion of Global Trade Networks: Colonialism, Imperialism, and the Triangular Trade"
+    },
+    {
+      "unit_number": 3,
+      "title": "Entrepreneurship and Corporate Growth",
+      "hours": null,
+      "topics": [
+        "Rise of Multinational Corporations: Exploring Transnational Business Strategies",
+        "Technological Innovations and the Dawn of the Information Age Entrepreneurial Ventures and Innovations: Case Studies of Business Pioneers"
+      ],
+      "raw_text": "Rise of Multinational Corporations: Exploring Transnational Business Strategies, Technological Innovations and the Dawn of the Information Age Entrepreneurial Ventures and Innovations: Case Studies of Business Pioneers,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Corporate Practices",
+      "hours": null,
+      "topics": [
+        "Corporate Governance and Management Practices: From Taylorism to Total Quality Management",
+        "Business Cycles and Economic Crises: Lessons from the Great Depression and Beyond",
+        "Strategic Management in the Digital Era: Adapting to Disruptive Technologies"
+      ],
+      "raw_text": "Corporate Governance and Management Practices: From Taylorism to Total Quality Management, Business Cycles and Economic Crises: Lessons from the Great Depression and Beyond, Strategic Management in the Digital Era: Adapting to Disruptive Technologies"
+    },
+    {
+      "unit_number": 5,
+      "title": "Contemporary Issues and Future Trends",
+      "hours": null,
+      "topics": [
+        "Sustainability and Corporate Social Responsibility: Balancing Profit with Social and Environmental Impact",
+        "Digital Disruption and the Transformation of Industries: Challenges and Opportunities",
+        "Diversity and Inclusion in the Workplace: Strategies for Building Inclusive Organizations"
+      ],
+      "raw_text": "Sustainability and Corporate Social Responsibility: Balancing Profit with Social and Environmental Impact, Digital Disruption and the Transformation of Industries: Challenges and Opportunities, Diversity and Inclusion in the Workplace: Strategies for Building Inclusive Organizations,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Emerging Business Models and Industry 4.0",
+      "hours": null,
+      "topics": [
+        "Emerging Business Models and Trends: Sharing Economy",
+        "Circular Economy and Beyond",
+        "The Indian way of doing Business"
+      ],
+      "raw_text": "Emerging Business Models and Trends: Sharing Economy, Circular Economy and Beyond, The Indian way of doing Business."
+    }
+  ]
+}
