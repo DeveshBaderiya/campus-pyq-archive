@@ -52,10 +52,13 @@ jobs:
         with:
           path: web/dist
       - name: Sync built site to deveshbaderiya.github.io/projects/1249
-        if: ${{ secrets.PORTFOLIO_DEPLOY_TOKEN != '' }}
         env:
           PORTFOLIO_TOKEN: ${{ secrets.PORTFOLIO_DEPLOY_TOKEN }}
         run: |
+          if [ -z "$PORTFOLIO_TOKEN" ]; then
+            echo "PORTFOLIO_DEPLOY_TOKEN is not set; skipping portfolio sync."
+            exit 0
+          fi
           git clone "https://x-access-token:${PORTFOLIO_TOKEN}@github.com/deveshbaderiya/deveshbaderiya.github.io.git" portfolio-repo
           rm -rf portfolio-repo/projects/1249
           mkdir -p portfolio-repo/projects/1249
