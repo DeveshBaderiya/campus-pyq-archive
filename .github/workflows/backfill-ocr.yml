@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       roots:
-        description: "Quoted space-separated FTP roots (leave / for entire archive)"
+        description: "Shell-quoted FTP roots (e.g. \"/B. E/AI AND APPLICATION\"); leave / for entire archive"
         default: "/"
         required: false
       limit:
