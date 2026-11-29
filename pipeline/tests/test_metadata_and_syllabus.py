@@ -1,0 +1,55 @@
+from pyq_pipeline.ftp_crawler import normalize_ftp_path
+from pyq_pipeline.metadata import extract_paper_metadata
+from pyq_pipeline.syllabus_parser import parse_syllabus_text
+
+
+def test_extract_paper_metadata_merges_header_and_path():
+    path_info = normalize_ftp_path(
+        "/B. E/COMPUTER SCIENCE AND ENGG. II, III & IV YEAR/REGULAR/SUMMER - 2023/DATA STRUCTURE AND PROGRAM DESIGN.pdf"
+    )
+    page1 = """
+    B.E. IV SEMESTER EXAMINATION SUMMER 2023
+    Course Code: CST201
+    Time: 3 Hours
+    Max. Marks: 60
+    DATA STRUCTURE AND PROGRAM DESIGN
+    """
+    meta = extract_paper_metadata(path_info, [page1])
+    assert meta.course_code == "CST201"
+    assert meta.semester == 4
+    assert meta.max_marks == 60
+    assert meta.duration == "3 Hours"
+    assert meta.year == 2023
+    assert meta.session == "Summer"
+    assert meta.exam_type == "Regular"
+
+
+def test_parse_multi_course_syllabus_handbook():
+    handbook = """
+    Course Code: CST201
+    Course Title: Data Structures and Algorithms
+    Unit I: Linear Data Structures [8 Hrs]
+    Arrays, sparse matrices, singly linked list, doubly linked list, circular linked list; Stacks and Queues; Infix to postfix conversion.
+    Unit II: Trees and Graphs [10 Hrs]
+    Binary search trees, AVL tree rotations, B-trees; Graph traversals BFS and DFS, Dijkstra shortest path, Minimum spanning tree Prim and Kruskal.
+    Text Books:
+    1. Cormen et al.
+
+    Course Code: CST202
+    Course Title: Operating Systems
+    Unit I: Process Management [8 Hrs]
+    Process states, PCB, CPU scheduling FCFS SJF Round Robin; Threads and synchronization.
+    Unit II: Memory Management [9 Hrs]
+    Paging, segmentation, virtual memory, page replacement LRU FIFO optimal.
+    """
+    parsed = parse_syllabus_text(handbook, "BTech_CSE_Handbook.pdf")
+    assert len(parsed) == 2
+    assert parsed[0].course_code == "CST201"
+    assert parsed[0].course_name == "Data Structures and Algorithms"
+    assert len(parsed[0].units) == 2
+    assert parsed[0].units[0].hours == 8
+    assert any("AVL tree rotations" in t for t in parsed[0].units[1].topics)
+
+    assert parsed[1].course_code == "CST202"
+    assert parsed[1].units[1].unit_number == 2
+    assert any("Paging" in t for t in parsed[1].units[1].topics)

@@ -1,0 +1,67 @@
+name: Auto-Ingest New FTP Material
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  ingest-shard:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install OCRmyPDF & Tesseract
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr ghostscript qpdf poppler-utils
+          pip install -r pipeline/requirements-ci.txt
+          pip install -e ./pipeline --no-deps
+      - name: Process new/changed PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FTP_HOST: ${{ vars.FTP_HOST || '103.220.82.76' }}
+        run: |
+          pyq sync-shard \
+            --shard-index ${{ matrix.shard }} \
+            --shard-count 4 \
+            --upload-releases \
+            --shard-out "shards/shard-${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ingest-shard-${{ matrix.shard }}
+          path: shards/shard-${{ matrix.shard }}.json
+
+  merge-and-commit:
+    needs: ingest-shard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          path: downloaded-shards
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -e ./pipeline
+          pyq merge-shards --shards-dir downloaded-shards
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/manifest.json state/texts/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-ingest newly detected FTP PYQs"
+            git push
+          fi
+          gh workflow run build-site.yml --repo "${{ github.repository }}"

@@ -1,0 +1,23 @@
+name: Probe Campus FTP Reachability
+
+on:
+  workflow_dispatch:
+    inputs:
+      host:
+        description: "FTP host to probe"
+        default: "103.220.82.76"
+        required: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          echo "Runner public IP:"
+          curl -s https://api.ipify.org; echo
+          pip install -e ./pipeline
+          pyq probe --host "${{ github.event.inputs.host || '103.220.82.76' }}"

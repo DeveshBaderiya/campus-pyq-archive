@@ -1,0 +1,20 @@
+# Python
+pipeline/.venv/
+pipeline/__pycache__/
+pipeline/src/*.egg-info/
+.pytest_cache/
+*.pyc
+
+# Frontend & Worker
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+web/public/data/
+web/public/search-docs/
+worker/node_modules/
+worker/.wrangler/
+
+# Temporary scratch
+shards/
+*.part
+.DS_Store

@@ -1,0 +1,54 @@
+name: Check FTP & Notify on Changes
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  check-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pipeline
+        run: pip install -e ./pipeline
+      - name: Check FTP diff and update status Gist
+        id: ftp
+        env:
+          FTP_HOST: ${{ vars.FTP_HOST || '103.220.82.76' }}
+          FTP_STATUS_GIST_ID: ${{ vars.FTP_STATUS_GIST_ID }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+        run: |
+          pyq check-ftp --status-out state/ftp-diff.json
+          python - << 'EOF'
+          import json, os
+          data = json.load(open("state/ftp-diff.json"))["status"]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"changed={str(data['changed']).lower()}\n")
+              out.write(f"diff_hash={data['diff_hash']}\n")
+          EOF
+        shell: bash
+      - name: Send Gmail SMTP alert if changed
+        if: steps.ftp.outputs.changed == 'true'
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          FTP_STATUS_GIST_ID: ${{ vars.FTP_STATUS_GIST_ID }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          pyq notify --diff-file state/ftp-diff.json --site-url "https://deveshbaderiya.github.io/projects/1249/"
+      - name: Trigger auto-ingest workflow
+        if: steps.ftp.outputs.changed == 'true' && vars.AUTO_INGEST != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run ingest-new.yml --repo "${{ github.repository }}"

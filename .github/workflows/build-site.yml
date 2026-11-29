@@ -1,0 +1,81 @@
+name: Build & Deploy Archive Site
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "state/**"
+      - "syllabi/**"
+      - "web/**"
+      - "pipeline/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+      - name: Cache HuggingFace embeddings model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-bge-small-${{ runner.os }}
+      - name: Install Python analytics & build catalog
+        run: |
+          pip install -e ./pipeline sentence-transformers
+          pyq ingest-syllabi
+          pyq build-web
+      - name: Build Vite site + Pagefind index
+        working-directory: web
+        env:
+          VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || '/projects/1249/' }}
+          VITE_STATUS_GIST_URL: ${{ vars.VITE_STATUS_GIST_URL || '' }}
+          VITE_PING_WORKER_URL: ${{ vars.VITE_PING_WORKER_URL || '' }}
+        run: |
+          npm ci
+          npm run build
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+      - name: Sync built site to deveshbaderiya.github.io/projects/1249
+        if: ${{ secrets.PORTFOLIO_DEPLOY_TOKEN != '' }}
+        env:
+          PORTFOLIO_TOKEN: ${{ secrets.PORTFOLIO_DEPLOY_TOKEN }}
+        run: |
+          git clone "https://x-access-token:${PORTFOLIO_TOKEN}@github.com/deveshbaderiya/deveshbaderiya.github.io.git" portfolio-repo
+          rm -rf portfolio-repo/projects/1249
+          mkdir -p portfolio-repo/projects/1249
+          cp -r web/dist/* portfolio-repo/projects/1249/
+          touch portfolio-repo/.nojekyll
+          cd portfolio-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/1249 .nojekyll
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: deploy campus PYQ archive to /projects/1249"
+            git push
+          fi
+
+  deploy-pages:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
