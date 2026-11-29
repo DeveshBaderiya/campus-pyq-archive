@@ -1,9 +1,29 @@
+import ftplib
+from unittest.mock import Mock
+
+import pytest
+
 from pyq_pipeline.ftp_crawler import (
     RemoteEntry,
+    ResilientFTPClient,
     compute_diff,
     normalize_ftp_path,
     parse_list_line,
 )
+
+
+def test_ftp_client_handles_ftp_errors_in_listing_and_download(tmp_path):
+    ftp = Mock()
+    ftp.cwd.side_effect = ftplib.error_perm("550 File unavailable")
+    client = ResilientFTPClient("example.invalid")
+    client._ftp = ftp
+
+    with pytest.raises(RuntimeError, match="Failed listing FTP directory"):
+        client.list_dir("/", retries=1)
+
+    ftp.retrbinary.side_effect = ftplib.error_perm("550 File unavailable")
+    with pytest.raises(RuntimeError, match="Failed downloading"):
+        client.download_file("/missing.pdf", tmp_path / "missing.pdf", retries=1)
 
 
 def test_parse_iis_list_lines():

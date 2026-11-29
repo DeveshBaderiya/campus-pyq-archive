@@ -13,6 +13,8 @@ from typing import Callable, Iterable
 
 from .config import PROGRAM_SLUGS, SUPPORTED_EXTENSIONS, PipelineConfig
 
+_FTP_LIST_ERRORS = ftplib.all_errors + (UnicodeDecodeError,)
+
 _DOS_LIST_RE = re.compile(
     r"^(?P<date>\d{2}-\d{2}-\d{2})\s+(?P<time>\d{2}:\d{2}(?:AM|PM))\s+(?P<kind><DIR>|\d+)\s+(?P<name>.+)$"
 )
@@ -277,7 +279,7 @@ class ResilientFTPClient:
                     if parsed is not None:
                         entries.append(parsed)
                 return entries
-            except (ftplib.all_errors, OSError, EOFError, UnicodeDecodeError) as exc:
+            except _FTP_LIST_ERRORS as exc:
                 last_err = exc
                 if isinstance(exc, UnicodeDecodeError) and self._ftp is not None:
                     self._ftp.encoding = "latin-1"
@@ -296,7 +298,7 @@ class ResilientFTPClient:
                     ftp.retrbinary(f"RETR {remote_path}", fh.write, blocksize=65536)
                 tmp_path.replace(local_path)
                 return local_path
-            except (ftplib.all_errors, OSError, EOFError) as exc:
+            except ftplib.all_errors as exc:
                 last_err = exc
                 if tmp_path.exists():
                     tmp_path.unlink(missing_ok=True)
