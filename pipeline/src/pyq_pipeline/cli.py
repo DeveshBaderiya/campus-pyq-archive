@@ -161,8 +161,12 @@ def cmd_notify(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def _parse_roots(args: argparse.Namespace) -> tuple[str, ...]:
-    if getattr(args, "roots_raw", None):
-        parsed = shlex.split(args.roots_raw)
+    roots_raw = getattr(args, "roots_raw", None)
+    if roots_raw:
+        roots_raw = roots_raw.strip()
+        if roots_raw.startswith("/"):
+            return (roots_raw,)
+        parsed = shlex.split(roots_raw)
         return tuple(parsed) if parsed else ("/",)
     return tuple(args.roots) if args.roots else ("/",)
 
@@ -337,7 +341,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_sync.add_argument("--local-pdf-out", default="")
     p_sync.add_argument("--shard-out", default="state/shards/shard-0.json")
     p_sync.add_argument("--roots", nargs="*", default=None)
-    p_sync.add_argument("--roots-raw", default=None, help="Quoted shell-style list of FTP roots")
+    p_sync.add_argument("--roots-raw", default=None, help="FTP root path or quoted shell-style list of roots")
 
     p_merge = sub.add_parser("merge-shards", help="Merge shard outputs into state/manifest.json")
     p_merge.add_argument("--shards-dir", default="state/shards")

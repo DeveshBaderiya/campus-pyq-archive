@@ -37,7 +37,7 @@ Work step-by-step and verify every step:
    - Copy the deployed `https://campus-pyq-ping-worker.<subdomain>.workers.dev` URL and set it as `VITE_PING_WORKER_URL` via `gh variable set`.
 
 7. **Run Smoke Backfill -> Verify Website -> Full Backfill**:
-   - Trigger `gh workflow run backfill-ocr.yml -f 'roots="/B. E/AI AND APPLICATION"' -f limit=10` and monitor it until `merge-and-commit` pushes `state/manifest.json` and `build-site.yml` finishes.
+   - Trigger `gh workflow run backfill-ocr.yml -f 'roots=/B. E/AI AND APPLICATION' -f limit=10` and monitor it until `merge-and-commit` pushes `state/manifest.json` and `build-site.yml` finishes.
    - Verify:
      a) GitHub Releases (`gh release list`) now contain OCR'd PDFs and download publicly.
      b) `https://deveshbaderiya.github.io/projects/1249/` loads with zero 404 assets, Pagefind search works, and the top status banner reads `ftp-status.json` and triggers `check-ftp.yml` via the Cloudflare Worker.
