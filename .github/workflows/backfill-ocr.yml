@@ -54,6 +54,7 @@ jobs:
 
   merge-and-commit:
     needs: ocr-shard
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -61,11 +62,13 @@ jobs:
         with:
           python-version: "3.12"
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           path: downloaded-shards
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          mkdir -p downloaded-shards
           pip install -e ./pipeline
           pyq merge-shards --shards-dir downloaded-shards
           git config user.name "github-actions[bot]"
@@ -74,5 +77,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: update OCR manifest from backfill"
             git push
+            gh workflow run build-site.yml --repo "${{ github.repository }}"
           fi
-          gh workflow run build-site.yml --repo "${{ github.repository }}"

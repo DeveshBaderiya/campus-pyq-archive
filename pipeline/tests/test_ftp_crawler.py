@@ -47,7 +47,7 @@ def test_ftp_download_retries_when_initial_connection_fails(tmp_path, monkeypatc
     assert attempts == 2
 
 
-def test_ftp_listing_reconnects_with_latin1_after_decode_error(monkeypatch):
+def test_ftp_listing_reconnects_with_cp1252_after_decode_error(monkeypatch):
     first_ftp = Mock()
     first_ftp.retrlines.side_effect = UnicodeDecodeError(
         "utf-8", b"\x96", 0, 1, "invalid start byte"
@@ -59,8 +59,23 @@ def test_ftp_listing_reconnects_with_latin1_after_decode_error(monkeypatch):
 
     assert client.list_dir("/", retries=2) == []
 
-    assert second_ftp.encoding == "latin-1"
+    assert second_ftp.encoding == "cp1252"
     second_ftp.retrlines.assert_called_once()
+    client.close()
+
+
+def test_ftp_download_toggles_encoding_on_550(tmp_path, monkeypatch):
+    first_ftp = Mock()
+    first_ftp.retrbinary.side_effect = ftplib.error_perm("550 The system cannot find the file specified.")
+    second_ftp = Mock()
+    second_ftp.retrbinary.side_effect = lambda _cmd, write, blocksize: write(b"pdf-bytes")
+    clients = iter([first_ftp, second_ftp])
+    monkeypatch.setattr(ftplib, "FTP", lambda timeout: next(clients))
+    client = ResilientFTPClient("example.invalid", timeout=1)
+
+    out = client.download_file("/MBA(INTEGRATED)/E \u2013 COMMERCE.pdf", tmp_path / "ecom.pdf", retries=2)
+    assert out.read_bytes() == b"pdf-bytes"
+    assert second_ftp.encoding == "cp1252"
     client.close()
 
 

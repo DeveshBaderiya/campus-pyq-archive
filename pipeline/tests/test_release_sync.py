@@ -13,7 +13,7 @@ def test_release_existence_check_is_cached(monkeypatch, tmp_path):
         return subprocess.CompletedProcess(args, 0, "", "")
 
     monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
     pdf_path = tmp_path / "source.pdf"
     pdf_path.write_bytes(b"pdf")
 
@@ -22,7 +22,7 @@ def test_release_existence_check_is_cached(monkeypatch, tmp_path):
 
     assert sum(args[1:3] == ["release", "view"] for args in calls) == 1
     assert sum(args[1:3] == ["release", "upload"] for args in calls) == 2
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
 
 
 def test_missing_release_is_created(monkeypatch):
@@ -35,12 +35,12 @@ def test_missing_release_is_created(monkeypatch):
         return subprocess.CompletedProcess(args, 0, "", "")
 
     monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
 
     release_sync.ensure_release_exists("owner/repo", "pyqs-be-2015")
 
     assert any(args[1:3] == ["release", "create"] for args in calls)
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
 
 
 def test_upload_retries_after_rate_limit(monkeypatch, tmp_path):
@@ -65,7 +65,7 @@ def test_upload_retries_after_rate_limit(monkeypatch, tmp_path):
 
     monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
     monkeypatch.setattr(release_sync.time, "sleep", sleeps.append)
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
     pdf_path = tmp_path / "source.pdf"
     pdf_path.write_bytes(b"pdf")
 
@@ -74,4 +74,35 @@ def test_upload_retries_after_rate_limit(monkeypatch, tmp_path):
     assert url == "https://github.com/owner/repo/releases/download/pyqs-be-2015/paper.pdf"
     assert sum(args[1:3] == ["release", "upload"] for args in calls) == 2
     assert sleeps == [5.0]
-    release_sync.ensure_release_exists.cache_clear()
+    release_sync.clear_release_caches()
+
+
+def test_upload_rolls_over_to_overflow_tag_at_1000_asset_limit(monkeypatch, tmp_path):
+    calls = []
+
+    def fake_run(args, **_kwargs):
+        calls.append(args)
+        if args[1:3] == ["release", "upload"] and args[3] == "pyqs-be-2025":
+            return subprocess.CompletedProcess(
+                args,
+                1,
+                "",
+                "HTTP 422: Validation Failed ... file_count limited to 1000 assets per release",
+            )
+        if args[1:3] == ["release", "view"] and args[3] == "pyqs-be-2025-p2":
+            return subprocess.CompletedProcess(args, 1, "", "not found")
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
+    release_sync.clear_release_caches()
+    pdf_path = tmp_path / "source.pdf"
+    pdf_path.write_bytes(b"pdf")
+
+    url1 = release_sync.upload_pdf_to_release("owner/repo", "pyqs-be-2025", "first.pdf", pdf_path)
+    url2 = release_sync.upload_pdf_to_release("owner/repo", "pyqs-be-2025", "second.pdf", pdf_path)
+
+    assert url1 == "https://github.com/owner/repo/releases/download/pyqs-be-2025-p2/first.pdf"
+    assert url2 == "https://github.com/owner/repo/releases/download/pyqs-be-2025-p2/second.pdf"
+    # Second upload skips full pyqs-be-2025 immediately
+    assert sum(args[1:3] == ["release", "upload"] and args[3] == "pyqs-be-2025" for args in calls) == 1
+    release_sync.clear_release_caches()

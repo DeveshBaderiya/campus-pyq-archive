@@ -281,7 +281,7 @@ class ResilientFTPClient:
             except _FTP_LIST_ERRORS as exc:
                 last_err = exc
                 if isinstance(exc, UnicodeDecodeError):
-                    self.encoding = "latin-1"
+                    self.encoding = "cp1252"
                 if attempt < retries - 1:
                     self.close()
         raise RuntimeError(f"Failed listing FTP directory {remote_dir}: {last_err}")
@@ -299,6 +299,9 @@ class ResilientFTPClient:
                 return local_path
             except ftplib.all_errors as exc:
                 last_err = exc
+                if isinstance(exc, ftplib.error_perm):
+                    # IIS FTP with Windows-1252 filenames (e.g. en-dash) can reject UTF-8 RETR with 550
+                    self.encoding = "cp1252" if self.encoding == "utf-8" else "utf-8"
                 if tmp_path.exists():
                     tmp_path.unlink(missing_ok=True)
                 if attempt < retries - 1:

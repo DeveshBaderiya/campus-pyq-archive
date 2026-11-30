@@ -34,13 +34,15 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def extract_pdf_text_pages(pdf_path: Path) -> list[str]:
-    """Extract embedded text for every page using PyMuPDF."""
+def extract_pdf_text_pages(pdf_path: Path) -> tuple[list[str], bool]:
+    """Extract embedded text for every page using PyMuPDF; returns (pages, locked)."""
     pages: list[str] = []
     with pymupdf.open(pdf_path) as doc:
+        if doc.needs_pass and not doc.authenticate(""):
+            return [], True
         for page in doc:
             pages.append(page.get_text("text") or "")
-    return pages
+    return pages, False
 
 
 def _run_rapidocr_pages(pdf_path: Path) -> list[str]:
@@ -50,6 +52,8 @@ def _run_rapidocr_pages(pdf_path: Path) -> list[str]:
     ocr = RapidOCR()
     texts: list[str] = []
     with pymupdf.open(pdf_path) as doc:
+        if doc.needs_pass and not doc.authenticate(""):
+            return []
         for page in doc:
             pix = page.get_pixmap(dpi=200)
             res, _ = ocr(pix.tobytes("png"))
@@ -68,7 +72,39 @@ def process_pdf(
 ) -> OcrResult:
     """Produce a searchable OCR PDF and extracted text pages."""
     output_pdf.parent.mkdir(parents=True, exist_ok=True)
-    initial_pages = extract_pdf_text_pages(input_pdf)
+
+    try:
+        initial_pages, locked = extract_pdf_text_pages(input_pdf)
+    except Exception:
+        if input_pdf.resolve() != output_pdf.resolve():
+            shutil.copy2(input_pdf, output_pdf)
+        return OcrResult(
+            input_path=input_pdf,
+            output_pdf_path=output_pdf,
+            pages=0,
+            page_texts=[],
+            full_text="",
+            chars_per_page=0.0,
+            ocr_engine="unreadable-pdf",
+            sha256=sha256_file(output_pdf),
+            low_confidence=True,
+        )
+
+    if locked:
+        if input_pdf.resolve() != output_pdf.resolve():
+            shutil.copy2(input_pdf, output_pdf)
+        return OcrResult(
+            input_path=input_pdf,
+            output_pdf_path=output_pdf,
+            pages=0,
+            page_texts=[],
+            full_text="",
+            chars_per_page=0.0,
+            ocr_engine="encrypted-locked",
+            sha256=sha256_file(output_pdf),
+            low_confidence=True,
+        )
+
     initial_chars = sum(len(t.strip()) for t in initial_pages)
     page_count = max(len(initial_pages), 1)
 
@@ -96,7 +132,7 @@ def process_pdf(
         proc = subprocess.run(cmd, capture_output=True, text=True, check=False)
         if proc.returncode == 0 and output_pdf.exists():
             ocr_engine = "ocrmypdf"
-            page_texts = extract_pdf_text_pages(output_pdf)
+            page_texts, _ = extract_pdf_text_pages(output_pdf)
         else:
             # Fallback copy + inspect any embedded text if ocrmypdf hits a rare malformed PDF
             shutil.copy2(input_pdf, output_pdf)
