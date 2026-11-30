@@ -100,6 +100,45 @@ def test_walk_pdfs_partitions_root_entries_without_duplicates(monkeypatch):
     assert len(results) == len(set(results))
 
 
+def test_walk_pdfs_stops_discovery_after_enough_shard_directories(monkeypatch):
+    listings = {
+        "/": [RemoteEntry("/A", 0, "", "A", True), RemoteEntry("/B", 0, "", "B", True)],
+        "/A": [
+            RemoteEntry(f"/A/{index}", 0, "", str(index), True)
+            for index in range(4)
+        ],
+        "/B": [],
+    }
+    for index in range(4):
+        directory = f"/A/{index}"
+        listings[directory] = [
+            RemoteEntry(f"{directory}/nested", 0, "", "nested", True)
+        ]
+        listings[f"{directory}/nested"] = [
+            RemoteEntry(f"{directory}/nested/paper.pdf", 10, "", "paper.pdf")
+        ]
+
+    calls = []
+    results = []
+    for shard_index in range(2):
+        client = ResilientFTPClient("example.invalid")
+
+        def list_dir(path):
+            calls.append(path)
+            return listings.get(path, [])
+
+        monkeypatch.setattr(client, "list_dir", list_dir)
+        results.extend(
+            entry.ftp_path
+            for entry in client.walk_pdfs(partition=(shard_index, 2))
+        )
+
+    assert sorted(results) == [
+        f"/A/{index}/nested/paper.pdf" for index in range(4)
+    ]
+    assert all(calls.count(f"/A/{index}") == 1 for index in range(4))
+
+
 def test_parse_iis_list_lines():
     dir_line = "05-02-26  02:50PM       <DIR>          B. E"
     file_line = "03-25-15 01:56PM               209682  DATA STRUCTURE AND PROGRAM DESIGN.pdf"

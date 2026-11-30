@@ -5,7 +5,7 @@ Zero-cost, zero-local-daemon archive for **1,000+ scanned university PYQ PDFs** 
 ## Architecture
 
 - **`pipeline/` (Python 3.12)**:
-  - `ftp_crawler.py`: IIS FTP `LIST` parser, inconsistent folder normalizer (`MAKE - UP` / `SUMMER-15` / `WINTER- 2021`), manifest diff engine, and balanced session/year-level crawl sharding.
+  - `ftp_crawler.py`: IIS FTP `LIST` parser, inconsistent folder normalizer (`MAKE - UP` / `SUMMER-15` / `WINTER- 2021`), manifest diff engine, and balanced directory-level crawl sharding.
   - `ocr_worker.py`: `OCRmyPDF` + `Tesseract` runner (embeds invisible Ctrl+F text layer into scanned PDFs) with local `rapidocr-onnxruntime` fallback.
   - `metadata.py`: Merges FTP folder hierarchy with Page-1 OCR headers (`Course Code`, `Semester`, `Max. Marks`, `Time`).
   - `syllabus_parser.py`: Splits multi-course curriculum handbooks or single-course files in `syllabi/raw/` into structured unit/topic JSONs in `syllabi/parsed/`.

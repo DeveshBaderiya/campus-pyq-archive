@@ -312,7 +312,7 @@ class ResilientFTPClient:
         on_dir: Callable[[str], None] | None = None,
         partition: tuple[int, int] | None = None,
     ) -> list[RemoteEntry]:
-        """Walk roots, splitting sharded crawls at the session/year directory level."""
+        """Walk roots, splitting sharded crawls across a shallow directory frontier."""
         queue: list[str] = []
         visited: set[str] = set()
         files: list[RemoteEntry] = []
@@ -343,6 +343,8 @@ class ResilientFTPClient:
                         elif Path(entry.name).suffix.lower() in extensions and belongs_to_shard(entry.ftp_path):
                             files.append(entry)
                 frontier = next_frontier
+                if len(frontier) >= shard_count * 2:
+                    break
 
             queue.extend(path for path in frontier if belongs_to_shard(path))
 
