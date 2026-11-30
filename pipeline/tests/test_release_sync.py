@@ -25,6 +25,24 @@ def test_release_existence_check_is_cached(monkeypatch, tmp_path):
     release_sync.ensure_release_exists.cache_clear()
 
 
+def test_missing_release_is_created(monkeypatch):
+    calls = []
+
+    def fake_run(args, **_kwargs):
+        calls.append(args)
+        if args[1:3] == ["release", "view"]:
+            return subprocess.CompletedProcess(args, 1, "", "release not found")
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
+    release_sync.ensure_release_exists.cache_clear()
+
+    release_sync.ensure_release_exists("owner/repo", "pyqs-be-2015")
+
+    assert any(args[1:3] == ["release", "create"] for args in calls)
+    release_sync.ensure_release_exists.cache_clear()
+
+
 def test_upload_retries_after_rate_limit(monkeypatch, tmp_path):
     calls = []
     sleeps = []

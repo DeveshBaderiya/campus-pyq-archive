@@ -60,9 +60,6 @@ def ensure_release_exists(repo: str, tag: str) -> None:
             "--notes",
             "Automated OCR-processed university PYQ PDFs.",
         ],
-        capture_output=True,
-        text=True,
-        check=False,
     )
     if create.returncode != 0:
         # Handle race condition when matrix workers create the same release concurrently
