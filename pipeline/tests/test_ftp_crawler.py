@@ -71,20 +71,32 @@ def test_walk_pdfs_partitions_root_entries_without_duplicates(monkeypatch):
             RemoteEntry("/B", 0, "", "B", True),
             RemoteEntry("/root.pdf", 10, "", "root.pdf"),
         ],
-        "/A": [RemoteEntry("/A/a.pdf", 10, "", "a.pdf")],
-        "/B": [RemoteEntry("/B/b.pdf", 10, "", "b.pdf")],
+        "/A": [RemoteEntry("/A/a.pdf", 10, "", "a.pdf"), RemoteEntry("/A/branch", 0, "", "branch", True)],
+        "/B": [RemoteEntry("/B/b.pdf", 10, "", "b.pdf"), RemoteEntry("/B/branch", 0, "", "branch", True)],
+        "/A/branch": [RemoteEntry("/A/branch/REGULAR", 0, "", "REGULAR", True)],
+        "/B/branch": [RemoteEntry("/B/branch/REGULAR", 0, "", "REGULAR", True)],
+        "/A/branch/REGULAR": [RemoteEntry("/A/branch/REGULAR/SUMMER-2015", 0, "", "SUMMER-2015", True)],
+        "/B/branch/REGULAR": [RemoteEntry("/B/branch/REGULAR/SUMMER-2015", 0, "", "SUMMER-2015", True)],
+        "/A/branch/REGULAR/SUMMER-2015": [RemoteEntry("/A/branch/REGULAR/SUMMER-2015/a.pdf", 10, "", "a.pdf")],
+        "/B/branch/REGULAR/SUMMER-2015": [RemoteEntry("/B/branch/REGULAR/SUMMER-2015/b.pdf", 10, "", "b.pdf")],
     }
     results = []
 
     for shard_index in range(2):
         client = ResilientFTPClient("example.invalid")
-        monkeypatch.setattr(client, "list_dir", lambda path: listings[path])
+        monkeypatch.setattr(client, "list_dir", lambda path: listings.get(path, []))
         results.extend(
             entry.ftp_path
             for entry in client.walk_pdfs(partition=(shard_index, 2))
         )
 
-    assert sorted(results) == ["/A/a.pdf", "/B/b.pdf", "/root.pdf"]
+    assert sorted(results) == [
+        "/A/a.pdf",
+        "/A/branch/REGULAR/SUMMER-2015/a.pdf",
+        "/B/b.pdf",
+        "/B/branch/REGULAR/SUMMER-2015/b.pdf",
+        "/root.pdf",
+    ]
     assert len(results) == len(set(results))
 
 
@@ -125,7 +137,7 @@ def test_normalize_ftp_path_variants():
     assert p2.year == 2015
     assert p2.session == "Summer"
     assert p2.semester_hint == 1
-    assert p2.release_tag == "pyqs-be-pre2020"
+    assert p2.release_tag == "pyqs-be-2015"
 
     p3 = normalize_ftp_path("/BBA/MAKE -UP/WINTER - 2025/BUSINESS ECONOMICS.pdf")
     assert p3.program == "BBA"

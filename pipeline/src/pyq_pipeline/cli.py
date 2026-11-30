@@ -199,7 +199,12 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     pending = []
     for entry in remote_entries:
         prev = records.get(entry.ftp_path)
-        if prev is None or int(prev.get("size", -1)) != entry.size or prev.get("mtime_str") != entry.mtime_str:
+        if (
+            prev is None
+            or prev.get("error")
+            or int(prev.get("size", -1)) != entry.size
+            or prev.get("mtime_str") != entry.mtime_str
+        ):
             pending.append(entry)
 
     if args.limit > 0:
@@ -294,9 +299,13 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
     records = manifest.setdefault("records", {})
     texts_by_program: dict[str, dict[str, list[str]]] = {}
 
+    skipped_errors = 0
     for shard_file in sorted(Path(args.shards_dir).rglob("*.json")):
         payload = json.loads(shard_file.read_text(encoding="utf-8"))
         for ftp_path, rec in payload.get("records", {}).items():
+            if rec.get("error"):
+                skipped_errors += 1
+                continue
             records[ftp_path] = rec
         for prog_slug, pmap in payload.get("texts_by_program", {}).items():
             texts_by_program.setdefault(prog_slug, {}).update(pmap)
@@ -304,7 +313,7 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
     save_manifest(config.manifest_path, manifest)
     if texts_by_program:
         save_text_cache_by_program(config, texts_by_program)
-    print(f"Merged manifest total records: {len(records)}")
+    print(f"Merged manifest total records: {len(records)}; skipped failed records: {skipped_errors}")
     return 0
 
 

@@ -193,10 +193,8 @@ def normalize_ftp_path(ftp_path: str) -> NormalizedPathInfo:
     subject_guess = re.sub(r"\s+", " ", stem).strip()
     paper_id = hashlib.sha1(ftp_path.encode("utf-8")).hexdigest()[:12]
 
-    if year is not None and year >= 2020:
+    if year is not None:
         bucket = str(year)
-    elif year is not None:
-        bucket = "pre2020"
     else:
         bucket = "misc"
 
@@ -314,7 +312,7 @@ class ResilientFTPClient:
         on_dir: Callable[[str], None] | None = None,
         partition: tuple[int, int] | None = None,
     ) -> list[RemoteEntry]:
-        """Walk roots, optionally assigning each immediate entry and its subtree to one shard."""
+        """Walk roots, splitting sharded crawls at the session/year directory level."""
         queue: list[str] = []
         visited: set[str] = set()
         files: list[RemoteEntry] = []
@@ -325,21 +323,28 @@ class ResilientFTPClient:
             shard_index, shard_count = partition
             if shard_count < 1 or not 0 <= shard_index < shard_count:
                 raise ValueError("Invalid FTP crawl shard")
-            for root in roots:
-                if root in visited:
-                    continue
-                visited.add(root)
-                if on_dir is not None:
-                    on_dir(root)
-                for entry in self.list_dir(root):
-                    digest = hashlib.sha256(entry.ftp_path.encode("utf-8")).digest()
-                    bucket = int.from_bytes(digest[:8], "big")
-                    if bucket % shard_count != shard_index:
+
+            def belongs_to_shard(path: str) -> bool:
+                digest = hashlib.sha256(path.encode("utf-8")).digest()
+                return int.from_bytes(digest[:8], "big") % shard_count == shard_index
+
+            frontier = list(roots)
+            for _ in range(4):
+                next_frontier: list[str] = []
+                for current in frontier:
+                    if current in visited:
                         continue
-                    if entry.is_dir:
-                        queue.append(entry.ftp_path)
-                    elif Path(entry.name).suffix.lower() in extensions:
-                        files.append(entry)
+                    visited.add(current)
+                    if on_dir is not None:
+                        on_dir(current)
+                    for entry in self.list_dir(current):
+                        if entry.is_dir:
+                            next_frontier.append(entry.ftp_path)
+                        elif Path(entry.name).suffix.lower() in extensions and belongs_to_shard(entry.ftp_path):
+                            files.append(entry)
+                frontier = next_frontier
+
+            queue.extend(path for path in frontier if belongs_to_shard(path))
 
         while queue:
             current = queue.pop(0)
