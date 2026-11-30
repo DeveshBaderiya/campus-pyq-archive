@@ -32,7 +32,12 @@ class PipelineConfig:
 
     @property
     def manifest_path(self) -> Path:
+        """Legacy monolithic manifest path, retained for migration reads."""
         return self.state_dir / "manifest.json"
+
+    @property
+    def manifest_dir(self) -> Path:
+        return self.state_dir / "manifest"
 
     @property
     def syllabi_raw_dir(self) -> Path:

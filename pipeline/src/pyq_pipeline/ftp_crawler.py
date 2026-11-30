@@ -14,6 +14,7 @@ from typing import Callable, Iterable
 from .config import PROGRAM_SLUGS, SUPPORTED_EXTENSIONS, PipelineConfig
 
 _FTP_LIST_ERRORS = ftplib.all_errors + (UnicodeDecodeError,)
+_MANIFEST_CHUNK_MAX_BYTES = 40 * 1024 * 1024
 
 _DOS_LIST_RE = re.compile(
     r"^(?P<date>\d{2}-\d{2}-\d{2})\s+(?P<time>\d{2}:\d{2}(?:AM|PM))\s+(?P<kind><DIR>|\d+)\s+(?P<name>.+)$"
@@ -475,16 +476,136 @@ def diff_to_status_json(report: DiffReport) -> dict:
     }
 
 
-def load_manifest(path: Path) -> dict:
-    if not path.exists():
+def load_manifest(path: Path, legacy_path: Path | None = None) -> dict:
+    """Load program-year chunks, falling back to a legacy monolithic file."""
+    if path.is_file():
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    chunk_paths = sorted(path.glob("*.json")) if path.is_dir() else []
+    if not chunk_paths:
+        if legacy_path is not None and legacy_path.is_file():
+            return json.loads(legacy_path.read_text(encoding="utf-8"))
         return {"version": 1, "generated_at": None, "records": {}}
-    return json.loads(path.read_text(encoding="utf-8"))
+
+    manifest = {"version": 1, "generated_at": None, "records": {}}
+    for chunk_path in chunk_paths:
+        chunk = json.loads(chunk_path.read_text(encoding="utf-8"))
+        chunk_records = chunk.get("records")
+        if not isinstance(chunk_records, dict):
+            raise ValueError(f"Manifest chunk has no records mapping: {chunk_path}")
+        for key, value in chunk.items():
+            if key != "records":
+                manifest[key] = value
+        duplicates = manifest["records"].keys() & chunk_records.keys()
+        if duplicates:
+            sample = sorted(duplicates)[0]
+            raise ValueError(f"Duplicate FTP path across manifest chunks: {sample}")
+        manifest["records"].update(chunk_records)
+    return manifest
+
+
+def _manifest_bucket_token(value: object) -> str:
+    token = re.sub(r"[^a-zA-Z0-9-]+", "-", str(value or "").strip()).strip("-").lower()
+    return token or "unknown"
+
+
+def _manifest_chunk_payload(metadata: dict, records: dict) -> dict:
+    return {**metadata, "records": records}
+
+
+def _partition_manifest_records(records: dict, metadata: dict) -> dict[str, list[dict]]:
+    grouped: dict[str, dict] = {}
+    for ftp_path, record in records.items():
+        record_metadata = record.get("metadata") or {}
+        program = _manifest_bucket_token(record_metadata.get("program_slug"))
+        year = _manifest_bucket_token(record_metadata.get("year"))
+        grouped.setdefault(f"{program}-{year}", {})[ftp_path] = record
+
+    empty_size = len(
+        json.dumps(
+            _manifest_chunk_payload(metadata, {}),
+            ensure_ascii=False,
+            separators=(",", ":"),
+            sort_keys=True,
+        ).encode("utf-8")
+    )
+    chunks: dict[str, list[dict]] = {}
+    for bucket, bucket_records in sorted(grouped.items()):
+        parts: list[dict] = []
+        current: dict = {}
+        current_size = empty_size
+        for ftp_path, record in sorted(bucket_records.items()):
+            key_size = len(json.dumps(ftp_path, ensure_ascii=False).encode("utf-8"))
+            record_size = len(
+                json.dumps(
+                    record,
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                    sort_keys=True,
+                ).encode("utf-8")
+            )
+            entry_size = key_size + 1 + record_size
+            separator_size = 1 if current else 0
+            if current and current_size + separator_size + entry_size > _MANIFEST_CHUNK_MAX_BYTES:
+                parts.append(current)
+                current = {}
+                current_size = empty_size
+                separator_size = 0
+            if current_size + separator_size + entry_size > _MANIFEST_CHUNK_MAX_BYTES:
+                raise ValueError(f"Manifest record exceeds chunk size limit: {ftp_path}")
+            current[ftp_path] = record
+            current_size += separator_size + entry_size
+        if current:
+            parts.append(current)
+        chunks[bucket] = parts
+    return chunks
 
 
 def save_manifest(path: Path, data: dict) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    data["generated_at"] = datetime.now(timezone.utc).isoformat()
-    path.write_text(json.dumps(data, indent=2, sort_keys=True), encoding="utf-8")
+    """Write deterministic compact program-year chunks below the GitHub file limit."""
+    if path.suffix.lower() == ".json":
+        raise ValueError("save_manifest expects the manifest directory, not the legacy file path")
+
+    path.mkdir(parents=True, exist_ok=True)
+    metadata = {key: value for key, value in data.items() if key != "records"}
+    metadata["generated_at"] = datetime.now(timezone.utc).isoformat()
+    records = data.get("records", {})
+    if not isinstance(records, dict):
+        raise ValueError("Manifest records must be a mapping")
+
+    partitions = _partition_manifest_records(records, metadata)
+    output: dict[Path, bytes] = {}
+    for bucket, parts in partitions.items():
+        for index, chunk_records in enumerate(parts, start=1):
+            suffix = f"-part-{index:03d}" if len(parts) > 1 else ""
+            chunk_path = path / f"{bucket}{suffix}.json"
+            payload = _manifest_chunk_payload(metadata, chunk_records)
+            content = json.dumps(
+                payload,
+                ensure_ascii=False,
+                separators=(",", ":"),
+                sort_keys=True,
+            ).encode("utf-8")
+            if len(content) > _MANIFEST_CHUNK_MAX_BYTES:
+                raise ValueError(f"Manifest chunk exceeds size limit: {chunk_path}")
+            output[chunk_path] = content
+
+    temporary_paths: list[Path] = []
+    try:
+        for target, content in output.items():
+            temporary = target.with_name(f".{target.name}.tmp")
+            temporary.write_bytes(content)
+            temporary_paths.append(temporary)
+        for temporary, target in zip(temporary_paths, output):
+            temporary.replace(target)
+    finally:
+        for temporary in temporary_paths:
+            if temporary.exists():
+                temporary.unlink()
+
+    for old_chunk in path.glob("*.json"):
+        if old_chunk not in output:
+            old_chunk.unlink()
 
 
 def entry_to_dict(entry: RemoteEntry) -> dict:

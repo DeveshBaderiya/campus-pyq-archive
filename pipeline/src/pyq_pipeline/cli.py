@@ -89,7 +89,7 @@ def cmd_probe(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_check_ftp(args: argparse.Namespace, config: PipelineConfig) -> int:
-    manifest = load_manifest(config.manifest_path)
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
     records = manifest.get("records", {})
     roots = tuple(args.roots) if args.roots else ("/",)
 
@@ -190,7 +190,7 @@ def _parse_roots(args: argparse.Namespace) -> tuple[str, ...]:
 
 
 def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
-    manifest = load_manifest(config.manifest_path)
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
     records = manifest.get("records", {})
     roots = _parse_roots(args)
     partition = (args.shard_index, args.shard_count) if args.limit == 0 and args.shard_count > 1 else None
@@ -295,7 +295,7 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
-    manifest = load_manifest(config.manifest_path)
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
     records = manifest.setdefault("records", {})
     texts_by_program: dict[str, dict[str, list[str]]] = {}
 
@@ -310,7 +310,7 @@ def cmd_merge_shards(args: argparse.Namespace, config: PipelineConfig) -> int:
         for prog_slug, pmap in payload.get("texts_by_program", {}).items():
             texts_by_program.setdefault(prog_slug, {}).update(pmap)
 
-    save_manifest(config.manifest_path, manifest)
+    save_manifest(config.manifest_dir, manifest)
     if texts_by_program:
         save_text_cache_by_program(config, texts_by_program)
     print(f"Merged manifest total records: {len(records)}; skipped failed records: {skipped_errors}")
@@ -328,9 +328,9 @@ def cmd_ingest_syllabi(args: argparse.Namespace, config: PipelineConfig) -> int:
 
 
 def cmd_build_web(args: argparse.Namespace, config: PipelineConfig) -> int:
-    manifest = load_manifest(config.manifest_path)
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
     text_cache = load_text_cache(config)
-    # Inject cached page_texts into transient copy for build_web_bundle without mutating manifest.json
+    # Inject cached page_texts into transient copy without mutating manifest chunks.
     transient_records: dict[str, dict] = {}
     for ftp_path, rec in manifest.get("records", {}).items():
         if "metadata" not in rec:
@@ -377,7 +377,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_sync.add_argument("--roots", nargs="*", default=None)
     p_sync.add_argument("--roots-raw", default=None, help="FTP root path or quoted shell-style list of roots")
 
-    p_merge = sub.add_parser("merge-shards", help="Merge shard outputs into state/manifest.json")
+    p_merge = sub.add_parser("merge-shards", help="Merge shard outputs into state/manifest/")
     p_merge.add_argument("--shards-dir", default="state/shards")
 
     p_syl = sub.add_parser("ingest-syllabi", help="Parse all raw syllabus files into syllabi/parsed/")

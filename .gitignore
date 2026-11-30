@@ -18,3 +18,6 @@ worker/.wrangler/
 shards/
 *.part
 .DS_Store
+
+# Local legacy copy retained during manifest migration
+state/manifest.json

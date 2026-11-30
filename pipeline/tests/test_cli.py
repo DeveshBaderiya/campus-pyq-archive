@@ -3,6 +3,7 @@ import json
 
 from pyq_pipeline.cli import _parse_roots, cmd_merge_shards
 from pyq_pipeline.config import PipelineConfig
+from pyq_pipeline.ftp_crawler import load_manifest
 
 
 def test_parse_roots_accepts_unquoted_path_with_spaces():
@@ -40,7 +41,7 @@ def test_merge_shards_skips_failed_records(tmp_path, capsys):
 
     assert cmd_merge_shards(args, config) == 0
 
-    manifest = json.loads(config.manifest_path.read_text(encoding="utf-8"))
+    manifest = load_manifest(config.manifest_dir, config.manifest_path)
     assert set(manifest["records"]) == {"/good.pdf"}
     assert "skipped failed records: 1" in capsys.readouterr().out
     assert (config.state_dir / "texts" / "be.jsonl.gz").exists()
