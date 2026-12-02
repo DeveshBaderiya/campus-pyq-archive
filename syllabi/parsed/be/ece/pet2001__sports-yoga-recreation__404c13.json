@@ -1,0 +1,83 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "PET2001",
+  "course_name": "Sports-Yoga-Recreation",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory: Introduction",
+      "hours": null,
+      "topics": [
+        "Meaning, Definition and Importance of Health & Wellness",
+        "Dimensions of Health and Wellness",
+        "Factors influencing Health and Wellness",
+        "Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types",
+        "Health & Wellness through Physical Activities",
+        "Sports",
+        "Games",
+        "Yoga and Recreation activities",
+        "Causes of Stress & Stress relief through Exercise and Yoga",
+        "Safety in Sports"
+      ],
+      "raw_text": "\u2022 Meaning, Definition and Importance of Health & Wellness \u2022 Dimensions of Health and Wellness \u2022 Factors influencing Health and Wellness \u2022 Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types \u2022 Health & Wellness through Physical Activities, Sports, Games, Yoga and Recreation activities \u2022 Causes of Stress & Stress relief through Exercise and Yoga \u2022 Safety in Sports"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 66",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\u2022 Warm-Up and Cool Down - General & Specific Exercises Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 66 \u2022 Physical Fitness Activities \u2022 Stretching Exercises \u2022 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \u2022 Cardiovascular Exercises \u2022 Assessment of BMI \u2022 Relaxation techniques \u2022 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "ShukshmaVyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: RashtrothannaPrakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u201eScience) Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 67 Scheme and Syllabus",
+        "AY 2023-24) Page 68 III SEMESTER Scheme and Syllabus",
+        "AY 2023-24) Page 69 Syllabus for Semester III, B",
+        "Tech. (Electronics and Communication Engineering"
+      ],
+      "raw_text": "\u2022 ShukshmaVyayam \u2022 Suryanamaskar \u2022 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \u2022 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: RashtrothannaPrakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u201eScience) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 67 Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 68 III SEMESTER Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 69 Syllabus for Semester III, B. Tech. (Electronics and Communication Engineering)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

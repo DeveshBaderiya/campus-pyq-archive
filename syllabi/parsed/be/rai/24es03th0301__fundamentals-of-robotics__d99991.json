@@ -1,0 +1,101 @@
+{
+  "course_slug": "fundamentals-of-robotics",
+  "course_code": "24ES03TH0301",
+  "course_name": "Fundamentals of Robotics",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction",
+      "hours": null,
+      "topics": [
+        "Definition of Robot & Robotics",
+        "History of Robots",
+        "Law of Robotics",
+        "Types of Robot",
+        "Robot Anatomy",
+        "Co- ordinate System",
+        "Work Envelope",
+        "Classification of Robots",
+        "Robots Parts and their Functions",
+        "Specifications of Robot",
+        "Benefits of Robots",
+        "Need for Robots",
+        "Manufacturing applications of Robots",
+        "Nonmanufacturing Applications of Robots",
+        "Future of Robots"
+      ],
+      "raw_text": "Definition of Robot & Robotics, History of Robots, Law of Robotics, Types of Robot, Robot Anatomy, Co- ordinate System, Work Envelope, Classification of Robots, Robots Parts and their Functions, Specifications of Robot, Benefits of Robots, Need for Robots, Manufacturing applications of Robots, Nonmanufacturing Applications of Robots, Future of Robots."
+    },
+    {
+      "unit_number": 2,
+      "title": "End Effectors",
+      "hours": null,
+      "topics": [
+        "Definition and role in robotics",
+        "Overview of robotic manipulators and their components",
+        "Classification of end effectors",
+        "Introduction to Grippers and Tools",
+        "Classification of grippers: Mechanical",
+        "Magnetic",
+        "Vacuum",
+        "adhesive",
+        "Hooks and Scoops",
+        "Expandable bladder type",
+        "drive system for grippers",
+        "Selection and Design Consideration of Grippers"
+      ],
+      "raw_text": "Definition and role in robotics, Overview of robotic manipulators and their components, Classification of end effectors, Introduction to Grippers and Tools, Classification of grippers: Mechanical, Magnetic, Vacuum, adhesive, Hooks and Scoops, Expandable bladder type, drive system for grippers, Selection and Design Consideration of Grippers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Drive systems, Sensors and Robotic vision system",
+      "hours": null,
+      "topics": [
+        "Drive system- hydraulic, pneumatic and electric systems",
+        "Sensors in robot \u2013 Touch sensors",
+        "Tactile sensor",
+        "Proximity and range sensors",
+        "Force sensor",
+        "Light sensors",
+        "Pressure sensors",
+        "Robotic vision system - Low level & High level vision Sensing & Digitizing",
+        "Image processing & analysis",
+        "Segmentation",
+        "Edge detection",
+        "Object description & recognition",
+        "Interpretation",
+        "Applications"
+      ],
+      "raw_text": "Drive system- hydraulic, pneumatic and electric systems; Sensors in robot \u2013 Touch sensors, Tactile sensor, Proximity and range sensors, Force sensor, Light sensors, Pressure sensors; Robotic vision system - Low level & High level vision Sensing & Digitizing, Image processing & analysis, Segmentation, Edge detection, Object description & recognition, Interpretation, Applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Robot Programming",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Methods or robot programming",
+        "Lead-through programming",
+        "Textual or computer like programming",
+        "Off-line programming",
+        "defining a robot program",
+        "Method of defining position in space",
+        "Motion interpolation",
+        "Basic programming commands in work cell control (wait, signal and delay commands",
+        "Branching",
+        "Robot programming languages/textual programming",
+        "First generation languages",
+        "Second generation languages",
+        "Future generation languages",
+        "Structure of robot language",
+        "VAL programming"
+      ],
+      "raw_text": "Introduction, Methods or robot programming, Lead-through programming, Textual or computer like programming, Off-line programming, defining a robot program, Method of defining position in space, Motion interpolation, Basic programming commands in work cell control (wait, signal and delay commands), Branching, Robot programming languages/textual programming, First generation languages, Second generation languages, Future generation languages, Structure of robot language, VAL programming."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

@@ -1,0 +1,84 @@
+{
+  "course_slug": "engineering-mechanics",
+  "course_code": "MET253",
+  "course_name": "Engineering Mechanics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Mechanics covering, Force Systems, Basic concepts, Particle equilibrium",
+      "hours": null,
+      "topics": [
+        "in 2-D & 3-D",
+        "Rigid Body equilibrium",
+        "System of Forces",
+        "Coplanar Concurrent Forces",
+        "Components in Space \u2013 Resultant- Moment of Forces and its Application",
+        "Couples and Resultant of Force System",
+        "Equilibrium of System of Forces",
+        "Free body diagrams",
+        "Equations of Equilibrium of Coplanar Systems and Spatial Systems",
+        "Static Indeterminacy"
+      ],
+      "raw_text": "in 2-D & 3-D; Rigid Body equilibrium; System of Forces, Coplanar Concurrent Forces, Components in Space \u2013 Resultant- Moment of Forces and its Application; Couples and Resultant of Force System, Equilibrium of System of Forces, Free body diagrams, Equations of Equilibrium of Coplanar Systems and Spatial Systems; Static Indeterminacy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Friction covering, Types of friction, Limiting friction, Laws of Friction, Static and Dynamic Friction;",
+      "hours": null,
+      "topics": [
+        "Motion of Bodies, wedge friction"
+      ],
+      "raw_text": "Motion of Bodies, wedge friction."
+    },
+    {
+      "unit_number": 3,
+      "title": "Centroid and Centre of Gravity covering, Centroid of simple figures from first principle, centroid of",
+      "hours": null,
+      "topics": [
+        "composite sections",
+        "Centre of Gravity and its implications",
+        "Area moment of inertia- Definition",
+        "Moment of inertia of plane sections from first principles",
+        "Theorems of moment of inertia",
+        "Moment of inertia of standard sections and composite sections",
+        "Mass moment inertia"
+      ],
+      "raw_text": "composite sections; Centre of Gravity and its implications; Area moment of inertia- Definition, Moment of inertia of plane sections from first principles, Theorems of moment of inertia, Moment of inertia of standard sections and composite sections; Mass moment inertia."
+    },
+    {
+      "unit_number": 4,
+      "title": "Virtual Work and Energy Method- Virtual displacements, principle of virtual work for particle and ideal",
+      "hours": null,
+      "topics": [
+        "system of rigid bodies",
+        "degrees of freedom. 45 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "system of rigid bodies, degrees of freedom. 45 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Review of particle dynamics - Kinetics of Particles - Forces & Acceleration, Work- energy, Impulse- momentum",
+      "hours": null,
+      "topics": [
+        "(linear, angular",
+        "Impact (Direct and oblique"
+      ],
+      "raw_text": "(linear, angular); Impact (Direct and oblique)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Kinetics of Rigid Bodies ; Kinetics of rigid body rotation, Circular motion of rigid",
+      "hours": null,
+      "topics": [
+        "bodies, Kinetics of rolling bodies"
+      ],
+      "raw_text": "bodies, Kinetics of rolling bodies."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

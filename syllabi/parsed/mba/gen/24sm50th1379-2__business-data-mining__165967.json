@@ -1,0 +1,82 @@
+{
+  "course_slug": "business-data-mining",
+  "course_code": "24SM50TH1379-2",
+  "course_name": "Business Data Mining",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Mining and Preprocessing: Overview of data mining and its",
+      "hours": null,
+      "topics": [
+        "significance",
+        "Data mining vs. traditional data analysis",
+        "Data preprocessing: Handling missing values",
+        "normalization",
+        "feature selection",
+        "and transformation"
+      ],
+      "raw_text": "significance, Data mining vs. traditional data analysis, Data preprocessing: Handling missing values, normalization, feature selection, and transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Basket Analysis and Association Rule Mining: Market Basket Analysis",
+      "hours": null,
+      "topics": [
+        "Concepts",
+        "applications",
+        "and real-world examples",
+        "Co-occurrence and measurement techniques (Fit, Profit, Lift",
+        "Limitations of Market Basket Analysis",
+        "Advanced Association Rules: Apriori algorithm",
+        "FP-Growth",
+        "Eclat algorithm"
+      ],
+      "raw_text": "Concepts, applications, and real-world examples, Co-occurrence and measurement techniques (Fit, Profit, Lift), Limitations of Market Basket Analysis, Advanced Association Rules: Apriori algorithm, FP-Growth, Eclat algorithm"
+    },
+    {
+      "unit_number": 3,
+      "title": "Supervised Learning and Decision-Making Techniques: Decision Trees (ID3,",
+      "hours": null,
+      "topics": [
+        "C4.5, CART",
+        "Random Forest and Gradient Boosting for classification tasks",
+        "Covering Rule Algorithms and their applications",
+        "Choosing the right data mining technique based on business problems",
+        "Introduction to Explainable AI (XAI) in decision trees"
+      ],
+      "raw_text": "C4.5, CART), Random Forest and Gradient Boosting for classification tasks, Covering Rule Algorithms and their applications, Choosing the right data mining technique based on business problems, Introduction to Explainable AI (XAI) in decision trees"
+    },
+    {
+      "unit_number": 4,
+      "title": "Clustering and Unsupervised Learning: Basics of clustering and its applications in",
+      "hours": null,
+      "topics": [
+        "real-world scenarios",
+        "K-Means Clustering",
+        "Hierarchical Clustering",
+        "and DBSCAN",
+        "Density- based clustering and Spectral Clustering techniques",
+        "Evaluation metrics for clustering models"
+      ],
+      "raw_text": "real-world scenarios, K-Means Clustering, Hierarchical Clustering, and DBSCAN, Density- based clustering and Spectral Clustering techniques, Evaluation metrics for clustering models"
+    },
+    {
+      "unit_number": 5,
+      "title": "Model validation techniques: Cross-validation, Bootstrap sampling, Comparing",
+      "hours": null,
+      "topics": [
+        "supervised learning models using AUC-ROC",
+        "F1-score",
+        "and precision-recall",
+        "Evaluating supervised models with numeric output",
+        "Attribute evaluation for mixed data types"
+      ],
+      "raw_text": "supervised learning models using AUC-ROC, F1-score, and precision-recall, Evaluating supervised models with numeric output, Attribute evaluation for mixed data types"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

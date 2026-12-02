@@ -1,0 +1,50 @@
+{
+  "course_slug": "marketing-lab",
+  "course_code": "24SM50PR1278-1",
+  "course_name": "Marketing Lab",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Experiments based on: Segmentation, targeting & positioning, brand management, brand equity,",
+      "hours": null,
+      "topics": [
+        "product strategies, pricing strategies & programs, packaging-based experiment",
+        "Exercises related to Cluster analysis",
+        "using classification trees for segmentation",
+        "forecasting new product sales",
+        "Estimating demand curves",
+        "price bundling",
+        "nonlinear pricing",
+        "price skimming and sales",
+        "revenue management",
+        "forecasting using simple linear regression and correlation",
+        "using multiple regression to forecast sales",
+        "special event forecasting",
+        "forecasting methods"
+      ],
+      "raw_text": "product strategies, pricing strategies & programs, packaging-based experiment. Exercises related to Cluster analysis, using classification trees for segmentation, forecasting new product sales. Estimating demand curves, price bundling, nonlinear pricing, price skimming and sales, revenue management, forecasting using simple linear regression and correlation, using multiple regression to forecast sales, special event forecasting, forecasting methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "Experiments based on: Catchment analysis, marketing channel, integrated marketing",
+      "hours": null,
+      "topics": [
+        "communication",
+        "analysing sales trend",
+        "new product development",
+        "marketing campaign experiment",
+        "Exercises related to Measuring the Effectiveness of advertising",
+        "media selection models",
+        "online advertising",
+        "marketing research tools",
+        "internet and social media marketing"
+      ],
+      "raw_text": "communication, analysing sales trend, new product development, marketing campaign experiment. Exercises related to Measuring the Effectiveness of advertising, media selection models, online advertising, marketing research tools, internet and social media marketing."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

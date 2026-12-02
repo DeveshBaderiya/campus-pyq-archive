@@ -1,0 +1,81 @@
+{
+  "course_slug": "engineering-mathematics",
+  "course_code": "MAT255",
+  "course_name": "Engineering Mathematics",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Complex Variable \u2013 Differentiation: (8 lectures)",
+      "hours": null,
+      "topics": [
+        "Differentiation",
+        "Cauchy-Riemann equations",
+        "analytic functions",
+        "harmonic functions",
+        "finding harmonic conjugate",
+        "elementary analytic functions (exponential, trigonometric, logarithm) and their properties",
+        "Conformal mappings, Mobius transformations and their properties"
+      ],
+      "raw_text": "Differentiation, Cauchy-Riemann equations, analytic functions, harmonic functions, finding harmonic conjugate; elementary analytic functions (exponential, trigonometric, logarithm) and their properties; Conformal mappings, Mobius transformations and their properties."
+    },
+    {
+      "unit_number": 2,
+      "title": "Complex Variable \u2013 Integration: (9 lectures)",
+      "hours": null,
+      "topics": [
+        "Contour integrals",
+        "Cauchy-Goursat theorem (without proof",
+        "Cauchy Integral formula (without proof",
+        "Liouville\u201fs theorem and Maximum-Modulus theorem (without proof",
+        "Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series",
+        "Residues",
+        "Cauchy Residue theorem (without proof",
+        "Evaluation of definite integral involving sine and cosine",
+        "Evaluation of certain improper integrals using the Bromwich contour"
+      ],
+      "raw_text": "Contour integrals, Cauchy-Goursat theorem (without proof), Cauchy Integral formula (without proof), Liouville\u201fs theorem and Maximum-Modulus theorem (without proof); Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series; Residues, Cauchy Residue theorem (without proof), Evaluation of definite integral involving sine and cosine, Evaluation of certain improper integrals using the Bromwich contour."
+    },
+    {
+      "unit_number": 3,
+      "title": "Partial Differential equations: (8 lectures)",
+      "hours": null,
+      "topics": [
+        "Partial differential equation of first order first degree i.e",
+        "Lagrange\u201fs form",
+        "Linear homogeneous PDE of nth order with constant coefficient",
+        "method of separation of variables",
+        "Applications of partial differential equations"
+      ],
+      "raw_text": "Partial differential equation of first order first degree i.e. Lagrange\u201fs form. Linear homogeneous PDE of nth order with constant coefficient, method of separation of variables, Applications of partial differential equations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Laplace Transform:(10 lectures)",
+      "hours": null,
+      "topics": [
+        "Laplace transforms and their properties",
+        "Application of Laplace Transform to solve differential equations. 57",
+        "P a g e"
+      ],
+      "raw_text": "Laplace transforms and their properties, Application of Laplace Transform to solve differential equations. 57 | P a g e"
+    },
+    {
+      "unit_number": 5,
+      "title": "Z-Transform(9 lectures)",
+      "hours": null,
+      "topics": [
+        "Formation and solution of difference equations",
+        "definition and properties of Z- Transform",
+        "its inversion",
+        "relation with Laplace transform",
+        "application of Z-transform to solve difference equations with constant coefficient"
+      ],
+      "raw_text": "Formation and solution of difference equations, definition and properties of Z- Transform, its inversion, relation with Laplace transform, application of Z-transform to solve difference equations with constant coefficient."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

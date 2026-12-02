@@ -1,0 +1,77 @@
+{
+  "course_slug": "24sm50th1378-9",
+  "course_code": "24SM50TH1378-9",
+  "course_name": "24SM50TH1378-9",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Diversity, Equity, and Inclusion - Understanding Diversities",
+      "hours": null,
+      "topics": [
+        "Linguistic",
+        "Socio-Cultural",
+        "Economic",
+        "Gender and Disability",
+        "Concept of Social Exclusion and Inclusion"
+      ],
+      "raw_text": "Linguistic, Socio-Cultural, Economic, Gender and Disability, Concept of Social Exclusion and Inclusion."
+    },
+    {
+      "unit_number": 2,
+      "title": "Constitutional Provisions, Acts and Policies: From Exclusion to Inclusion: A",
+      "hours": null,
+      "topics": [
+        "Historic Perspective",
+        "Models of Disability Diversity and Inclusion in Education",
+        "Constitutional Provisions",
+        "Policies",
+        "Programmes and Acts"
+      ],
+      "raw_text": "Historic Perspective, Models of Disability Diversity and Inclusion in Education, Constitutional Provisions, Policies, Programmes and Acts"
+    },
+    {
+      "unit_number": 3,
+      "title": "Diversity at work place: Meaning of Workplace Diversity, Benefits of Workplace",
+      "hours": null,
+      "topics": [
+        "Diversity",
+        "Benefits of Diverse Workforce to the Employees",
+        "Challenges of Diversity in the Workplace Gender Issues",
+        "Gender Differences ,Gender Stereotype ,Sexual Harassment",
+        "Sexual Harassment Behavior ,Steps to Prevent Sexual Harassment",
+        "Laws Against Sexual Harassment"
+      ],
+      "raw_text": "Diversity, Benefits of Diverse Workforce to the Employees, Challenges of Diversity in the Workplace Gender Issues , Gender Differences ,Gender Stereotype ,Sexual Harassment, Sexual Harassment Behavior ,Steps to Prevent Sexual Harassment , Laws Against Sexual Harassment"
+    },
+    {
+      "unit_number": 4,
+      "title": "Culture and Diversity in organization: Culture and Diversity, Ideologies About",
+      "hours": null,
+      "topics": [
+        "Diversity",
+        "Ethnocentrism",
+        "Work Specialization and Organisation Level as Workforce Diversity Level",
+        "A Theoretical Model for the Structure of Diversity"
+      ],
+      "raw_text": "Diversity, Ethnocentrism, Work Specialization and Organisation Level as Workforce Diversity Level, A Theoretical Model for the Structure of Diversity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Human Resource Systems to Manage Diversity: Defining the Significant Concepts",
+      "hours": null,
+      "topics": [
+        "of the Model",
+        "Diversity",
+        "Power and Mentorship in Organisation",
+        "Diversity and Power",
+        "Human Resource Systems to Manage Diversity"
+      ],
+      "raw_text": "of the Model , Diversity, Power and Mentorship in Organisation , Diversity and Power , Human Resource Systems to Manage Diversity"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

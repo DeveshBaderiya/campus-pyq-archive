@@ -1,0 +1,90 @@
+{
+  "course_slug": "fundamentals-of-public-cloud-platform",
+  "course_code": "25CS01TP0602-01",
+  "course_name": "Fundamentals of Public Cloud Platform",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Computing & Public Cloud Models",
+      "hours": null,
+      "topics": [
+        "Basics of Cloud Computing \u2013 Characteristics & Benefits - Cloud Deployment Models: Public",
+        "Private",
+        "Hybrid - Cloud Service Models: IaaS",
+        "PaaS",
+        "SaaS - Introduction to Public Cloud Providers: AWS",
+        "Azure",
+        "GCP - Cloud Terminologies & Use Cases - Overview of Global Infrastructure (Regions, Zones"
+      ],
+      "raw_text": "- Basics of Cloud Computing \u2013 Characteristics & Benefits - Cloud Deployment Models: Public, Private, Hybrid - Cloud Service Models: IaaS, PaaS, SaaS - Introduction to Public Cloud Providers: AWS, Azure, GCP - Cloud Terminologies & Use Cases - Overview of Global Infrastructure (Regions, Zones)"
+    },
+    {
+      "unit_number": 2,
+      "title": "AWS Core Services and Architecture",
+      "hours": null,
+      "topics": [
+        "AWS Management Console and CLI - EC2",
+        "RDS",
+        "Lambda",
+        "IAM",
+        "VPC",
+        "CloudWatch - Elastic Load Balancing and Auto Scaling - Hands-on: Launch EC2 instance",
+        "attach EBS",
+        "store data in S3 - AWS Shared Responsibility Model - Basics of Billing and AWS Free Tier"
+      ],
+      "raw_text": "- AWS Management Console and CLI - EC2, S3, RDS, Lambda, IAM, VPC, CloudWatch - Elastic Load Balancing and Auto Scaling - Hands-on: Launch EC2 instance, attach EBS, store data in S3 - AWS Shared Responsibility Model - Basics of Billing and AWS Free Tier"
+    },
+    {
+      "unit_number": 3,
+      "title": "Microsoft Azure Fundamentals",
+      "hours": null,
+      "topics": [
+        "Azure Portal",
+        "Azure CLI",
+        "Azure Resource Manager (ARM) - Core Azure Services: Virtual Machines",
+        "Blob Storage",
+        "Azure SQL",
+        "Azure Functions - Azure Networking: VNets",
+        "NSG",
+        "Load Balancer - Role-Based Access Control (RBAC) - Hands-on: Deploy VM and Web App using Azure Portal - Azure Pricing Calculator and TCO Estimator"
+      ],
+      "raw_text": "- Azure Portal, Azure CLI, Azure Resource Manager (ARM) - Core Azure Services: Virtual Machines, Blob Storage, Azure SQL, Azure Functions - Azure Networking: VNets, NSG, Load Balancer - Role-Based Access Control (RBAC) - Hands-on: Deploy VM and Web App using Azure Portal - Azure Pricing Calculator and TCO Estimator"
+    },
+    {
+      "unit_number": 4,
+      "title": "Google Cloud Platform (GCP) Essentials",
+      "hours": null,
+      "topics": [
+        "GCP Console",
+        "Cloud Shell",
+        "and gcloud CLI - Core GCP Services: Compute Engine",
+        "Cloud Storage",
+        "BigQuery",
+        "Cloud Functions - Identity and Access Management (IAM) in GCP - Virtual Private Cloud (VPC) in GCP - Hands-on: Create VM and Cloud Bucket in GCP - Overview of GCP billing and quotas"
+      ],
+      "raw_text": "- GCP Console, Cloud Shell, and gcloud CLI - Core GCP Services: Compute Engine, Cloud Storage, BigQuery, Cloud Functions - Identity and Access Management (IAM) in GCP - Virtual Private Cloud (VPC) in GCP - Hands-on: Create VM and Cloud Bucket in GCP - Overview of GCP billing and quotas"
+    },
+    {
+      "unit_number": 5,
+      "title": "Multi-Cloud Strategies & Industry Applications",
+      "hours": null,
+      "topics": [
+        "Cloud Migration Basics - Multi-Cloud Architecture & Vendor Lock-in Issues - Monitoring",
+        "Security",
+        "and Compliance in the Cloud - Real-world Case Studies: Multi-cloud in E-Commerce",
+        "Banking",
+        "EdTech - Cloud Cost Optimization Techniques - Industry-recognized certifications: AWS Cloud Practitioner",
+        "Azure Fundamentals (AZ-900",
+        "GCP ACE Suggested Lab Activities - Setting up cloud accounts (AWS, Azure, GCP) - VM creation",
+        "object storage",
+        "networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions"
+      ],
+      "raw_text": "- Cloud Migration Basics - Multi-Cloud Architecture & Vendor Lock-in Issues - Monitoring, Security, and Compliance in the Cloud - Real-world Case Studies: Multi-cloud in E-Commerce, Banking, EdTech - Cloud Cost Optimization Techniques - Industry-recognized certifications: AWS Cloud Practitioner, Azure Fundamentals (AZ-900), GCP ACE Suggested Lab Activities - Setting up cloud accounts (AWS, Azure, GCP) - VM creation, object storage, networking on all three platforms - Role management and permissions demo - Cost estimation tasks using pricing calculators - Simple serverless app deployment (Lambda/Azure Functions/Cloud Functions)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

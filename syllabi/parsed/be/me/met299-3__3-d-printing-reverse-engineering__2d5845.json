@@ -1,0 +1,98 @@
+{
+  "course_slug": "3-d-printing-reverse-engineering",
+  "course_code": "MET299-3",
+  "course_name": "3-D Printing & Reverse Engineering",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Geometric Modelling",
+      "hours": null,
+      "topics": [
+        "Disruptions in Engineering",
+        "Intro to component Design",
+        "Basic steps in Design thinking",
+        "Product Life cycle management",
+        "Catia GUI",
+        "Geometric/solid modelling",
+        "features sketch and pad"
+      ],
+      "raw_text": "Disruptions in Engineering, Intro to component Design, Basic steps in Design thinking, Product Life cycle management, Catia GUI, Geometric/solid modelling, features sketch and pad"
+    },
+    {
+      "unit_number": 2,
+      "title": "FDM 3-D Printing",
+      "hours": null,
+      "topics": [
+        "Introduction to 3D Printing Technology",
+        "Construction and Working principles of FDM",
+        "SLA printing",
+        "Ultimaker FFF-3-D printing",
+        "3-D Printing Tolerances",
+        "3-D Printing materials PLA",
+        "ABS",
+        "TPU",
+        "Wood",
+        "and their characteristics",
+        "applications"
+      ],
+      "raw_text": "Introduction to 3D Printing Technology, Construction and Working principles of FDM, SLA printing, Ultimaker FFF-3-D printing, 3-D Printing Tolerances, 3-D Printing materials PLA, ABS, TPU, Wood, and their characteristics, applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Slicing for G-Code files",
+      "hours": null,
+      "topics": [
+        "Facet generation and File types Obj",
+        "Stl",
+        "Prtetc",
+        "Slicing software",
+        "Cura",
+        "Part orientations and Slicing considerations",
+        "Slicing parameter settings",
+        "G-Code generation",
+        "Time and material estimation",
+        "animation of 3-D printing"
+      ],
+      "raw_text": "Facet generation and File types Obj, Stl, Prtetc, Slicing software, Cura, Part orientations and Slicing considerations, Slicing parameter settings, G-Code generation, Time and material estimation, animation of 3-D printing"
+    },
+    {
+      "unit_number": 4,
+      "title": "3-D Printing",
+      "hours": null,
+      "topics": [
+        "Bed levelling",
+        "bed temperature monitoring& supervision during printing",
+        "changing printing parameters during printing",
+        "removing the part",
+        "post-processing",
+        "nozzle blocking issues and probable solutions"
+      ],
+      "raw_text": "Bed levelling, bed temperature monitoring& supervision during printing, changing printing parameters during printing, removing the part, post-processing, nozzle blocking issues and probable solutions"
+    },
+    {
+      "unit_number": 5,
+      "title": "3-D Scanning for reverse engineering",
+      "hours": null,
+      "topics": [
+        "Introduction to Reverse Engineering",
+        "Geometry Acquisition Hardware & Software",
+        "3D Scanner and Data ProcessingInspection Software",
+        "Hands-on on Reverse Engineering Software,live Scan technology EinScan- 3D Scanner",
+        "real-time data capture with 3D scanner",
+        "Scanning / Inspection software",
+        "EinScan- 3D",
+        "3D Scanning (Laser and White / Blue Light",
+        "Scanned Data to 3D Model",
+        "clean up tools",
+        "Convert raw 3D scan data into high quality models",
+        "3D Inspection & Drag and drop Report generation"
+      ],
+      "raw_text": "Introduction to Reverse Engineering, Geometry Acquisition Hardware & Software, 3D Scanner and Data ProcessingInspection Software, Hands-on on Reverse Engineering Software,live Scan technology EinScan- 3D Scanner, real-time data capture with 3D scanner, Scanning / Inspection software. EinScan- 3D, 3D Scanning (Laser and White / Blue Light), Scanned Data to 3D Model, clean up tools, Convert raw 3D scan data into high quality models, 3D Inspection & Drag and drop Report generation"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

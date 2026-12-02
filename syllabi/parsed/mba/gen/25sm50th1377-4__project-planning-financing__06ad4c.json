@@ -1,0 +1,65 @@
+{
+  "course_slug": "project-planning-financing",
+  "course_code": "25SM50TH1377-4",
+  "course_name": "Project Planning & Financing",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Project Management: Planning: Generation & Screening of project",
+      "hours": null,
+      "topics": [
+        "ideas, Market & Demand Analysis, Technical Analysis, Financial estimates & projections"
+      ],
+      "raw_text": "ideas, Market & Demand Analysis, Technical Analysis, Financial estimates & projections."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sources of Finance: Bank Finance \u2013 Term Loan, CC Limit, OD Limit, Loan against",
+      "hours": null,
+      "topics": [
+        "pledge",
+        "Unsecured Loan",
+        "Venture Capital Funding",
+        "Crowd Funding",
+        "Debentures",
+        "Equity Shares",
+        "PE Funding"
+      ],
+      "raw_text": "pledge, Unsecured Loan, Venture Capital Funding, Crowd Funding, Debentures, Equity Shares, PE Funding."
+    },
+    {
+      "unit_number": 3,
+      "title": "Evaluating the Project: Nature and significance, techniques of evaluation \u2013Pay",
+      "hours": null,
+      "topics": [
+        "Back Method, Accounting rate of return, Net Present Value and profitability index"
+      ],
+      "raw_text": "Back Method, Accounting rate of return, Net Present Value and profitability index."
+    },
+    {
+      "unit_number": 4,
+      "title": "Analysis of Risk: Risks attached to the project (A review of project risks",
+      "hours": null,
+      "topics": [
+        "identification, allocation, and management"
+      ],
+      "raw_text": "identification, allocation, and management)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Report and Business Plan: Preparation of Project Financing Report \u2013",
+      "hours": null,
+      "topics": [
+        "Components of Report, Appraisal of term loans by Financial Institutions",
+        "Business Plan: Preparation of Business Plan \u2013 Feasibility studies",
+        "Appraisal of Business Plan by Venture capital and PE Funds"
+      ],
+      "raw_text": "Components of Report, Appraisal of term loans by Financial Institutions. Business Plan: Preparation of Business Plan \u2013 Feasibility studies, Appraisal of Business Plan by Venture capital and PE Funds."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

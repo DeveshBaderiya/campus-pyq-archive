@@ -1,0 +1,104 @@
+{
+  "course_slug": "electrical-technology",
+  "course_code": "24EE07TH0201",
+  "course_name": "Electrical Technology",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Magnetic Circuits",
+      "hours": 5,
+      "topics": [
+        "Magnetic circuits: Basic terminologies of magnetic circuits",
+        "Analogy between magnetic and Electric circuits",
+        "Kirchoff\u2019s Laws for magnetic circuits",
+        "Types of magnetic circuits (series and parallel",
+        "B-H characteristics",
+        "leakage flux and fringing"
+      ],
+      "raw_text": "Magnetic circuits: Basic terminologies of magnetic circuits, Analogy between magnetic and Electric circuits, Kirchoff\u2019s Laws for magnetic circuits, Types of magnetic circuits (series and parallel), B-H characteristics, leakage flux and fringing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Performance and Analysis of Single phase Transformer",
+      "hours": 10,
+      "topics": [
+        "Review of basic concept of single-phase transformer",
+        "phasor diagram",
+        "percentage resistance",
+        "reactance and impedance",
+        "All day efficiency ,polarity test",
+        "back-to-back test",
+        "Auto-transformer: Construction",
+        "comparison with two winding transformers",
+        "VA conducted magnetically and electrically",
+        "Accessories of oil immersed transformer (numerical excluded",
+        "introduction to dry type transformer",
+        "methods of cooling"
+      ],
+      "raw_text": "Review of basic concept of single-phase transformer, phasor diagram, percentage resistance, reactance and impedance, All day efficiency ,polarity test, back-to-back test. Auto-transformer: Construction, comparison with two winding transformers, VA conducted magnetically and electrically. Accessories of oil immersed transformer (numerical excluded), introduction to dry type transformer, methods of cooling."
+    },
+    {
+      "unit_number": 3,
+      "title": "DC Machines",
+      "hours": 10,
+      "topics": [
+        "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series",
+        "Induced EMF equation",
+        "Characteristics of DC motors",
+        "speed control of DC motors",
+        "Losses & Efficiency",
+        "Application of DC motor"
+      ],
+      "raw_text": "Basic principle & operation of DC generators and DC motors (separately excited, shunt and series), Induced EMF equation, Characteristics of DC motors, speed control of DC motors, Losses & Efficiency, Application of DC motor."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wiring and Electrical Installations",
+      "hours": 5,
+      "topics": [
+        "Introduction of wiring",
+        "selection of wiring",
+        "types of wiring",
+        "I.E. (Indian Electricity) rules of domestic wiring",
+        "testing and installation of domestic wiring",
+        "Earthing formats for electrical connections Components of LT Switchgear: Switch Fuse Unit (SFU",
+        "MCB",
+        "ELCB",
+        "MCCB",
+        "RCCB and Earthling"
+      ],
+      "raw_text": "Introduction of wiring, selection of wiring, types of wiring, I.E. (Indian Electricity) rules of domestic wiring, testing and installation of domestic wiring, Earthing formats for electrical connections Components of LT Switchgear: Switch Fuse Unit (SFU), MCB, ELCB, MCCB, RCCB and Earthling. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Illumination",
+      "hours": 4,
+      "topics": [
+        "Types of lamps",
+        "illumination schemes for domestic",
+        "industrial and commercial premises",
+        "lumens required for different categories"
+      ],
+      "raw_text": "Types of lamps, illumination schemes for domestic, industrial and commercial premises, lumens required for different categories."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Power System",
+      "hours": 4,
+      "topics": [
+        "Sources of Electrical Energy",
+        "Block schematic of Hydro-electric",
+        "Thermal",
+        "Nuclear Wind and Solar Power Plant with their advantages and disadvantages",
+        "Single line diagram for generation",
+        "transmission and distribution through different voltage levels"
+      ],
+      "raw_text": "Sources of Electrical Energy, Block schematic of Hydro-electric, Thermal, Nuclear Wind and Solar Power Plant with their advantages and disadvantages. Single line diagram for generation, transmission and distribution through different voltage levels."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

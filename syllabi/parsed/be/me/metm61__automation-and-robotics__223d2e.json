@@ -1,0 +1,113 @@
+{
+  "course_slug": "automation-and-robotics",
+  "course_code": "METM61",
+  "course_name": "Automation and Robotics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamental of Automation",
+      "hours": null,
+      "topics": [
+        "Fundamental concepts of Industrial automation and reasons for automating",
+        "Types of production and automation",
+        "automation strategies",
+        "Automated Flow Lines - Methods of workpart transport",
+        "Transfer mechanisms",
+        "Part feeding devices",
+        "Analysis of flow lines with storage buffers",
+        "Line balancing methods"
+      ],
+      "raw_text": "Fundamental concepts of Industrial automation and reasons for automating. Types of production and automation, automation strategies, Automated Flow Lines - Methods of workpart transport, Transfer mechanisms, Part feeding devices, Analysis of flow lines with storage buffers, Line balancing methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "Automated Material Handling",
+      "hours": null,
+      "topics": [
+        "Automated material handling & storage - cob\\nveyor systems",
+        "Automated Guided Vehicle Systems",
+        "Types",
+        "Vehicle guidance & Routing",
+        "Analysis of AGVS systems",
+        "AGVS applications",
+        "Automated storage & retrieval system",
+        "Carousel storage system"
+      ],
+      "raw_text": "Automated material handling & storage - cob\\nveyor systems, Automated Guided Vehicle Systems, Types, Vehicle guidance & Routing, Analysis of AGVS systems, AGVS applications, Automated storage & retrieval system, Carousel storage system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Computer Numerical Control",
+      "hours": null,
+      "topics": [
+        "Numerical control production systems - NC basic concepts",
+        "Machine control unit and other components",
+        "DNC and CNC",
+        "Types and classifications of CNC systems",
+        "CNC part programming",
+        "Automated inspection and its types",
+        "Coordinate measuring machine",
+        "Industry 4.0. 246 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Numerical control production systems - NC basic concepts, Machine control unit and other components, DNC and CNC, Types and classifications of CNC systems, CNC part programming. Automated inspection and its types, Coordinate measuring machine, Industry 4.0. 246 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Robotics",
+      "hours": null,
+      "topics": [
+        "Evolution of Robots and Robotics",
+        "Law of Robotics",
+        "Progressive advancement in robots",
+        "Robot Anatomy",
+        "Classification of robots",
+        "Coordinate frame",
+        "mapping and transformation"
+      ],
+      "raw_text": "Evolution of Robots and Robotics, Law of Robotics, Progressive advancement in robots, Robot Anatomy, Classification of robots, Coordinate frame, mapping and transformation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Directand Inverse Kinematics",
+      "hours": null,
+      "topics": [
+        "Mechanical structure and notations",
+        "description of link and joints",
+        "kinematic modeling if the manipulator",
+        "Denavit - Hartenberg notation",
+        "manipulator transformation matrix",
+        "solvability of inverse kinematic model",
+        "solution techniques",
+        "direct and inverse kinematic solution by MATLAB or any analytical tools",
+        "Introduction to dynamic modeling"
+      ],
+      "raw_text": "Mechanical structure and notations, description of link and joints, kinematic modeling if the manipulator, Denavit - Hartenberg notation, manipulator transformation matrix, solvability of inverse kinematic model, solution techniques, direct and inverse kinematic solution by MATLAB or any analytical tools, Introduction to dynamic modeling."
+    },
+    {
+      "unit_number": 6,
+      "title": "Robotic sensors, actuators and applications",
+      "hours": null,
+      "topics": [
+        "Path and Trajectory planning",
+        "meaning of sensing",
+        "various sensors and actuators in robotics",
+        "industrial applications of robots i.e. material handling",
+        "processing",
+        "assembly",
+        "inspection",
+        "etc",
+        "Mobile robots",
+        "In - pipe robot for cleaning and inspection",
+        "underwater robot",
+        "recent in robotic technology"
+      ],
+      "raw_text": "Path and Trajectory planning, meaning of sensing, various sensors and actuators in robotics, industrial applications of robots i.e. material handling, processing, assembly, inspection, etc. Mobile robots, In - pipe robot for cleaning and inspection, underwater robot, recent in robotic technology."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

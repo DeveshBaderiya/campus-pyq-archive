@@ -1,0 +1,98 @@
+{
+  "course_slug": "deep-learning",
+  "course_code": "CCT6006",
+  "course_name": "Deep Learning",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic of Deep Learning",
+      "hours": null,
+      "topics": [
+        "History of Deep Learning",
+        "McCulloch Pitts Neuron",
+        "Thresholding Logic",
+        "Perceptrons",
+        "Perceptron Learning Algorithm and Convergence",
+        "Multilayer Perceptrons (MLPs",
+        "Representation Power of MLPs",
+        "Sigmoid Neurons",
+        "Feed forward Neural Networks"
+      ],
+      "raw_text": "History of Deep Learning, McCulloch Pitts Neuron, Thresholding Logic, Perceptrons, Perceptron Learning Algorithm and Convergence, Multilayer Perceptrons (MLPs), Representation Power of MLPs, Sigmoid Neurons, Feed forward Neural Networks"
+    },
+    {
+      "unit_number": 2,
+      "title": "Training of feedforward Neural Network",
+      "hours": null,
+      "topics": [
+        "Representation Power of Feed forward Neural Networks",
+        "Training of feed forward neural network",
+        "Gradient Descent",
+        "Gradient Descent (GD",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam"
+      ],
+      "raw_text": "Representation Power of Feed forward Neural Networks, Training of feed forward neural network, Gradient Descent, Gradient Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam"
+    },
+    {
+      "unit_number": 3,
+      "title": "Regularization",
+      "hours": null,
+      "topics": [
+        "Activation Function and Initialization Methods: Sigmoid",
+        "Tanh",
+        "Relu",
+        "Xavier and He initialization",
+        "Regularization: Bias and variance",
+        "Overfitting",
+        "L1 and L2 regualarization",
+        "Batch Normalization",
+        "Dropout",
+        "PCA"
+      ],
+      "raw_text": "Activation Function and Initialization Methods: Sigmoid, Tanh, Relu, Xavier and He initialization, Regularization: Bias and variance, Overfitting, L1 and L2 regualarization, Batch Normalization, Dropout, PCA"
+    },
+    {
+      "unit_number": 4,
+      "title": "Convolution Neural Network (CNN)",
+      "hours": null,
+      "topics": [
+        "Convolutional Neural Networks",
+        "1D convolution network",
+        "2D convolution network Visualizing Convolutional Neural Networks",
+        "Guided Backpropagation"
+      ],
+      "raw_text": "Convolutional Neural Networks, 1D convolution network, 2D convolution network Visualizing Convolutional Neural Networks, Guided Backpropagation"
+    },
+    {
+      "unit_number": 5,
+      "title": "Recurrent Neural Network (RNN)",
+      "hours": null,
+      "topics": [
+        "Recurrent Neural Networks",
+        "Backpropagation through Time (BPTT",
+        "Vanishing and Exploding Gradients",
+        "Long Short Term Memory (LSTM) Cells",
+        "Gated Recurrent Units (GRUs",
+        "Variants of CNN and RNN: Encoder Decoder Models",
+        "Attention Mechanism",
+        "LeNet",
+        "AlexNet",
+        "ZF-Net",
+        "VGGNet",
+        "GoogLeNet",
+        "ResNet"
+      ],
+      "raw_text": "Recurrent Neural Networks, Backpropagation through Time (BPTT), Vanishing and Exploding Gradients, Long Short Term Memory (LSTM) Cells, Gated Recurrent Units (GRUs). Variants of CNN and RNN: Encoder Decoder Models, Attention Mechanism, LeNet, AlexNet, ZF-Net, VGGNet, GoogLeNet, ResNet"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

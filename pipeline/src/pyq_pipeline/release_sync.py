@@ -11,6 +11,10 @@ from pathlib import Path
 _FULL_RELEASES: set[tuple[str, str]] = set()
 
 
+class AssetExistsError(RuntimeError):
+    """Raised when uploading a new asset without --clobber hits an existing filename."""
+
+
 def clear_release_caches() -> None:
     """Clear in-memory release existence and capacity caches (used in tests)."""
     ensure_release_exists.cache_clear()
@@ -29,6 +33,11 @@ def _is_asset_limit_error(result: subprocess.CompletedProcess[str]) -> bool:
         or "file_count limited" in message
         or "too many assets" in message
     )
+
+
+def _is_already_exists_error(result: subprocess.CompletedProcess[str]) -> bool:
+    message = f"{result.stdout}\n{result.stderr}".lower()
+    return "already_exists" in message or "already exists" in message
 
 
 def _rate_limit_wait_seconds() -> float:
@@ -91,7 +100,25 @@ def _candidate_release_tags(base_tag: str, max_parts: int = 12) -> list[str]:
     return [base_tag] + [f"{base_tag}-p{idx}" for idx in range(2, max_parts + 1)]
 
 
-def upload_pdf_to_release(repo: str, tag: str, asset_name: str, pdf_path: Path) -> str:
+def parse_release_url(release_url: str | None) -> tuple[str | None, str | None]:
+    """Extract `(release_tag, asset_name)` from a GitHub Releases download URL."""
+    if not release_url or "/releases/download/" not in release_url:
+        return None, None
+    tail = release_url.split("/releases/download/", 1)[1]
+    parts = [p for p in tail.split("/") if p]
+    if len(parts) < 2:
+        return None, None
+    return parts[0], parts[-1]
+
+
+def upload_pdf_to_release(
+    repo: str,
+    tag: str,
+    asset_name: str,
+    pdf_path: Path,
+    *,
+    allow_clobber: bool = True,
+) -> str:
     """Upload one OCR'd PDF to a GitHub Release, rolling over to -p2/-p3 at the 1000-asset cap."""
     staged_path = pdf_path.parent / asset_name
     if staged_path.resolve() != pdf_path.resolve():
@@ -102,15 +129,47 @@ def upload_pdf_to_release(repo: str, tag: str, asset_name: str, pdf_path: Path) 
         if (repo, candidate_tag) in _FULL_RELEASES:
             continue
         ensure_release_exists(repo, candidate_tag)
-        upload = _run_gh(
-            ["gh", "release", "upload", candidate_tag, str(staged_path), "--repo", repo, "--clobber"],
-        )
+        cmd = ["gh", "release", "upload", candidate_tag, str(staged_path), "--repo", repo]
+        if allow_clobber:
+            cmd.append("--clobber")
+        upload = _run_gh(cmd)
         if upload.returncode == 0:
             return f"https://github.com/{repo}/releases/download/{candidate_tag}/{asset_name}"
         if _is_asset_limit_error(upload):
             _FULL_RELEASES.add((repo, candidate_tag))
             last_error = upload.stderr.strip() or upload.stdout.strip()
             continue
+        if not allow_clobber and _is_already_exists_error(upload):
+            raise AssetExistsError(upload.stderr.strip() or upload.stdout.strip())
         raise RuntimeError(f"Failed uploading {asset_name} to {candidate_tag}: {upload.stderr.strip()}")
 
     raise RuntimeError(f"All overflow release buckets full for {tag}: {last_error}")
+
+
+def upload_pdf_with_unique_counter(
+    repo: str,
+    tag: str,
+    base_key: str,
+    start_counter: int,
+    pdf_path: Path,
+    *,
+    allow_clobber: bool = False,
+    max_attempts: int = 25,
+) -> tuple[str, str, str]:
+    """Upload PDF without overwriting another asset; bumps `_counter` on 422 already_exists."""
+    counter = max(1, start_counter)
+    for _ in range(max_attempts):
+        candidate_name = f"{base_key}_{counter}.pdf"
+        try:
+            url = upload_pdf_to_release(
+                repo=repo,
+                tag=tag,
+                asset_name=candidate_name,
+                pdf_path=pdf_path,
+                allow_clobber=allow_clobber,
+            )
+            actual_tag, _ = parse_release_url(url)
+            return url, actual_tag or tag, candidate_name
+        except AssetExistsError:
+            counter += 1
+    raise RuntimeError(f"Exhausted {max_attempts} counter retries for {base_key} on {tag}")

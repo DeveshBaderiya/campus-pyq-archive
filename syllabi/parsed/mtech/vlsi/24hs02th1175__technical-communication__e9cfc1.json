@@ -1,0 +1,116 @@
+{
+  "course_slug": "technical-communication",
+  "course_code": "24HS02TH1175",
+  "course_name": "Technical Communication",
+  "source_file": "Scheme-M.-Tech.-VLSI-RBU-2025-26.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Reading and Discussion Techniques",
+      "hours": null,
+      "topics": [
+        "Scientific and technical reading (reading and discussion on 10-15 scientific and technical articles",
+        "Note-taking",
+        "Proof-reading",
+        "Listening and discussion after suggested reading, listening to podcasts, webcasts, etc"
+      ],
+      "raw_text": "Scientific and technical reading (reading and discussion on 10-15 scientific and technical articles); Note-taking; Proof-reading; Listening and discussion after suggested reading, listening to podcasts, webcasts, etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Tools for Writing and Editing",
+      "hours": null,
+      "topics": [
+        "Process of technical writing",
+        "audience recognition",
+        "tools of writing (the Cs of writing, mechanics, punctuations, using Fog Index, etc"
+      ],
+      "raw_text": "Process of technical writing, audience recognition, tools of writing (the Cs of writing, mechanics, punctuations, using Fog Index, etc.)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Professional Writing",
+      "hours": null,
+      "topics": [
+        "Letters and email writing: Applications",
+        "Enquiry",
+        "Complaint",
+        "Order",
+        "Follow-up",
+        "Cover/Transmittal",
+        "Sales",
+        "Organizational communication: Notices, Agenda, Minutes of Meeting"
+      ],
+      "raw_text": "Letters and email writing: Applications, Enquiry, Complaint, Order, Follow-up, Cover/Transmittal, Sales. Organizational communication: Notices, Agenda, Minutes of Meeting."
+    },
+    {
+      "unit_number": 4,
+      "title": "Document Preparation and Reports",
+      "hours": null,
+      "topics": [
+        "Basic formats and types of reports: Annual",
+        "Progress",
+        "Research",
+        "Project (Project Charter, Project Timeline",
+        "Market Search",
+        "Sales",
+        "Feasibility/Recommendation",
+        "Case Study evaluation",
+        "Visual Appeal: Document Design",
+        "Graphics",
+        "Tables",
+        "User Manuals",
+        "Interpretation of data and Transcoding"
+      ],
+      "raw_text": "Basic formats and types of reports: Annual, Progress, Research, Project (Project Charter, Project Timeline), Market Search, Sales, Feasibility/Recommendation, Case Study evaluation. Visual Appeal: Document Design, Graphics, Tables, User Manuals, Interpretation of data and Transcoding"
+    },
+    {
+      "unit_number": 5,
+      "title": "Professional Speaking and Presentation Skills",
+      "hours": null,
+      "topics": [
+        "Public Speaking, Presentation Skills, Group Discussion"
+      ],
+      "raw_text": "Public Speaking, Presentation Skills, Group Discussion"
+    },
+    {
+      "unit_number": 6,
+      "title": "Communication for Employability",
+      "hours": null,
+      "topics": [
+        "Pre-interview techniques (SWOT and Johari Window",
+        "Personal Interview",
+        "Job Application",
+        "Job Description and Resum\u00e8",
+        "Creating LinkedIn Profile",
+        "Effectively using online job portals Books: 1",
+        "Sharon Gerson",
+        "Steven Gerson",
+        "Technical Communication: Process and Product",
+        "2018",
+        "Pearson 2",
+        "Sanjay Kumar, Pushpa Lata, Communication Skills, 2nd Edition, Oxford Publication, 2018. 3",
+        "Shalini Verma, Business Communication, Vikas Publishing House Pvt",
+        "Ltd., 2015. 4",
+        "P.D",
+        "Chaturvedi and Mukesh Chaturvedi",
+        "Fundamentals of Business Communication",
+        "Pearson Publications",
+        "2012. 5",
+        "William Strunk Jr. and E.B",
+        "White The Elements of Style, Allyn & Bacon - A Pearson Education Company, 2000. 6",
+        "Courtland L.Bov\u00e8e",
+        "John Hill and Roshan Lal Raina",
+        "Business Communication Today",
+        "2020",
+        "SYLLABUS OF SEMESTER II, M",
+        "Tech.(VLSI DESIGN"
+      ],
+      "raw_text": "Pre-interview techniques (SWOT and Johari Window), Personal Interview, Job Application, Job Description and Resum\u00e8, Creating LinkedIn Profile, Effectively using online job portals Books: 1. Sharon Gerson, Steven Gerson, Technical Communication: Process and Product, 2018, Pearson 2. Sanjay Kumar, Pushpa Lata, Communication Skills, 2nd Edition, Oxford Publication, 2018. 3. Shalini Verma, Business Communication, Vikas Publishing House Pvt. Ltd., 2015. 4. P.D. Chaturvedi and Mukesh Chaturvedi, Fundamentals of Business Communication, Pearson Publications, 2012. 5. William Strunk Jr. and E.B. White The Elements of Style, Allyn & Bacon - A Pearson Education Company, 2000. 6. Courtland L.Bov\u00e8e, John Hill and Roshan Lal Raina, Business Communication Today, Pearson Publications, 2020. SYLLABUS OF SEMESTER II, M. Tech.(VLSI DESIGN)"
+    }
+  ],
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "VLSI Design",
+  "dept_slug": "vlsi"
+}

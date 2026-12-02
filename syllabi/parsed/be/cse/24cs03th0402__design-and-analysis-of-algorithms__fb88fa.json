@@ -1,0 +1,81 @@
+{
+  "course_slug": "design-and-analysis-of-algorithms",
+  "course_code": "24CS03TH0402",
+  "course_name": "Design and Analysis of Algorithms",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Mathematical",
+      "hours": null,
+      "topics": [
+        "foundations- Recurrence relations and their solutions",
+        "Complexity Calculation-Substitution Method",
+        "Recurrence tree method",
+        "Master Method",
+        "Asymptotic notations for analysis of algorithms",
+        "Amortized Analysis"
+      ],
+      "raw_text": "foundations- Recurrence relations and their solutions, Complexity Calculation-Substitution Method, Recurrence tree method, Master Method, Asymptotic notations for analysis of algorithms, Amortized Analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Greedy method \u2013 Basic strategy, Minimum cost spanning trees- Prim\u2019s Algorithm,",
+      "hours": null,
+      "topics": [
+        "Kruskal\u2019s Algorithm",
+        "Fractional Knapsack Problem",
+        "Huffman Coding",
+        "Activity Selection Problem",
+        "K-Centers Problem"
+      ],
+      "raw_text": "Kruskal\u2019s Algorithm, Fractional Knapsack Problem, Huffman Coding, Activity Selection Problem, K-Centers Problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamic Programming - Basic strategy, Bellmen ford algorithm, All pairs shortest path,",
+      "hours": null,
+      "topics": [
+        "Multistage Graphs",
+        "Optimal Binary Search Trees",
+        "Traveling Salesman Problem",
+        "String Editing",
+        "Longest Common Subsequence problem and its variations"
+      ],
+      "raw_text": "Multistage Graphs, Optimal Binary Search Trees, Traveling Salesman Problem, String Editing, Longest Common Subsequence problem and its variations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Divide and Conquer- Basic strategy, Merge sort, Strassen's matrix multiplication, Maximum",
+      "hours": null,
+      "topics": [
+        "sub-array problem, Closest pair of points problem, Convex hull problem",
+        "Backtracking- Basic strategy",
+        "N-Queen's problem",
+        "Graph Coloring",
+        "Hamiltonian Cycles",
+        "Sum of Subset Problem"
+      ],
+      "raw_text": "sub-array problem, Closest pair of points problem, Convex hull problem. Backtracking- Basic strategy, N-Queen's problem, Graph Coloring, Hamiltonian Cycles, Sum of Subset Problem."
+    },
+    {
+      "unit_number": 5,
+      "title": "NP Theory: Non-Deterministic Algorithms, NP, NP-hard and NP-complete problems,",
+      "hours": null,
+      "topics": [
+        "Decision and Optimization problems",
+        "Graph based problems on NP Principle",
+        "vertex cover problem",
+        "clique cover problem",
+        "Independent Set Problem",
+        "etc",
+        "Proving NP-completeness of various problems"
+      ],
+      "raw_text": "Decision and Optimization problems, Graph based problems on NP Principle, vertex cover problem, clique cover problem, Independent Set Problem, etc., Proving NP-completeness of various problems."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

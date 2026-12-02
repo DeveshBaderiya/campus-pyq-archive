@@ -1,0 +1,75 @@
+{
+  "course_slug": "hr-as-a-business-partner",
+  "course_code": "25SM01TH0605-12",
+  "course_name": "HR as a Business Partner",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "The need for strategic human resources: Strategic HRM theory, The changing",
+      "hours": null,
+      "topics": [
+        "context for SHRM",
+        "A strategic agenda for HR",
+        "Ulrich model.\u2019 HR\u2019s contributions to increased productivity",
+        "cost effectiveness and efficiency",
+        "HR in the digital age",
+        "Crafting HR strategy",
+        "Global HRM"
+      ],
+      "raw_text": "context for SHRM, A strategic agenda for HR, Ulrich model.\u2019 HR\u2019s contributions to increased productivity, cost effectiveness and efficiency, HR in the digital age, Crafting HR strategy, Global HRM"
+    },
+    {
+      "unit_number": 2,
+      "title": "Strategies for talent: Workforce planning and recruitment strategies, Employee",
+      "hours": null,
+      "topics": [
+        "engagement and well-being",
+        "Managing and rewarding for high performance",
+        "Strategies for developing people",
+        "Supporting flexible career development",
+        "High flyers and succession planning"
+      ],
+      "raw_text": "engagement and well-being, Managing and rewarding for high performance, Strategies for developing people, Supporting flexible career development, High flyers and succession planning"
+    },
+    {
+      "unit_number": 3,
+      "title": "Building strategic change capability",
+      "hours": null,
+      "topics": [
+        "Transforming organisations by design",
+        "bringing about culture change",
+        "Organisation Development in the context of culture change"
+      ],
+      "raw_text": "Transforming organisations by design, bringing about culture change, Organisation Development in the context of culture change."
+    },
+    {
+      "unit_number": 4,
+      "title": "Strategic HR Practices for Sustainability",
+      "hours": null,
+      "topics": [
+        "Sustainable recruitment and selection processes",
+        "integrating sustainability into employee performance management",
+        "Designing HR policies that promote sustainability",
+        "Key performance indicators (KPIs) for sustainable HR practices",
+        "Methods for evaluating the success of sustainability initiatives in HRM"
+      ],
+      "raw_text": "Sustainable recruitment and selection processes, integrating sustainability into employee performance management, Designing HR policies that promote sustainability, Key performance indicators (KPIs) for sustainable HR practices, Methods for evaluating the success of sustainability initiatives in HRM"
+    },
+    {
+      "unit_number": 5,
+      "title": "HR for agile and resilient organisations",
+      "hours": null,
+      "topics": [
+        "Designing sustainably agile and resilient organisations",
+        "OD&D theories in the context of designing and developing an agile organisation",
+        "Learning across boundaries"
+      ],
+      "raw_text": "Designing sustainably agile and resilient organisations, OD&D theories in the context of designing and developing an agile organisation, Learning across boundaries"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

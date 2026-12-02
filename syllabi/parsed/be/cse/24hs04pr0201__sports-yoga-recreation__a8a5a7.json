@@ -1,0 +1,58 @@
+{
+  "course_slug": "sports-yoga-recreation",
+  "course_code": "24HS04PR0201",
+  "course_name": "Sports Yoga Recreation",
+  "source_file": "RBU-CSE-AIDS-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "1.Warm up and Cool Down and Stretching Exercises",
+      "hours": null,
+      "topics": [
+        "2.General and Specific Exercises. 3.Calculation of BMI & Resting Pulse Rate. 4.General and Specific exercises for strength",
+        "Speed",
+        "Agility",
+        "Cardiovascular Endurance",
+        "Flexibility",
+        "Coordinative abilities. 5.Practice of Fundamental Skills of Volleyball",
+        "Table Tennis and Chess",
+        "etc. 6.Knowledge and practice of the Equipment used in a Gymnasium and its application"
+      ],
+      "raw_text": "2.General and Specific Exercises. 3.Calculation of BMI & Resting Pulse Rate. 4.General and Specific exercises for strength, Speed, Agility, Cardiovascular Endurance, Flexibility, Coordinative abilities. 5.Practice of Fundamental Skills of Volleyball, Table Tennis and Chess, etc. 6.Knowledge and practice of the Equipment used in a Gymnasium and its application."
+    },
+    {
+      "unit_number": 2,
+      "title": "1.Yoga: Standing, Sitting, Prone & Supine positions",
+      "hours": null,
+      "topics": [
+        "2.Suryanamaskar. 3.Pranayama",
+        "Meditation and Relaxation Techniques. 4.Recreational Games. 5.Practice of Fundamental Skills of Basketball",
+        "Football",
+        "Carrom",
+        "etc. 6.Health related Physical Fitness Test",
+        "Assessment Pattern: Assessment Type Weightage in Marks Total Marks Practical Physical Efficiency Test \u2013 30 Marks Sports/Games skill Activity/Project \u2013 10 Marks Yoga Activities \u2013 10 Marks 50 Total \u2013 50 Marks References: 1",
+        "Russell, R.P. (1994",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Syllabus for Semester II",
+        "Tech",
+        "Computer Science & Engineering [Artificial Intelligence & Data Science]"
+      ],
+      "raw_text": "2.Suryanamaskar. 3.Pranayama, Meditation and Relaxation Techniques. 4.Recreational Games. 5.Practice of Fundamental Skills of Basketball, Football, Carrom, etc. 6.Health related Physical Fitness Test. Assessment Pattern: Assessment Type Weightage in Marks Total Marks Practical Physical Efficiency Test \u2013 30 Marks Sports/Games skill Activity/Project \u2013 10 Marks Yoga Activities \u2013 10 Marks 50 Total \u2013 50 Marks References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Syllabus for Semester II, B. Tech. Computer Science & Engineering [Artificial Intelligence & Data Science]"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

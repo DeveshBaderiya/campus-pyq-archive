@@ -1,0 +1,77 @@
+{
+  "course_slug": "probability-theory-and-stochastic-processes",
+  "course_code": "ECT259",
+  "course_name": "Probability Theory and Stochastic Processes",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to probability, sets, fields, events, Axiomatic definition of probability, Joint, Conditional and",
+      "hours": null,
+      "topics": [
+        "Total Probabilities, Bayes theorem and applications"
+      ],
+      "raw_text": "Total Probabilities, Bayes theorem and applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction and Definition of a Continuous & Discrete Random Variables, Probability / Cumulative",
+      "hours": null,
+      "topics": [
+        "Distribution Function",
+        "Probability Density Functions",
+        "Conditional and joint distributions and densities",
+        "Functions of Random Variables",
+        "Moments of random variable"
+      ],
+      "raw_text": "Distribution Function, Probability Density Functions, Conditional and joint distributions and densities, Functions of Random Variables. Moments of random variable."
+    },
+    {
+      "unit_number": 3,
+      "title": "Expectation and introduction to estimation: Conditional Expectations, Moments. Markov and Chebyshev",
+      "hours": null,
+      "topics": [
+        "Inequalities",
+        "Characteristic functions of a random variable",
+        "Chernoff bounds. 69",
+        "P a g e"
+      ],
+      "raw_text": "Inequalities. Characteristic functions of a random variable; Chernoff bounds. 69 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Random sequences and modes of convergence (everywhere, almost everywhere, probability,",
+      "hours": null,
+      "topics": [
+        "distribution and mean square",
+        "Limit theorems",
+        "Strong and weak laws of large numbers, central limit theorem"
+      ],
+      "raw_text": "distribution and mean square); Limit theorems; Strong and weak laws of large numbers, central limit theorem."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Definitions and Important Random Processes, Useful classifications of Random Processes",
+      "hours": null,
+      "topics": [
+        "Stationary processes",
+        "Mean and covariance functions",
+        "Noises in communication system: Gaussian noise, white noise, colored noise"
+      ],
+      "raw_text": "Stationary processes. Mean and covariance functions. Noises in communication system: Gaussian noise, white noise, colored noise"
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to LTI Systems. Transmission of random process through LTI system. Parseval\u201fs",
+      "hours": null,
+      "topics": [
+        "theorem for Energy & Power spectral density"
+      ],
+      "raw_text": "theorem for Energy & Power spectral density."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

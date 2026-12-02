@@ -1,0 +1,69 @@
+{
+  "course_slug": "database-management-systems",
+  "course_code": "ECT6004",
+  "course_name": "Database Management Systems",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to database systems and its Design",
+      "hours": null,
+      "topics": [
+        "Overview",
+        "File systems Vs DBMS",
+        "Levels of abstraction",
+        "Structures of DBMS",
+        "Relational model",
+        "Relations and Integrity constraints",
+        "ER model",
+        "Conceptual design using ER model",
+        "Functional dependencies",
+        "Normalization"
+      ],
+      "raw_text": "Overview, File systems Vs DBMS, Levels of abstraction, Structures of DBMS, Relational model, Relations and Integrity constraints, ER model, Conceptual design using ER model, Functional dependencies, Normalization"
+    },
+    {
+      "unit_number": 2,
+      "title": "Relational algebra and SQL",
+      "hours": null,
+      "topics": [
+        "Relational algebra and expressions",
+        "SQL query",
+        "Nested queries",
+        "Aggregate operators",
+        "Joins",
+        "Views"
+      ],
+      "raw_text": "Relational algebra and expressions, SQL query, Nested queries, Aggregate operators, Joins, Views."
+    },
+    {
+      "unit_number": 3,
+      "title": "File organization",
+      "hours": null,
+      "topics": [
+        "Storage media, Record and page formats, File organizations, Indexing, Hashing"
+      ],
+      "raw_text": "Storage media, Record and page formats, File organizations, Indexing, Hashing"
+    },
+    {
+      "unit_number": 4,
+      "title": "Query optimization & evaluation and Concurrency control",
+      "hours": null,
+      "topics": [
+        "Introduction to query processing",
+        "Selection operation",
+        "Projection operation",
+        "Join operation",
+        "Estimating the cost of query",
+        "Concepts of transaction, Transactions and schedules, Lock based concurrency control",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 136"
+      ],
+      "raw_text": "Introduction to query processing, Selection operation, Projection operation, Join operation, Estimating the cost of query. Concepts of transaction, Transactions and schedules, Lock based concurrency control. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 136"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

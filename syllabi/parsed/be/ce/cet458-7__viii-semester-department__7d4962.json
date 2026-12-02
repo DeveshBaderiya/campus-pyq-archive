@@ -1,0 +1,81 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET458-7",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Current waste handling scenario in industries in India, Sources of hazardous, non-hazardous",
+      "hours": null,
+      "topics": [
+        "industrial waste",
+        "Overview of industrial waste management techniques in India",
+        "Schemes",
+        "incentives",
+        "policies on industrial waste management"
+      ],
+      "raw_text": "industrial waste, Overview of industrial waste management techniques in India, Schemes, incentives, policies on industrial waste management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hierarchy of waste management : Prevention, Minimization, Reuse, Recycling, Energy Recovery, Disposal,",
+      "hours": null,
+      "topics": [
+        "management and treatment options for various types of wastes for reuse and recycle",
+        "Overview of treatment methods for reuse",
+        "recycle",
+        "disposal such as combustion",
+        "bio-methanation",
+        "acid treatments",
+        "combustion and gasification",
+        "composting",
+        "fermentation etc"
+      ],
+      "raw_text": "management and treatment options for various types of wastes for reuse and recycle, Overview of treatment methods for reuse, recycle, disposal such as combustion, bio-methanation, acid treatments, combustion and gasification, composting, fermentation etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of product design for waste minimization, Cost benefit analysis of different waste",
+      "hours": null,
+      "topics": [
+        "management techniques",
+        "Waste management techniques which address business profitability",
+        "environmental regulations and economic viability"
+      ],
+      "raw_text": "management techniques, Waste management techniques which address business profitability, environmental regulations and economic viability"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to new technologies, Overview of (e-waste, biomedical, construction and demolition)",
+      "hours": null,
+      "topics": [
+        "waste- handling and management",
+        "Overview of Central Pollution Control Board and State Pollution Control Board guidelines",
+        "Global best practices on waste management in industries such as cement",
+        "pulp and paper",
+        "metal",
+        "plastic",
+        "fly ash. 196 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "waste- handling and management, Overview of Central Pollution Control Board and State Pollution Control Board guidelines, Global best practices on waste management in industries such as cement, pulp and paper, metal, plastic, fly ash. 196 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Financial, technical, government schemes on industrial waste management in India. Opportunities for",
+      "hours": null,
+      "topics": [
+        "public- private partnerships (PPP) in industrial waste management and solid waste management",
+        "Incentives",
+        "financial assistance and technical assistance for power generation from waste in India",
+        "Monitoring and evaluation procedures of waste management in industry"
+      ],
+      "raw_text": "public- private partnerships (PPP) in industrial waste management and solid waste management, Incentives, financial assistance and technical assistance for power generation from waste in India, Monitoring and evaluation procedures of waste management in industry"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,28 @@
+{
+  "course_slug": "program-elective-iii-basics-of-ethical-hacking",
+  "course_code": "CST6005",
+  "course_name": "Program Elective \u2013III: Basics of Ethical Hacking",
+  "source_file": "RCOEM-CSE-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Introduction to Penetration Testing: Basics of Penetration Testing, Phases of Penetration Testing",
+      "hours": null,
+      "topics": [
+        "(Planning, Scanning, Exploitation, Reporting), Penetration Testing vs",
+        "Vulnerability Assessment, Writing a Penetration Testing Report",
+        "UNIT \u2013 V: Cyber Laws & Ethical Responsibilities: Securing Web Applications",
+        "Overview of Cyber Laws",
+        "IT Act",
+        "GDPR",
+        "and Data Protection Laws",
+        "Ethical Responsibilities of an Ethical Hacker"
+      ],
+      "raw_text": "(Planning, Scanning, Exploitation, Reporting), Penetration Testing vs. Vulnerability Assessment, Writing a Penetration Testing Report. UNIT \u2013 V: Cyber Laws & Ethical Responsibilities: Securing Web Applications, Overview of Cyber Laws, IT Act, GDPR, and Data Protection Laws, Ethical Responsibilities of an Ethical Hacker,"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

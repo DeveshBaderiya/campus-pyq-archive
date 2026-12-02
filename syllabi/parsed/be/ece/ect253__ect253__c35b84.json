@@ -1,0 +1,92 @@
+{
+  "course_slug": "ect253",
+  "course_code": "ECT253",
+  "course_name": "ECT253",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Signals and systems as seen in everyday life, in various branches of engineering and science",
+      "hours": null,
+      "topics": [
+        "Energy and power signals",
+        "continuous and discrete time signals",
+        "continuous and discrete amplitude signals",
+        "System properties: linearity: additivity and homogeneity",
+        "shift-invariance",
+        "causality",
+        "stability",
+        "realizability"
+      ],
+      "raw_text": "Energy and power signals, continuous and discrete time signals, continuous and discrete amplitude signals. System properties: linearity: additivity and homogeneity, shift-invariance, causality, stability, realizability."
+    },
+    {
+      "unit_number": 2,
+      "title": "Linear shift-invariant (LSI) systems, impulse response and step response, convolution, input",
+      "hours": null,
+      "topics": [
+        "output behavior with aperiodic & periodic convergent inputs",
+        "Characterization of causality and stability of linear shift-invariant systems",
+        "System representation through differential equations and difference equations"
+      ],
+      "raw_text": "output behavior with aperiodic & periodic convergent inputs. Characterization of causality and stability of linear shift-invariant systems. System representation through differential equations and difference equations"
+    },
+    {
+      "unit_number": 3,
+      "title": "Laplace domain analysis of system, region of convergence, poles and zeros of system,",
+      "hours": null,
+      "topics": [
+        "solution to differential equations and system behavior",
+        "Notion of Eigen functions of LSI systems, a basis of Eigen functions"
+      ],
+      "raw_text": "solution to differential equations and system behavior. Notion of Eigen functions of LSI systems, a basis of Eigen functions."
+    },
+    {
+      "unit_number": 4,
+      "title": "The Sampling Theorem and its implications- Spectra of sampled signals. Aliasing and its",
+      "hours": null,
+      "topics": [
+        "effects",
+        "Relation between continuous and discrete time systems",
+        "The z-Transform for discrete time signals and systems- region of convergence",
+        "z-domain analysis",
+        "Concept of interpolation of signal. 52",
+        "P a g e"
+      ],
+      "raw_text": "effects. Relation between continuous and discrete time systems. The z-Transform for discrete time signals and systems- region of convergence, z-domain analysis. Concept of interpolation of signal. 52 | P a g e"
+    },
+    {
+      "unit_number": 5,
+      "title": "The notion of a frequency response of LSI and its relation to the impulse response, Fourier",
+      "hours": null,
+      "topics": [
+        "Analysis of Signals and Systems",
+        "Response of LTI systems to complex Exponentials",
+        "Concept of eigen function and eigen value of a system",
+        "Fourier Series Representation of Continuous Time and Discrete Time Periodic Signals (CTFS and DTFS",
+        "Magnitude and Phase Spectrum of Periodic Signal",
+        "Dirichlet\u201fs Conditions for Convergence of Fourier Series",
+        "Application of Fourier Series"
+      ],
+      "raw_text": "Analysis of Signals and Systems, Response of LTI systems to complex Exponentials, Concept of eigen function and eigen value of a system, Fourier Series Representation of Continuous Time and Discrete Time Periodic Signals (CTFS and DTFS), Magnitude and Phase Spectrum of Periodic Signal, Dirichlet\u201fs Conditions for Convergence of Fourier Series, Application of Fourier Series."
+    },
+    {
+      "unit_number": 6,
+      "title": "Continuous Time Fourier Transform (CTFT), Discrete Time Fourier Transform (DTFT),",
+      "hours": null,
+      "topics": [
+        "Magnitude and Phase Response",
+        "Properties of CTFT and DTFT",
+        "Continuous Time LSI system Characterized by Linear Constant Coefficient Differential Equations",
+        "Discrete Time LSI System Characterized by Linear Constant coefficient Difference Equations",
+        "Introduction to the Discrete Fourier Transform (DFT",
+        "Parseval's theorem"
+      ],
+      "raw_text": "Magnitude and Phase Response, Properties of CTFT and DTFT, Continuous Time LSI system Characterized by Linear Constant Coefficient Differential Equations, Discrete Time LSI System Characterized by Linear Constant coefficient Difference Equations, Introduction to the Discrete Fourier Transform (DFT), Parseval's theorem."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

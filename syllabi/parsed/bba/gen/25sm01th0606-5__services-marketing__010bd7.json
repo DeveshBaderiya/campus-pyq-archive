@@ -1,0 +1,47 @@
+{
+  "course_slug": "services-marketing",
+  "course_code": "25SM01TH0606-5",
+  "course_name": "Services Marketing",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Services Marketing",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Designing & Delivering High-Performance Services",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Managing Customer Relationships & Service Excellence",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Pricing, Promotion & Branding of Services",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Service Innovation, Global Trends & Strategic Perspectives",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,73 @@
+{
+  "course_slug": "calculus-linear-algebra",
+  "course_code": "24HS03TH0214",
+  "course_name": "Calculus & Linear Algebra",
+  "source_file": "RBU-CSE-AIDS-2024-25_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Differential Calculus: Functions of univariate , Mean value theorems: Rolle's theorem,",
+      "hours": null,
+      "topics": [
+        "Lagrange's theorem, Cauchy's theorem, Taylor's theorem, Taylor\u2019s and Maclaurin series"
+      ],
+      "raw_text": "Lagrange's theorem, Cauchy's theorem, Taylor's theorem, Taylor\u2019s and Maclaurin series."
+    },
+    {
+      "unit_number": 2,
+      "title": "Partial Differentiation: Partial derivatives, Euler\u2019s Theorem, chain rule, application of partial",
+      "hours": null,
+      "topics": [
+        "differentiation: total derivative",
+        "Jacobians",
+        "Maxima",
+        "Minima for the functions of two variables",
+        "Extrema of function of multivariable"
+      ],
+      "raw_text": "differentiation: total derivative, Jacobians, Maxima, Minima for the functions of two variables., Extrema of function of multivariable,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Vector Calculus: Scalar and vector fields, gradient of scalar point function, directional",
+      "hours": null,
+      "topics": [
+        "derivatives",
+        "divergence and curl of vector point function",
+        "application of vector calculus:Line integral",
+        "Gradient Descent method"
+      ],
+      "raw_text": "derivatives, divergence and curl of vector point function, application of vector calculus:Line integral, Gradient Descent method."
+    },
+    {
+      "unit_number": 4,
+      "title": "Rank-nullity theorem; Consistency of system of linear equations and its solution , Orthogonal",
+      "hours": null,
+      "topics": [
+        "matrices",
+        "Eigen values and eigenvectors",
+        "Diagonalization of matrices",
+        "Orthogonal transformation and quadratic to canonical forms",
+        "Introduction to n-dimensional vector spaces",
+        "Singular value decomposition and its applications"
+      ],
+      "raw_text": "matrices, Eigen values and eigenvectors, Diagonalization of matrices, Orthogonal transformation and quadratic to canonical forms, Introduction to n-dimensional vector spaces, Singular value decomposition and its applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Infinite series: Sequences, Infinite series of real and complex numbers, Cauchy criterion, tests",
+      "hours": null,
+      "topics": [
+        "of convergence",
+        "absolute and conditional convergence",
+        "uniform convergence",
+        "power series",
+        "radius of convergence"
+      ],
+      "raw_text": "of convergence, absolute and conditional convergence, uniform convergence, power series, radius of convergence."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

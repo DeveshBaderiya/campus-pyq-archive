@@ -1,0 +1,86 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET457-6",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Water supply and Distribution to Multi-storey buildings, Introduction to De-centralized water",
+      "hours": null,
+      "topics": [
+        "Treatment units",
+        "Swimming pool",
+        "water drainage and Rain Water Harvesting",
+        "Solid Waste Disposal System"
+      ],
+      "raw_text": "Treatment units, Swimming pool, water drainage and Rain Water Harvesting, Solid Waste Disposal System."
+    },
+    {
+      "unit_number": 2,
+      "title": "Air Conditioning : Definition, Purpose, Principles, Temperature Control, Air Velocity Control, Humidity",
+      "hours": null,
+      "topics": [
+        "Control",
+        "Air Distribution system",
+        "Cleaners",
+        "Filters",
+        "Spray washers",
+        "Electric preceptors",
+        "Types of Air Conditioners",
+        "(Central type, Window Type, Split Unit) Air conditioning systems for different types of buildings \u2013 Protection against fire to be caused by A.C",
+        "Systems"
+      ],
+      "raw_text": "Control, Air Distribution system, Cleaners, Filters, Spray washers, Electric preceptors, Types of Air Conditioners, (Central type, Window Type, Split Unit) Air conditioning systems for different types of buildings \u2013 Protection against fire to be caused by A.C. Systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fire control systems; Causes of fire in buildings \u2013 Safety regulations \u2013 NBC 2016 \u2013 Planning",
+      "hours": null,
+      "topics": [
+        "considerations in buildings like non-combustible materials",
+        "staircases and lift lobbies",
+        "fire escapes and A.C. systems",
+        "Heat and smoke detectors \u2013 Fire alarm system",
+        "Fire lifting pump and water storage \u2013 Dry and wet risers \u2013 Automatic sprinklers"
+      ],
+      "raw_text": "considerations in buildings like non-combustible materials, staircases and lift lobbies, fire escapes and A.C. systems. Heat and smoke detectors \u2013 Fire alarm system, Fire lifting pump and water storage \u2013 Dry and wet risers \u2013 Automatic sprinklers"
+    },
+    {
+      "unit_number": 4,
+      "title": "Definition, Types of Lifts, Design Considerations, Location, Sizes, Component parts-Lift Well, Travel, Pit, Hoist",
+      "hours": null,
+      "topics": [
+        "Way",
+        "Machine",
+        "Buffer",
+        "Door Locks",
+        "Suspended Rope",
+        "Lift Car",
+        "Landing Door",
+        "Escalators",
+        "Freight elevators",
+        "Passenger elevators",
+        "Hospital elevators"
+      ],
+      "raw_text": "Way, Machine, Buffer, Door Locks, Suspended Rope, Lift Car, Landing Door, Escalators, Freight elevators, Passenger elevators, Hospital elevators."
+    },
+    {
+      "unit_number": 5,
+      "title": "Requirement of good Acoustic, sound absorbing material, Factors to be followed for noise control in",
+      "hours": null,
+      "topics": [
+        "residential building",
+        "Basics of electricity \u2013 Single / Three phase supply \u2013 Protective devices in electrical installations \u2013 Earthing for safety \u2013 Types of earthing \u2013 ISI specifications \u2013 Types of wires",
+        "wiring systems and their choice",
+        "Introduction to biometric system. 181 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "residential building. Basics of electricity \u2013 Single / Three phase supply \u2013 Protective devices in electrical installations \u2013 Earthing for safety \u2013 Types of earthing \u2013 ISI specifications \u2013 Types of wires, wiring systems and their choice. Introduction to biometric system. 181 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,61 @@
+{
+  "course_slug": "course",
+  "course_code": "CAT405-5",
+  "course_name": "Course",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Boolean retrieval, term vocabulary and postings lists, dictionaries and tolerant retrieval, index",
+      "hours": null,
+      "topics": [
+        "construction, index compression"
+      ],
+      "raw_text": "construction, index compression."
+    },
+    {
+      "unit_number": 2,
+      "title": "Scoring, term weighting and the vector space model computing scores in a complete search",
+      "hours": null,
+      "topics": [
+        "system"
+      ],
+      "raw_text": "system."
+    },
+    {
+      "unit_number": 3,
+      "title": "Evaluation in information retrieval, relevance feedback and query expansion",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic information retrieval, language models for information retrieval",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Text classification and Naive Bayes, Vector space classification,",
+      "hours": null,
+      "topics": [
+        "Support vector machines and machine learning on documents. 45",
+        "P a g e"
+      ],
+      "raw_text": "Support vector machines and machine learning on documents. 45 | P a g e"
+    },
+    {
+      "unit_number": 6,
+      "title": "Web search basics, Web crawling and indexes, Link analysis",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

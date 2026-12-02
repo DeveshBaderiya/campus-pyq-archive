@@ -1,0 +1,83 @@
+{
+  "course_slug": "ect352",
+  "course_code": "ECT352",
+  "course_name": "ECT352",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to need for automation and automatic control, use of feedback, Board spectrum of",
+      "hours": null,
+      "topics": [
+        "system application",
+        "Transfer Functions",
+        "block diagram",
+        "signal flow graphs",
+        "analysis of parameter variation",
+        "Control system components"
+      ],
+      "raw_text": "system application. Transfer Functions, block diagram, signal flow graphs, analysis of parameter variation, Control system components."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time response of system, Types and order of system, Standard input, concept of gain and time",
+      "hours": null,
+      "topics": [
+        "constants",
+        "Steady State error",
+        "Time response specifications",
+        "approximate methods for higher order system",
+        "Introduction to controllers"
+      ],
+      "raw_text": "constants, Steady State error, Time response specifications, approximate methods for higher order system, Introduction to controllers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stability of control systems, conditions of stability, characteristic equation, Routh's \u2013 Hurwitz",
+      "hours": null,
+      "topics": [
+        "criterion, special cases for determining relative stability",
+        "Root location and its effect on time response",
+        "Elementary idea of Root Locus",
+        "effect of adding pole and zero and proximity of imaginary axis. 78",
+        "P a g e"
+      ],
+      "raw_text": "criterion, special cases for determining relative stability. Root location and its effect on time response, Elementary idea of Root Locus, effect of adding pole and zero and proximity of imaginary axis. 78 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Frequency response method of analyzing linear system. Nyquist and Bode plot, Nyquist",
+      "hours": null,
+      "topics": [
+        "criterion",
+        "Stability and accuracy analysis from frequency response",
+        "frequency response analysis of Operational Amplifier"
+      ],
+      "raw_text": "criterion, Stability and accuracy analysis from frequency response, frequency response analysis of Operational Amplifier."
+    },
+    {
+      "unit_number": 5,
+      "title": "State variable method of analysis: characteristic of system state, choice of state representation of",
+      "hours": null,
+      "topics": [
+        "vector matrix different equation",
+        "standard form",
+        "relation between transfer function and state variable"
+      ],
+      "raw_text": "vector matrix different equation, standard form, relation between transfer function and state variable."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Optimal control & Nonlinear control, Optimal Control problem, Regulator",
+      "hours": null,
+      "topics": [
+        "problem, Output regulator, Nonlinear system \u2013 Basic concept & analysis"
+      ],
+      "raw_text": "problem, Output regulator, Nonlinear system \u2013 Basic concept & analysis."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

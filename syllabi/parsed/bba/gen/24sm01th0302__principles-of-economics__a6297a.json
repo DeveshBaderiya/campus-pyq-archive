@@ -1,0 +1,80 @@
+{
+  "course_slug": "principles-of-economics",
+  "course_code": "24SM01TH0302",
+  "course_name": "Principles of Economics",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Economics: Definition, Nature and Scope of Business Economics,",
+      "hours": null,
+      "topics": [
+        "Wealth Definition",
+        "Scarcity Definition",
+        "Growth Definition",
+        "Production Possibility Curve",
+        "Circular Flow of Economic Activity",
+        "Economics as Science and as Art",
+        "Application of Economic theory to a Firm\u2019s Level Business Problems"
+      ],
+      "raw_text": "Wealth Definition, Scarcity Definition, Growth Definition, Production Possibility Curve, Circular Flow of Economic Activity, Economics as Science and as Art, Application of Economic theory to a Firm\u2019s Level Business Problems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Demand Analysis and Forecasting: Meaning of Demand, Determinants of Demand,",
+      "hours": null,
+      "topics": [
+        "Assumptions of Law of Demand",
+        "Elasticity of Demand",
+        "Demand Forecasting",
+        "Law of Supply",
+        "Elasticity of Supply"
+      ],
+      "raw_text": "Assumptions of Law of Demand, Elasticity of Demand, Demand Forecasting, Law of Supply, Elasticity of Supply."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost and Production Analysis: Different Concepts of Costs, Production Function,",
+      "hours": null,
+      "topics": [
+        "Cost Output Relationship",
+        "Law of Variable Proportion and Determining the Level of Production Cost",
+        "Law of Increasing Returns, Law of Decreasing Returns"
+      ],
+      "raw_text": "Cost Output Relationship, Law of Variable Proportion and Determining the Level of Production Cost. Law of Increasing Returns, Law of Decreasing Returns."
+    },
+    {
+      "unit_number": 4,
+      "title": "Pricing Under Different Market Conditions: Nature of Market, Pricing under",
+      "hours": null,
+      "topics": [
+        "Perfect, Monopoly and Monopolistic Market Conditions",
+        "Pricing in Actual Practice, Cost Plus Pricing, Transfer Pricing"
+      ],
+      "raw_text": "Perfect, Monopoly and Monopolistic Market Conditions. Pricing in Actual Practice, Cost Plus Pricing, Transfer Pricing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Cycles: Concept, Causes &amp; Impact, And Measures to control Business",
+      "hours": null,
+      "topics": [
+        "cycles",
+        "Pricing: Objectives of pricing",
+        "factors involved",
+        "Cost plus pricing",
+        "marginal cost pricing",
+        "price discrimination and pricing over Life Cycle of a Product",
+        "Monetary & Fiscal Policy: Monetary and fiscal- objectives and Instruments",
+        "Inflation and Deflation",
+        "types",
+        "causes and control of inflation",
+        "Exchange Rate: Fixed & Flexible"
+      ],
+      "raw_text": "cycles. Pricing: Objectives of pricing, factors involved, Cost plus pricing, marginal cost pricing, price discrimination and pricing over Life Cycle of a Product. Monetary & Fiscal Policy: Monetary and fiscal- objectives and Instruments; Inflation and Deflation, types, causes and control of inflation, Exchange Rate: Fixed & Flexible."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

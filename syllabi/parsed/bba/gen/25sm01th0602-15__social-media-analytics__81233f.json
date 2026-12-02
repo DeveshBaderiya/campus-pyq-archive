@@ -1,0 +1,97 @@
+{
+  "course_slug": "social-media-analytics",
+  "course_code": "25SM01TH0602-15",
+  "course_name": "Social Media Analytics",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Social Media Analytics: Definition, Importance, and Applications",
+      "hours": null,
+      "topics": [
+        "in Business",
+        "Social Media Platforms: Facebook",
+        "Twitter",
+        "LinkedIn",
+        "Instagram",
+        "YouTube",
+        "TikTok",
+        "Social Media Data Types: Structured vs",
+        "Unstructured Data",
+        "Key Performance Indicators (KPIs): Engagement",
+        "Impressions",
+        "Reach",
+        "CTR",
+        "Social Media Analytics Process: Data Collection",
+        "Processing",
+        "and Analysis"
+      ],
+      "raw_text": "in Business, Social Media Platforms: Facebook, Twitter, LinkedIn, Instagram, YouTube, TikTok, Social Media Data Types: Structured vs. Unstructured Data, Key Performance Indicators (KPIs): Engagement, Impressions, Reach, CTR, Social Media Analytics Process: Data Collection, Processing, and Analysis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Metrics and Tools for Social Media Analytics: Social Media Metrics: Likes,",
+      "hours": null,
+      "topics": [
+        "Shares",
+        "Comments",
+        "Sentiment Scores",
+        "Conversion Rates",
+        "Analytics Tools: Google Analytics",
+        "Hootsuite",
+        "Sprout Social",
+        "Brandwatch",
+        "Social Listening and Audience Insights",
+        "Analyzing Social Media Campaign Effectiveness"
+      ],
+      "raw_text": "Shares, Comments, Sentiment Scores, Conversion Rates, Analytics Tools: Google Analytics, Hootsuite, Sprout Social, Brandwatch, Social Listening and Audience Insights, Analyzing Social Media Campaign Effectiveness"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of Sentiment Analysis and Opinion Mining: Natural Language",
+      "hours": null,
+      "topics": [
+        "Processing (NLP) Techniques in Social Media",
+        "Text Mining and Topic Modeling for Social Media Data",
+        "Challenges in Social Media Text Analytics: Slang",
+        "Sarcasm",
+        "Emojis",
+        "Applications of Sentiment Analysis in Brand Management and Customer Service"
+      ],
+      "raw_text": "Processing (NLP) Techniques in Social Media, Text Mining and Topic Modeling for Social Media Data, Challenges in Social Media Text Analytics: Slang, Sarcasm, Emojis, Applications of Sentiment Analysis in Brand Management and Customer Service"
+    },
+    {
+      "unit_number": 4,
+      "title": "Ethical, Legal, and Privacy Considerations: Ethical Issues in Social Media Data",
+      "hours": null,
+      "topics": [
+        "Collection and Usage",
+        "Privacy Concerns: Data Ownership",
+        "User Consent",
+        "and Anonymity",
+        "Regulations and Compliance: GDPR",
+        "IT Act",
+        "CCPA",
+        "Role of Transparency and Accountability in Social Media Analytics"
+      ],
+      "raw_text": "Collection and Usage, Privacy Concerns: Data Ownership, User Consent, and Anonymity, Regulations and Compliance: GDPR, IT Act, CCPA, Role of Transparency and Accountability in Social Media Analytics"
+    },
+    {
+      "unit_number": 5,
+      "title": "Future Trends and Emerging Technologies: AI and Machine Learning in Social",
+      "hours": null,
+      "topics": [
+        "Media Analytics",
+        "Predictive Analytics and Automation in Social Media Insights",
+        "Influencer Analytics and Social Media Monitoring",
+        "Deepfake Detection and Fake News Identification",
+        "Future Challenges and Opportunities in Social Media Analytics"
+      ],
+      "raw_text": "Media Analytics, Predictive Analytics and Automation in Social Media Insights, Influencer Analytics and Social Media Monitoring, Deepfake Detection and Fake News Identification, Future Challenges and Opportunities in Social Media Analytics"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

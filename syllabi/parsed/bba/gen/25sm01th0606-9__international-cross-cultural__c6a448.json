@@ -1,0 +1,67 @@
+{
+  "course_slug": "international-cross-cultural",
+  "course_code": "25SM01TH0606-9",
+  "course_name": "International & Cross-Cultural",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to International Marketing & Market Sustainability",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Definition",
+        "scope",
+        "and importance of international marketing \uf0b7 The role of globalization and market sustainability in international trade \uf0b7 Sustainable development goals (SDGs) and their impact on international business \uf0b7 Ethical considerations in global marketing (CSR, fair trade, and green supply chains) \uf0b7 Case Study: Unilever\u2019s sustainable international marketing strategies"
+      ],
+      "raw_text": "\uf0b7 Definition, scope, and importance of international marketing \uf0b7 The role of globalization and market sustainability in international trade \uf0b7 Sustainable development goals (SDGs) and their impact on international business \uf0b7 Ethical considerations in global marketing (CSR, fair trade, and green supply chains) \uf0b7 Case Study: Unilever\u2019s sustainable international marketing strategies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cross-Cultural Consumer Behavior & Branding",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Understanding cultural dimensions: Hofstede\u2019s and Trompenaars\u2019 models \uf0b7 Influence of cultural differences on consumer perception and buying behaviour \uf0b7 Brand adaptation vs. standardization in international markets \uf0b7 Strategies for cross-cultural communication and brand positioning \uf0b7 Case Study: McDonald's glocalization strategy across different markets"
+      ],
+      "raw_text": "\uf0b7 Understanding cultural dimensions: Hofstede\u2019s and Trompenaars\u2019 models \uf0b7 Influence of cultural differences on consumer perception and buying behaviour \uf0b7 Brand adaptation vs. standardization in international markets \uf0b7 Strategies for cross-cultural communication and brand positioning \uf0b7 Case Study: McDonald's glocalization strategy across different markets"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sustainable International Marketing Strategies",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Developing eco-friendly and sustainable international marketing strategies \uf0b7 Green product innovation and global eco-labeling initiatives \uf0b7 Sustainable supply chain management in international markets \uf0b7 The role of ethical marketing and responsible consumerism \uf0b7 Case Study: Tesla\u2019s sustainable brand expansion in global markets"
+      ],
+      "raw_text": "\uf0b7 Developing eco-friendly and sustainable international marketing strategies \uf0b7 Green product innovation and global eco-labeling initiatives \uf0b7 Sustainable supply chain management in international markets \uf0b7 The role of ethical marketing and responsible consumerism \uf0b7 Case Study: Tesla\u2019s sustainable brand expansion in global markets"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Transformation & AI in International Marketing",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Role of AI",
+        "big data",
+        "and analytics in global consumer insights \uf0b7 Social media marketing and influencer strategies across cultures \uf0b7 E-commerce and cross-border trade: Sustainability challenges and solutions \uf0b7 Digital sustainability: Carbon footprint of digital marketing campaigns \uf0b7 Case Study: IKEA\u2019s digital and AI-driven sustainable marketing practices"
+      ],
+      "raw_text": "\uf0b7 Role of AI, big data, and analytics in global consumer insights \uf0b7 Social media marketing and influencer strategies across cultures \uf0b7 E-commerce and cross-border trade: Sustainability challenges and solutions \uf0b7 Digital sustainability: Carbon footprint of digital marketing campaigns \uf0b7 Case Study: IKEA\u2019s digital and AI-driven sustainable marketing practices"
+    },
+    {
+      "unit_number": 5,
+      "title": "Challenges, Regulations & Future Trends in Global Marketing",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Global trade regulations",
+        "WTO policies",
+        "and international market entry strategies \uf0b7 Ethical challenges in global marketing: Exploitation",
+        "advertising ethics",
+        "and misinformation \uf0b7 Future trends: Sustainable packaging",
+        "green logistics",
+        "blockchain for ethical sourcing \uf0b7 Emerging markets and the rise of sustainable marketing practices \uf0b7 Case Study: Nike\u2019s sustainability-driven marketing and global expansion"
+      ],
+      "raw_text": "\uf0b7 Global trade regulations, WTO policies, and international market entry strategies \uf0b7 Ethical challenges in global marketing: Exploitation, advertising ethics, and misinformation \uf0b7 Future trends: Sustainable packaging, green logistics, blockchain for ethical sourcing \uf0b7 Emerging markets and the rise of sustainable marketing practices \uf0b7 Case Study: Nike\u2019s sustainability-driven marketing and global expansion"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

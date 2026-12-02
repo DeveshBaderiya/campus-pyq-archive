@@ -1,0 +1,109 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "MET498-2",
+  "course_name": "Course Objective",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robots",
+      "hours": null,
+      "topics": [
+        "Robot Definition",
+        "Robot Anatomy \u2013 Co-ordinate Systems",
+        "Work Envelope",
+        "types and classification Specifications",
+        "Pitch",
+        "Yaw",
+        "Roll",
+        "Joint Notations",
+        "Speed of Motion",
+        "PayLoad \u2013Robot Parts and Functions \u2013 Need for Robots \u2013 Different Applications",
+        "Principles and problems in robot design and control"
+      ],
+      "raw_text": "Robot Definition, Robot Anatomy \u2013 Co-ordinate Systems, Work Envelope, types and classification Specifications, Pitch, Yaw, Roll, Joint Notations, Speed of Motion, PayLoad \u2013Robot Parts and Functions \u2013 Need for Robots \u2013 Different Applications, Principles and problems in robot design and control."
+    },
+    {
+      "unit_number": 2,
+      "title": "Robotics Drives and Grippers",
+      "hours": null,
+      "topics": [
+        "Pneumatic Drives \u2013 Hydraulic Drives \u2013 Mechanical Drives \u2013 Electrical Drives \u2013 D.C",
+        "Servo Motors, Stepper Motor, A.C",
+        "Servo Motors \u2013 Salient Features",
+        "Applications and Comparison of Drives End Effectors \u2013 Grippers \u2013 Mechanical Grippers",
+        "Pneumatic and Hydraulic Grippers",
+        "Magnetic Grippers",
+        "Vacuum Grippers",
+        "Two Fingered and Three Fingered Grippers",
+        "Internal Grippers and External Grippers",
+        "Selection and Design Considerations"
+      ],
+      "raw_text": "Pneumatic Drives \u2013 Hydraulic Drives \u2013 Mechanical Drives \u2013 Electrical Drives \u2013 D.C. Servo Motors, Stepper Motor, A.C. Servo Motors \u2013 Salient Features, Applications and Comparison of Drives End Effectors \u2013 Grippers \u2013 Mechanical Grippers, Pneumatic and Hydraulic Grippers, Magnetic Grippers, Vacuum Grippers; Two Fingered and Three Fingered Grippers; Internal Grippers and External Grippers; Selection and Design Considerations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Robotic Sensors",
+      "hours": null,
+      "topics": [
+        "Sensors-Position sensors",
+        "Velocity sensors",
+        "Proximity sensors",
+        "Touch and Slip Sensors",
+        "Force and Torque sensors",
+        "Applications \u2013 Inspection, Identification, Visual Serving and Navigation"
+      ],
+      "raw_text": "Sensors-Position sensors, Velocity sensors, Proximity sensors, Touch and Slip Sensors, Force and Torque sensors. Applications \u2013 Inspection, Identification, Visual Serving and Navigation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Robot Programming and Control",
+      "hours": null,
+      "topics": [
+        "Robot programming: Programming of Robots and Vision System- overview of various programming Languages. 199 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur Control architecture- position",
+        "path velocity and force control systems",
+        "computed torque control",
+        "Adaptive control",
+        "and Servo system for robot control"
+      ],
+      "raw_text": "Robot programming: Programming of Robots and Vision System- overview of various programming Languages. 199 Shri Ramdeobaba College Of Engineering and Management, Nagpur Control architecture- position, path velocity and force control systems, computed torque control, Adaptive control, and Servo system for robot control."
+    },
+    {
+      "unit_number": 5,
+      "title": "Kinematics of serial robots",
+      "hours": null,
+      "topics": [
+        "Coordinate frame",
+        "mapping and transformation",
+        "Forward & inverse kinematics",
+        "Representation of joints",
+        "link representation using D-H parameters",
+        "Examples of D-H parameters and link transforms.Introduction to trajectory planning and dynamics of robots"
+      ],
+      "raw_text": "Coordinate frame, mapping and transformation, Forward & inverse kinematics, Representation of joints, link representation using D-H parameters, Examples of D-H parameters and link transforms.Introduction to trajectory planning and dynamics of robots."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications",
+      "hours": null,
+      "topics": [
+        "Application of Robots in production systems- Application of robot in welding",
+        "machine tools",
+        "material handling",
+        "and assembly operations parts sorting and parts inspection",
+        "Non industrial applications: domestic",
+        "medical",
+        "military operations",
+        "children toys",
+        "humanoids",
+        "Robot safety"
+      ],
+      "raw_text": "Application of Robots in production systems- Application of robot in welding, machine tools, material handling, and assembly operations parts sorting and parts inspection. Non industrial applications: domestic, medical, military operations, children toys, humanoids. Robot safety."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,70 @@
+{
+  "course_slug": "sports-yoga",
+  "course_code": "PET2001",
+  "course_name": "Sports-Yoga",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory: Introduction",
+      "hours": null,
+      "topics": [
+        "\ue12c Meaning",
+        "Definition and Importance of Health & Wellness \ue12c Dimensions of Health and Wellness \ue12c Factors influencing Health and Wellness \ue12c Physical Fitness",
+        "Nutrition",
+        "Habits",
+        "Age",
+        "Gender",
+        "Lifestyle",
+        "Body Types \ue12c Health & Wellness through Physical Activities",
+        "Sports",
+        "Games",
+        "Yoga and Recreation activities \ue12c Causes of Stress & Stress relief through Exercise and Yoga \ue12c Safety in Sports 68 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 69"
+      ],
+      "raw_text": "\ue12c Meaning, Definition and Importance of Health & Wellness \ue12c Dimensions of Health and Wellness \ue12c Factors influencing Health and Wellness \ue12c Physical Fitness, Nutrition, Habits, Age, Gender, Lifestyle, Body Types \ue12c Health & Wellness through Physical Activities, Sports, Games, Yoga and Recreation activities \ue12c Causes of Stress & Stress relief through Exercise and Yoga \ue12c Safety in Sports 68 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 69"
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "\ue12c Warm-Up and Cool Down - General & Specific Exercises \ue12c Physical Fitness Activities \ue12c Stretching Exercises \ue12c General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities \ue12c Cardiovascular Exercises \ue12c Assessment of BMI \ue12c Relaxation techniques \ue12c Physical Efficiency Tests"
+      ],
+      "raw_text": "\ue12c Warm-Up and Cool Down - General & Specific Exercises \ue12c Physical Fitness Activities \ue12c Stretching Exercises \ue12c General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \ue12c Cardiovascular Exercises \ue12c Assessment of BMI \ue12c Relaxation techniques \ue12c Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 2",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 3",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 4",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 70 70 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Bridge Courses: Finishing School Certificate for a UG certificate course on Industry 4.0 Technologies In association with TATA-Technologies Ltd (Additional 8 Credits) 1 Certificate courses in association with TATA- Technologies Ltd on Offline certification Course offered by RCOEM-TATA-CIIIT RTC01 Basics of Solid Modeling 13 Hrs. -1 Credit each (any 8 to be selected) RTC02 3-D Printing RTC03 Reverse Engineering RTC04 Multi Body Dynamics (MBD) RTC05 Internet of Things RTC06 CNC Operations and Programming RTC07 Finite Element Analysis RTC08 Manufacturing Execution System RTC09 Robotic Welding RTC10 AutoCAD Drafting RTC11 Profile engraving and Laser cutting ( SIL) RTC12 Electro Discharge Machining ( P 20) RTC13 Solar Technician RTC14 Computer proficiency OR 2 One Month Internship at Industry As prescribed by Industry OR 3 Project Work (one month) As prescribed by Industry/Institute 71 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 13 Hrs/ 1 Credit Courses offered by RCOEM-TATA-CIIIT (RTC"
+      ],
+      "raw_text": "\u2022 Shukshma Vyayam \u2022 Suryanamaskar \u2022 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \u2022 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 2. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 3. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 4. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 70 70 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) Bridge Courses: Finishing School Certificate for a UG certificate course on Industry 4.0 Technologies In association with TATA-Technologies Ltd (Additional 8 Credits) 1 Certificate courses in association with TATA- Technologies Ltd on Offline certification Course offered by RCOEM-TATA-CIIIT RTC01 Basics of Solid Modeling 13 Hrs. -1 Credit each (any 8 to be selected) RTC02 3-D Printing RTC03 Reverse Engineering RTC04 Multi Body Dynamics (MBD) RTC05 Internet of Things RTC06 CNC Operations and Programming RTC07 Finite Element Analysis RTC08 Manufacturing Execution System RTC09 Robotic Welding RTC10 AutoCAD Drafting RTC11 Profile engraving and Laser cutting ( SIL) RTC12 Electro Discharge Machining ( P 20) RTC13 Solar Technician RTC14 Computer proficiency OR 2 One Month Internship at Industry As prescribed by Industry OR 3 Project Work (one month) As prescribed by Industry/Institute 71 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 13 Hrs/ 1 Credit Courses offered by RCOEM-TATA-CIIIT (RTC)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

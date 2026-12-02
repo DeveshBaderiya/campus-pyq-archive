@@ -1,0 +1,82 @@
+{
+  "course_slug": "creativity-innovation-and-design-thinking",
+  "course_code": "IDT151",
+  "course_name": "Creativity Innovation and Design Thinking",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction : Making a case for creativity, Creative thinking as a skill, Valuing diversity in thinking",
+      "hours": null,
+      "topics": [
+        "Thinking preferences, Creativity styles, Creativity in problem solving"
+      ],
+      "raw_text": "Thinking preferences, Creativity styles, Creativity in problem solving"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking : Thinking differently , Lateral thinking, Mind stimulation: games, brain- twisters and",
+      "hours": null,
+      "topics": [
+        "puzzles",
+        "Idea-collection processes",
+        "Brainstorming/Brainwriting",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "Other (new approaches"
+      ],
+      "raw_text": "puzzles, Idea-collection processes, Brainstorming/Brainwriting, The SCAMPER methods, Metaphoric thinking, Outrageous thinking , Mapping thoughts, Other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Using Math and Science, Systematic logical thinking, Using math concepts, Eight- Dimensional (8D)",
+      "hours": null,
+      "topics": [
+        "Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation"
+      ],
+      "raw_text": "Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking : Systematic inventive thinking: The TRIZ methodology, Decision and",
+      "hours": null,
+      "topics": [
+        "Evaluation: Focused thinking framework, Six thinking hats , Ethical considerations"
+      ],
+      "raw_text": "Evaluation: Focused thinking framework, Six thinking hats , Ethical considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation : Introduction to design for interaction, nine lessons for innovation, difference",
+      "hours": null,
+      "topics": [
+        "in creativity and innovation, Building blocks for innovation"
+      ],
+      "raw_text": "in creativity and innovation, Building blocks for innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intellectual Property : Introduction to intellectual property: Patents, Copyrights\u00a9, Trademarks\u00ae,",
+      "hours": null,
+      "topics": [
+        "Trade Secret",
+        "Unfair Competition. 33 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Trade Secret, Unfair Competition. 33 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

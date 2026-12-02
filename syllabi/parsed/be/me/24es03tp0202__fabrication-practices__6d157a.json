@@ -1,0 +1,56 @@
+{
+  "course_slug": "fabrication-practices",
+  "course_code": "24ES03TP0202",
+  "course_name": "Fabrication Practices",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to foundries, metal casting, types of sand, introduction to moulding tools & different casting process",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to pattern making for metal casting, different types of carpentry tools, holding devices,different types of carpentry",
+      "hours": null,
+      "topics": [
+        "Page 43 of 118 joints"
+      ],
+      "raw_text": "Page 43 of 118 joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of metal cutting, Lathe machine specification and operations, metal cutting parameters,single point cutting tool",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Smithy and forging, hot working and cold working of metals, forging tools like chisels, hammers, types offurnaces",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Fitting operations and associated measuring and marking tools, sheet metal operations",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Metal joining Process, types of welding, mechanics of welding, soldering and brazing",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

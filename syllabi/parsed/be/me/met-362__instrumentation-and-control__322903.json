@@ -1,0 +1,63 @@
+{
+  "course_slug": "instrumentation-and-control",
+  "course_code": "MET-362",
+  "course_name": "Instrumentation and Control",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measurement Systems, generalized measurement system, static and dynamic characteristics",
+      "hours": null,
+      "topics": [
+        "of measurement systems, errors and its types"
+      ],
+      "raw_text": "of measurement systems, errors and its types."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensors and Industrial Instrumentation Resistive-, capacitive -, inductive- piezoelectric -, Hall",
+      "hours": null,
+      "topics": [
+        "effect sensors and associated signal conditioning circuits",
+        "transducers for industrial instrumentation"
+      ],
+      "raw_text": "effect sensors and associated signal conditioning circuits; transducers for industrial instrumentation:"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sensors for Displacement (linear and angular), velocity, acceleration, force, torque, vibration,",
+      "hours": null,
+      "topics": [
+        "pressure (including low pressure",
+        "flow (differential pressure, variable area, electromagnetic, ultrasonic, turbine and open channel flow meters) temperature (thermocouple, thermometers, RTD), thermistor, pyrometer and semiconductor",
+        "liquid level, conductivity and viscosity measurement"
+      ],
+      "raw_text": "pressure (including low pressure), flow (differential pressure, variable area, electromagnetic, ultrasonic, turbine and open channel flow meters) temperature (thermocouple, thermometers, RTD), thermistor, pyrometer and semiconductor); liquid level, conductivity and viscosity measurement."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to data acquisition, elements of data acquisition systems, A To D convertors, Signal",
+      "hours": null,
+      "topics": [
+        "conditioningUnit\u20135 Introduction of control system and concept of transfer function",
+        "system 96 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) representation through block diagram and signal flow graph",
+        "transfer function through block diagram simplification and Mason's Gain formula"
+      ],
+      "raw_text": "conditioningUnit\u20135 Introduction of control system and concept of transfer function, system 96 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) representation through block diagram and signal flow graph, transfer function through block diagram simplification and Mason's Gain formula"
+    },
+    {
+      "unit_number": 6,
+      "title": "Mathematical Modelling of Physical Systems, mechanical system, electrical system, hydraulic",
+      "hours": null,
+      "topics": [
+        "systems, pneumatic system, thermal systems"
+      ],
+      "raw_text": "systems, pneumatic system, thermal systems"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

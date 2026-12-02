@@ -1,0 +1,73 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "24CS01TH0403",
+  "course_name": "Artificial Intelligence",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence: History, applications, task domains, Basics of problem",
+      "hours": null,
+      "topics": [
+        "solving",
+        "problem characteristics",
+        "problem representation (toy problems and real-world problems",
+        "Structure of agent",
+        "rational agent",
+        "specifying task environment",
+        "Properties of task environment",
+        "measuring problem solving performance"
+      ],
+      "raw_text": "solving, problem characteristics, problem representation (toy problems and real-world problems); Structure of agent, rational agent, specifying task environment, Properties of task environment, measuring problem solving performance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Uninformed search techniques: Depth, Breadth, Uniform Cost, Depth Limited, Iterative deepening",
+      "hours": null,
+      "topics": [
+        "DFS, Bidirectional Search"
+      ],
+      "raw_text": "DFS, Bidirectional Search."
+    },
+    {
+      "unit_number": 3,
+      "title": "Informed search techniques: Heuristic Based Search, Greedy Best First Search, A* Search; Local",
+      "hours": null,
+      "topics": [
+        "Search algorithms: Hill-climbing, Genetic Algorithms"
+      ],
+      "raw_text": "Search algorithms: Hill-climbing, Genetic Algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Adversarial Search: Two player Games, The min-max algorithm, Alpha-Beta pruning. Constraint",
+      "hours": null,
+      "topics": [
+        "Satisfaction Problems: Constraint propagation, backtracking search"
+      ],
+      "raw_text": "Satisfaction Problems: Constraint propagation, backtracking search."
+    },
+    {
+      "unit_number": 5,
+      "title": "Knowledge Representation and Uncertainty theory: Propositional logic, First Order Logic: Syntax",
+      "hours": null,
+      "topics": [
+        "and Semantics of FOL",
+        "Inference in FOL: Unification Algorithm",
+        "Resolution",
+        "Forward Chaining",
+        "Backward Chaining",
+        "Probability and Bayes\u2019 Theorem",
+        "Statistical reasoning: Bayesian networks",
+        "Bayes optimal classifier",
+        "Na\u00efve bayes algorithm",
+        "Introduction to expert system"
+      ],
+      "raw_text": "and Semantics of FOL, Inference in FOL: Unification Algorithm, Resolution, Forward Chaining, Backward Chaining. Probability and Bayes\u2019 Theorem, Statistical reasoning: Bayesian networks, Bayes optimal classifier, Na\u00efve bayes algorithm, Introduction to expert system."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

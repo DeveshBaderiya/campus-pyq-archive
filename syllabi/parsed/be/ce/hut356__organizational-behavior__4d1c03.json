@@ -1,0 +1,96 @@
+{
+  "course_slug": "organizational-behavior",
+  "course_code": "HUT356",
+  "course_name": "Organizational Behavior",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Evolution of Organisational Behaviour",
+      "hours": null,
+      "topics": [
+        "Nature, Scope, Definition and Goals of Organizational Behaviour",
+        "Fundamental Concepts of Organizational Behaviour",
+        "Models of Organizational Behaviour",
+        "Emerging aspects of Organizational Behaviour"
+      ],
+      "raw_text": "Nature, Scope, Definition and Goals of Organizational Behaviour; Fundamental Concepts of Organizational Behaviour; Models of Organizational Behaviour; Emerging aspects of Organizational Behaviour."
+    },
+    {
+      "unit_number": 2,
+      "title": "Organisational Issues",
+      "hours": null,
+      "topics": [
+        "Job Motivation: Maslow's Need Hierarchy",
+        "Herzberg's Two factor theory",
+        "Vroom's Expectancy Theory",
+        "Theory of Intrinsic Motivation by Ken Thomas",
+        "Johari Window Job Satisfaction: Factors affecting Job satisfaction",
+        "Ways to increase Job Satisfaction Job Stress: Definition",
+        "Sources of Stress and Ways to handle Job Stress at Organizational level and Individual level"
+      ],
+      "raw_text": "Job Motivation: Maslow's Need Hierarchy, Herzberg's Two factor theory, Vroom's Expectancy Theory, Theory of Intrinsic Motivation by Ken Thomas, Johari Window Job Satisfaction: Factors affecting Job satisfaction. Ways to increase Job Satisfaction Job Stress: Definition, Sources of Stress and Ways to handle Job Stress at Organizational level and Individual level"
+    },
+    {
+      "unit_number": 3,
+      "title": "Interpersonal Behaviour",
+      "hours": null,
+      "topics": [
+        "Interpersonal communication and Feedback: Transactional Analysis",
+        "Managing misbehaviour at work: Sexual abuse",
+        "Substance abuse",
+        "cyberslacking Aggression",
+        "violence",
+        "insensitivity towards differently able",
+        "Conflict Resolution"
+      ],
+      "raw_text": "Interpersonal communication and Feedback: Transactional Analysis. Managing misbehaviour at work: Sexual abuse, Substance abuse, cyberslacking Aggression, violence, insensitivity towards differently able, Conflict Resolution."
+    },
+    {
+      "unit_number": 4,
+      "title": "Group Behaviour",
+      "hours": null,
+      "topics": [
+        "Organisational Leadership: Styles of Leader: Charismatic and transformational leadership",
+        "stewardship and servant leadership",
+        "Leadership of culture and diversity",
+        "creating high performance culture",
+        "strategic leadership",
+        "Situational Leadership. 85 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "Organisational Leadership: Styles of Leader: Charismatic and transformational leadership, stewardship and servant leadership, Leadership of culture and diversity, creating high performance culture, strategic leadership, Situational Leadership. 85 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Well-being at work place",
+      "hours": null,
+      "topics": [
+        "Gainful Employment Individual Level: Happiness and subjective well-being",
+        "social capital: Hope and optimism",
+        "Organisational Level: Nudge, Relaxation and Meditation",
+        "Interpersonal Level: Empathy",
+        "gratitude",
+        "kindness",
+        "humour",
+        "humility",
+        "building relationship"
+      ],
+      "raw_text": "Gainful Employment Individual Level: Happiness and subjective well-being, social capital: Hope and optimism. Organisational Level: Nudge, Relaxation and Meditation. Interpersonal Level: Empathy, gratitude, kindness, humour, humility, building relationship."
+    },
+    {
+      "unit_number": 6,
+      "title": "Organisational Process",
+      "hours": null,
+      "topics": [
+        "Organisational Climate: Concept, determinants and OCTAPACE model",
+        "Organizational Culture: Organisational behaviour across Cultures"
+      ],
+      "raw_text": "Organisational Climate: Concept, determinants and OCTAPACE model; Organizational Culture: Organisational behaviour across Cultures."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

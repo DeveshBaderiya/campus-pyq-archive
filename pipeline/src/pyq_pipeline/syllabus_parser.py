@@ -9,9 +9,8 @@ import tempfile
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-import pymupdf
-
 from .metadata import normalize_subject_slug
+from .naming import resolve_department
 from .ocr_worker import process_pdf
 
 _ZERO_WIDTH_RE = re.compile(r"[\u200b\u200c\u200d\ufeff]")
@@ -70,15 +69,134 @@ class ParsedSyllabus:
     course_name: str
     source_file: str
     units: list[SyllabusUnit] = field(default_factory=list)
+    program: str = ""
+    program_slug: str = ""
+    department: str = ""
+    dept_slug: str = ""
 
     def to_dict(self) -> dict:
-        return {
+        data = {
             "course_slug": self.course_slug,
             "course_code": self.course_code,
             "course_name": self.course_name,
             "source_file": self.source_file,
             "units": [u.to_dict() for u in self.units],
         }
+        if self.program:
+            data["program"] = self.program
+        if self.program_slug:
+            data["program_slug"] = self.program_slug
+        if self.department:
+            data["department"] = self.department
+        if self.dept_slug:
+            data["dept_slug"] = self.dept_slug
+        return data
+
+
+_PROGRAM_LABELS = {
+    "be": "B. E",
+    "mtech": "M. TECH",
+    "mba": "MBA",
+    "mba-int": "MBA(INTEGRATED)",
+    "mca": "MCA",
+    "rbu-mba": "RBU MBA",
+    "rbu-mca": "RBU MCA",
+    "bca": "BCA",
+    "bba": "BBA",
+}
+
+_SYLLABUS_DEPT_LABELS = {
+    "cse": "CSE",
+    "ecs": "ECS",
+    "ece": "ECE",
+    "ee": "EE",
+    "ce": "CE",
+    "me": "ME",
+    "rai": "RAI",
+    "fy": "First Year",
+    "common": "Common",
+    "legacy-it": "Legacy",
+    "legacy-ind": "Legacy",
+    "legacy-ent": "Legacy",
+    "legacy-edt": "Legacy",
+    "legacy-biomed": "Legacy",
+    "gen": "General",
+    "vlsi": "VLSI Design",
+    "evt": "Electric Vehicle Tech",
+    "aiml": "AIML",
+}
+
+
+def resolve_syllabus_origin(
+    file_path: Path | None = None,
+    raw_root: Path | None = None,
+    *,
+    source_name: str = "",
+    course_code: str | None = None,
+) -> tuple[str, str, str, str]:
+    """Resolve `(program, program_slug, department_label, dept_slug)` for a syllabus file/entry."""
+    if file_path is not None and raw_root is not None:
+        try:
+            rel_parts = file_path.resolve().relative_to(raw_root.resolve()).parts[:-1]
+            if len(rel_parts) >= 2:
+                prog_slug = rel_parts[0].lower()
+                dept_slug = rel_parts[1].lower()
+                prog = _PROGRAM_LABELS.get(prog_slug, prog_slug.upper())
+                if prog_slug == "mtech" and dept_slug == "rai":
+                    dept_label = "Robotics & Automation"
+                else:
+                    dept_label = _SYLLABUS_DEPT_LABELS.get(dept_slug, dept_slug.upper())
+                return prog, prog_slug, dept_label, dept_slug
+        except ValueError:
+            pass
+
+    name = (source_name or (file_path.name if file_path else "")).upper()
+    code_up = (course_code or "").upper()
+
+    if "M.TECH" in name or "M-TECH" in name or "M.-TECH" in name:
+        if "VLSI" in name:
+            return "M. TECH", "mtech", "VLSI Design", "vlsi"
+        if "ELECTRICAL-VEHICLE" in name or "ELECTRIC-VEHICLE" in name:
+            return "M. TECH", "mtech", "Electric Vehicle Tech", "evt"
+        if "ROBOTICS" in name or "AUTO" in name:
+            return "M. TECH", "mtech", "Robotics & Automation", "rai"
+        return "M. TECH", "mtech", "General", "gen"
+    if "BCA" in name:
+        return "BCA", "bca", "General", "gen"
+    if "BBA" in name:
+        return "BBA", "bba", "General", "gen"
+    if "MCAAIML" in name or "RBU-MCA" in name:
+        return "MCA", "mca", "General", "gen"
+    if "MBA" in name:
+        return "MBA", "mba", "General", "gen"
+
+    if "BIOMEDICAL" in name:
+        return "B. E", "be", "Legacy", "legacy-biomed"
+    if "IT-TEACHING" in name or name.startswith("IT_"):
+        return "B. E", "be", "Legacy", "legacy-it"
+    if "FIRST YEAR" in name or "FIRST-YEAR" in name:
+        return "B. E", "be", "First Year", "fy"
+    if "RAI-" in name or "ROBOTICS-AI" in name:
+        return "B. E", "be", "RAI", "rai"
+    if "ECS" in name:
+        return "B. E", "be", "ECS", "ecs"
+    if "ECE" in name or name.startswith("EC_") or "EC-" in name:
+        return "B. E", "be", "ECE", "ece"
+    if "ELECTRICAL" in name:
+        return "B. E", "be", "EE", "ee"
+    if any(k in name for k in ("CIVIL", "NEP-III-YEAR", "RCOEM-VII-VIII")):
+        return "B. E", "be", "CE", "ce"
+    if any(k in name for k in ("MECHANICAL", "MECH-", "AICTE-SCHEME", "NEP-SCHEME")):
+        return "B. E", "be", "ME", "me"
+    if any(k in name for k in ("CSE", "AIML", "AIDS", "CYBER", "ARTIFICIAL-INTELLIGENCE", "NON-NEP")):
+        return "B. E", "be", "CSE", "cse"
+
+    # Fallback: infer from course code when generic filename provides no cue
+    if code_up:
+        dept = resolve_department("be", "OPEN ELECTIV All BRANCHES", code_up)
+        if dept.slug != "common":
+            return "B. E", "be", dept.ui_label, dept.slug
+    return "", "", "", ""
 
 
 def _clean_extracted_text(text: str) -> str:
@@ -90,6 +208,8 @@ def read_syllabus_text(path: Path, ocr_if_scanned: bool = False) -> str:
     """Read plain text from PDF, Markdown, or TXT syllabus files (with optional OCR fallback)."""
     suffix = path.suffix.lower()
     if suffix == ".pdf":
+        import pymupdf
+
         chunks: list[str] = []
         with pymupdf.open(path) as doc:
             for page in doc:
@@ -251,7 +371,7 @@ def ingest_syllabi_directory(
     if not source_files:
         return []
 
-    for old_json in parsed_dir.glob("*.json"):
+    for old_json in parsed_dir.rglob("*.json"):
         old_json.unlink()
 
     all_syllabi: list[ParsedSyllabus] = []
@@ -259,10 +379,24 @@ def ingest_syllabi_directory(
         text = read_syllabus_text(file_path, ocr_if_scanned=ocr_scanned)
         parsed_list = parse_syllabus_text(text, file_path.name)
         for syl in parsed_list:
-            # Keep distinct scheme/source versions without overwriting same-named courses
-            src_hash = hashlib.sha1(f"{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode("utf-8")).hexdigest()[:6]
+            prog, prog_slug, dept_label, dept_slug = resolve_syllabus_origin(
+                file_path=file_path,
+                raw_root=raw_dir,
+                source_name=syl.source_file,
+                course_code=syl.course_code,
+            )
+            syl.program = prog
+            syl.program_slug = prog_slug
+            syl.department = dept_label
+            syl.dept_slug = dept_slug
+
+            src_hash = hashlib.sha1(
+                f"{prog_slug}/{dept_slug}/{syl.source_file}:{syl.course_code}:{syl.course_slug}".encode("utf-8")
+            ).hexdigest()[:6]
             code_part = f"{syl.course_code.lower()}__" if syl.course_code else ""
-            out_file = parsed_dir / f"{code_part}{syl.course_slug}__{src_hash}.json"
+            target_dir = (parsed_dir / prog_slug / dept_slug) if (prog_slug and dept_slug) else parsed_dir
+            target_dir.mkdir(parents=True, exist_ok=True)
+            out_file = target_dir / f"{code_part}{syl.course_slug}__{src_hash}.json"
             out_file.write_text(json.dumps(syl.to_dict(), indent=2), encoding="utf-8")
             all_syllabi.append(syl)
 
@@ -270,7 +404,7 @@ def ingest_syllabi_directory(
 
 
 def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
-    """Load all parsed syllabus JSONs keyed by course_slug and course_code (preferring richest unit set)."""
+    """Load parsed syllabus JSONs keyed globally and by `(program_slug, dept_slug, code/slug)`."""
     mapping: dict[str, ParsedSyllabus] = {}
     if not parsed_dir.exists():
         return mapping
@@ -280,17 +414,82 @@ def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
         if existing is None or len(syl.units) > len(existing.units):
             mapping[key] = syl
 
-    for json_file in sorted(parsed_dir.glob("*.json")):
+    for json_file in sorted(parsed_dir.rglob("*.json")):
         data = json.loads(json_file.read_text(encoding="utf-8"))
         units = [SyllabusUnit(**u) for u in data.get("units", [])]
+        prog = data.get("program", "")
+        prog_slug = data.get("program_slug", "")
+        dept_label = data.get("department", "")
+        dept_slug = data.get("dept_slug", "")
+        if not (prog_slug and dept_slug):
+            rel = json_file.relative_to(parsed_dir).parts
+            if len(rel) >= 3:
+                prog_slug = rel[0].lower()
+                dept_slug = rel[1].lower()
+                prog = prog or _PROGRAM_LABELS.get(prog_slug, prog_slug.upper())
+                dept_label = dept_label or _SYLLABUS_DEPT_LABELS.get(dept_slug, dept_slug.upper())
+            else:
+                prog, prog_slug, dept_label, dept_slug = resolve_syllabus_origin(
+                    source_name=data.get("source_file", json_file.name),
+                    course_code=data.get("course_code"),
+                )
         syl = ParsedSyllabus(
             course_slug=data["course_slug"],
             course_code=data.get("course_code"),
             course_name=data["course_name"],
             source_file=data.get("source_file", json_file.name),
             units=units,
+            program=prog,
+            program_slug=prog_slug,
+            department=dept_label,
+            dept_slug=dept_slug,
         )
         put_best(syl.course_slug, syl)
+        if prog_slug:
+            put_best(f"{prog_slug}::{syl.course_slug}", syl)
+            if dept_slug:
+                put_best(f"{prog_slug}::{dept_slug}::{syl.course_slug}", syl)
         if syl.course_code:
-            put_best(syl.course_code.upper(), syl)
+            code_up = syl.course_code.upper()
+            put_best(code_up, syl)
+            if prog_slug:
+                put_best(f"{prog_slug}::{code_up}", syl)
+                if dept_slug:
+                    put_best(f"{prog_slug}::{dept_slug}::{code_up}", syl)
     return mapping
+
+
+def lookup_syllabus(
+    syllabi_map: dict[str, ParsedSyllabus],
+    *,
+    program_slug: str = "",
+    dept_slug: str = "",
+    course_codes: list[str] | tuple[str, ...] = (),
+    subject_slug: str = "",
+) -> ParsedSyllabus | None:
+    """Resolve the best matching syllabus preferring `(program_slug, dept_slug)` before global keys."""
+    p = (program_slug or "").lower().strip()
+    d = (dept_slug or "").lower().strip()
+
+    for raw_code in course_codes:
+        c = (raw_code or "").upper().strip()
+        if not c:
+            continue
+        for key in (
+            f"{p}::{d}::{c}" if (p and d) else "",
+            f"{p}::{c}" if p else "",
+            c,
+        ):
+            if key and key in syllabi_map:
+                return syllabi_map[key]
+
+    s = (subject_slug or "").strip()
+    if s:
+        for key in (
+            f"{p}::{d}::{s}" if (p and d) else "",
+            f"{p}::{s}" if p else "",
+            s,
+        ):
+            if key and key in syllabi_map:
+                return syllabi_map[key]
+    return None

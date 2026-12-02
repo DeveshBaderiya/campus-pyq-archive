@@ -1,0 +1,81 @@
+{
+  "course_slug": "information-security",
+  "course_code": "25CS60TP1378-1",
+  "course_name": "Information Security",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Classical Encryption Techniques: Substitution Cipher, Transposition Ciphers, Stream and",
+      "hours": null,
+      "topics": [
+        "block Ciphers",
+        "Modern Symmetric Key Ciphers: Modern Block cipher, Modern Stream Ciphers",
+        "Data Encryption Standers (DES): Structure of DES",
+        "Analysis of DES",
+        "Strength of DES",
+        "Differential and Linear Cryptanalysis",
+        "3-DES"
+      ],
+      "raw_text": "block Ciphers; Modern Symmetric Key Ciphers: Modern Block cipher, Modern Stream Ciphers. Data Encryption Standers (DES): Structure of DES, Analysis of DES, Strength of DES, Differential and Linear Cryptanalysis., 3-DES."
+    },
+    {
+      "unit_number": 2,
+      "title": "Number Theory and Finite Fields: Integer Arithmetic, Modular Arithmetic, Polynomial",
+      "hours": null,
+      "topics": [
+        "Arithmetic, Euclidean Algorithm",
+        "Mathematics of Asymmetric Key Cryptography: Prime Numbers",
+        "Fermat\u2019s and Euler\u2019s Theorems",
+        "Testing of Primality",
+        "Chinese Reminder Theorem"
+      ],
+      "raw_text": "Arithmetic, Euclidean Algorithm. Mathematics of Asymmetric Key Cryptography: Prime Numbers, Fermat\u2019s and Euler\u2019s Theorems, Testing of Primality, Chinese Reminder Theorem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Public Key Cryptography: Principles of Public Key Cryptosystem, RSA algorithm. Diffie",
+      "hours": null,
+      "topics": [
+        "Hellman Key Exchange, ElGamal Cryptographic System",
+        "Key Management and Distribution: Key Distribution using Symmetric Encryption and Asymmetric Encryption",
+        "Distribution of public key",
+        "Public key Infrastructures"
+      ],
+      "raw_text": "Hellman Key Exchange, ElGamal Cryptographic System. Key Management and Distribution: Key Distribution using Symmetric Encryption and Asymmetric Encryption, Distribution of public key, Public key Infrastructures."
+    },
+    {
+      "unit_number": 4,
+      "title": "Cryptographic Hash Function: Application of Hash Function, Description of MD and SHA",
+      "hours": null,
+      "topics": [
+        "family, cryptanalysis",
+        "Message Authentication Codes (MAC): Requirements",
+        "Functions",
+        "Security of MAC",
+        "HMAC and CMAC",
+        "Digital Signature: Process",
+        "Services",
+        "Attacks on digital Signature",
+        "RSA Digital Signature Scheme",
+        "Digital Signature Standard (DSS"
+      ],
+      "raw_text": "family, cryptanalysis. Message Authentication Codes (MAC): Requirements, Functions, Security of MAC, HMAC and CMAC. Digital Signature: Process, Services, Attacks on digital Signature, RSA Digital Signature Scheme, Digital Signature Standard (DSS)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Transport Layer Security: SSL Architecture, Four Protocols, Message Formats. IP Security",
+      "hours": null,
+      "topics": [
+        "Security Overview, Policy, Encapsulating Security Payload (ESP",
+        "E-Mail Security: Pretty Good Privacy, S/MIME",
+        "System Security: Intruders, Malicious Software, Firewalls"
+      ],
+      "raw_text": "Security Overview, Policy, Encapsulating Security Payload (ESP). E-Mail Security: Pretty Good Privacy, S/MIME. System Security: Intruders, Malicious Software, Firewalls."
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

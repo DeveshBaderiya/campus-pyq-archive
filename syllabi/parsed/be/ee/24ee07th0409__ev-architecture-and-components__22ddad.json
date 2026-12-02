@@ -1,0 +1,66 @@
+{
+  "course_slug": "ev-architecture-and-components",
+  "course_code": "24EE07TH0409",
+  "course_name": "EV Architecture and Components",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Environmental Impact and History of Modern Transportation",
+      "hours": 5,
+      "topics": [
+        "Air Pollution",
+        "Global Warming",
+        "Petroleum Resources",
+        "Overview of Electric Vehicles (EVs",
+        "Comparison with Internal Combustion Engine (ICE) vehicles",
+        "EV Market"
+      ],
+      "raw_text": "Air Pollution, Global Warming, Petroleum Resources, Overview of Electric Vehicles (EVs), Comparison with Internal Combustion Engine (ICE) vehicles, EV Market"
+    },
+    {
+      "unit_number": 2,
+      "title": "Vehicle Dynamics and Control",
+      "hours": 7,
+      "topics": [
+        "Fundamentals of vehicle dynamics: Tractive effort",
+        "gradeability",
+        "and driving cycles",
+        "Energy consumption and efficiency analysis",
+        "Performance parameters (range, acceleration, top speed"
+      ],
+      "raw_text": "Fundamentals of vehicle dynamics: Tractive effort, gradeability, and driving cycles, Energy consumption and efficiency analysis, Performance parameters (range, acceleration, top speed)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Hybrid Drive-trains",
+      "hours": 6,
+      "topics": [
+        "Basic concept of hybrid traction",
+        "introduction to various hybrid drive train topologies",
+        "power flow control in hybrid drive-train topologies",
+        "fuel efficiency analysis"
+      ],
+      "raw_text": "Basic concept of hybrid traction, introduction to various hybrid drive train topologies, power flow control in hybrid drive-train topologies, fuel efficiency analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Electric Vehicle (EV) Drive-trains",
+      "hours": 6,
+      "topics": [
+        "Basic concept of electric traction",
+        "introduction to various electric drive-train topologies",
+        "power flow control in electric drive-train topologies",
+        "fuel efficiency analysis",
+        "Modules V: Electric Vehicle Components Overview of electric motor types",
+        "Introduction to Energy Storage Systems",
+        "Auxiliary and Support Systems"
+      ],
+      "raw_text": "Basic concept of electric traction, introduction to various electric drive-train topologies, power flow control in electric drive-train topologies, fuel efficiency analysis. Modules V: Electric Vehicle Components Overview of electric motor types, Introduction to Energy Storage Systems, Auxiliary and Support Systems"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

@@ -1,0 +1,96 @@
+{
+  "course_slug": "business-environment",
+  "course_code": "24SM01TH0303",
+  "course_name": "Business Environment",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Business & Economic Environment: Meaning- Scope and",
+      "hours": null,
+      "topics": [
+        "Characteristics\u2014Factors affecting micro and macro environment Significance for economic policies and decisions in organizations- ethical issues in business",
+        "Environmental Scanning",
+        "Characteristics of the Indian Economy",
+        "factors affecting the economy",
+        "economic resources (natural, industrial and technological) impact of liberalization",
+        "privatization and globalization on Indian business"
+      ],
+      "raw_text": "Characteristics\u2014Factors affecting micro and macro environment Significance for economic policies and decisions in organizations- ethical issues in business. Environmental Scanning, Characteristics of the Indian Economy, factors affecting the economy, economic resources (natural, industrial and technological) impact of liberalization, privatization and globalization on Indian business."
+    },
+    {
+      "unit_number": 2,
+      "title": "Socio-Cultural Environment: Nature of culture, characteristics of culture, Business and",
+      "hours": null,
+      "topics": [
+        "Society",
+        "Business values and Image",
+        "Business and Culture",
+        "Indian Culture and Values",
+        "Technical Development and Social Change",
+        "and Development of Business Entrepreneurship in India",
+        "Social responsibility of business",
+        "social justice in India",
+        "Population and demographic problems in India"
+      ],
+      "raw_text": "Society, Business values and Image, Business and Culture, Indian Culture and Values, Technical Development and Social Change, and Development of Business Entrepreneurship in India., Social responsibility of business, social justice in India, Population and demographic problems in India."
+    },
+    {
+      "unit_number": 3,
+      "title": "Government and Legal Environment: Government- Functions of the State, Economic",
+      "hours": null,
+      "topics": [
+        "role of government",
+        "State intervention in business- reasons for and types of state intervention in business",
+        "Impact of Monetary policy, Fiscal policy, Exim policy and Industrial policy on business",
+        "Legal environment - Impact of various laws on Indian businesses"
+      ],
+      "raw_text": "role of government, State intervention in business- reasons for and types of state intervention in business. Impact of Monetary policy, Fiscal policy, Exim policy and Industrial policy on business. Legal environment - Impact of various laws on Indian businesses."
+    },
+    {
+      "unit_number": 4,
+      "title": "Financial Environment: Financial System and its components, Financial Institutions in",
+      "hours": null,
+      "topics": [
+        "India and their role",
+        "Foreign Investments",
+        "Foreign Direct Investments",
+        "Need for FDI in developing countries",
+        "Factors influencing FDI",
+        "major development financial institutions in India",
+        "Constituents of Capital market",
+        "Types of flotations"
+      ],
+      "raw_text": "India and their role, Foreign Investments, Foreign Direct Investments, Need for FDI in developing countries, Factors influencing FDI, major development financial institutions in India, Constituents of Capital market, Types of flotations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Natural and Technological Environment: Natural resources and sustainability,",
+      "hours": null,
+      "topics": [
+        "Renewable and Non-renewable resources",
+        "Environmental issues related to Business Global Warming",
+        "Carbon credits",
+        "Industries",
+        "and Pollution",
+        "Technology and Competitive Advantage",
+        "Innovation",
+        "Technology transfer",
+        "technology adoption",
+        "Digitalisation of Business",
+        "Economic Integration: Levels of Economic Integration",
+        "WTO- Objective and Evolution of GATT",
+        "Uruguay Round",
+        "GATT vs WTO",
+        "Settlement Mechanism",
+        "Dumping",
+        "and anti-dumping measures"
+      ],
+      "raw_text": "Renewable and Non-renewable resources, Environmental issues related to Business Global Warming, Carbon credits, Industries, and Pollution., Technology and Competitive Advantage, Innovation, Technology transfer, technology adoption, Digitalisation of Business, Economic Integration: Levels of Economic Integration, WTO- Objective and Evolution of GATT, Uruguay Round, GATT vs WTO, Settlement Mechanism, Dumping, and anti-dumping measures."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

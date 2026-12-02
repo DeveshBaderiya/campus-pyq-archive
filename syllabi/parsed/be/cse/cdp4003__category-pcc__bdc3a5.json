@@ -1,0 +1,105 @@
+{
+  "course_slug": "category-pcc",
+  "course_code": "CDP4003",
+  "course_name": "Category: (PCC)",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Algorithm Design Basics and Recurrence Relations",
+      "hours": null,
+      "topics": [
+        "Principles of designing algorithms and complexity calculation",
+        "Asymptotic notations for analysis of algorithms",
+        "worst case and average case analysis",
+        "amortized analysis and it\u2019s applications",
+        "Recurrence relations and their solutions using substitution",
+        "recurrence tree and master theorem methods"
+      ],
+      "raw_text": "Principles of designing algorithms and complexity calculation, Asymptotic notations for analysis of algorithms, worst case and average case analysis, amortized analysis and it\u2019s applications. Recurrence relations and their solutions using substitution, recurrence tree and master theorem methods"
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer technique",
+      "hours": null,
+      "topics": [
+        "Introduction ,Basic strategy",
+        "Binary Search",
+        "finding Maximum and Minimum elements from array",
+        "Quick sort",
+        "Merge sort",
+        "Strassen\u2019s matrix multiplication",
+        "Maximum sub-array problem",
+        "Closest pair of points problem"
+      ],
+      "raw_text": "Introduction ,Basic strategy, Binary Search, finding Maximum and Minimum elements from array, Quick sort, Merge sort, Strassen\u2019s matrix multiplication, Maximum sub-array problem, Closest pair of points problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Greedy technique",
+      "hours": null,
+      "topics": [
+        "Introduction ,Basic strategy",
+        "fractional knapsack problem",
+        "Minimum cost spanning trees",
+        "Huffman Coding",
+        "activity selection problem",
+        "Scheduling problem with and without deadlines",
+        "Find maximum sum possible equal to sum of three stacks",
+        "K Centers Problem"
+      ],
+      "raw_text": "Introduction ,Basic strategy, fractional knapsack problem, Minimum cost spanning trees, Huffman Coding , activity selection problem, Scheduling problem with and without deadlines, Find maximum sum possible equal to sum of three stacks, K Centers Problem."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic Programming technique",
+      "hours": null,
+      "topics": [
+        "Introduction ,Basic strategy",
+        "difference between Dynamic and Greedy approach",
+        "Bellmen ford algorithm",
+        "all pairs shortest path algorithm",
+        "multistage graphs",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "String Editing",
+        "Longest Common Subsequence problem and its variations"
+      ],
+      "raw_text": "Introduction ,Basic strategy, difference between Dynamic and Greedy approach, Bellmen ford algorithm, all pairs shortest path algorithm, multistage graphs, optimal binary search trees, traveling salesman problem, String Editing, Longest Common Subsequence problem and its variations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Backtracking and Branch and bound techniques",
+      "hours": null,
+      "topics": [
+        "Introduction ,Basic strategy ,N-Queen's problem",
+        "Vertex coloring problem",
+        "Hamiltonian circuit problem",
+        "sum of subset problem",
+        "Branch and bound general technique",
+        "applications",
+        "travelling sales person problem"
+      ],
+      "raw_text": "Introduction ,Basic strategy ,N-Queen's problem, Vertex coloring problem, Hamiltonian circuit problem, sum of subset problem, Branch and bound general technique, applications, travelling sales person problem"
+    },
+    {
+      "unit_number": 6,
+      "title": "P and NP class",
+      "hours": null,
+      "topics": [
+        "Basic concept",
+        "non-deterministic algorithms NP-hard and NP-complete problems",
+        "Cook\u2019s Theorem",
+        "decision and optimization problems",
+        "polynomial reduction",
+        "Introduction to Approximation algorithm. ,vertex cover problem",
+        "clique cover problem"
+      ],
+      "raw_text": "Basic concept, non-deterministic algorithms NP-hard and NP-complete problems, Cook\u2019s Theorem, decision and optimization problems, polynomial reduction, , Introduction to Approximation algorithm. ,vertex cover problem, clique cover problem"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

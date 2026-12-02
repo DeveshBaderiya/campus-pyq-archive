@@ -1,0 +1,96 @@
+{
+  "course_slug": "engineering-mechanics",
+  "course_code": "24ES03TH0102",
+  "course_name": "Engineering Mechanics",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic concepts of Engineering Mechanics",
+      "hours": null,
+      "topics": [
+        "Introduction and need of Engineering Mechanics",
+        "Units of Measurement",
+        "Force Vectors",
+        "Vector Addition of Forces",
+        "Equilibrium of a Particle",
+        "Rigid Body equilibrium",
+        "System of Forces",
+        "Coplanar Concurrent Forces",
+        "Components in Space \u2013 Resultant- Moment of Forces and its Application",
+        "Couples and Resultant of Force System",
+        "Equilibrium of System of Forces",
+        "Free body diagrams (FBD",
+        "Equations of Equilibrium of Coplanar Systems and Spatial Systems",
+        "Static Indeterminacy",
+        "Introduction to Trusses: Structural Analysis of Simple Trusses by joint and section method",
+        "Introduction to space trusses, frames"
+      ],
+      "raw_text": "Introduction and need of Engineering Mechanics, Units of Measurement, Force Vectors, Vector Addition of Forces, Equilibrium of a Particle, Rigid Body equilibrium; System of Forces, Coplanar Concurrent Forces, Components in Space \u2013 Resultant- Moment of Forces and its Application; Couples and Resultant of Force System, Equilibrium of System of Forces, Free body diagrams (FBD), Equations of Equilibrium of Coplanar Systems and Spatial Systems; Static Indeterminacy. Introduction to Trusses: Structural Analysis of Simple Trusses by joint and section method. Introduction to space trusses, frames."
+    },
+    {
+      "unit_number": 2,
+      "title": "Properties of surfaces & solids: Centroid and Centre of Gravity covering, Centroid of simple figures from first principle,",
+      "hours": null,
+      "topics": [
+        "centroid of composite sections",
+        "Centre of Gravity and its implications",
+        "Area moment of inertia- Definition",
+        "Moment of inertia of plane Page 17 of 118 sections from first principles",
+        "Theorems of moment of inertia",
+        "Moment of inertia of standard sections and composite sections",
+        "Mass moment inertia",
+        "Friction:Basics of friction, ladder friction, wedge friction, rolling resistance"
+      ],
+      "raw_text": "centroid of composite sections; Centre of Gravity and its implications; Area moment of inertia- Definition, Moment of inertia of plane Page 17 of 118 sections from first principles, Theorems of moment of inertia, Moment of inertia of standard sections and composite sections; Mass moment inertia. Friction:Basics of friction, ladder friction, wedge friction, rolling resistance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamics of Particle",
+      "hours": null,
+      "topics": [
+        "Kinematics of a Particle: Rectilinear Kinematics",
+        "General Curvilinear Motion",
+        "Projectile motion",
+        "Kinetics of a Particle: Newton's Second Law of Motion",
+        "Equation of Motion for a System of Particles"
+      ],
+      "raw_text": "Kinematics of a Particle: Rectilinear Kinematics, General Curvilinear Motion, Projectile motion. Kinetics of a Particle: Newton's Second Law of Motion, Equation of Motion for a System of Particles"
+    },
+    {
+      "unit_number": 4,
+      "title": "Work and Energy principle: The Work of a Force, Principle of Work and Energy for translation, Work-Energy applied to",
+      "hours": null,
+      "topics": [
+        "particle motion and connected system and fixed axis rotation",
+        "Power and Efficiency",
+        "Conservation of Energy",
+        "Impulse and Momentum: Principle of Linear Impulse and Momentum",
+        "Angular Momentum",
+        "Relation between Moment of a Force and Angular Momentum",
+        "Principle of Angular Impulse and Momentum",
+        "Principle of Linear Impulse and Momentum for a System o f Particles"
+      ],
+      "raw_text": "particle motion and connected system and fixed axis rotation, Power and Efficiency, Conservation of Energy. Impulse and Momentum: Principle of Linear Impulse and Momentum, Angular Momentum, Relation between Moment of a Force and Angular Momentum, Principle of Angular Impulse and Momentum, Principle of Linear Impulse and Momentum for a System o f Particles"
+    },
+    {
+      "unit_number": 5,
+      "title": "Dynamics of Rigid Body",
+      "hours": null,
+      "topics": [
+        "Kinematics of a Rigid Body: Introduction",
+        "Types of rigid body motion",
+        "Fixed-axis rotation",
+        "Plane Motion",
+        "Kinetics of rigid body: Equation of plane motion",
+        "Rolling Bodies",
+        "General Plane Motion"
+      ],
+      "raw_text": "Kinematics of a Rigid Body: Introduction, Types of rigid body motion, Fixed-axis rotation, Plane Motion. Kinetics of rigid body: Equation of plane motion, Fixed-axis rotation, Rolling Bodies, General Plane Motion."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

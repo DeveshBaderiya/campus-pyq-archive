@@ -1,0 +1,101 @@
+{
+  "course_slug": "engineering-economics",
+  "course_code": "HUT3005",
+  "course_name": "Engineering Economics",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation of Engineering Economics",
+      "hours": null,
+      "topics": [
+        "Definition of Economics",
+        "basic concepts of Economics (value, goods, wealth, income, savings, utility",
+        "definition and scope of engineering economics",
+        "demand and supply: Laws and elasticity"
+      ],
+      "raw_text": "Definition of Economics, basic concepts of Economics (value, goods, wealth, income, savings, utility); definition and scope of engineering economics; demand and supply: Laws and elasticity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Engineering Economic decision",
+      "hours": null,
+      "topics": [
+        "Rational decision-making process",
+        "Engineer\u2019s role in business",
+        "types of strategic engineering economic decisions",
+        "fundamental principles in engineering economics",
+        "methods to evaluate business and engineering projects (the teacher can take up one method from the book"
+      ],
+      "raw_text": "Rational decision-making process, Engineer\u2019s role in business, types of strategic engineering economic decisions, fundamental principles in engineering economics, methods to evaluate business and engineering projects (the teacher can take up one method from the book)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost and Revenues",
+      "hours": null,
+      "topics": [
+        "Revenue concepts: Marginal Revenue, Average revenue, operating and non-operating revenue",
+        "Cost concepts: Marginal cost",
+        "Average cost",
+        "Sunk cost",
+        "Opportunity cost",
+        "Recurring cost",
+        "Non-recurring cost",
+        "Incremental cost",
+        "Cash cost",
+        "Book costs",
+        "life cycle cost",
+        "direct and indirect costs",
+        "Application of the concepts in business/industry"
+      ],
+      "raw_text": "Revenue concepts: Marginal Revenue, Average revenue, operating and non-operating revenue; Cost concepts: Marginal cost, Average cost, Sunk cost, Opportunity cost, Recurring cost, Non-recurring cost, Incremental cost, Cash cost, Book costs, life cycle cost, direct and indirect costs. Application of the concepts in business/industry."
+    },
+    {
+      "unit_number": 4,
+      "title": "Money Management",
+      "hours": null,
+      "topics": [
+        "Time value of money",
+        "interest \u2013 types and formulas",
+        "Inflation: types, causes, inflation adjusted decisions",
+        "Break-even analysis, measures of inflation - Index numbers"
+      ],
+      "raw_text": "Time value of money; interest \u2013 types and formulas; Inflation: types, causes, inflation adjusted decisions; Break-even analysis, measures of inflation - Index numbers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Accounting: Balance sheet, Income Statement, Ratio analysis, Depreciation",
+      "hours": null,
+      "topics": [
+        "Financial markets: Call Money",
+        "Treasury Bills",
+        "Bond",
+        "Stock",
+        "Derivatives. 92 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) Books: 1",
+        "Panneerselvam",
+        "R., (2020) Engineering Economics, PHI learning, private limited, Delhi, 2nd ed. 2",
+        "Park.C",
+        "(2018) Fundamentals of Engineering Economics",
+        "Pearson India Education Services",
+        "Pvt",
+        "Ltd, 3rd ed. 3",
+        "Dewett.K.K. (2006), Modern Economic Theory, S",
+        "Chand, New Delhi, 2006. 4",
+        "Bhole",
+        "L.M. and Jitendra Mahakund (2017",
+        "Financial Institutions and Markets",
+        "Tata McGraw Hill (2007) 6th ed. 5",
+        "Chandra",
+        "Prasanna (2008) Financial Management: Theory and Practise",
+        "Tata MacGraw Hill Publishing Company Limited",
+        "New Delhi"
+      ],
+      "raw_text": "Financial markets: Call Money, Treasury Bills, Bond, Stock, Derivatives. 92 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) Books: 1. Panneerselvam. R., (2020) Engineering Economics, PHI learning, private limited, Delhi, 2nd ed. 2. Park.C., (2018) Fundamentals of Engineering Economics, Pearson India Education Services, Pvt. Ltd, 3rd ed. 3. Dewett.K.K. (2006), Modern Economic Theory, S. Chand, New Delhi, 2006. 4. Bhole, L.M. and Jitendra Mahakund (2017), Financial Institutions and Markets, Tata McGraw Hill (2007) 6th ed. 5. Chandra, Prasanna (2008) Financial Management: Theory and Practise, Tata MacGraw Hill Publishing Company Limited, New Delhi"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

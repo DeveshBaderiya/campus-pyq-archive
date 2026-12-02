@@ -1,0 +1,100 @@
+{
+  "course_slug": "synthesis-of-mechanisms",
+  "course_code": "MET365-4",
+  "course_name": "Synthesis of Mechanisms",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Kinematics fundamentals: Links, pairs, kinematic chains, types of mechanism, mobility of mechanisms,",
+      "hours": null,
+      "topics": [
+        "inversions",
+        "Degree of freedom",
+        "class-I",
+        "class-II chain",
+        "Harding's notation",
+        "Grashof criterion",
+        "Grubler's criterion"
+      ],
+      "raw_text": "inversions, Degree of freedom, class-I, class-II chain, Harding's notation, Grashof criterion, Grubler's criterion."
+    },
+    {
+      "unit_number": 2,
+      "title": "Synthesis for motion generation: concept of pole, two &three position generation synthesis, concept",
+      "hours": null,
+      "topics": [
+        "of dyad",
+        "pole triangle",
+        "Relationship between moving & fixed pivots",
+        "Four position generation",
+        "opposite pole quadrilateral",
+        "center point &circle point curve",
+        "Burmester's point",
+        "Matrix method for position generation problem, rotation matrix, displacement matrix"
+      ],
+      "raw_text": "of dyad, pole triangle, Relationship between moving & fixed pivots, Four position generation, opposite pole quadrilateral, center point &circle point curve, Burmester's point. Matrix method for position generation problem, rotation matrix, displacement matrix"
+    },
+    {
+      "unit_number": 3,
+      "title": "Synthesis for function generation: co-ordination of input-output link motion, relative pole technique,",
+      "hours": null,
+      "topics": [
+        "inversion technique",
+        "overlay technique",
+        "graphical synthesis of quick return mechanisms for optimum transmission angle",
+        "Types of errors",
+        "accuracy points",
+        "chebyshev's spacing",
+        "Frudenstein's equation. 113 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "inversion technique, overlay technique, graphical synthesis of quick return mechanisms for optimum transmission angle. Types of errors, accuracy points, chebyshev's spacing, Frudenstein's equation. 113 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Synthesis for path generation: synthesis for path generation with and without prescribed timing using",
+      "hours": null,
+      "topics": [
+        "graphical method",
+        "Coupler curves, cognate linkages, Robert's law of cognate linkages",
+        "Complex number method for path generation problem 3 precision points"
+      ],
+      "raw_text": "graphical method. Coupler curves, cognate linkages, Robert's law of cognate linkages. Complex number method for path generation problem 3 precision points"
+    },
+    {
+      "unit_number": 5,
+      "title": "Synthesis for infinitesimally separated position, concept of polode and centroid, Euler's savery",
+      "hours": null,
+      "topics": [
+        "equation, inflection circle, Bobbilier and Hartman's construction"
+      ],
+      "raw_text": "equation, inflection circle, Bobbilier and Hartman's construction."
+    },
+    {
+      "unit_number": 6,
+      "title": "Optimization",
+      "hours": null,
+      "topics": [
+        "techniques in synthesis",
+        "Spatial mechanisms, kinematics of spatial mechanisms",
+        "Text Books 1",
+        "Hall",
+        "Allen S",
+        "Kinematics and Linkage Design,Prentice Hall Engineering Science series",
+        "1961 2",
+        "Sandor G.N. & Erdman A.G",
+        "Advanced Mechanism Design: Analysis and synthesis Volume-II",
+        "Prentice-Hall Englewood. 3",
+        "Uicker and Shigley, Theory of Machines and Mechanisms, Tata McGraw Hill. 4",
+        "Rattan S",
+        "S., Theory of Machines, Tata McGraw Hill"
+      ],
+      "raw_text": "techniques in synthesis. Spatial mechanisms, kinematics of spatial mechanisms. Text Books 1. Jr. Hall, Allen S., Kinematics and Linkage Design,Prentice Hall Engineering Science series, 1961 2. Sandor G.N. & Erdman A.G., Advanced Mechanism Design: Analysis and synthesis Volume-II, Prentice-Hall Englewood. 3. Uicker and Shigley, Theory of Machines and Mechanisms, Tata McGraw Hill. 4. Rattan S. S., Theory of Machines, Tata McGraw Hill."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

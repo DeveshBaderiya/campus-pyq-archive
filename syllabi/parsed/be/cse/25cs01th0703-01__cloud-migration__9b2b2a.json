@@ -1,0 +1,85 @@
+{
+  "course_slug": "cloud-migration",
+  "course_code": "25CS01TH0703-01",
+  "course_name": "Cloud Migration",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Migration",
+      "hours": null,
+      "topics": [
+        "Basics of cloud computing and benefits of migration",
+        "Types of cloud environments: IaaS, PaaS, SaaS",
+        "Business drivers and challenges of cloud migration",
+        "Migration phases: Assess, Mobilize, Migrate, Optimize",
+        "Cloud adoption frameworks (AWS CAF, Azure CAF, GCP CAF"
+      ],
+      "raw_text": "\u2022 Basics of cloud computing and benefits of migration \u2022 Types of cloud environments: IaaS, PaaS, SaaS \u2022 Business drivers and challenges of cloud migration \u2022 Migration phases: Assess, Mobilize, Migrate, Optimize \u2022 Cloud adoption frameworks (AWS CAF, Azure CAF, GCP CAF)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Migration Planning and Assessment",
+      "hours": null,
+      "topics": [
+        "Workload discovery and dependency mapping",
+        "Readiness assessments and application inventory",
+        "Cost estimation and ROI analysis",
+        "Choosing a migration strategy: 6 R\u2019s (Rehost, Replatform, Refactor, Repurchase, Retire, Retain",
+        "Hands-on: Using Azure Migrate/AWS Migration Evaluator for workload assessment"
+      ],
+      "raw_text": "\u2022 Workload discovery and dependency mapping \u2022 Readiness assessments and application inventory \u2022 Cost estimation and ROI analysis \u2022 Choosing a migration strategy: 6 R\u2019s (Rehost, Replatform, Refactor, Repurchase, Retire, Retain) \u2022 Hands-on: Using Azure Migrate/AWS Migration Evaluator for workload assessment"
+    },
+    {
+      "unit_number": 3,
+      "title": "Migration Tools and Platforms",
+      "hours": null,
+      "topics": [
+        "AWS Tools: Migration Hub",
+        "Server Migration Service (SMS",
+        "Application Migration Service",
+        "Database Migration Service (DMS",
+        "Azure Tools: Azure Migrate, Database Migration Service, Site Recovery",
+        "GCP Tools: Migrate for Compute Engine, Velostrata, GCP Transfer Appliances",
+        "Hybrid migration options and multi-cloud considerations",
+        "Hands-on: Migrate a sample on-prem VM to cloud (Azure/AWS"
+      ],
+      "raw_text": "\u2022 AWS Tools: Migration Hub, Server Migration Service (SMS), Application Migration Service, Database Migration Service (DMS) \u2022 Azure Tools: Azure Migrate, Database Migration Service, Site Recovery \u2022 GCP Tools: Migrate for Compute Engine, Velostrata, GCP Transfer Appliances \u2022 Hybrid migration options and multi-cloud considerations \u2022 Hands-on: Migrate a sample on-prem VM to cloud (Azure/AWS)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Migration, Testing and Validation",
+      "hours": null,
+      "topics": [
+        "Storage migration (NAS to object storage, etc",
+        "Database migration and schema conversion tools",
+        "Application testing post-migration",
+        "Performance tuning and rollback planning",
+        "Hands-on: Use AWS DMS or Azure DMS to migrate a sample database"
+      ],
+      "raw_text": "\u2022 Storage migration (NAS to object storage, etc.) \u2022 Database migration and schema conversion tools \u2022 Application testing post-migration \u2022 Performance tuning and rollback planning \u2022 Hands-on: Use AWS DMS or Azure DMS to migrate a sample database"
+    },
+    {
+      "unit_number": 5,
+      "title": "Post-Migration Optimization and Governance",
+      "hours": null,
+      "topics": [
+        "Monitoring and troubleshooting migrated workloads",
+        "Cost optimization using cloud-native tools",
+        "Security compliance and access management post-migration",
+        "Backup, DR, and business continuity planning",
+        "Final Project: Complete migration of a small IT workload with documentation Suggested Lab Exercises",
+        "Use Azure Migrate to assess and migrate a virtual machine",
+        "Migrate MySQL database to Amazon RDS using AWS DMS",
+        "Perform data migration using GCP Migrate for Compute Engine",
+        "Create a rollback plan and simulate a failed migration",
+        "Monitor a migrated workload and optimize cost/security settings"
+      ],
+      "raw_text": "\u2022 Monitoring and troubleshooting migrated workloads \u2022 Cost optimization using cloud-native tools \u2022 Security compliance and access management post-migration \u2022 Backup, DR, and business continuity planning \u2022 Final Project: Complete migration of a small IT workload with documentation Suggested Lab Exercises \u2022 Use Azure Migrate to assess and migrate a virtual machine \u2022 Migrate MySQL database to Amazon RDS using AWS DMS \u2022 Perform data migration using GCP Migrate for Compute Engine \u2022 Create a rollback plan and simulate a failed migration \u2022 Monitor a migrated workload and optimize cost/security settings"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

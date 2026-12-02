@@ -1,0 +1,32 @@
+{
+  "course_slug": "financial-modelling-lab",
+  "course_code": "24SM50PR1278-2",
+  "course_name": "Financial Modelling Lab",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Preparation of projected financial statements: Prepare financial statements, Analyze",
+      "hours": null,
+      "topics": [
+        "revenue and costs",
+        "Forecast revenue and costs",
+        "Valuation using discounted cash flow techniques"
+      ],
+      "raw_text": "revenue and costs, Forecast revenue and costs, Valuation using discounted cash flow techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Capital Budgeting: Beta calculations, Computing cost of equity and cost of capital, Applying",
+      "hours": null,
+      "topics": [
+        "capital budgeting techniques"
+      ],
+      "raw_text": "capital budgeting techniques."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "digital-marketing",
+  "course_code": "25SM50TH1376-12",
+  "course_name": "Digital Marketing",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Digital Marketing - Introduction, Origin & Development of Digital",
+      "hours": null,
+      "topics": [
+        "Marketing, Digital Marketing Strategy, Digital Marketing Plan, 3i Principles"
+      ],
+      "raw_text": "Marketing, Digital Marketing Strategy, Digital Marketing Plan, 3i Principles."
+    },
+    {
+      "unit_number": 2,
+      "title": "Search Engine & Display Advertising: Search Engine Marketing, Display",
+      "hours": null,
+      "topics": [
+        "advertising, Ad formats, Digital Analytics & Key Metrics"
+      ],
+      "raw_text": "advertising, Ad formats, Digital Analytics & Key Metrics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Search Engine Optimization: Search Engine Optimization, Keyword & Search",
+      "hours": null,
+      "topics": [
+        "Term, Page ranking, Web Analytics"
+      ],
+      "raw_text": "Term, Page ranking, Web Analytics."
+    },
+    {
+      "unit_number": 4,
+      "title": "Social Media & Mobile Marketing: Social Media Marketing - Social Media",
+      "hours": null,
+      "topics": [
+        "Strategy",
+        "Social Media Channels",
+        "Social Media Content",
+        "Social Media Campaigns",
+        "Social Media Analytics",
+        "Mobile Marketing -Technological change",
+        "Mobile and App based marketing",
+        "Mobile consumers",
+        "Mobile websites",
+        "Mobile Marketing Campaigns & Analytics",
+        "Video Marketing",
+        "Email Marketing"
+      ],
+      "raw_text": "Strategy, Social Media Channels, Social Media Content, Social Media Campaigns, Social Media Analytics. Mobile Marketing -Technological change, Mobile and App based marketing, Mobile consumers, Mobile websites, Mobile Marketing Campaigns & Analytics, Video Marketing, Email Marketing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Content Marketing & Online Reputation Management: Content Marketing",
+      "hours": null,
+      "topics": [
+        "Overview - What is content",
+        "Writing Messages and Creating Content",
+        "Content Marketing Channels",
+        "Content Marketing Plan",
+        "Online Reputation Management- Social Commerce",
+        "Word of Mouth",
+        "User- Generated Content",
+        "Social Listening",
+        "Emerging Platforms & Technologies"
+      ],
+      "raw_text": "Overview - What is content, Writing Messages and Creating Content, Content Marketing Channels, Content Marketing Plan, Online Reputation Management- Social Commerce, Word of Mouth, User- Generated Content, Social Listening. Emerging Platforms & Technologies."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,75 @@
+{
+  "course_slug": "computer-communication-networks",
+  "course_code": "24EE05TH0403",
+  "course_name": "Computer Communication Networks",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to computer networks and the Internet, Network types: LAN, MAN, WAN,",
+      "hours": null,
+      "topics": [
+        "Layered architecture",
+        "Reference models- OSI and TCP/IP",
+        "design issues for layers",
+        "protocols and standards",
+        "Transmission media"
+      ],
+      "raw_text": "Layered architecture, Reference models- OSI and TCP/IP, design issues for layers, protocols and standards, Transmission media."
+    },
+    {
+      "unit_number": 2,
+      "title": "Multiple Access Resolution, Data Link Control- Framing, Error Control and Flow Control",
+      "hours": null,
+      "topics": [
+        "Sliding Window Protocols, LAN standards, IEEE 802"
+      ],
+      "raw_text": "Sliding Window Protocols, LAN standards, IEEE 802."
+    },
+    {
+      "unit_number": 3,
+      "title": "Circuit Switching, Message Switching and Packet Switching, Virtual circuit and Datagram",
+      "hours": null,
+      "topics": [
+        "networks",
+        "WAN technologies - ATM and SONET",
+        "Network Layer: IP Addressing: IPv4",
+        "IPv6",
+        "Routing Algorithm"
+      ],
+      "raw_text": "networks, WAN technologies - ATM and SONET, Network Layer: IP Addressing: IPv4, IPv6, Routing Algorithm."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transport layer protocols, Congestion control and Quality of Service in transport layer",
+      "hours": null,
+      "topics": [
+        "Application Layer: The Web and Hyper Text Transfer Protocol",
+        "File transfer",
+        "Domain name system",
+        "E-mail"
+      ],
+      "raw_text": "Application Layer: The Web and Hyper Text Transfer Protocol, File transfer, Domain name system, E-mail."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Cryptography, Symmetric-Key Cryptography and Asymmetric-Key",
+      "hours": null,
+      "topics": [
+        "Cryptography",
+        "Security Services",
+        "key distribution and certification",
+        "digital signature",
+        "management of public keys",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 100"
+      ],
+      "raw_text": "Cryptography, Security Services, key distribution and certification, digital signature, management of public keys. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 100"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

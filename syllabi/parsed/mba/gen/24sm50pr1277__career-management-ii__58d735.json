@@ -1,0 +1,33 @@
+{
+  "course_slug": "career-management-ii",
+  "course_code": "24SM50PR1277",
+  "course_name": "Career Management II",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Oral Communication: Barriers to communication, Listening Skills, Interpersonal",
+      "hours": null,
+      "topics": [
+        "communication, Extempore, Elocution, Group Discussions, Interviews"
+      ],
+      "raw_text": "communication, Extempore, Elocution, Group Discussions, Interviews"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Writing: Effective Written Communication: essentials, styles, tones,",
+      "hours": null,
+      "topics": [
+        "Emails",
+        "Letters",
+        "Minutes of Meeting",
+        "Resume Writing Syllabus for Semester II (MBA) Master of Business Administration"
+      ],
+      "raw_text": "Emails, Letters, Minutes of Meeting, Resume Writing Syllabus for Semester II (MBA) Master of Business Administration"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

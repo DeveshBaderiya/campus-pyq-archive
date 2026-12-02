@@ -1,0 +1,63 @@
+{
+  "course_slug": "business-law",
+  "course_code": "24SM50TH1182",
+  "course_name": "Business Law",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Companies Act",
+      "hours": null,
+      "topics": [
+        "Provisions of Companies Act, Companies Act, 2013 and Companies Amendment Act,2020"
+      ],
+      "raw_text": "Provisions of Companies Act, Companies Act, 2013 and Companies Amendment Act,2020"
+    },
+    {
+      "unit_number": 2,
+      "title": "Partnership Act",
+      "hours": null,
+      "topics": [
+        "Nature of partnership firm",
+        "Different types of partner",
+        "Difference between Partnership & Company",
+        "Reconstitution of partnership firm",
+        "Dissolution of partnership firm",
+        "Limited Liability Partnership (LLP) Act,2008"
+      ],
+      "raw_text": "Nature of partnership firm, Different types of partner, Difference between Partnership & Company, Reconstitution of partnership firm, Dissolution of partnership firm. Limited Liability Partnership (LLP) Act,2008"
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Contract Act",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Different types of Contract",
+        "Essential elements of Valid Contract",
+        "Consequences of breach of contract"
+      ],
+      "raw_text": "Definition, Different types of Contract, Essential elements of Valid Contract, Consequences of breach of contract."
+    },
+    {
+      "unit_number": 4,
+      "title": "General Legislations",
+      "hours": null,
+      "topics": [
+        "Consumer Protection Act",
+        "2019: Scope",
+        "Provisions & overview",
+        "rights and duties of consumer",
+        "Consumer Dispute Redressal machinery",
+        "The Right to Information (Amendment) Act",
+        "Provisions & overview (for self- study) Intellectual Property Rights Act: Scope",
+        "Provisions & overview. (for self-study"
+      ],
+      "raw_text": "Consumer Protection Act, 2019: Scope, Provisions & overview, rights and duties of consumer, Consumer Dispute Redressal machinery. The Right to Information (Amendment) Act, 2019: Scope, Provisions & overview (for self- study) Intellectual Property Rights Act: Scope, Provisions & overview. (for self-study)"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

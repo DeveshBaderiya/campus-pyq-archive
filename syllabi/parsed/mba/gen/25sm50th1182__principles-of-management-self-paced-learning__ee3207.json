@@ -1,0 +1,74 @@
+{
+  "course_slug": "principles-of-management-self-paced-learning",
+  "course_code": "25SM50TH1182",
+  "course_name": "Principles of Management (Self-paced learning)",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Management : Definition, nature, purpose and scope of management, Skills and roles of a",
+      "hours": null,
+      "topics": [
+        "Manager, functions, principles",
+        "Evolution of Management Thought, Scientific Management",
+        "Planning: Types of plans",
+        "planning process",
+        "Characteristics of planning",
+        "Traditional objective setting",
+        "Strategic Management",
+        "premising and forecasting Decision-Making: Process",
+        "Simon's model of decision making",
+        "creative problem solving",
+        "group decision making"
+      ],
+      "raw_text": "Manager, functions, principles; Evolution of Management Thought, Scientific Management. Planning: Types of plans, planning process, Characteristics of planning, Traditional objective setting, Strategic Management, premising and forecasting Decision-Making: Process, Simon's model of decision making, creative problem solving, group decision making."
+    },
+    {
+      "unit_number": 2,
+      "title": "Management by Objectives : Management by exception; Styles of management",
+      "hours": null,
+      "topics": [
+        "(American, Japanese and Indian",
+        "McKinsey's 7-S Approach",
+        "Self-Management Organizing: Organizational design and structure",
+        "Coordination",
+        "differentiation and integration",
+        "Span of management: centralization and de-centralization Delegation",
+        "Authority & power - concept & distinction",
+        "Line and staff organizations"
+      ],
+      "raw_text": "(American, Japanese and Indian), McKinsey's 7-S Approach, Self-Management Organizing: Organizational design and structure, Coordination, differentiation and integration. Span of management: centralization and de-centralization Delegation, Authority & power - concept & distinction, Line and staff organizations"
+    },
+    {
+      "unit_number": 3,
+      "title": "Staffing : Human Resource Management and Selection, Performance appraisal and",
+      "hours": null,
+      "topics": [
+        "Career strategy",
+        "Coordination- Concepts",
+        "issues and techniques Organizational Change: Introduction",
+        "Resistance to Change",
+        "Behavioral Reactions to Change",
+        "Approaches Or Models to Managing Organizational Change"
+      ],
+      "raw_text": "Career strategy, Coordination- Concepts, issues and techniques Organizational Change: Introduction, Resistance to Change, Behavioral Reactions to Change, Approaches Or Models to Managing Organizational Change."
+    },
+    {
+      "unit_number": 4,
+      "title": "Leading : Human Factors and Motivation, Leadership, Communication, Teams and",
+      "hours": null,
+      "topics": [
+        "Team Work Controlling: Concept",
+        "planning-control relationship",
+        "process of control",
+        "Types of Control",
+        "Control Techniques Characteristics of team"
+      ],
+      "raw_text": "Team Work Controlling: Concept, planning-control relationship, process of control, Types of Control, Control Techniques Characteristics of team"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "behavioural-finance",
+  "course_code": "25SM01TH0604-5",
+  "course_name": "Behavioural Finance",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Behavioral Finance - Conventional Finance: Expected utility",
+      "hours": null,
+      "topics": [
+        "theory",
+        "asset pricing",
+        "and market efficiency",
+        "Introduction to Behavioral Finance: Prospect theory",
+        "framing",
+        "mental accounting",
+        "Limits to arbitrage",
+        "market anomalies",
+        "and investor sentiment"
+      ],
+      "raw_text": "theory, asset pricing, and market efficiency, Introduction to Behavioral Finance: Prospect theory, framing, mental accounting, Limits to arbitrage, market anomalies, and investor sentiment"
+    },
+    {
+      "unit_number": 2,
+      "title": "Psychological Biases and Heuristics in Finance - Heuristics and biases,",
+      "hours": null,
+      "topics": [
+        "Overconfidence in decision-making",
+        "Emotion and its role in financial behavior",
+        "Neurofinance and trading"
+      ],
+      "raw_text": "Overconfidence in decision-making, Emotion and its role in financial behavior, Neurofinance and trading"
+    },
+    {
+      "unit_number": 3,
+      "title": "Investor Behavior and Decision-Making - Investor behavior shaped by biases",
+      "hours": null,
+      "topics": [
+        "and heuristics",
+        "The impact of overconfidence and emotions on investment decisions",
+        "Behavioural investing and money management strategies"
+      ],
+      "raw_text": "and heuristics, The impact of overconfidence and emotions on investment decisions, Behavioural investing and money management strategies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Social and Market-Level Behavior - Social forces in financial decisions",
+      "hours": null,
+      "topics": [
+        "Selfishness vs altruism",
+        "Behavioral explanations for financial anomalies",
+        "Aggregate market puzzles and their behavioral interpretations",
+        "Irrational markets and irrational managers"
+      ],
+      "raw_text": "Selfishness vs altruism, Behavioral explanations for financial anomalies, Aggregate market puzzles and their behavioral interpretations, Irrational markets and irrational managers"
+    },
+    {
+      "unit_number": 5,
+      "title": "Practical Applications and Behavioral Interventions - Retirement saving and",
+      "hours": null,
+      "topics": [
+        "investment behavior",
+        "Improving defined contribution (DC) pensions",
+        "Education",
+        "debiasing techniques",
+        "and client management strategies"
+      ],
+      "raw_text": "investment behavior, Improving defined contribution (DC) pensions, Education, debiasing techniques, and client management strategies"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

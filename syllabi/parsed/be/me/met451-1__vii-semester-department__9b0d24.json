@@ -1,0 +1,112 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "MET451-1",
+  "course_name": "VII Semester Department",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Two Dimensional Problems in Cartesian Coordinate system",
+      "hours": null,
+      "topics": [
+        "Fundamentals of stress & strain",
+        "stress-strain relationship",
+        "Elastic constants",
+        "plane stress",
+        "plane strain",
+        "differential equation of equilibrium Boundary conditions",
+        "Saint Venant's principle",
+        "compatibility equation",
+        "Airy s stress function",
+        "Stress analysis of cantilever subjected to concentrated load at its end and simply supported beam subjected to uniformly distributed load"
+      ],
+      "raw_text": "Fundamentals of stress & strain, stress-strain relationship, Elastic constants, plane stress, plane strain, differential equation of equilibrium Boundary conditions, Saint Venant's principle, compatibility equation, Airy s stress function. Stress analysis of cantilever subjected to concentrated load at its end and simply supported beam subjected to uniformly distributed load."
+    },
+    {
+      "unit_number": 2,
+      "title": "Two dimensional Problems in Polar coordinate system",
+      "hours": null,
+      "topics": [
+        "General equations of equilibrium in polar coordinate",
+        "compatibility equations",
+        "stress distribution about symmetric axis",
+        "stress analysis of cylinder subjected to internal &external pressure",
+        "Pure bending of curved beams",
+        "effect of hole on the stress distribution in plates"
+      ],
+      "raw_text": "General equations of equilibrium in polar coordinate, compatibility equations, stress distribution about symmetric axis, stress analysis of cylinder subjected to internal &external pressure, Pure bending of curved beams, effect of hole on the stress distribution in plates,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Two Dimensional Photo-elasticity",
+      "hours": null,
+      "topics": [
+        "Introduction to basic optics related to photo-elasticity",
+        "stress optic law",
+        "plane & circular polariscope arrangements",
+        "effect of stressed model in plane & circular Polariscope",
+        "Isoclinic &Isochromatics",
+        "stress trajectories",
+        "calibration of photoelastic material (determination of fringe constant",
+        "Various photoelastic materials and their properties",
+        "Casting of photoelastic models",
+        "Tardy's compensation technique",
+        "Separation techniques like",
+        "shear difference",
+        "oblique incidence 142 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Introduction to basic optics related to photo-elasticity, stress optic law, plane & circular polariscope arrangements, effect of stressed model in plane & circular Polariscope, Isoclinic &Isochromatics, stress trajectories, calibration of photoelastic material (determination of fringe constant). Various photoelastic materials and their properties, Casting of photoelastic models, Tardy's compensation technique, Separation techniques like, shear difference, oblique incidence 142 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Three Dimensional Photo-elasticity",
+      "hours": null,
+      "topics": [
+        "Phenomenon of Stress freezing",
+        "Method of stress freezing",
+        "slicing techniques",
+        "determination of material fringe constant at critical temperature Scaling Model- Prototype relations",
+        "Bi-refringerent coating method",
+        "Reflection Polariscope",
+        "Introduction to fringe sharpening & fringe multiplication"
+      ],
+      "raw_text": "Phenomenon of Stress freezing, Method of stress freezing, slicing techniques, determination of material fringe constant at critical temperature Scaling Model- Prototype relations. Bi-refringerent coating method, Reflection Polariscope, Introduction to fringe sharpening & fringe multiplication"
+    },
+    {
+      "unit_number": 5,
+      "title": "Strain Gage Technique For Stress & Strain Analysis",
+      "hours": null,
+      "topics": [
+        "Introduction to electrical resistance strain gages",
+        "gauge factor",
+        "bridge circuit",
+        "bridge balance",
+        "output voltage of Wheatstone bridge",
+        "balancing of bridge",
+        "temperature compensation",
+        "various bridge configurations",
+        "bonding of strain gages to the specimen",
+        "determination of principal strains & stresses using strain rosettes",
+        "Environmental effects on performance of strain gages",
+        "Strain gage response to dynamic strains",
+        "high temperature strain gages & self-temperature compensated gages"
+      ],
+      "raw_text": "Introduction to electrical resistance strain gages, gauge factor, bridge circuit, bridge balance, output voltage of Wheatstone bridge, balancing of bridge, temperature compensation, various bridge configurations, bonding of strain gages to the specimen, determination of principal strains & stresses using strain rosettes. Environmental effects on performance of strain gages, Strain gage response to dynamic strains, high temperature strain gages & self-temperature compensated gages."
+    },
+    {
+      "unit_number": 6,
+      "title": "Grid Technique of Strain Analysis",
+      "hours": null,
+      "topics": [
+        "Brittle coating method for stress & strain analysis",
+        "Moire fringe method for stress & strain analysis"
+      ],
+      "raw_text": "Brittle coating method for stress & strain analysis, Moire fringe method for stress & strain analysis"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

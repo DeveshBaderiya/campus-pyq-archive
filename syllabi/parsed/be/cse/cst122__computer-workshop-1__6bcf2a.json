@@ -1,0 +1,37 @@
+{
+  "course_slug": "computer-workshop-1",
+  "course_code": "CST122",
+  "course_name": "Computer Workshop-1",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UI/UX Overview: Intro to UI/UX, Notion & Figma Setup, Design Thinking",
+      "hours": null,
+      "topics": [
+        "User Research: How to identify stakeholders, Figma Basics, How to identify user needs"
+      ],
+      "raw_text": "User Research: How to identify stakeholders, Figma Basics, How to identify user needs."
+    },
+    {
+      "unit_number": 2,
+      "title": "User Journeys: Mapping the user journey, Figma Grayscales, Finding solutions & constraint cards,",
+      "hours": null,
+      "topics": [
+        "Grayscales & User Testing: UX Principles, Figma Prototype, Understanding user testing"
+      ],
+      "raw_text": "Grayscales & User Testing: UX Principles, Figma Prototype, Understanding user testing."
+    },
+    {
+      "unit_number": 3,
+      "title": "UI Principles: UI Principles, Color and Font. Style Guide: Components, Responsive Design",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

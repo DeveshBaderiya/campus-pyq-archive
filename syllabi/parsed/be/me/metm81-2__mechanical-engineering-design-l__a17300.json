@@ -1,0 +1,97 @@
+{
+  "course_slug": "mechanical-engineering-design-l",
+  "course_code": "METM81-2",
+  "course_name": "Mechanical Engineering Design L",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "[10 hours] Fundamentals of Mechanical Engineering Design",
+      "hours": null,
+      "topics": [
+        "Mechanical engineering design",
+        "Phases of design process",
+        "Design considerations",
+        "Engineering Materials and their Mechanical properties",
+        "Standards and Codes",
+        "Factor of safety",
+        "Material selection",
+        "Static Stresses: Static loads - Normal, Bending, Shear and Combined stresses",
+        "Stress concentration and determination of stress concentration factor"
+      ],
+      "raw_text": "Mechanical engineering design, Phases of design process, Design considerations, Engineering Materials and their Mechanical properties, Standards and Codes, Factor of safety, Material selection. Static Stresses: Static loads - Normal, Bending, Shear and Combined stresses. Stress concentration and determination of stress concentration factor."
+    },
+    {
+      "unit_number": 2,
+      "title": "Temporary And Permanent Joints : Threaded fasteners \u2013 Bolted joints in",
+      "hours": 8,
+      "topics": [
+        "Temporary And Permanent Joints : Threaded fasteners \u2013 Bolted joints including eccentric loading",
+        "Knuckle joints",
+        "Cotter joints \u2013 Welded joints",
+        "riveted joints for structures \u2013 theory of bonded joints"
+      ],
+      "raw_text": "Temporary And Permanent Joints : Threaded fasteners \u2013 Bolted joints including eccentric loading, Knuckle joints, Cotter joints \u2013 Welded joints, riveted joints for structures \u2013 theory of bonded joints."
+    },
+    {
+      "unit_number": 3,
+      "title": "Mechanical Springs: Compression and tension helical springs",
+      "hours": 8,
+      "topics": [
+        "Mechanical Springs: Compression and tension helical springs",
+        "Design of helical springs subjected to static and fatigue loading",
+        "Power Screws: Forms of threads",
+        "multiple threads",
+        "Efficiency of square threads",
+        "Trapezoidal threads",
+        "Stresses in screws",
+        "Design of screw jack. 252 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Mechanical Springs: Compression and tension helical springs, Design of helical springs subjected to static and fatigue loading. Power Screws: Forms of threads, multiple threads, Efficiency of square threads, Trapezoidal threads, Stresses in screws, Design of screw jack. 252 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of Shafts: Materials for shaft",
+      "hours": 8,
+      "topics": [
+        "Design of Shafts: Materials for shaft",
+        "Stresses in shafts",
+        "Design of solid and hollow circular shaft subjected to torque and combined loading",
+        "Design of shaft for rigidity and stiffness"
+      ],
+      "raw_text": "Design of Shafts: Materials for shaft, Stresses in shafts, Design of solid and hollow circular shaft subjected to torque and combined loading; Design of shaft for rigidity and stiffness."
+    },
+    {
+      "unit_number": 5,
+      "title": "[08 hours] Design of Mechanical Drives",
+      "hours": null,
+      "topics": [
+        "Power transmission and drives",
+        "Belt Drives: design of v-belt drives",
+        "Gear drives",
+        "Design of spur gears"
+      ],
+      "raw_text": "Power transmission and drives, Belt Drives: design of v-belt drives, Gear drives, Design of spur gears."
+    },
+    {
+      "unit_number": 6,
+      "title": "Rolling Contact bearing: types",
+      "hours": 8,
+      "topics": [
+        "Rolling Contact bearing: types",
+        "static and dynamic load carrying capacity",
+        "selection of rolling contact bearings",
+        "Sliding contact bearings: Basic Modes of lubrication",
+        "Hydrostatic and hydrodynamic bearing",
+        "design parameters",
+        "Comparison of Rolling and Sliding contact bearings"
+      ],
+      "raw_text": "Rolling Contact bearing: types, static and dynamic load carrying capacity, selection of rolling contact bearings. Sliding contact bearings: Basic Modes of lubrication, Hydrostatic and hydrodynamic bearing, design parameters. Comparison of Rolling and Sliding contact bearings."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

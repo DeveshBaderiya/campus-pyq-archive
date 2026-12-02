@@ -1,0 +1,74 @@
+{
+  "course_slug": "recent-trends-in-civil-engineering",
+  "course_code": "CETM5006",
+  "course_name": "recent trends in civil engineering",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Building information modeling (BIM)",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "BIM in Construction Management",
+        "Interpretation of BIM",
+        "Benefits of BIM",
+        "Virtual Prototyping of Models",
+        "Collaboration and Information Management",
+        "Potential of BIM enabled Models"
+      ],
+      "raw_text": "Introduction, BIM in Construction Management, Interpretation of BIM, Benefits of BIM, Virtual Prototyping of Models, Collaboration and Information Management, Potential of BIM enabled Models."
+    },
+    {
+      "unit_number": 2,
+      "title": "Zero energy building, Green building, Mass housing-precast housing, prefab homes, pre",
+      "hours": null,
+      "topics": [
+        "engineering building",
+        "Solar Paints",
+        "Building Integrated Photovoltaic (BIPV",
+        "Earthquake Resisting Controls-Isolation Dissipation"
+      ],
+      "raw_text": "engineering building, Solar Paints, Building Integrated Photovoltaic (BIPV), Earthquake Resisting Controls-Isolation Dissipation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Emerging trends in ground improvement",
+      "hours": null,
+      "topics": [
+        "Ground improvement techniques-Advanced piling techniques Stone Column",
+        "Vibro Floatation",
+        "Micro Piles",
+        "Soil Nailing",
+        "Vertical drains-Sand Drains",
+        "Pre-Fabricated Vertical Drains",
+        "Thermal Methods- soil heating and soil freezing"
+      ],
+      "raw_text": "Ground improvement techniques-Advanced piling techniques Stone Column, Vibro Floatation, Micro Piles, Soil Nailing, Vertical drains-Sand Drains, Pre-Fabricated Vertical Drains, Thermal Methods- soil heating and soil freezing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Current Trends in Road construction: alternative Road Materials, Geo-synthetics, Noise",
+      "hours": null,
+      "topics": [
+        "reducing asphalt, Porous Pavement, Plastic application in Roads",
+        "REFERENCES: 1. \"Construction Equipment and its Planning and Applications\"",
+        "Mahesh Varma",
+        "Metropolitan Book Co. (P) Ltd",
+        "New Delhi",
+        "India. 2. \"Construction Machinery and Equipment in India\u201d. (A compilation of articles Published in Civil Engineering and 3. \"Construction Review\" Published by Civil Engineering and Construction Review,New Delhi",
+        "1991. 4",
+        "Sharma S.C. \"Construction Equipment and Management\", Khanna Publishers, Delhi, 1988 5",
+        "Peurifoy RL, \"Construction Planning, Equipment and Methods\", Mc Graw Hill 6",
+        "James F Russell",
+        "\"Construction Equipment\"",
+        "Prentice Hall 7. \"Current Literature\" Syllabus for Semester B.Tech VI"
+      ],
+      "raw_text": "reducing asphalt, Porous Pavement, Plastic application in Roads. REFERENCES: 1. \"Construction Equipment and its Planning and Applications\", Mahesh Varma, Metropolitan Book Co. (P) Ltd., New Delhi. India. 2. \"Construction Machinery and Equipment in India\u201d. (A compilation of articles Published in Civil Engineering and 3. \"Construction Review\" Published by Civil Engineering and Construction Review,New Delhi, 1991. 4. Sharma S.C. \"Construction Equipment and Management\", Khanna Publishers, Delhi, 1988 5. Peurifoy RL, \"Construction Planning, Equipment and Methods\", Mc Graw Hill 6. James F Russell, \"Construction Equipment\", Prentice Hall 7. \"Current Literature\" Shri Ramdeobaba College of Engineering and Management Department of Civil Engineering Syllabus for Semester B.Tech VI"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

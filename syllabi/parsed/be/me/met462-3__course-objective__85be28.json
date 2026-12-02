@@ -1,0 +1,73 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "MET462-3",
+  "course_name": "Course Objective",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction : Core concepts of marketing, nature and concept of marketing, marketing mix,",
+      "hours": null,
+      "topics": [
+        "service marketing",
+        "steps in the marketing process",
+        "nature and contents of marketing plan",
+        "understanding the marketing environment"
+      ],
+      "raw_text": "service marketing, steps in the marketing process, nature and contents of marketing plan, understanding the marketing environment."
+    },
+    {
+      "unit_number": 2,
+      "title": "Consumer Behaviour : Consumer behaviour, buying decision process, organizational buying,",
+      "hours": null,
+      "topics": [
+        "customer relationship management, marketing research and demand forecasting"
+      ],
+      "raw_text": "customer relationship management, marketing research and demand forecasting."
+    },
+    {
+      "unit_number": 3,
+      "title": "Market Positioning : Market segmentation and targeting, positioning and repositioning;",
+      "hours": null,
+      "topics": [
+        "marketing strategies"
+      ],
+      "raw_text": "marketing strategies."
+    },
+    {
+      "unit_number": 4,
+      "title": "Product Management : Meaning of product, product classification, product levels, product",
+      "hours": null,
+      "topics": [
+        "policies, product life cycle and new product development, product differentiation"
+      ],
+      "raw_text": "policies, product life cycle and new product development, product differentiation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pricing & Distribution : Pricing objectives, methods and pricing policies. Nature, functions, and",
+      "hours": null,
+      "topics": [
+        "types of distribution channels, Channel management decisions, Retailing and wholesaling"
+      ],
+      "raw_text": "types of distribution channels, Channel management decisions, Retailing and wholesaling"
+    },
+    {
+      "unit_number": 6,
+      "title": "Advetising and Sales Promotion : Understanding the communication process, Managing",
+      "hours": null,
+      "topics": [
+        "advertising",
+        "sales promotion",
+        "public relations and direct marketing",
+        "Social Media Marketing",
+        "Digital Marketing"
+      ],
+      "raw_text": "advertising, sales promotion, public relations and direct marketing, Social Media Marketing, Digital Marketing."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

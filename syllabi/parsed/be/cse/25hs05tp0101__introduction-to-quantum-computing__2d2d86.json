@@ -1,0 +1,115 @@
+{
+  "course_slug": "introduction-to-quantum-computing",
+  "course_code": "25HS05TP0101",
+  "course_name": "Introduction to Quantum Computing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Quantum Theory",
+      "hours": null,
+      "topics": [
+        "Brief introduction about Quantum Computers and Quantum mechanics",
+        "Wave nature of Particles",
+        "Bohr\u2019s quantization condition",
+        "Heisenberg\u2019s Uncertainty principle",
+        "Wave function",
+        "probability",
+        "Schrodinger\u2019s wave equation",
+        "Operators",
+        "Electron in an infinite potential well",
+        "Eigen value and Eigen functions"
+      ],
+      "raw_text": "Brief introduction about Quantum Computers and Quantum mechanics, Wave nature of Particles, Bohr\u2019s quantization condition, Heisenberg\u2019s Uncertainty principle, Wave function, probability, Schrodinger\u2019s wave equation, Operators, Electron in an infinite potential well, Eigen value and Eigen functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Complex Vector Spaces and Linear Algebra in Quantum Computing",
+      "hours": null,
+      "topics": [
+        "Algebra and Geometry of Complex numbers",
+        "Real and Complex Vector Spaces",
+        "definitions",
+        "properties",
+        "Abelian group",
+        "Euler\u2019s formula",
+        "Dr Moivre\u2019s formula",
+        "Matrix properties",
+        "Basis and Dimensions",
+        "Inner products",
+        "Hilbert Spaces",
+        "Eigenvalues and Eigenvectors",
+        "Hermitian and Unitary Matrices",
+        "Tensor Product",
+        "Applications of linear algebra in computer graphics"
+      ],
+      "raw_text": "Algebra and Geometry of Complex numbers, Real and Complex Vector Spaces, definitions, properties, Abelian group, Euler\u2019s formula, Dr Moivre\u2019s formula, Matrix properties. Basis and Dimensions, Inner products, Hilbert Spaces, Eigenvalues and Eigenvectors, Hermitian and Unitary Matrices, Tensor Product, Applications of linear algebra in computer graphics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Classical and Quantum Systems",
+      "hours": null,
+      "topics": [
+        "Deterministic and Probabilistic Systems",
+        "Quantum Systems",
+        "Stochastic billiard ball",
+        "Probabilistic double slit experiment with bullet and photon",
+        "Superposition of states",
+        "assembling systems",
+        "Entangled states"
+      ],
+      "raw_text": "Deterministic and Probabilistic Systems, Quantum Systems, Stochastic billiard ball, Probabilistic double slit experiment with bullet and photon, Superposition of states, assembling systems, Entangled states."
+    },
+    {
+      "unit_number": 4,
+      "title": "Quantum representation of systems",
+      "hours": null,
+      "topics": [
+        "Dirac notations",
+        "Stern-Gerlach experiment",
+        "transition amplitude",
+        "norm of the ket",
+        "Bloch Sphere",
+        "Observables",
+        "Spin matrices",
+        "commutator operator",
+        "expectation values",
+        "variance",
+        "standard deviation",
+        "Heisenberg\u2019s uncertainty principle in matrix mechanics",
+        "measuring",
+        "dynamics",
+        "observations"
+      ],
+      "raw_text": "Dirac notations, Stern-Gerlach experiment, transition amplitude, norm of the ket, Bloch Sphere, Observables, Spin matrices, commutator operator, expectation values, variance, standard deviation, Heisenberg\u2019s uncertainty principle in matrix mechanics, measuring, dynamics, observations."
+    },
+    {
+      "unit_number": 5,
+      "title": "Architecture and Algorithms",
+      "hours": null,
+      "topics": [
+        "Bits and Qubits",
+        "Classical Gates and their equivalent quantum representation",
+        "Reversible Gates: CNOT",
+        "Toffoli",
+        "Fredkin",
+        "gates",
+        "outline of Pauli X,Y,Z gates",
+        "Hadamard gates",
+        "Deutsch Gate",
+        "Quantum Algorithms: Deutsch\u2019s algorithm, Grover\u2019s search algorithm",
+        "Applications of quantum computing in Cryptography",
+        "Quantum teleportation",
+        "Cybersecurity",
+        "banking",
+        "finance",
+        "advance manufacturing and artificial intelligence"
+      ],
+      "raw_text": "Bits and Qubits, Classical Gates and their equivalent quantum representation, Reversible Gates: CNOT, Toffoli, Fredkin, gates, outline of Pauli X,Y,Z gates, Hadamard gates, Deutsch Gate. Quantum Algorithms: Deutsch\u2019s algorithm, Grover\u2019s search algorithm. Applications of quantum computing in Cryptography, Quantum teleportation, Cybersecurity, banking, finance, advance manufacturing and artificial intelligence."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,104 @@
+{
+  "course_slug": "microcontroller-design",
+  "course_code": "CAT5005",
+  "course_name": "Microcontroller Design",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Microcontrollers",
+      "hours": null,
+      "topics": [
+        "Overview of Microcontrollers and ARM-based Processors",
+        "Comparison of Microprocessors and Microcontrollers",
+        "ARM Cortex-M Family Overview (M0, M3, M4, M7",
+        "Architecture of ARM Cortex-M: Registers",
+        "ALU",
+        "Instruction Pipeline",
+        "Functional Pin Diagram and Description",
+        "Memory Organization: RAM",
+        "ROM",
+        "Flash",
+        "and Stack"
+      ],
+      "raw_text": "Overview of Microcontrollers and ARM-based Processors, Comparison of Microprocessors and Microcontrollers, ARM Cortex-M Family Overview (M0, M3, M4, M7), Architecture of ARM Cortex-M: Registers, ALU, Instruction Pipeline, Functional Pin Diagram and Description, Memory Organization: RAM, ROM, Flash, and Stack"
+    },
+    {
+      "unit_number": 2,
+      "title": "ARM Instruction Set and Embedded C Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to Embedded C for ARM: Data Types",
+        "Pointers",
+        "Bitwise Operations",
+        "Functions",
+        "and Structures",
+        "ARM Instruction Set Architecture (ISA",
+        "Addressing Modes: Immediate",
+        "Register",
+        "Direct",
+        "Indirect",
+        "Data Transfer Instructions (LDR, STR, PUSH, POP",
+        "Data Processing Instructions (ADD, SUB, MUL, DIV",
+        "Control Flow Instructions (B, BL, BX, CMP"
+      ],
+      "raw_text": "Introduction to Embedded C for ARM: Data Types, Pointers, Bitwise Operations, Functions, and Structures. ARM Instruction Set Architecture (ISA), Addressing Modes: Immediate, Register, Direct, Indirect. Data Transfer Instructions (LDR, STR, PUSH, POP). Data Processing Instructions (ADD, SUB, MUL, DIV). Control Flow Instructions (B, BL, BX, CMP)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hardware Interfacing and Peripherals",
+      "hours": null,
+      "topics": [
+        "GPIO Programming and Port Operations in ARM",
+        "Interfacing LEDs",
+        "Switches",
+        "and Buzzer",
+        "Matrix Keypad and Seven-Segment Display",
+        "LCD (Alphanumeric and Graphical",
+        "Analog-to- Digital (ADC) and Digital-to-Analog (DAC",
+        "Interfacing Sensors (Temperature, Ultrasonic, Accelerometer",
+        "Stepper Motor and DC Motor"
+      ],
+      "raw_text": "GPIO Programming and Port Operations in ARM, Interfacing LEDs, Switches, and Buzzer, Matrix Keypad and Seven-Segment Display, LCD (Alphanumeric and Graphical), Analog-to- Digital (ADC) and Digital-to-Analog (DAC). Interfacing Sensors (Temperature, Ultrasonic, Accelerometer), Stepper Motor and DC Motor."
+    },
+    {
+      "unit_number": 4,
+      "title": "Timers, Interrupts, and Communication Protocols",
+      "hours": null,
+      "topics": [
+        "Basics of Timers and Counters in ARM Cortex-M",
+        "Timer Modes: Periodic",
+        "Capture",
+        "Compare",
+        "PWM Generation",
+        "Interrupts: NVIC (Nested Vectored Interrupt Controller",
+        "ISR (Interrupt Service Routines",
+        "Serial Communication Protocols: UART",
+        "SPI",
+        "I2C",
+        "Wireless Communication: Bluetooth, Wi-Fi, Zigbee"
+      ],
+      "raw_text": "Basics of Timers and Counters in ARM Cortex-M, Timer Modes: Periodic, Capture, Compare, PWM Generation. Interrupts: NVIC (Nested Vectored Interrupt Controller), ISR (Interrupt Service Routines), Serial Communication Protocols: UART, SPI, I2C. Wireless Communication: Bluetooth, Wi-Fi, Zigbee."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced ARM Features, RTOS, and Applications",
+      "hours": null,
+      "topics": [
+        "ARM Cortex-M Pipeline: 3-stage",
+        "5-stage Execution",
+        "ARM Memory Interface and Bus Architecture",
+        "Basics of Real-Time Operating Systems (RTOS",
+        "RTOS Concepts: Task Scheduling",
+        "Mutex",
+        "Semaphores",
+        "Handling Priority Inversion and Deadlocks"
+      ],
+      "raw_text": "ARM Cortex-M Pipeline: 3-stage, 5-stage Execution, ARM Memory Interface and Bus Architecture, Basics of Real-Time Operating Systems (RTOS), RTOS Concepts: Task Scheduling, Mutex, Semaphores, Handling Priority Inversion and Deadlocks."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

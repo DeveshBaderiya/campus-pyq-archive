@@ -1,0 +1,59 @@
+{
+  "course_slug": "business-law",
+  "course_code": "24SM01TH0304",
+  "course_name": "Business Law",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Companies Act: Provisions of Companies Act, Companies Act, 2013, Memorandum of",
+      "hours": null,
+      "topics": [
+        "Association, Article of Association, Prospectus, and Companies Amendment Act, 2020"
+      ],
+      "raw_text": "Association, Article of Association, Prospectus, and Companies Amendment Act, 2020"
+    },
+    {
+      "unit_number": 2,
+      "title": "Partnership Act: Introduction to Partnership \u2013 Definition, Formation, Registration,",
+      "hours": null,
+      "topics": [
+        "types of Partners, Reconstitution & Dissolution of Partnership",
+        "Introduction to LLPs, LLP Vs Partnership, LLP Vs Company"
+      ],
+      "raw_text": "types of Partners, Reconstitution & Dissolution of Partnership. Introduction to LLPs, LLP Vs Partnership, LLP Vs Company."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Contract Act: Definition, Essential elements of Valid Contract, Consequences",
+      "hours": null,
+      "topics": [
+        "of breach of contract, Quasi & Wagering Contracts"
+      ],
+      "raw_text": "of breach of contract, Quasi & Wagering Contracts."
+    },
+    {
+      "unit_number": 4,
+      "title": "Consumer Protection Act: Consumer Protection Act, 2019: Scope, Provisions &",
+      "hours": null,
+      "topics": [
+        "overview, rights and duties of consumer, Consumer Dispute Redressal machinery"
+      ],
+      "raw_text": "overview, rights and duties of consumer, Consumer Dispute Redressal machinery."
+    },
+    {
+      "unit_number": 5,
+      "title": "General Legislations: The Right to Information (Amendment) Act, 2019: Scope,",
+      "hours": null,
+      "topics": [
+        "Provisions & overview (for self-study) Intellectual Property Rights Act: Scope",
+        "Provisions & overview. (for self-study"
+      ],
+      "raw_text": "Provisions & overview (for self-study) Intellectual Property Rights Act: Scope, Provisions & overview. (for self-study)"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

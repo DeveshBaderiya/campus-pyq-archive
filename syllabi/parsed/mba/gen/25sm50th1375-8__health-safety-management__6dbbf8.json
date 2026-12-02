@@ -1,0 +1,74 @@
+{
+  "course_slug": "health-safety-management",
+  "course_code": "25SM50TH1375-8",
+  "course_name": "Health & Safety Management",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ergonomics - Human factor and systems ; Information input \u2013 Test,",
+      "hours": null,
+      "topics": [
+        "Graphics",
+        "Symbols and Codes",
+        "Visual displays of dynamic information",
+        "Auditory Tactual and Olfactory displays",
+        "Speech Communication"
+      ],
+      "raw_text": "Graphics, Symbols and Codes, Visual displays of dynamic information, Auditory Tactual and Olfactory displays, Speech Communication."
+    },
+    {
+      "unit_number": 2,
+      "title": "Human output and control \u2013 Physical work and manual material handling, Human",
+      "hours": null,
+      "topics": [
+        "control of systems, Control and data entry devices, hand tools and devices"
+      ],
+      "raw_text": "control of systems, Control and data entry devices, hand tools and devices."
+    },
+    {
+      "unit_number": 3,
+      "title": "Workplace design \u2013 Applied Anthropometry, Workspace design and seating,",
+      "hours": null,
+      "topics": [
+        "arrangement of components within a physical space",
+        "Interpersonal aspects of workplace design",
+        "Environment conditions like Illumination",
+        "Climate",
+        "noise",
+        "motion"
+      ],
+      "raw_text": "arrangement of components within a physical space, Interpersonal aspects of workplace design, Environment conditions like Illumination, Climate, noise, motion."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Safety \u2013 Safety and productivity, employees participation, safety",
+      "hours": null,
+      "topics": [
+        "measures, general safety rules, personal protective equipments, housekeeping"
+      ],
+      "raw_text": "measures, general safety rules, personal protective equipments, housekeeping."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial accidents and hazards \u2013 Industrial accidents, nature, causes, classification,",
+      "hours": null,
+      "topics": [
+        "types",
+        "measurement and prevention",
+        "Introduction to Hazards",
+        "identification techniques",
+        "recognizing and controlling hazards",
+        "Occupational Health \u2013occupation safety and health act",
+        "working conditions affecting health",
+        "health program",
+        "first aid"
+      ],
+      "raw_text": "types, measurement and prevention, Introduction to Hazards, identification techniques, recognizing and controlling hazards. Occupational Health \u2013occupation safety and health act, working conditions affecting health, health program, first aid."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

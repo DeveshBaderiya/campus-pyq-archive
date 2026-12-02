@@ -1,0 +1,91 @@
+{
+  "course_slug": "ethical-hacking",
+  "course_code": "25CS18TH0703-2",
+  "course_name": "Ethical Hacking",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Casing the Establishment: What is foot printing, Internet Foot printing, Scanning,",
+      "hours": null,
+      "topics": [
+        "Enumeration, Basic Banner Grabbing, Enumerating Common Network services"
+      ],
+      "raw_text": "Enumeration, Basic Banner Grabbing, Enumerating Common Network services."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hacking Windows: Unauthenticated Attacks, Authenticated Attacks, Windows Security",
+      "hours": null,
+      "topics": [
+        "Features",
+        "Hacking Unix: The Quest for Root, Remote access, Local access, After hacking root"
+      ],
+      "raw_text": "Features. Hacking Unix: The Quest for Root, Remote access, Local access, After hacking root."
+    },
+    {
+      "unit_number": 3,
+      "title": "Remote Connectivity and VoIP Hacking: Preparing to dial up, War-Dialing, Brute-Force",
+      "hours": null,
+      "topics": [
+        "Scripting PBX hacking",
+        "Voice mail hacking",
+        "VPN hacking",
+        "Network Devices: Discovery Autonomous System Lookup",
+        "Public Newsgroups",
+        "Service Detection",
+        "Network Vulnerability",
+        "Detecting Layer 2 Media"
+      ],
+      "raw_text": "Scripting PBX hacking, Voice mail hacking, VPN hacking, Network Devices: Discovery Autonomous System Lookup, Public Newsgroups, Service Detection, Network Vulnerability, Detecting Layer 2 Media."
+    },
+    {
+      "unit_number": 4,
+      "title": "Wireless Hacking: Wireless Foot printing, Wireless Scanning and Enumeration, Gaining",
+      "hours": null,
+      "topics": [
+        "Access",
+        "Tools that exploiting WEP Weakness",
+        "Denial of Services Attacks",
+        "Firewalls: Firewalls landscape",
+        "Firewall Identification-Scanning Through firewalls",
+        "packet Filtering",
+        "Application Proxy Vulnerabilities",
+        "Denial of Service Attacks",
+        "Motivation of Dos Attackers",
+        "Types of DoS attacks",
+        "Generic Dos Attacks",
+        "UNIX and Windows DoS"
+      ],
+      "raw_text": "Access, Tools that exploiting WEP Weakness, Denial of Services Attacks, Firewalls: Firewalls landscape, Firewall Identification-Scanning Through firewalls, packet Filtering, Application Proxy Vulnerabilities, Denial of Service Attacks, Motivation of Dos Attackers, Types of DoS attacks, Generic Dos Attacks, UNIX and Windows DoS."
+    },
+    {
+      "unit_number": 5,
+      "title": "Remote Control Insecurities, Discovering Remote Control Software, Connection,",
+      "hours": null,
+      "topics": [
+        "Weakness.VNC",
+        "Microsoft Terminal Server and Citrix ICA",
+        "Advanced Techniques Session Hijacking",
+        "Back Doors",
+        "Trojans",
+        "Cryptography",
+        "Subverting the systems Environment",
+        "Social Engineering",
+        "Web Hacking",
+        "Web server hacking web application hacking",
+        "Hacking the internet Use",
+        "Malicious Mobile code",
+        "SSL fraud",
+        "E-mail Hacking",
+        "IRC hacking",
+        "Global countermeasures to Internet User Hacking"
+      ],
+      "raw_text": "Weakness.VNC, Microsoft Terminal Server and Citrix ICA, Advanced Techniques Session Hijacking, Back Doors, Trojans, Cryptography, Subverting the systems Environment, Social Engineering, Web Hacking, Web server hacking web application hacking, Hacking the internet Use, Malicious Mobile code, SSL fraud, E-mail Hacking, IRC hacking, Global countermeasures to Internet User Hacking."
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

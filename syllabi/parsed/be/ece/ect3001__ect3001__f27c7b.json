@@ -1,0 +1,67 @@
+{
+  "course_slug": "ect3001",
+  "course_code": "ECT3001",
+  "course_name": "ECT3001",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Power amplifiers: Class A, B, AB, C amplifiers, Operation and Analysis, Merits and",
+      "hours": null,
+      "topics": [
+        "Demerits, Push-pull amplifier configurations"
+      ],
+      "raw_text": "Demerits, Push-pull amplifier configurations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Multistage Amplifiers: Calculation of Gain, Methods of Coupling \u2013 RC Coupling,",
+      "hours": null,
+      "topics": [
+        "Transformer Coupling",
+        "Direct Coupling",
+        "Techniques of improving input impedance \u2013 Darlington transistors and Bootstrapping",
+        "Frequency response of RC Coupled transistor amplifier"
+      ],
+      "raw_text": "Transformer Coupling, Direct Coupling, Techniques of improving input impedance \u2013 Darlington transistors and Bootstrapping, Frequency response of RC Coupled transistor amplifier."
+    },
+    {
+      "unit_number": 3,
+      "title": "Feedback amplifiers: Feedback Topologies, effect of feedback on bandwidth, gain,",
+      "hours": null,
+      "topics": [
+        "stability,Transistorized Oscillators: Barkhausen Criterion",
+        "RC Phase Shift Oscillator",
+        "Wein Bridge Oscillator",
+        "LC Oscillator",
+        "Crystal oscillator",
+        "frequency stability analysis"
+      ],
+      "raw_text": "stability,Transistorized Oscillators: Barkhausen Criterion, RC Phase Shift Oscillator, Wein Bridge Oscillator, LC Oscillator, Crystal oscillator, frequency stability analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transistorized Multivibrators and Waveshaping Circuits: - Astable, Monostable and",
+      "hours": null,
+      "topics": [
+        "BistableMultivibrators, clipper and Clamper Circuits"
+      ],
+      "raw_text": "BistableMultivibrators, clipper and Clamper Circuits."
+    },
+    {
+      "unit_number": 5,
+      "title": "Regulated Power Supply: - Design of Transistor shunt regulator, emitter follower type",
+      "hours": null,
+      "topics": [
+        "voltage regulator, series voltage regulator with Darlington pair",
+        "Design factors to consider \u2013 output peak to peak ripple",
+        "over voltage and over load protection"
+      ],
+      "raw_text": "voltage regulator, series voltage regulator with Darlington pair. Design factors to consider \u2013 output peak to peak ripple, over voltage and over load protection."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

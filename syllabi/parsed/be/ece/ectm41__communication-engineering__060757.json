@@ -1,0 +1,69 @@
+{
+  "course_slug": "communication-engineering",
+  "course_code": "ECTM41",
+  "course_name": "Communication Engineering",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Communication System, Classification of electronic communication system, Need of",
+      "hours": null,
+      "topics": [
+        "modulation",
+        "Principles of Amplitude Modulation Systems- DSB",
+        "SSB",
+        "Angle Modulation",
+        "Representation of FM and PM signals"
+      ],
+      "raw_text": "modulation, Principles of Amplitude Modulation Systems- DSB, SSB, Angle Modulation, Representation of FM and PM signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Noise, Types of Noise, Noise Calculation, Noise factor, Noise Temperature, Pre",
+      "hours": null,
+      "topics": [
+        "Emphasis and De-Emphasis"
+      ],
+      "raw_text": "Emphasis and De-Emphasis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Pulse modulation, Pulse code modulation (PCM), Differential pulse code modulation, Delta",
+      "hours": null,
+      "topics": [
+        "modulation and Adaptive Delta Modulation 181",
+        "P a g e"
+      ],
+      "raw_text": "modulation and Adaptive Delta Modulation 181 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Modulation schemes- Amplitude shift Keying, Phase Shift Keying, and Frequency Shift",
+      "hours": null,
+      "topics": [
+        "Keying"
+      ],
+      "raw_text": "Keying."
+    },
+    {
+      "unit_number": 5,
+      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods,",
+      "hours": null,
+      "topics": [
+        "Frequency hop methods, slow and fast frequency hop"
+      ],
+      "raw_text": "Frequency hop methods, slow and fast frequency hop."
+    },
+    {
+      "unit_number": 6,
+      "title": "Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

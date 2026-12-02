@@ -1,0 +1,79 @@
+{
+  "course_slug": "design-and-analysis-of-algorithms",
+  "course_code": "CAT4002",
+  "course_name": "Design and Analysis of Algorithms",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Recurrence relations and their solutions, Principles of designing algorithms and",
+      "hours": null,
+      "topics": [
+        "complexity calculation",
+        "Asymptotic notations for analysis of algorithms",
+        "worst case and average case analysis",
+        "amortized analysis and its applications"
+      ],
+      "raw_text": "complexity calculation, Asymptotic notations for analysis of algorithms, worst case and average case analysis, amortized analysis and its applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Divide and Conquer - basic strategy, Strassen's matrix multiplication, Maximum",
+      "hours": null,
+      "topics": [
+        "subarray problem, Closest pair of points problem",
+        "Greedy method \u2013 basic strategy",
+        "fractional knapsack problem",
+        "Huffman Coding",
+        "activity selection problem",
+        "Find maximum sum possible equal to sum of three stacks"
+      ],
+      "raw_text": "subarray problem, Closest pair of points problem. Greedy method \u2013 basic strategy, fractional knapsack problem, Huffman Coding, activity selection problem, Find maximum sum possible equal to sum of three stacks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamic Programming -basic strategy, Bellman-Ford algorithm, all pairs shortest",
+      "hours": null,
+      "topics": [
+        "path",
+        "multistage graphs(backward",
+        "optimal binary search trees",
+        "traveling salesman problem",
+        "Longest Common Subsequence problem and its variations"
+      ],
+      "raw_text": "path, multistage graphs(backward), optimal binary search trees, traveling salesman problem, Longest Common Subsequence problem and its variations."
+    },
+    {
+      "unit_number": 4,
+      "title": "Basic Traversal and Search Techniques, breadth first search and depth first search,",
+      "hours": null,
+      "topics": [
+        "connected components",
+        "Backtracking basic strategy",
+        "8-Queens\u2019 problem",
+        "graph coloring",
+        "Hamiltonian cycles",
+        "sum of subset problem"
+      ],
+      "raw_text": "connected components. Backtracking basic strategy, 8-Queens\u2019 problem, graph coloring, Hamiltonian cycles, sum of subset problem."
+    },
+    {
+      "unit_number": 5,
+      "title": "NP-hard and NP-complete problems, basic concepts, non-deterministic algorithms,",
+      "hours": null,
+      "topics": [
+        "NP-hard and NP complete",
+        "decision and optimization problems",
+        "polynomial reduction",
+        "graph based problems on NP Principle",
+        "vertex cover problem",
+        "clique cover problem"
+      ],
+      "raw_text": "NP-hard and NP complete, decision and optimization problems, polynomial reduction, graph based problems on NP Principle, vertex cover problem, clique cover problem."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

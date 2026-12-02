@@ -1,0 +1,157 @@
+{
+  "course_slug": "electronics-and-computer-workshop",
+  "course_code": "24EE03PR0204",
+  "course_name": "Electronics and Computer Workshop",
+  "source_file": "RBU_Biomedical_2024_25.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Computer Hardware",
+      "hours": null,
+      "topics": [
+        "Identification of hardware components of computer",
+        "configuration of each peripheral",
+        "disassemble and assemble the PC back to working condition",
+        "installation of operating system like Linux or Windows on the personal computer",
+        "Hardware troubleshooting and Software troubleshooting"
+      ],
+      "raw_text": "Identification of hardware components of computer, configuration of each peripheral, disassemble and assemble the PC back to working condition, installation of operating system like Linux or Windows on the personal computer, Hardware troubleshooting and Software troubleshooting."
+    },
+    {
+      "unit_number": 2,
+      "title": "Internet & World Wide Web",
+      "hours": null,
+      "topics": [
+        "Local Area Network configuration and TCP/IP setting to access the Internet",
+        "Web Browsers",
+        "plugins",
+        "proxy settings",
+        "Using search engines",
+        "installation of antivirus and block active x downloads to avoid viruses and/or worms",
+        "Basics of HTML",
+        "Laboratory Exercise: 1",
+        "Personal Computer (PC) identification of components",
+        "functionality",
+        "its assembly -disassembly and configuration. 2",
+        "Installation of Operating system and configuring it for dual boot. 3",
+        "Hardware troubleshooting of peripherals and devices like printer",
+        "scanner",
+        "mouse",
+        "keyboard",
+        "monitor and other devices. 4",
+        "Software installation and troubleshooting of licensed and open source softwares and packages like Matlab",
+        "Orcad",
+        "Simulink",
+        "Multisim",
+        "Python",
+        "Scilab",
+        "etc. 5",
+        "Local Area Network (LAN) configuration and TCP/IP setting using user interface and Command Line Interface (CLI ) like ping",
+        "if config",
+        "ipneigh",
+        "nslookup",
+        "etc. 6",
+        "Antivirus setup and configuration for online protection",
+        "scheduled scan",
+        "definition updates",
+        "etc. 7",
+        "Web Browser configuration and customization for search engine",
+        "addons and plugins",
+        "proxy settings. 8",
+        "Example of HTML web page including text fields (plain and urls), images, animation, etc"
+      ],
+      "raw_text": "Local Area Network configuration and TCP/IP setting to access the Internet, Web Browsers, plugins, proxy settings. Using search engines, installation of antivirus and block active x downloads to avoid viruses and/or worms. Basics of HTML. Laboratory Exercise: 1. Personal Computer (PC) identification of components, functionality, its assembly -disassembly and configuration. 2. Installation of Operating system and configuring it for dual boot. 3. Hardware troubleshooting of peripherals and devices like printer, scanner, mouse, keyboard, monitor and other devices. 4. Software installation and troubleshooting of licensed and open source softwares and packages like Matlab, Orcad, Simulink, Multisim, Python, Scilab, etc. 5. Local Area Network (LAN) configuration and TCP/IP setting using user interface and Command Line Interface (CLI ) like ping, if config, ipneigh, nslookup, etc. 6. Antivirus setup and configuration for online protection, scheduled scan, definition updates, etc. 7. Web Browser configuration and customization for search engine, addons and plugins, proxy settings. 8. Example of HTML web page including text fields (plain and urls), images, animation, etc."
+    },
+    {
+      "unit_number": 1,
+      "title": "(8 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Anatomy, Cells and Tissues: Introduction to Human Body",
+        "Cell Level Organization",
+        "Types of cell and their function",
+        "Tissue Level Organization",
+        "Types of Tissue and there function"
+      ],
+      "raw_text": "Fundamentals of Anatomy, Cells and Tissues: Introduction to Human Body; Cell Level Organization; Types of cell and their function; Tissue Level Organization; Types of Tissue and there function."
+    },
+    {
+      "unit_number": 2,
+      "title": "(06 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Integumentary System and Special senses: Structure and Function of Skin",
+        "Accessory structures of skin",
+        "Skin Wound Healing",
+        "Development and Aging of Integumentary System",
+        "Anatomy and Physiology of Olfaction, Gustation, Vison, Hearing and Equilibrium senses",
+        "Aging of senses"
+      ],
+      "raw_text": "Integumentary System and Special senses: Structure and Function of Skin; Accessory structures of skin; Skin Wound Healing; Development and Aging of Integumentary System; Anatomy and Physiology of Olfaction, Gustation, Vison, Hearing and Equilibrium senses; Aging of senses"
+    },
+    {
+      "unit_number": 3,
+      "title": "(05 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Skeletal System: Structure and Function of Bone and the Skeletal System",
+        "Bone formation",
+        "Fracture and Repair",
+        "Types of Bones",
+        "Structure and Function of Axial and Appendicular Skeleton",
+        "Joint and its classification",
+        "Types of Movements at Synovial Joints and Types of Synovial Joints",
+        "Aging of Joints"
+      ],
+      "raw_text": "Skeletal System: Structure and Function of Bone and the Skeletal System; Bone formation; Fracture and Repair; Types of Bones; Structure and Function of Axial and Appendicular Skeleton; Joint and its classification; Types of Movements at Synovial Joints and Types of Synovial Joints; Aging of Joints"
+    },
+    {
+      "unit_number": 4,
+      "title": "(04 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Muscular System: Overview of Muscular Tissue",
+        "Skeletal Muscle Tissue",
+        "Working of Muscle Fibers",
+        "Metabolism",
+        "Control of Muscle Tension",
+        "Types of Muscle Fiber and Tissue",
+        "Regeneration",
+        "Development and Aging of Muscle"
+      ],
+      "raw_text": "Muscular System: Overview of Muscular Tissue; Skeletal Muscle Tissue; Working of Muscle Fibers; Metabolism; Control of Muscle Tension; Types of Muscle Fiber and Tissue; Regeneration; Development and Aging of Muscle."
+    },
+    {
+      "unit_number": 5,
+      "title": "(04 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Digestive System: Overview of the Digestive System",
+        "Layers of the GI Tract",
+        "Neural Innervation of the GI Tract",
+        "Structure and Function of Organs of Digestive system",
+        "Phases of Digestion",
+        "Development and Aging"
+      ],
+      "raw_text": "Digestive System: Overview of the Digestive System; Layers of the GI Tract; Neural Innervation of the GI Tract; Structure and Function of Organs of Digestive system; Phases of Digestion; Development and Aging"
+    },
+    {
+      "unit_number": 6,
+      "title": "(04 Hrs.)",
+      "hours": null,
+      "topics": [
+        "Excretory system Overview of Renal Physiology",
+        "Anatomy and Physiology of the Kidney",
+        "Glomerular Filtration",
+        "Reabsorption and Secretion",
+        "Waste Management of in other body system",
+        "Aging of Urinary System"
+      ],
+      "raw_text": "Excretory system Overview of Renal Physiology; Anatomy and Physiology of the Kidney; Glomerular Filtration; Reabsorption and Secretion; Waste Management of in other body system; Aging of Urinary System"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

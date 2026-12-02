@@ -1,0 +1,74 @@
+{
+  "course_slug": "world-class-manufacturing",
+  "course_code": "MET399-1",
+  "course_name": "World Class Manufacturing",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Manufacturing competitiveness, quality and global competition, challenges to Indian",
+      "hours": null,
+      "topics": [
+        "manufacturers in the global market"
+      ],
+      "raw_text": "manufacturers in the global market."
+    },
+    {
+      "unit_number": 2,
+      "title": "Economic liberalization and its impact on manufacturing, necessity of world class production and",
+      "hours": null,
+      "topics": [
+        "an overview of world class manufacturing"
+      ],
+      "raw_text": "an overview of world class manufacturing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced manufacturing technologies, CIM, FMS, Cellular manufacturing and",
+      "hours": null,
+      "topics": [
+        "Manufacturers Resources Planning (MRP II"
+      ],
+      "raw_text": "Manufacturers Resources Planning (MRP II)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Elements of Lean manufacturing, Quality Strategies for Manufacturing success, JIT, JIT",
+      "hours": null,
+      "topics": [
+        "manufacturing systems",
+        "TQM",
+        "Six Sigma Quality",
+        "WCM Model",
+        "Technological innovation",
+        "Innovative designs"
+      ],
+      "raw_text": "manufacturing systems, TQM, Six Sigma Quality, WCM Model , Technological innovation, Innovative designs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Automated factories and automated systems, Intelligent manufacturing systems, Factory of",
+      "hours": null,
+      "topics": [
+        "the future automated systems",
+        "Modeling",
+        "optimizing and simulation of manufacturing systems",
+        "Tomorrow's factories. 135 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "the future automated systems, Modeling, optimizing and simulation of manufacturing systems. Tomorrow's factories. 135 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 6,
+      "title": "Human factors in automated systems, optimized production technology, Introduction to",
+      "hours": null,
+      "topics": [
+        "SCRUM culture"
+      ],
+      "raw_text": "SCRUM culture."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

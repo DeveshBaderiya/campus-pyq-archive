@@ -1,0 +1,79 @@
+{
+  "course_slug": "data-science-for-health-care",
+  "course_code": "CDT6005-1",
+  "course_name": "Data Science for Health Care",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of AI in Healthcare & EHR Analytics :Overview of AI in Healthcare, Introduction",
+      "hours": null,
+      "topics": [
+        "to Machine Learning & Deep Learning in Healthcare",
+        "AI Applications: Disease Diagnosis",
+        "Prognosis",
+        "Decision Support Systems",
+        "Electronic Health Records (EHR) Analytics: Components",
+        "Benefits",
+        "Barriers to Adoption",
+        "Coding Systems & Phenotyping Algorithms"
+      ],
+      "raw_text": "to Machine Learning & Deep Learning in Healthcare, AI Applications: Disease Diagnosis, Prognosis, Decision Support Systems, Electronic Health Records (EHR) Analytics: Components, Benefits, Barriers to Adoption, Coding Systems & Phenotyping Algorithms."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Analysis in Healthcare:Biomedical Imaging Modalities (X-ray, CT, MRI, Ultrasound),",
+      "hours": null,
+      "topics": [
+        "Image Processing Techniques: Object Detection",
+        "Image Segmentation",
+        "Image Registration",
+        "Feature Extraction for Disease Classification"
+      ],
+      "raw_text": "Image Processing Techniques: Object Detection, Image Segmentation, Image Registration, Feature Extraction for Disease Classification."
+    },
+    {
+      "unit_number": 3,
+      "title": "Biomedical Signal Analysis:Types of Biomedical Signals (ECG, EEG, EMG), ECG Signal",
+      "hours": null,
+      "topics": [
+        "Analysis: Signal Processing: Denoising",
+        "Feature Extraction",
+        "Multivariate Biomedical Signal Analysis",
+        "Cross-Correlation Analysis"
+      ],
+      "raw_text": "Analysis: Signal Processing: Denoising, Feature Extraction, Multivariate Biomedical Signal Analysis, Cross-Correlation Analysis"
+    },
+    {
+      "unit_number": 4,
+      "title": "Genomic Data Analysis:Genomic Data Generation & Quality Control, Analysis Techniques",
+      "hours": null,
+      "topics": [
+        "Normalization",
+        "Differential Expression Detection",
+        "Clustering & Classification in Genomics",
+        "Genome Sequencing Analysis & Personalized Medicine",
+        "Public Tools for Genomic Data Analysis (e.g., NCBI, Ensembl"
+      ],
+      "raw_text": "Normalization, Differential Expression Detection, Clustering & Classification in Genomics, Genome Sequencing Analysis & Personalized Medicine, Public Tools for Genomic Data Analysis (e.g., NCBI, Ensembl)"
+    },
+    {
+      "unit_number": 5,
+      "title": "NLP for Clinical Text & Ethical Considerations in AI:Clinical Text Mining & Report Analysis,",
+      "hours": null,
+      "topics": [
+        "Core NLP Components in Healthcare",
+        "Challenges in Processing Clinical Reports",
+        "Applications of NLP in Healthcare (ICD Coding, Chatbots, Summarization",
+        "Bias & Ethics in Healthcare AI",
+        "Algorithmic Bias in Medical AI Models",
+        "Explainability & Interpretability in Healthcare AI"
+      ],
+      "raw_text": "Core NLP Components in Healthcare, Challenges in Processing Clinical Reports, Applications of NLP in Healthcare (ICD Coding, Chatbots, Summarization) , Bias & Ethics in Healthcare AI, Algorithmic Bias in Medical AI Models, Explainability & Interpretability in Healthcare AI"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

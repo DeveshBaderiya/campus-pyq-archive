@@ -1,0 +1,82 @@
+{
+  "course_slug": "industrial-relations-and-labour",
+  "course_code": "25SM50TH1378-2",
+  "course_name": "Industrial Relations and Labour",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Industrial Relation and Industrial Democracy: definition and concept of industrial relation,",
+      "hours": null,
+      "topics": [
+        "basic facts",
+        "scope",
+        "aspects & ideologies of industrial relations",
+        "approaches to industrial relations",
+        "Trade Unions Act. 1926",
+        "Factories Act",
+        "1948"
+      ],
+      "raw_text": "basic facts, scope, aspects & ideologies of industrial relations, approaches to industrial relations, Trade Unions Act. 1926, Factories Act, 1948."
+    },
+    {
+      "unit_number": 2,
+      "title": "Collective Bargaining: definition, importance, types, prerequisites of effective collective",
+      "hours": null,
+      "topics": [
+        "bargaining & collective bargaining in India",
+        "workers participation: concept & meaning",
+        "aims & objective",
+        "forms & levels of participation",
+        "conditions essential of working of the scheme"
+      ],
+      "raw_text": "bargaining & collective bargaining in India; workers participation: concept & meaning, aims & objective, forms & levels of participation, conditions essential of working of the scheme"
+    },
+    {
+      "unit_number": 3,
+      "title": "Grievances & Disputes: nature, causes, settlement procedure of grievances, industrial",
+      "hours": null,
+      "topics": [
+        "disputes",
+        "causes",
+        "remedial & prevention measures",
+        "consequences of industrial disputes on industry & society",
+        "significance of peace & harmony to industrial productivity & progress",
+        "Industrial Disputes Act",
+        "1947"
+      ],
+      "raw_text": "disputes, causes, remedial & prevention measures, consequences of industrial disputes on industry & society, significance of peace & harmony to industrial productivity & progress, Industrial Disputes Act, 1947"
+    },
+    {
+      "unit_number": 4,
+      "title": "Employee's Social Security: aims of social security measures, methods of providing social",
+      "hours": null,
+      "topics": [
+        "security, benefits to workers - social assistance and social insurance"
+      ],
+      "raw_text": "security, benefits to workers - social assistance and social insurance"
+    },
+    {
+      "unit_number": 5,
+      "title": "ILO- Constitution, working & impact of ILO on Labour Legislations in India, ILO",
+      "hours": null,
+      "topics": [
+        "convention & recommendations",
+        "Functions & Working of offices attached to Labour Ministry Directorate: General of Employment & Training",
+        "Labour Bureau",
+        "Welfare Commissioners",
+        "Various committee constitute by the Government of India (Ministry Of Labour",
+        "Industrial Employment (Standing Orders) Act",
+        "1946",
+        "Shops and Establishments Act",
+        "Employees' Compensation Act",
+        "1952"
+      ],
+      "raw_text": "convention & recommendations, Functions & Working of offices attached to Labour Ministry Directorate: General of Employment & Training; Labour Bureau; Welfare Commissioners; Various committee constitute by the Government of India (Ministry Of Labour), Industrial Employment (Standing Orders) Act, 1946, Shops and Establishments Act, Employees' Compensation Act, 1952"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

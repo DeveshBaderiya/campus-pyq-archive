@@ -1,0 +1,41 @@
+{
+  "course_slug": "innovation-and-entrepreneurship",
+  "course_code": "25SM07TP0401",
+  "course_name": "Innovation and Entrepreneurship",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Innovation and Entrepreneurship",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "importance",
+        "and scope of entrepreneurship",
+        "mindset and characteristics of entrepreneurs",
+        "Innovation: Types",
+        "sources",
+        "and the innovation process",
+        "Role of technology and digital transformation in entrepreneurship"
+      ],
+      "raw_text": "Definition, importance, and scope of entrepreneurship, mindset and characteristics of entrepreneurs, Innovation: Types, sources, and the innovation process, Role of technology and digital transformation in entrepreneurship."
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Idea, Financial Planning, and Growth Strategies",
+      "hours": null,
+      "topics": [
+        "Identifying and evaluating business opportunities",
+        "Business model Canvas",
+        "Market research and customer validation",
+        "Funding sources (venture capital, angel investment, government schemes",
+        "Business sustainability and growth strategies"
+      ],
+      "raw_text": "Identifying and evaluating business opportunities, Business model Canvas, Market research and customer validation, Funding sources (venture capital, angel investment, government schemes), Business sustainability and growth strategies."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

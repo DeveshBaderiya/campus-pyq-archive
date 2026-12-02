@@ -163,6 +163,11 @@ export function CourseDetailView({
                       {paper.max_marks ? ` · Max Marks: ${paper.max_marks}` : ""}
                       {` · ${paper.pages} pages · ${paper.question_count} questions`}
                     </p>
+                    {paper.asset_filename && (
+                      <p className="muted" style={{ fontSize: "0.78rem", wordBreak: "break-all" }}>
+                        {paper.asset_filename}
+                      </p>
+                    )}
                   </div>
                   {paper.pdf_url ? (
                     <a

@@ -1,0 +1,72 @@
+{
+  "course_slug": "web-analytics",
+  "course_code": "24SM50TH1379-7",
+  "course_name": "Web Analytics",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introducing Web Analytics: Introduction to Web Analytics & difference between 1.0,",
+      "hours": null,
+      "topics": [
+        "2.0 & 3.0, five pillars of the web decision program: clickstream & multiplicity Strategy",
+        "The Optimal Strategy for selection of best Web Analytics tool"
+      ],
+      "raw_text": "2.0 & 3.0, five pillars of the web decision program: clickstream & multiplicity Strategy. The Optimal Strategy for selection of best Web Analytics tool"
+    },
+    {
+      "unit_number": 2,
+      "title": "Metrics, KPI\u2019s & their Usage: Metrics and Key Performance Indicators (KPIs) for",
+      "hours": null,
+      "topics": [
+        "different websites",
+        "Visitor, Visits, Page views, Time on Site, Bounce Rate, Conversion Rate, Engagement",
+        "Aligned Tactics for Impactful Web Metrics",
+        "How to Draft A Measurement Strategy (Practical"
+      ],
+      "raw_text": "different websites. Visitor, Visits, Page views, Time on Site, Bounce Rate, Conversion Rate, Engagement. Aligned Tactics for Impactful Web Metrics. How to Draft A Measurement Strategy (Practical)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Clickstream Analysis: Visitor Acquisition, Click Density Analysis, Basic Reports,",
+      "hours": null,
+      "topics": [
+        "Source of Traffic",
+        "Strategies and Segmentation",
+        "Search Engine Optimization Analysis (SEO",
+        "Search Engine Marketing Analysis (SEM",
+        "Event Tracking",
+        "Clickstream Analysis in Practice: Google Analytics"
+      ],
+      "raw_text": "Source of Traffic, Strategies and Segmentation, Search Engine Optimization Analysis (SEO), Search Engine Marketing Analysis (SEM), Event Tracking. Clickstream Analysis in Practice: Google Analytics"
+    },
+    {
+      "unit_number": 4,
+      "title": "Leveraging Qualitative Data: Website usability tests, surveys, competitive",
+      "hours": null,
+      "topics": [
+        "benchmark studies",
+        "Unleashing the Power of Testing: Understanding A / B and Multivariate test",
+        "Actionable Testing Ideas, Creating a testing culture and process",
+        "Designing a Test Plan and analyse results"
+      ],
+      "raw_text": "benchmark studies. Unleashing the Power of Testing: Understanding A / B and Multivariate test; Actionable Testing Ideas, Creating a testing culture and process. Designing a Test Plan and analyse results."
+    },
+    {
+      "unit_number": 5,
+      "title": "Competitive Intelligence & Emerging Analytics: CI Data Source & Types, Website",
+      "hours": null,
+      "topics": [
+        "Traffic Analysis, Keywords Analysis, Audience Identification and Segmentation Analysis",
+        "Emerging Analytics: Social",
+        "Mobile: Measuring the New Social Web: The Data Challenge",
+        "Analysing Offline Customer Experiences (Applications"
+      ],
+      "raw_text": "Traffic Analysis, Keywords Analysis, Audience Identification and Segmentation Analysis. Emerging Analytics: Social, Mobile: Measuring the New Social Web: The Data Challenge, Analysing Offline Customer Experiences (Applications)"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

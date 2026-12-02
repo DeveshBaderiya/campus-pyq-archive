@@ -1,0 +1,107 @@
+{
+  "course_slug": "fluid-mechanics-lab",
+  "course_code": "224ES01PR0301",
+  "course_name": "Fluid Mechanics Lab",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to various building components, Building materials such as; Masonry units, Flooring",
+      "hours": null,
+      "topics": [
+        "material, Roofing materials",
+        "IS-875 Part 1",
+        "Application of geology to civil engineering projects",
+        "engineering properties of rocks,/ Building-stones",
+        "application of geology in location",
+        "design",
+        "and construction of dams",
+        "bridges and tunnels and building"
+      ],
+      "raw_text": "material, Roofing materials. IS-875 Part 1. Application of geology to civil engineering projects, engineering properties of rocks,/ Building-stones, application of geology in location, design, and construction of dams, bridges and tunnels and building."
+    },
+    {
+      "unit_number": 2,
+      "title": "Constituents of concrete and Manufacturing process of concrete: batching, mixing,",
+      "hours": null,
+      "topics": [
+        "transporting",
+        "placing",
+        "compacting",
+        "and finishing Concreting equipments: Weigh batcher",
+        "mixers",
+        "transportation equipments",
+        "vibrators",
+        "and batch mix plant",
+        "Workability: Factors affecting it",
+        "Testing of workability of concrete: Slump test",
+        "Compaction factor test",
+        "flow table",
+        "vee-bee consistometer",
+        "Curing of concrete: Necessity",
+        "Methods",
+        "duration and frequency of curing",
+        "Maturity of concrete"
+      ],
+      "raw_text": "transporting, placing, compacting, and finishing Concreting equipments: Weigh batcher, mixers, transportation equipments, vibrators, and batch mix plant. Workability: Factors affecting it, Testing of workability of concrete: Slump test, Compaction factor test, flow table, vee-bee consistometer. Curing of concrete: Necessity, Methods, duration and frequency of curing, Maturity of concrete"
+    },
+    {
+      "unit_number": 3,
+      "title": "Strength of concrete",
+      "hours": null,
+      "topics": [
+        "Gain of strength of concrete, water cement ration law",
+        "Destructive test: Compressive strength",
+        "factors affecting it",
+        "determination of compressive strength",
+        "cube strength & cylinder strength",
+        "accelerated curing test",
+        "Tensile and flexural strength: Significance and testing",
+        "indirect tension test",
+        "cylinder splitting test",
+        "centre point and third point loading method",
+        "Non-destructive test: Significance",
+        "surface hardness test",
+        "pulse velocity method",
+        "semi destructive tests",
+        "x ray method",
+        "neutron tomography method",
+        "Introduction to High Strength Concrete, Interfacial transition zone (ITZ"
+      ],
+      "raw_text": "Gain of strength of concrete, water cement ration law. Destructive test: Compressive strength, factors affecting it, determination of compressive strength, cube strength & cylinder strength, accelerated curing test. Tensile and flexural strength: Significance and testing, indirect tension test, cylinder splitting test, centre point and third point loading method. Non-destructive test: Significance, surface hardness test, pulse velocity method, semi destructive tests, x ray method, neutron tomography method. Introduction to High Strength Concrete, Interfacial transition zone (ITZ)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Mix Design",
+      "hours": null,
+      "topics": [
+        "Statistical parameters of quality control Factor affecting mix proportions Method of mix design by IS: 10262- 1982 and IS: 10262-2009 Numericals based on IS method"
+      ],
+      "raw_text": "Statistical parameters of quality control Factor affecting mix proportions Method of mix design by IS: 10262- 1982 and IS: 10262-2009 Numericals based on IS method"
+    },
+    {
+      "unit_number": 5,
+      "title": "Failure modes in concrete",
+      "hours": null,
+      "topics": [
+        "Failure in plastic concrete: Segregation and bleeding Failure in hard concrete: Cracks and their causes",
+        "failure of bond between concrete & reinforcement Shrinkage: Mechanism of shrinkage",
+        "types",
+        "Factor affecting it",
+        "Creep: Factors influencing relation between creep & time, effect of creep",
+        "Permeability of concrete Sulphate attack",
+        "sea water attack",
+        "acid attack",
+        "efflorescence",
+        "corrosion of reinforcement",
+        "abrasion and cavitation",
+        "Concept of durability of concrete"
+      ],
+      "raw_text": "Failure in plastic concrete: Segregation and bleeding Failure in hard concrete: Cracks and their causes, failure of bond between concrete & reinforcement Shrinkage: Mechanism of shrinkage, types, Factor affecting it. Creep: Factors influencing relation between creep & time, effect of creep. Permeability of concrete Sulphate attack, sea water attack, acid attack, efflorescence, corrosion of reinforcement, abrasion and cavitation, Concept of durability of concrete"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

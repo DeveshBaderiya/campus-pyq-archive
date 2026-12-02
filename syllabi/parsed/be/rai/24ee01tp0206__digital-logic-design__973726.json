@@ -1,0 +1,67 @@
+{
+  "course_slug": "digital-logic-design",
+  "course_code": "24EE01TP0206",
+  "course_name": "Digital Logic Design",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics: Motivation for digital systems: Number Systems and arithmetic\u2019s, Logic and",
+      "hours": null,
+      "topics": [
+        "Boolean algebra, logic gates &amp",
+        "truth tables, SOP, POS, Minimization of combinational circuits using Karnaugh- maps"
+      ],
+      "raw_text": "Boolean algebra, logic gates &amp; truth tables, SOP, POS, Minimization of combinational circuits using Karnaugh- maps."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code Converters, Adders,",
+      "hours": null,
+      "topics": [
+        "Subtractor (Half, Full",
+        "BCD Adder/ Subtractor",
+        "ripple and carry look-ahead addition",
+        "Unsigned Multiplier"
+      ],
+      "raw_text": "Subtractor (Half, Full), BCD Adder/ Subtractor, ripple and carry look-ahead addition, Unsigned Multiplier."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential circuit Design-I: Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops: level triggered,",
+      "hours": null,
+      "topics": [
+        "edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis"
+      ],
+      "raw_text": "edge triggered, Master Slave flip-flop, flip flop conversion, timing analysis."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential circuit Design-II: Design of asynchronous and synchronous counters, Registers &amp; Shift",
+      "hours": null,
+      "topics": [
+        "registers",
+        "Application of shift register: ring counter",
+        "Johnson counter",
+        "sequence generator and detector",
+        "serial adder",
+        "Linear feedback shift register (LFSR"
+      ],
+      "raw_text": "registers, Application of shift register: ring counter, Johnson counter, sequence generator and detector, serial adder; Linear feedback shift register (LFSR)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Page 28 of 65",
+      "hours": null,
+      "topics": [
+        "Design of synchronous sequential circuit using Mealy model and Moore model: state transition diagram",
+        "algorithm state machine (ASM) chart"
+      ],
+      "raw_text": "Design of synchronous sequential circuit using Mealy model and Moore model: state transition diagram, algorithm state machine (ASM) chart"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

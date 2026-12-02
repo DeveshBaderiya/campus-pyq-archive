@@ -1,0 +1,79 @@
+{
+  "course_slug": "introduction-to-ai-ml-and-iot",
+  "course_code": "24SM01TH0405",
+  "course_name": "Introduction to AI-ML and IoT",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction Industry 4.0: Globalization and Emerging Issues, The Fourth Revolution,",
+      "hours": null,
+      "topics": [
+        "LEAN Production Systems",
+        "Smart and Connected Business Perspective",
+        "Smart Factories Constituents of Industry 4.0 Cyber-Physical Systems",
+        "Collaborative Platform and Product Lifecycle Management",
+        "Augmented Reality and Virtual Reality",
+        "Artificial Intelligence",
+        "Big Data and Advanced Analysis"
+      ],
+      "raw_text": "LEAN Production Systems, Smart and Connected Business Perspective, Smart Factories Constituents of Industry 4.0 Cyber-Physical Systems, Collaborative Platform and Product Lifecycle Management, Augmented Reality and Virtual Reality, Artificial Intelligence, Big Data and Advanced Analysis"
+    },
+    {
+      "unit_number": 2,
+      "title": "Hardware of Industry 4.0: Introduction to Mechatronics, Sensors, Controllers and",
+      "hours": null,
+      "topics": [
+        "Actuators",
+        "The system of PLCs and SCADA, Introduction to Robotics"
+      ],
+      "raw_text": "Actuators. The system of PLCs and SCADA, Introduction to Robotics,"
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of IoT: Industrial Internet of Things (IIoT) & Internet of Services, Smart",
+      "hours": null,
+      "topics": [
+        "Logistics",
+        "Smart Cities",
+        "Predictive Analytics",
+        "Changing Scenario Internet of Things",
+        "Dealing with changes in the organization",
+        "Concept of Optimum Automation",
+        "Challenges for SMEs"
+      ],
+      "raw_text": "Logistics, Smart Cities, Predictive Analytics, Changing Scenario Internet of Things, Dealing with changes in the organization, Concept of Optimum Automation, Challenges for SMEs"
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Artificial Intelligence and Machine Learning: The Basic Elements",
+      "hours": null,
+      "topics": [
+        "and use of Artificial Intelligence and Machine Learning in Business",
+        "Different types of algorithms",
+        "Examples of Supervised",
+        "Unsupervised and Reinforcement Learning algorithms"
+      ],
+      "raw_text": "and use of Artificial Intelligence and Machine Learning in Business, Different types of algorithms, Examples of Supervised, Unsupervised and Reinforcement Learning algorithms"
+    },
+    {
+      "unit_number": 5,
+      "title": "AI ML in Banking: AI in banking sector, Examples of application of AI in selected",
+      "hours": null,
+      "topics": [
+        "Indian Banks",
+        "AI and its Impact on Banks KPI\u2019s",
+        "AIML and Healthcare: Healthcare in India",
+        "Defined frameworks",
+        "inclined opportunities",
+        "Population protection",
+        "screening and marketing strategy"
+      ],
+      "raw_text": "Indian Banks, AI and its Impact on Banks KPI\u2019s, AIML and Healthcare: Healthcare in India, Defined frameworks, inclined opportunities, Population protection, screening and marketing strategy."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

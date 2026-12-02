@@ -1,0 +1,55 @@
+{
+  "course_slug": "material-science-and",
+  "course_code": "MET3001",
+  "course_name": "Material Science and",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Structure of materials: crystal structure, space lattice structure. Imperfection in crystal, strengthening",
+      "hours": null,
+      "topics": [
+        "mechanisms and slip systems",
+        "critically resolved shear stress",
+        "Mechanism of plastic deformation",
+        "Introduction to Pure metal and alloys, composite materials, Ceramics and Polymers"
+      ],
+      "raw_text": "mechanisms and slip systems, critically resolved shear stress, Mechanism of plastic deformation. Introduction to Pure metal and alloys, composite materials, Ceramics and Polymers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cooling curve of pure metal and alloy, Iron Carbon equilibrium diagram, types of steel, heat",
+      "hours": null,
+      "topics": [
+        "treatment of steel, solidification of steel, microstructure development",
+        "Types of cast Iron, Cast Iron- production processes, Micro structural details"
+      ],
+      "raw_text": "treatment of steel, solidification of steel, microstructure development. Types of cast Iron, Cast Iron- production processes, Micro structural details."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to alloying of steel, stainless steel and tool steels, Copper and copper alloys, Aluminum",
+      "hours": null,
+      "topics": [
+        "and Its alloys, Nickel based super alloys and Titanium alloys, Magnesium and its alloys"
+      ],
+      "raw_text": "and Its alloys, Nickel based super alloys and Titanium alloys, Magnesium and its alloys."
+    },
+    {
+      "unit_number": 4,
+      "title": "Mechanical Property measurement: Tensile, compression and torsion tests; concept of true and",
+      "hours": null,
+      "topics": [
+        "engineering stress-strain curves, Hardness test: Rockwell, Brinell and Vickers tests",
+        "Impact test, Fatigue test, creep test",
+        "Introduction to nondestructive testing (NDT",
+        "Some of The topics shall be delivered by expert from industry"
+      ],
+      "raw_text": "engineering stress-strain curves, Hardness test: Rockwell, Brinell and Vickers tests. Impact test, Fatigue test, creep test. Introduction to nondestructive testing (NDT). Some of The topics shall be delivered by expert from industry."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

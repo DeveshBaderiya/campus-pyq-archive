@@ -1,0 +1,24 @@
+{
+  "course_slug": "managerial-economics",
+  "course_code": "25SM50TH1179",
+  "course_name": "Managerial Economics",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Business Cycles \u2013 Phases \u2013 Management of Cyclical Fluctuations - Fiscal and",
+      "hours": null,
+      "topics": [
+        "Monetary Policies",
+        "Concept of multiplier, accelerator",
+        "Inflation & deflation- types, causes, effects remedial measures",
+        "NB: Numerical shall be based on Unit I, Unit II, Unit IV only"
+      ],
+      "raw_text": "Monetary Policies. Concept of multiplier, accelerator. Inflation & deflation- types, causes, effects remedial measures. NB: Numerical shall be based on Unit I, Unit II, Unit IV only."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

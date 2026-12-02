@@ -1,0 +1,101 @@
+{
+  "course_slug": "iot-security",
+  "course_code": "CCT310-2",
+  "course_name": "IoT Security",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction of IoT",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Characteristics",
+        "Physical design",
+        "Logical design",
+        "Functional blocks",
+        "Components in internet of things",
+        "Sensors and Actuators",
+        "M2M and IoT Technology",
+        "Fundamentals Devices and gateways"
+      ],
+      "raw_text": "Definition, Characteristics, Physical design, Logical design, Functional blocks, Components in internet of things, Sensors and Actuators, M2M and IoT Technology, Fundamentals Devices and gateways."
+    },
+    {
+      "unit_number": 2,
+      "title": "Requirement of IoT Security",
+      "hours": null,
+      "topics": [
+        "Security Requirements in IoT Architecture - Security in Enabling Technologies -Security Concerns in IoT Applications",
+        "Security Architecture in the Internet of Things",
+        "Security Requirements in IoT - Insufficient Authentication/Authorization \u2013 Insecure",
+        "Access Control - Threats to Access Control",
+        "Privacy",
+        "and Availability - Attacks Specific to IoT"
+      ],
+      "raw_text": "Security Requirements in IoT Architecture - Security in Enabling Technologies -Security Concerns in IoT Applications. Security Architecture in the Internet of Things, Security Requirements in IoT - Insufficient Authentication/Authorization \u2013 Insecure, Access Control - Threats to Access Control, Privacy, and Availability - Attacks Specific to IoT."
+    },
+    {
+      "unit_number": 3,
+      "title": "IoT Vulnerabilities",
+      "hours": null,
+      "topics": [
+        "Threats to Access Control, Privacy, and Availability - Attacks Specific to IoT",
+        "Vulnerabilities \u2013 Secrecy and Secret-Key Capacity-Authentication/Authorization for Smart Devices - Transport Encryption \u2013 Attack & Fault trees"
+      ],
+      "raw_text": "Threats to Access Control, Privacy, and Availability - Attacks Specific to IoT. Vulnerabilities \u2013 Secrecy and Secret-Key Capacity-Authentication/Authorization for Smart Devices - Transport Encryption \u2013 Attack & Fault trees"
+    },
+    {
+      "unit_number": 4,
+      "title": "Role of Cryptography in IoT Security",
+      "hours": null,
+      "topics": [
+        "Cryptographic primitives and its role in IoT \u2013 Encryption and Decryption \u2013 Hashes \u2013 Digital Signatures \u2013 Random number generation \u2013 Cipher suites \u2013 key management fundamentals \u2013 cryptographic controls built into IoT messaging and communication protocols \u2013 IoT Node Authentication"
+      ],
+      "raw_text": "Cryptographic primitives and its role in IoT \u2013 Encryption and Decryption \u2013 Hashes \u2013 Digital Signatures \u2013 Random number generation \u2013 Cipher suites \u2013 key management fundamentals \u2013 cryptographic controls built into IoT messaging and communication protocols \u2013 IoT Node Authentication"
+    },
+    {
+      "unit_number": 5,
+      "title": "Attacks and Remedies",
+      "hours": null,
+      "topics": [
+        "Basic attacks",
+        "User anonymity",
+        "Perfect forward secrecy",
+        "reply attack",
+        "offline password guessing attack",
+        "user impersonation attack",
+        "Man in middle attack",
+        "Smart card loss and stolen attack",
+        "Server spoofing attack",
+        "Denial of Service attack and Distributed DoS"
+      ],
+      "raw_text": "Basic attacks, User anonymity, Perfect forward secrecy, reply attack, offline password guessing attack, user impersonation attack, Man in middle attack, Smart card loss and stolen attack, Server spoofing attack, Denial of Service attack and Distributed DoS"
+    },
+    {
+      "unit_number": 6,
+      "title": "IoT Authentication and Cloud Security",
+      "hours": null,
+      "topics": [
+        "Authentication layered architecture- Physical layer authentication",
+        "Network layer authentication",
+        "data processing layer authentication",
+        "application layer authentication",
+        "IoT node authentication-introduction",
+        "architecture",
+        "Phases-System setup phase by gateway node",
+        "sensors and user registrations",
+        "key exchange phase",
+        "login phase and authentication",
+        "password update phase",
+        "device adding phase",
+        "Cloud services and IoT \u2013 offerings related to IoT from cloud service providers \u2013 Cloud IoT security controls \u2013 An enterprise IoT cloud security architecture \u2013 New directions in cloud enabled IoT computing"
+      ],
+      "raw_text": "Authentication layered architecture- Physical layer authentication, Network layer authentication, data processing layer authentication, application layer authentication, IoT node authentication-introduction, architecture, Phases-System setup phase by gateway node, sensors and user registrations, key exchange phase, login phase and authentication, password update phase, device adding phase, Cloud services and IoT \u2013 offerings related to IoT from cloud service providers \u2013 Cloud IoT security controls \u2013 An enterprise IoT cloud security architecture \u2013 New directions in cloud enabled IoT computing"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

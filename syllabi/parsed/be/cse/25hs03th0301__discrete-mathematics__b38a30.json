@@ -1,0 +1,97 @@
+{
+  "course_slug": "discrete-mathematics",
+  "course_code": "25HS03TH0301",
+  "course_name": "Discrete Mathematics",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(9 Lectures)",
+      "hours": null,
+      "topics": [
+        "Combinatorics: Addition and multiplication rule in combinatorics",
+        "Linear and Circular permutation",
+        "Combination",
+        "Binomial Identities",
+        "Inclusion and Exclusion Principle",
+        "distribution Principle",
+        "recurrence relations",
+        "generating function",
+        "examples using ordinary power series and exponential generating functions"
+      ],
+      "raw_text": "Combinatorics: Addition and multiplication rule in combinatorics, Linear and Circular permutation, Combination, Binomial Identities, Inclusion and Exclusion Principle, distribution Principle, recurrence relations, generating function, examples using ordinary power series and exponential generating functions."
+    },
+    {
+      "unit_number": 2,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Modular Arithmetic: Modular Arithmetic",
+        "Euclid's Algorithm",
+        "primes",
+        "Fermat\u2019s theorem",
+        "Euler\u2019s theorem",
+        "Diophantine equations",
+        "Linear congruences",
+        "Chinese Remainder theorem",
+        "application to Cryptography"
+      ],
+      "raw_text": "Modular Arithmetic: Modular Arithmetic, Euclid's Algorithm, primes, Fermat\u2019s theorem, Euler\u2019s theorem, Diophantine equations, Linear congruences, Chinese Remainder theorem, application to Cryptography."
+    },
+    {
+      "unit_number": 3,
+      "title": "(7 Lectures)",
+      "hours": null,
+      "topics": [
+        "Mathematical Logic: Statement and notations",
+        "connectives",
+        "Negation",
+        "conjunction",
+        "disjunction",
+        "conditional & bi-conditional statement",
+        "Tautologies",
+        "equivalence of formulas",
+        "Duality law",
+        "Tautological implications",
+        "Theory of inference for statement calculus"
+      ],
+      "raw_text": "Mathematical Logic: Statement and notations, connectives, Negation, conjunction, disjunction, conditional & bi-conditional statement. Tautologies, equivalence of formulas, Duality law, Tautological implications, Theory of inference for statement calculus."
+    },
+    {
+      "unit_number": 4,
+      "title": "(9 Lectures)",
+      "hours": null,
+      "topics": [
+        "Groups and Fields: Group definitions and examples",
+        "cyclic group",
+        "permutation groups",
+        "subgroups and homomorphism",
+        "co-sets",
+        "Lagrange's theorem and Normal subgroup",
+        "Error correcting codes",
+        "Hamming codes",
+        "Finite field, Galois field"
+      ],
+      "raw_text": "Groups and Fields: Group definitions and examples, cyclic group, permutation groups, subgroups and homomorphism, co-sets, Lagrange's theorem and Normal subgroup, Error correcting codes, Hamming codes. Finite field, Galois field."
+    },
+    {
+      "unit_number": 5,
+      "title": "(7 Lectures)",
+      "hours": null,
+      "topics": [
+        "Lattice theory: Lattices as partially ordered set",
+        "Properties of Lattice",
+        "Lattices as algebraic system",
+        "sub lattices",
+        "direct product",
+        "homomorphism",
+        "some special Lattices"
+      ],
+      "raw_text": "Lattice theory: Lattices as partially ordered set, Properties of Lattice, Lattices as algebraic system, sub lattices, direct product, homomorphism, some special Lattices."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

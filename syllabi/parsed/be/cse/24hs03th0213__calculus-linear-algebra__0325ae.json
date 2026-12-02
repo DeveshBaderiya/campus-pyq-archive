@@ -1,0 +1,88 @@
+{
+  "course_slug": "calculus-linear-algebra",
+  "course_code": "24HS03TH0213",
+  "course_name": "Calculus & Linear Algebra",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Differential Calculus: Functions of univariate",
+        "Mean value theorems: Rolle's theorem",
+        "Lagrange's theorem",
+        "Cauchy's theorem",
+        "Taylor's theorem",
+        "Taylor\u2019s and Maclaurin series"
+      ],
+      "raw_text": "Differential Calculus: Functions of univariate, Mean value theorems: Rolle's theorem, Lagrange's theorem, Cauchy's theorem, Taylor's theorem, Taylor\u2019s and Maclaurin series."
+    },
+    {
+      "unit_number": 2,
+      "title": "(10 Lectures)",
+      "hours": null,
+      "topics": [
+        "Partial Differentiation: Partial derivatives",
+        "Euler\u2019s Theorem",
+        "chain rule",
+        "application of partial differentiation: total derivative",
+        "Jacobians",
+        "Maxima",
+        "Minima for the functions of two variables",
+        "Extrema of function of multivariable"
+      ],
+      "raw_text": "Partial Differentiation: Partial derivatives, Euler\u2019s Theorem, chain rule, application of partial differentiation: total derivative, Jacobians, Maxima, Minima for the functions of two variables., Extrema of function of multivariable,"
+    },
+    {
+      "unit_number": 3,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Vector Calculus: Scalar and vector fields",
+        "gradient of scalar point function",
+        "directional derivatives",
+        "divergence and curl of vector point function",
+        "application of vector calculus:Line integral",
+        "Gradient Descent method"
+      ],
+      "raw_text": "Vector Calculus: Scalar and vector fields, gradient of scalar point function, directional derivatives, divergence and curl of vector point function, application of vector calculus:Line integral, Gradient Descent method."
+    },
+    {
+      "unit_number": 4,
+      "title": "(8 Lectures)",
+      "hours": null,
+      "topics": [
+        "Rank-nullity theorem",
+        "Consistency of system of linear equations and its solution",
+        "Orthogonal matrices",
+        "Eigen values and eigenvectors",
+        "Diagonalization of matrices",
+        "Orthogonal transformation and quadratic to canonical forms",
+        "Introduction to n-dimensional vector spaces",
+        "Singular value decomposition and its applications"
+      ],
+      "raw_text": "Rank-nullity theorem; Consistency of system of linear equations and its solution, Orthogonal matrices, Eigen values and eigenvectors, Diagonalization of matrices, Orthogonal transformation and quadratic to canonical forms, Introduction to n-dimensional vector spaces, Singular value decomposition and its applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "(6 Lectures)",
+      "hours": null,
+      "topics": [
+        "Infinite series: Sequences",
+        "Infinite series of real and complex numbers",
+        "Cauchy criterion",
+        "tests of convergence",
+        "absolute and conditional convergence",
+        "uniform convergence",
+        "power series",
+        "radius of convergence"
+      ],
+      "raw_text": "Infinite series: Sequences, Infinite series of real and complex numbers, Cauchy criterion, tests of convergence, absolute and conditional convergence, uniform convergence, power series, radius of convergence."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

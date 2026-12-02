@@ -1,0 +1,37 @@
+{
+  "course_slug": "introduction-to-remedies-by",
+  "course_code": "CHP0001-32",
+  "course_name": "Introduction to Remedies by",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Ayurveda",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Different types of Ayurvedic formulations: Churn,Bhasma,Vati,TailumModule 3",
+      "hours": null,
+      "topics": [
+        "Introduction to Methods of preparation"
+      ],
+      "raw_text": "Introduction to Methods of preparation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Characterization, applications",
+      "hours": null,
+      "topics": [
+        "Practicals based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Teletc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati Books 1) Chemistry and Pharmacology of Ayurvedic Medicinal Plants by Mukund Sabnis, Chaukhambha Amarbharati Prakashan. 2) Everyday Ayurveda by Shailesh Rathod 3) A text Book of Rasashastra by Vikas Dhole and Prakash Paranjpe 4) A text Book of Bha\u1ecbajya Kalpana Vij\u02c9nana Books 1) Chemistry and Pharmacology of Ayurvedic Medicinal Plants by Mukund Sabnis, Chaukhambha Amarbharati Prakashan. 2) Everyday Ayurveda by Shailesh Rathod 3) A text Book of Rasashastra by Vikas Dhole and Prakash Paranjpe 4) A text Book of Bhai\u0323ajya Kalpana Vij\u02c9nana Semester I"
+      ],
+      "raw_text": "Practicals based on above syllabus 1) Preparations of some medicinal oils like Bramhi tel, Bramhi Awala, Vatnashak Tel, Bhurngraj Teletc. 2) Preparation of Churn, like Trifala Churn, Hingastak Churn, Trikut Churn etc. 3) Preparation of some Bhasmas and vati Books 1) Chemistry and Pharmacology of Ayurvedic Medicinal Plants by Mukund Sabnis, Chaukhambha Amarbharati Prakashan. 2) Everyday Ayurveda by Shailesh Rathod 3) A text Book of Rasashastra by Vikas Dhole and Prakash Paranjpe 4) A text Book of Bha\u1ecbajya Kalpana Vij\u02c9nana Books 1) Chemistry and Pharmacology of Ayurvedic Medicinal Plants by Mukund Sabnis, Chaukhambha Amarbharati Prakashan. 2) Everyday Ayurveda by Shailesh Rathod 3) A text Book of Rasashastra by Vikas Dhole and Prakash Paranjpe 4) A text Book of Bhai\u0323ajya Kalpana Vij\u02c9nana Semester I Department of Mechanical Engineering"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,79 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET452-5",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Traffic Studies and Forecast",
+      "hours": null,
+      "topics": [
+        "Traffic Studies",
+        "Traffic Characteristics",
+        "General travel forecasting principles",
+        "different methods of traffic forecast - Mechanical and analytical methods",
+        "Demand relationships",
+        "methods for future projection",
+        "Design Hourly Volume For Varying Demand",
+        "Concept of Design vehicle units and determination of PCU under mixed traffic conditions",
+        "Price-volume relationships",
+        "demand functions",
+        "Determination of design hourly volume",
+        "critical hour concept"
+      ],
+      "raw_text": "Traffic Studies, Traffic Characteristics, General travel forecasting principles, different methods of traffic forecast - Mechanical and analytical methods, Demand relationships, methods for future projection; Design Hourly Volume For Varying Demand, Concept of Design vehicle units and determination of PCU under mixed traffic conditions, Price-volume relationships, demand functions. Determination of design hourly volume; critical hour concept"
+    },
+    {
+      "unit_number": 2,
+      "title": "Highway Capacity",
+      "hours": null,
+      "topics": [
+        "Factors affecting capacity, level of service",
+        "Capacity studies - Capacity of different highway facilities including unsignalised and signalised intersections",
+        "Problems in Mixed Traffic flow",
+        "Case studies"
+      ],
+      "raw_text": "Factors affecting capacity, level of service; Capacity studies - Capacity of different highway facilities including unsignalised and signalised intersections. Problems in Mixed Traffic flow; Case studies;"
+    },
+    {
+      "unit_number": 3,
+      "title": "Accident Analysis",
+      "hours": null,
+      "topics": [
+        "Analysis of individual accidents and statistical data",
+        "Methods of representing accident rate",
+        "Factors in traffic accidents",
+        "influence of roadway and traffic conditions on traffic safety",
+        "accident coefficients",
+        "Driver strains due to roadway and traffic conditions"
+      ],
+      "raw_text": "Analysis of individual accidents and statistical data; Methods of representing accident rate; Factors in traffic accidents; influence of roadway and traffic conditions on traffic safety; accident coefficients; Driver strains due to roadway and traffic conditions"
+    },
+    {
+      "unit_number": 4,
+      "title": "Traffic Flow",
+      "hours": null,
+      "topics": [
+        "Theory : Fundamental flow relationship and their applications",
+        "Traffic flow theories and applications",
+        "Shock waves",
+        "Queuing theory and applications",
+        "Probabilistic Aspects Of Traffic Flow: Vehicle arrivals",
+        "distribution models",
+        "gaps and headway distribution models",
+        "gap acceptance merging parameters, delay models, applications",
+        "Simulation: Fundamental principle",
+        "application of simulation techniques in traffic engineering - formulation of simulation models",
+        "Case studies",
+        "Formulation of system models. 153 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "Theory : Fundamental flow relationship and their applications, Traffic flow theories and applications; Shock waves; Queuing theory and applications; Probabilistic Aspects Of Traffic Flow: Vehicle arrivals, distribution models, gaps and headway distribution models; gap acceptance merging parameters, delay models, applications; Simulation: Fundamental principle, application of simulation techniques in traffic engineering - formulation of simulation models, Case studies. Formulation of system models. 153 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

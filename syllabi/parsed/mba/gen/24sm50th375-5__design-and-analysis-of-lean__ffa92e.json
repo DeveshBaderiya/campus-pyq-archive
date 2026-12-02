@@ -1,0 +1,97 @@
+{
+  "course_slug": "design-and-analysis-of-lean",
+  "course_code": "24SM50TH375-5",
+  "course_name": "Design and Analysis of Lean",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Lean Production Systems",
+      "hours": null,
+      "topics": [
+        "History and evolution of lean manufacturing",
+        "Principles of lean production",
+        "Toyota Production System (TPS",
+        "Waste elimination (Muda, Mura, Muri",
+        "Traditional vs. lean production systems",
+        "Lean thinking in manufacturing and services",
+        "Benefits of lean production",
+        "Case studies of lean transformation"
+      ],
+      "raw_text": "History and evolution of lean manufacturing, Principles of lean production, Toyota Production System (TPS), Waste elimination (Muda, Mura, Muri), Traditional vs. lean production systems, Lean thinking in manufacturing and services, Benefits of lean production, Case studies of lean transformation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Lean Tools and Techniques",
+      "hours": null,
+      "topics": [
+        "5S methodology (Sort, Set in Order, Shine, Standardize, Sustain",
+        "Total Productive Maintenance (TPM",
+        "Value Stream Mapping (VSM",
+        "Kaizen and continuous improvement",
+        "Just-In-Time (JIT) production",
+        "Kanban system and pull production",
+        "Standardized work and takt time",
+        "SMED (Single-Minute Exchange of Die",
+        "Error-proofing (Poka-Yoke",
+        "Lean problem- solving tools (A3, PDCA, Root Cause Analysis"
+      ],
+      "raw_text": "5S methodology (Sort, Set in Order, Shine, Standardize, Sustain), Total Productive Maintenance (TPM), Value Stream Mapping (VSM), Kaizen and continuous improvement, Just-In-Time (JIT) production, Kanban system and pull production, Standardized work and takt time, SMED (Single-Minute Exchange of Die), Error-proofing (Poka-Yoke), Lean problem- solving tools (A3, PDCA, Root Cause Analysis)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design of Lean Production Systems",
+      "hours": null,
+      "topics": [
+        "Cellular manufacturing and work flow optimization",
+        "Line balancing and production leveling (Heijunka",
+        "Small batch production and flexibility",
+        "Setup time reduction strategies",
+        "Demand- driven production planning",
+        "Bottleneck analysis and process optimization",
+        "Integration of lean with Industry 4.0",
+        "Digital lean tools and automation",
+        "Case studies on lean system design"
+      ],
+      "raw_text": "Cellular manufacturing and work flow optimization, Line balancing and production leveling (Heijunka), Small batch production and flexibility, Setup time reduction strategies, Demand- driven production planning, Bottleneck analysis and process optimization, Integration of lean with Industry 4.0, Digital lean tools and automation, Case studies on lean system design."
+    },
+    {
+      "unit_number": 4,
+      "title": "Analysis and Control of Lean Systems",
+      "hours": null,
+      "topics": [
+        "Performance metrics in lean manufacturing (KPIs, OEE",
+        "Quality management and Six Sigma integration",
+        "Statistical Process Control (SPC",
+        "Inventory control techniques (JIT, EOQ, ABC analysis, JIS",
+        "Lean supply chain management",
+        "Role of data analytics in lean systems",
+        "Simulation and modelling for lean decision-making",
+        "Cost reduction through lean initiatives",
+        "Real-world applications of lean performance analysis"
+      ],
+      "raw_text": "Performance metrics in lean manufacturing (KPIs, OEE), Quality management and Six Sigma integration, Statistical Process Control (SPC), Inventory control techniques (JIT, EOQ, ABC analysis, JIS), Lean supply chain management, Role of data analytics in lean systems, Simulation and modelling for lean decision-making, Cost reduction through lean initiatives, Real-world applications of lean performance analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Implementation and Sustainability of Lean Systems",
+      "hours": null,
+      "topics": [
+        "Strategies for lean implementation",
+        "change management and employee engagement",
+        "Leadership roles in lean transformation",
+        "overcoming resistance to lean adoption",
+        "Lean Six Sigma for process improvement",
+        "Gemba Kaizen and continuous improvement strategies",
+        "Sustainability in lean production",
+        "Lean case studies from global industries",
+        "Future trends in lean manufacturing and operations"
+      ],
+      "raw_text": "Strategies for lean implementation, change management and employee engagement, Leadership roles in lean transformation, overcoming resistance to lean adoption, Lean Six Sigma for process improvement, Gemba Kaizen and continuous improvement strategies, Sustainability in lean production, Lean case studies from global industries, Future trends in lean manufacturing and operations."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

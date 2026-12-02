@@ -1,0 +1,73 @@
+{
+  "course_slug": "integrated-water-resoures-management",
+  "course_code": "CET6005-6",
+  "course_name": "Integrated Water Resoures Management",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IWRM: Definition, principles, and evolution of IWRM, Water crisis: global",
+      "hours": null,
+      "topics": [
+        "and regional issues",
+        "IWRM as a tool for sustainable development",
+        "Key components: water demand",
+        "supply",
+        "quality",
+        "and governance"
+      ],
+      "raw_text": "and regional issues, IWRM as a tool for sustainable development, Key components: water demand, supply, quality, and governance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydrology and Water Availability: Water cycle, surface water and groundwater systems,",
+      "hours": null,
+      "topics": [
+        "Water balance and basin-level management",
+        "Climate change impacts on water resources",
+        "Water quality parameters and monitoring"
+      ],
+      "raw_text": "Water balance and basin-level management, Climate change impacts on water resources, Water quality parameters and monitoring."
+    },
+    {
+      "unit_number": 3,
+      "title": "Institutional and Legal Framework: Policy and legal frameworks in water management, Role",
+      "hours": null,
+      "topics": [
+        "of stakeholders: government",
+        "community",
+        "private sector",
+        "Gender and equity in water access",
+        "International water treaties and trans-boundary water management"
+      ],
+      "raw_text": "of stakeholders: government, community, private sector, Gender and equity in water access, International water treaties and trans-boundary water management."
+    },
+    {
+      "unit_number": 4,
+      "title": "Tools and Techniques for IWRM: Water auditing and budgeting, Decision support systems,",
+      "hours": null,
+      "topics": [
+        "remote sensing",
+        "and GIS",
+        "Economic valuation of water resources",
+        "Demand-side and supply-side management strategies"
+      ],
+      "raw_text": "remote sensing, and GIS, Economic valuation of water resources, Demand-side and supply-side management strategies."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies and Applications: National and international IWRM case studies, River basin",
+      "hours": null,
+      "topics": [
+        "management",
+        "Water conflict resolution and participatory approaches",
+        "Urban water management and climate resilience"
+      ],
+      "raw_text": "management, Water conflict resolution and participatory approaches, Urban water management and climate resilience"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -1,0 +1,62 @@
+{
+  "course_slug": "category-value-education-course-vec",
+  "course_code": "CDT3007",
+  "course_name": "Category: Value Education Course (VEC)",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Ethics in business world & IT professional malpractices, Introduction to firewalls, IDS System,",
+      "hours": null,
+      "topics": [
+        "Distortion and fabrication of information"
+      ],
+      "raw_text": "Distortion and fabrication of information"
+    },
+    {
+      "unit_number": 2,
+      "title": "Ethics of IT Organization: Contingent Workers H- IB Workers, Whistle- blowing, Protection for",
+      "hours": null,
+      "topics": [
+        "Whistle- Blowers, Handling Whistle- blowing situation, Digital divide"
+      ],
+      "raw_text": "Whistle- Blowers, Handling Whistle- blowing situation, Digital divide."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intellectual Property: Copyrights, Patents, Trade Secret Laws, Key Intellectual property issues,",
+      "hours": null,
+      "topics": [
+        "Plagiarism",
+        "Privacy: The right of Privacy",
+        "Protection",
+        "Key Privacy and K-Anonymity issues",
+        "Identity Theft",
+        "Consumer Profiling"
+      ],
+      "raw_text": "Plagiarism, Privacy: The right of Privacy, Protection, Key Privacy and K-Anonymity issues, Identity Theft, Consumer Profiling,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cyber laws and rights in today's digital age, Emergence of Cyberspace, Cyber Jurisprudence,",
+      "hours": null,
+      "topics": [
+        "Cyber Crimes against Individuals",
+        "Institution and State",
+        "Hacking",
+        "Digital Forgery",
+        "Cyber Stalking/Harassment",
+        "Cyber terrorism",
+        "cyber tort",
+        "Cyber Defamation & hate speech,Competitive Intelligence",
+        "Cybersquatting",
+        "The IndianInformation Technology Act 2000 IT Act"
+      ],
+      "raw_text": "Cyber Crimes against Individuals, Institution and State, Hacking, Digital Forgery, Cyber Stalking/Harassment, Cyber terrorism, cyber tort, Cyber Defamation & hate speech,Competitive Intelligence, Cybersquatting, The IndianInformation Technology Act 2000 IT Act."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

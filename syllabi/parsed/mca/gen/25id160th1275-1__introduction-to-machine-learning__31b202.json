@@ -1,0 +1,66 @@
+{
+  "course_slug": "introduction-to-machine-learning",
+  "course_code": "25ID160TH1275-1",
+  "course_name": "Introduction to Machine Learning",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction - Types of machine learning: Supervised, Unsupervised and Reinforcement",
+      "hours": null,
+      "topics": [
+        "learning",
+        "Concept Learning",
+        "Version spaces",
+        "Inductive bias",
+        "Under-fitting and Over-fitting",
+        "Evaluation and Validation Techniques"
+      ],
+      "raw_text": "learning, Concept Learning, Version spaces, Inductive bias, Under-fitting and Over-fitting, Evaluation and Validation Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Decision Tree Learning: Representation, Basic Decision Tree Learning Algorithm",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Artificial Neural Network basics - Introduction to artificial neural networks, Linear",
+      "hours": null,
+      "topics": [
+        "Perceptron and Multi-Layer Perceptron, Feed Forward Network, Backpropagation"
+      ],
+      "raw_text": "Perceptron and Multi-Layer Perceptron, Feed Forward Network, Backpropagation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning:Basics of sampling theory, Bayesian Learning: Bayes",
+      "hours": null,
+      "topics": [
+        "theorem and concept learning",
+        "Maximum Likelihood Estimation",
+        "MAP",
+        "Naive Bayes Classifier",
+        "Bayesian belief networks",
+        "Instance based learning: k-nearest neighbor"
+      ],
+      "raw_text": "theorem and concept learning, Maximum Likelihood Estimation, MAP, Naive Bayes Classifier, Bayesian belief networks. Instance based learning: k-nearest neighbor"
+    },
+    {
+      "unit_number": 5,
+      "title": "Linear Regression and predictive analysis, Support Vector Machines,Clustering: Distance",
+      "hours": null,
+      "topics": [
+        "measures",
+        "Different clustering methods (Distance, Density, Hierarchical) k-means clustering"
+      ],
+      "raw_text": "measures, Different clustering methods (Distance, Density, Hierarchical) k-means clustering,"
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

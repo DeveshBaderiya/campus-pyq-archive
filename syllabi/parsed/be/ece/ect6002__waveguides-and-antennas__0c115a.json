@@ -1,0 +1,93 @@
+{
+  "course_slug": "waveguides-and-antennas",
+  "course_code": "ECT6002",
+  "course_name": "Waveguides and Antennas",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Transmission Lines:Transmission line equations and their solutions. Transmission line",
+      "hours": null,
+      "topics": [
+        "parameters",
+        "Characteristicimpedances",
+        "Propagation constant",
+        "Attenuation constant",
+        "Phase constant",
+        "Reflection coefficient and VSWR.Equivalent circuits of transmission lines",
+        "Open circuited and short-circuited lines"
+      ],
+      "raw_text": "parameters, Characteristicimpedances, Propagation constant, Attenuation constant, Phase constant, Reflection coefficient and VSWR.Equivalent circuits of transmission lines, Open circuited and short-circuited lines."
+    },
+    {
+      "unit_number": 2,
+      "title": "Waveguides: Waves between parallel planes, TE, TM, & TEM and their characteristics,",
+      "hours": null,
+      "topics": [
+        "Attenuation in parallel plane guides wave impedances",
+        "TM waves and impossibility of TEM mode in Rectangular waveguide",
+        "group velocity",
+        "phase velocity",
+        "guide wavelength and wave impedances of waveguides"
+      ],
+      "raw_text": "Attenuation in parallel plane guides wave impedances, TE, TM waves and impossibility of TEM mode in Rectangular waveguide, group velocity, phase velocity, guide wavelength and wave impedances of waveguides"
+    },
+    {
+      "unit_number": 3,
+      "title": "Antenna Basics:Scalar and vector potentials, related potentials, field due to a current",
+      "hours": null,
+      "topics": [
+        "element",
+        "radiated resistance and power for field due to a dipole",
+        "Reciprocity theorem applied to antennas",
+        "Antenna terminology: Gain",
+        "Aperture",
+        "Radiation intensity,Directivity",
+        "Directive gain",
+        "Beam width",
+        "Radiation patterns",
+        "FBR",
+        "Antenna bandwidth",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 131"
+      ],
+      "raw_text": "element, radiated resistance and power for field due to a dipole, Reciprocity theorem applied to antennas, Antenna terminology: Gain, Aperture, Radiation intensity,Directivity, Directive gain, Beam width, Radiation patterns, FBR, Antenna bandwidth. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 131"
+    },
+    {
+      "unit_number": 4,
+      "title": "Antenna Arrays: Concept of antenna arrays, Two element arrays and their directional",
+      "hours": null,
+      "topics": [
+        "characteristics",
+        "Linear array analysis",
+        "Broadside and end fire arrays",
+        "Principles of pattern multiplication & their application.Polynomial representation",
+        "Binomial arrays",
+        "Design of broadcast array for a specific pattern"
+      ],
+      "raw_text": "characteristics, Linear array analysis, Broadside and end fire arrays, Principles of pattern multiplication & their application.Polynomial representation, Binomial arrays, Design of broadcast array for a specific pattern."
+    },
+    {
+      "unit_number": 5,
+      "title": "Special Antennas: Travelling Wave Antenna, Yagi-Uda Arrays, Loop Antenna, Helical",
+      "hours": null,
+      "topics": [
+        "Antenna",
+        "Log-Periodic Antenna",
+        "Micro strip Patch Antenna",
+        "Parabolic reflectors",
+        "Lens antenna",
+        "folded dipole",
+        "Turnstile antenna",
+        "Horn antenna",
+        "Travelling wave antenna",
+        "Cassegrain antenna"
+      ],
+      "raw_text": "Antenna, Log-Periodic Antenna, Micro strip Patch Antenna, Parabolic reflectors, Lens antenna, folded dipole, Turnstile antenna, Horn antenna, Travelling wave antenna, Cassegrain antenna"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

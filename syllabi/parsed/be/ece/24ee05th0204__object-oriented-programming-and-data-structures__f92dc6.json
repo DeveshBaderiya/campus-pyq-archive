@@ -1,0 +1,93 @@
+{
+  "course_slug": "object-oriented-programming-and-data-structures",
+  "course_code": "24EE05TH0204",
+  "course_name": "Object Oriented Programming and Data Structures",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Procedural Language vs Object Oriented Language, Features of Java, basic data types and Operators in",
+      "hours": null,
+      "topics": [
+        "Java",
+        "Control Statements",
+        "Access Specifiers",
+        "arrays in Java",
+        "Naming Conventions",
+        "Creating and importing packages"
+      ],
+      "raw_text": "Java, Control Statements, Access Specifiers, arrays in Java, Naming Conventions, Creating and importing packages."
+    },
+    {
+      "unit_number": 2,
+      "title": "Class, Member functions, Constructors, static members, instantiating a class, constructor and method",
+      "hours": null,
+      "topics": [
+        "overloading, Object as a variable, object as an argument, object arrays"
+      ],
+      "raw_text": "overloading, Object as a variable, object as an argument, object arrays."
+    },
+    {
+      "unit_number": 3,
+      "title": "Abstraction, Encapsulation, Inheritance and Polymorphism. Inheritance: methods of derivation,",
+      "hours": null,
+      "topics": [
+        "super and final keyword",
+        "run time polymorphism",
+        "abstract class",
+        "interface",
+        "implementation of interface"
+      ],
+      "raw_text": "super and final keyword, run time polymorphism, abstract class, interface, implementation of interface."
+    },
+    {
+      "unit_number": 4,
+      "title": "Elementary data organization, Algorithm, Time and Space Complexity, Asymptotic notations: Big-Oh",
+      "hours": null,
+      "topics": [
+        "Notation",
+        "Abstract Data Types (ADT",
+        "Arrays: Definition",
+        "Single & Multidimensional arrays and their complexity"
+      ],
+      "raw_text": "Notation, Abstract Data Types (ADT), Arrays: Definition, Single & Multidimensional arrays and their complexity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Primitive Stack operations: Push & Pop, Prefix and Postfix Expressions evaluation using stack. Concept",
+      "hours": null,
+      "topics": [
+        "of Queue",
+        "Operations on Queue: Insert",
+        "Add",
+        "Delete",
+        "Full and Empty",
+        "Circular Queue",
+        "Doubly Ended Queue",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 43"
+      ],
+      "raw_text": "of Queue, Operations on Queue: Insert, Add, Delete, Full and Empty, Circular Queue, Doubly Ended Queue. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 43"
+    },
+    {
+      "unit_number": 6,
+      "title": "Singly Linked Lists: representation in memory, algorithms of several operations: traversing,",
+      "hours": null,
+      "topics": [
+        "searching",
+        "insertion",
+        "deletion",
+        "reversal",
+        "ordering",
+        "etc. time and space complexity of these operations",
+        "Doubly Linked Lists: operations and algorithmic analysis"
+      ],
+      "raw_text": "searching, insertion, deletion, reversal, ordering, etc. time and space complexity of these operations. Doubly Linked Lists: operations and algorithmic analysis"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

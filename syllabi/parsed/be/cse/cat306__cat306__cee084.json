@@ -1,0 +1,81 @@
+{
+  "course_slug": "cat306",
+  "course_code": "CAT306",
+  "course_name": "CAT306",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Neural Networks: FeedForward Neural Networks, Backpropagation ,Gradient",
+      "hours": null,
+      "topics": [
+        "Descent (GD",
+        "Momentum Based GD",
+        "Nesterov Accelerated GD",
+        "Stochastic GD",
+        "AdaGrad",
+        "RMSProp",
+        "Adam"
+      ],
+      "raw_text": "Descent (GD), Momentum Based GD, Nesterov Accelerated GD, Stochastic GD, AdaGrad, RMSProp, Adam."
+    },
+    {
+      "unit_number": 2,
+      "title": "Principal Component Analysis: Eigenvalues and eigenvectors, Eigenvalue Decomposition, Basis,",
+      "hours": null,
+      "topics": [
+        "Principal Component Analysis and its interpretations, Singular Value Decomposition"
+      ],
+      "raw_text": "Principal Component Analysis and its interpretations, Singular Value Decomposition."
+    },
+    {
+      "unit_number": 3,
+      "title": "Autoencoders: Autoencoders and relation to PCA, Regularization in autoencoders, Denoising",
+      "hours": null,
+      "topics": [
+        "autoencoders, Sparse autoencoders, Contractive autoencoders"
+      ],
+      "raw_text": "autoencoders, Sparse autoencoders, Contractive autoencoders"
+    },
+    {
+      "unit_number": 4,
+      "title": "Regularization: Bias Variance Tradeoff, L2 regularization, Early stopping, Dataset augmentation,",
+      "hours": null,
+      "topics": [
+        "Parameter sharing and tying, Injecting noise at input, Ensemble methods, Dropout"
+      ],
+      "raw_text": "Parameter sharing and tying, Injecting noise at input, Ensemble methods, Dropout."
+    },
+    {
+      "unit_number": 5,
+      "title": "Convolutional Neural Networks: The Convolution Operation, Motivation, Pooling, LeNet, AlexNet,",
+      "hours": null,
+      "topics": [
+        "ZF-Net",
+        "VGGNet",
+        "GoogLeNet",
+        "ResNet",
+        "Visualizing Convolutional Neural Networks",
+        "Guided Backpropagation"
+      ],
+      "raw_text": "ZF-Net, VGGNet, GoogLeNet, ResNet, Visualizing Convolutional Neural Networks, Guided Backpropagation."
+    },
+    {
+      "unit_number": 6,
+      "title": "Recurrent Neural Networks: Recurrent Neural Networks, Backpropagation through time (BPTT),",
+      "hours": null,
+      "topics": [
+        "Vanishing and Exploding Gradients",
+        "Truncated BPTT",
+        "LSTMs",
+        "GRUs",
+        "Attention Mechanism and the Transformer Architecture"
+      ],
+      "raw_text": "Vanishing and Exploding Gradients, Truncated BPTT, LSTMs, GRUs, Attention Mechanism and the Transformer Architecture"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

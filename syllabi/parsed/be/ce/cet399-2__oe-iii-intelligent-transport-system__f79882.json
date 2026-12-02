@@ -1,0 +1,68 @@
+{
+  "course_slug": "oe-iii-intelligent-transport-system",
+  "course_code": "CET399-2",
+  "course_name": "OE-III Intelligent Transport System",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Intelligent Transportation Systems",
+      "hours": null,
+      "topics": [
+        "(ITS) \u2013 Definition of ITS and Identification of ITS Objectives",
+        "Historical Background",
+        "Benefits of ITS - ITS Data collection techniques \u2013 Detectors",
+        "Automatic Vehicle Location(AVL",
+        "Automatic Vehicle Identification (AVI",
+        "Geographic Information Systems (GIS",
+        "video data collection",
+        "Telecommunications in ITS \u2013 Importance of telecommunications in the ITS system",
+        "Information Management",
+        "Traffic Management Centers (TMC",
+        "Vehicle \u2013 Roadside communication \u2013 Vehicle Positioning System",
+        "UNIT \u2013II ITS functional areas Advanced Traffic Management Systems (ATMS",
+        "Advanced Traveler Information Systems (ATIS",
+        "Commercial Vehicle Operations (CVO",
+        "Advanced Vehicle Control Systems (AVCS",
+        "Advanced Public Transportation Systems (APTS",
+        "Advanced Rural Transportation Systems (ARTS"
+      ],
+      "raw_text": "(ITS) \u2013 Definition of ITS and Identification of ITS Objectives, Historical Background, Benefits of ITS - ITS Data collection techniques \u2013 Detectors, Automatic Vehicle Location(AVL), Automatic Vehicle Identification (AVI), Geographic Information Systems (GIS), video data collection. Telecommunications in ITS \u2013 Importance of telecommunications in the ITS system, Information Management, Traffic Management Centers (TMC). Vehicle \u2013 Roadside communication \u2013 Vehicle Positioning System. UNIT \u2013II ITS functional areas Advanced Traffic Management Systems (ATMS), Advanced Traveler Information Systems (ATIS), Commercial Vehicle Operations (CVO), Advanced Vehicle Control Systems (AVCS), Advanced Public Transportation Systems (APTS), Advanced Rural Transportation Systems (ARTS)"
+    },
+    {
+      "unit_number": 3,
+      "title": "ITS User Needs and Services",
+      "hours": null,
+      "topics": [
+        "Travel and Traffic management",
+        "Public Transportation Management",
+        "Electronic Payment",
+        "Commercial Vehicle Operations",
+        "Emergency Management",
+        "Advanced Vehicle safety systems",
+        "Information Management"
+      ],
+      "raw_text": "Travel and Traffic management, Public Transportation Management, Electronic Payment, Commercial Vehicle Operations, Emergency Management, Advanced Vehicle safety systems, Information Management"
+    },
+    {
+      "unit_number": 4,
+      "title": "Automated Highway Systems",
+      "hours": null,
+      "topics": [
+        "Vehicles in Platoons \u2013 Integration of Automated Highway Systems",
+        "ITS Programs in the World \u2013 Overview of ITS implementations in developed Countries",
+        "ITS in developing countries. 126 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur References 1",
+        "Intelligent Transport Systems: P.K.Sarkar& Amit Kumar Jain 2",
+        "Intelligent Transportation Systems: Sumit Ghosh 3",
+        "Intelligent Transportation System: TeodorPiatek 127 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering) VI Semester"
+      ],
+      "raw_text": "Vehicles in Platoons \u2013 Integration of Automated Highway Systems. ITS Programs in the World \u2013 Overview of ITS implementations in developed Countries, ITS in developing countries. 126 Shri Ramdeobaba College of Engineering and Management, Nagpur References 1. Intelligent Transport Systems: P.K.Sarkar& Amit Kumar Jain 2. Intelligent Transportation Systems: Sumit Ghosh 3. Intelligent Transportation System: TeodorPiatek 127 Programme Scheme & Syllabi B. Tech. (Civil Engineering) VI Semester Department of Civil Engineering"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

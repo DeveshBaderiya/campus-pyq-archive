@@ -1,0 +1,72 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET457-3",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Necessity and importance of industrial waste water treatment, Generation of Industrial wastewater,",
+      "hours": null,
+      "topics": [
+        "characteristics of industrial waste water and its variation",
+        "sampling and analysis of wastewater",
+        "statistical analysis of data",
+        "standards for wastewater disposal",
+        "Environmental impacts due to discharge of wastewater on streams",
+        "land and sewerage system"
+      ],
+      "raw_text": "characteristics of industrial waste water and its variation, sampling and analysis of wastewater, statistical analysis of data, standards for wastewater disposal, Environmental impacts due to discharge of wastewater on streams, land and sewerage system."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic concept of Reuse, Recycling and Resource recovery; Volume and strength reduction;",
+      "hours": null,
+      "topics": [
+        "Construction",
+        "working",
+        "design parameters and design of Equalization",
+        "and Neutralization and floatation"
+      ],
+      "raw_text": "Construction, working, design parameters and design of Equalization, and Neutralization and floatation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Treatment flow sheet of wastewater from various industries viz. Pulp and paper, tanning, Sugar, Dairy, Cement,",
+      "hours": null,
+      "topics": [
+        "Fertilizers, Metal Finishing, textile, Etc",
+        "Joint treatment of industrial waste"
+      ],
+      "raw_text": "Fertilizers, Metal Finishing, textile, Etc. Joint treatment of industrial waste."
+    },
+    {
+      "unit_number": 4,
+      "title": "Types of biological processes used in treatment of wastewater. Construction, working and design",
+      "hours": null,
+      "topics": [
+        "parameters of Stabilization pond",
+        "aerated lagoon",
+        "oxidation ditch",
+        "biological de-nitrification processes",
+        "membrane biological reactors",
+        "Anaerobic treatment of industrial wastewater"
+      ],
+      "raw_text": "parameters of Stabilization pond, aerated lagoon, oxidation ditch, biological de-nitrification processes, membrane biological reactors. Anaerobic treatment of industrial wastewater."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial waste survey; Stream sanitation, stream sampling, Stream survey; Principles and techniques for",
+      "hours": null,
+      "topics": [
+        "Industrial pollution prevention and control. 176 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Industrial pollution prevention and control. 176 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

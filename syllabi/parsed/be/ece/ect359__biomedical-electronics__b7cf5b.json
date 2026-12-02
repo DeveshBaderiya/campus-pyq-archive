@@ -1,0 +1,84 @@
+{
+  "course_slug": "biomedical-electronics",
+  "course_code": "ECT359",
+  "course_name": "Biomedical Electronics",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Brief review of human physiology. Components of man instrument system, Biomedical",
+      "hours": null,
+      "topics": [
+        "transducers and sensors",
+        "Physiological system of the Body",
+        "cells & their structure",
+        "Resting & Action Potential(Generation & Propagation",
+        "The heart & cardiovascular system",
+        "Basic structure of Heart"
+      ],
+      "raw_text": "transducers and sensors, Physiological system of the Body, cells & their structure, Resting & Action Potential(Generation & Propagation), The heart & cardiovascular system, Basic structure of Heart."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bio potential measurements: Electrode theory, types of electrodes, Bio signals characteristics \u2013",
+      "hours": null,
+      "topics": [
+        "frequency and amplitude ranges",
+        "ECG \u2013Einthoven\u201es triangle, standard 12 lead system, Principles of vector cardiography",
+        "Pace Makers",
+        "types of pacing modes",
+        "power sources in Pacemaker",
+        "types of Defibrillators",
+        "Methods of stimulation",
+        "and types of stimulators"
+      ],
+      "raw_text": "frequency and amplitude ranges. ECG \u2013Einthoven\u201es triangle, standard 12 lead system, Principles of vector cardiography. Pace Makers, types of pacing modes, power sources in Pacemaker, types of Defibrillators, Methods of stimulation, and types of stimulators"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to: Electroencephalography (EEG), Electromyography, (EMG), Electroretinography",
+      "hours": null,
+      "topics": [
+        "(ERG) and Electroculogram (EOG",
+        "Biotelemetry system, Radio telemetry system, Problems in implant telemetry. 110",
+        "P a g e"
+      ],
+      "raw_text": "(ERG) and Electroculogram (EOG). Biotelemetry system, Radio telemetry system, Problems in implant telemetry. 110 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Measurement of blood temperature, pressure and flow, X-Ray and nuclear imaging,",
+      "hours": null,
+      "topics": [
+        "Angiography",
+        "Radiation therapy",
+        "Ultra sonic Imaging systems",
+        "Echocardiography",
+        "Tomography",
+        "Principles of computer assisted tomography",
+        "MRI"
+      ],
+      "raw_text": "Angiography, Radiation therapy, Ultra sonic Imaging systems, Echocardiography, Tomography, Principles of computer assisted tomography, MRI"
+    },
+    {
+      "unit_number": 5,
+      "title": "Patient monitoring systems: Intensive care operating room, Ambulatory patient monitoring",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Electrical safety: Physiological effects of electricity, Micro & Macro shock hazards, precaution,",
+      "hours": null,
+      "topics": [
+        "Ventilators, heart-Lung machine, artificial kidney"
+      ],
+      "raw_text": "Ventilators, heart-Lung machine, artificial kidney."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

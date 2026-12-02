@@ -1,0 +1,28 @@
+{
+  "course_slug": "computer-networks",
+  "course_code": "CDT5003",
+  "course_name": "Computer Networks",
+  "source_file": "RCOEM-CSE-DS-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 4,
+      "title": "Application Layer: Domain Name Space (DNS), File Transfer Protocol (FTP), WWW, HTTP,",
+      "hours": null,
+      "topics": [
+        "Network security principles and threats",
+        "Cryptographic techniques (symmetric/asymmetric encryption",
+        "SSL/TLS protocols",
+        "UNIT \u2013 V Firewalls",
+        "VPNs",
+        "and IPS/IDS (Intrusion Detection and Prevention Systems",
+        "Bluetooth",
+        "Load Balancing Optimization using AI/ML, AI-based Threat Hunting in Network Security"
+      ],
+      "raw_text": "Network security principles and threats, Cryptographic techniques (symmetric/asymmetric encryption), SSL/TLS protocols. UNIT \u2013 V Firewalls, VPNs, and IPS/IDS (Intrusion Detection and Prevention Systems), Bluetooth. Load Balancing Optimization using AI/ML, AI-based Threat Hunting in Network Security."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

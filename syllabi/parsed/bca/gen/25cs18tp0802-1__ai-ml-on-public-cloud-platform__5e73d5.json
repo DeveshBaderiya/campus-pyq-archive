@@ -1,0 +1,86 @@
+{
+  "course_slug": "ai-ml-on-public-cloud-platform",
+  "course_code": "25CS18TP0802-1",
+  "course_name": "AI & ML on Public Cloud Platform",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to AI & ML",
+      "hours": null,
+      "topics": [
+        "Basics of Artificial Intelligence and Machine Learning",
+        "Types of ML: Supervised",
+        "Unsupervised",
+        "Reinforcement",
+        "ML workflow: Data collection \u2192 training \u2192 evaluation \u2192 deployment",
+        "Introduction to Public Cloud: AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "raw_text": "Basics of Artificial Intelligence and Machine Learning, Types of ML: Supervised, Unsupervised, Reinforcement, ML workflow: Data collection \u2192 training \u2192 evaluation \u2192 deployment, Introduction to Public Cloud: AWS, Azure, Google Cloud"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cloud Platforms for AI/ML",
+      "hours": null,
+      "topics": [
+        "Overview of: AWS SageMaker",
+        "Azure Machine Learning Studio and Google Cloud Vertex AI",
+        "AI/ML model lifecycle in cloud environments",
+        "Jupyter Notebooks in the cloud"
+      ],
+      "raw_text": "Overview of: AWS SageMaker, Azure Machine Learning Studio and Google Cloud Vertex AI, AI/ML model lifecycle in cloud environments, Jupyter Notebooks in the cloud"
+    },
+    {
+      "unit_number": 3,
+      "title": "Model Development Using Cloud Services",
+      "hours": null,
+      "topics": [
+        "Loading and cleaning datasets (CSV, JSON, BigQuery, etc",
+        "Splitting data and feature engineering",
+        "Training regression/classification models using GUI and notebook",
+        "Model evaluation and tuning in the cloud"
+      ],
+      "raw_text": "Loading and cleaning datasets (CSV, JSON, BigQuery, etc.), Splitting data and feature engineering, Training regression/classification models using GUI and notebook, Model evaluation and tuning in the cloud"
+    },
+    {
+      "unit_number": 4,
+      "title": "Using Pre-Trained AI APIs",
+      "hours": null,
+      "topics": [
+        "Vision APIs: Image labeling",
+        "object detection (AWS Rekognition, Azure Computer Vision, Google Vision AI",
+        "NLP APIs: Sentiment analysis",
+        "language detection",
+        "translation (Google NLP API, AWS Comprehend",
+        "Speech-to-text and text-to-speech APIs"
+      ],
+      "raw_text": "Vision APIs: Image labeling, object detection (AWS Rekognition, Azure Computer Vision, Google Vision AI), NLP APIs: Sentiment analysis, language detection, translation (Google NLP API, AWS Comprehend), Speech-to-text and text-to-speech APIs"
+    },
+    {
+      "unit_number": 5,
+      "title": "Model Deployment & Monitoring",
+      "hours": null,
+      "topics": [
+        "Deploying trained models on cloud endpoints",
+        "REST API generation and integration",
+        "Monitoring predictions and evaluating performance metrics",
+        "AutoML services and low-code ML workflows",
+        "Ethical AI and Case Studies: Ethics in AI: Bias",
+        "fairness and transparency",
+        "Data privacy",
+        "security and responsible AI",
+        "Case studies: AI/ML in healthcare",
+        "e-commerce",
+        "agriculture",
+        "education"
+      ],
+      "raw_text": "Deploying trained models on cloud endpoints, REST API generation and integration, Monitoring predictions and evaluating performance metrics, AutoML services and low-code ML workflows, Ethical AI and Case Studies: Ethics in AI: Bias, fairness and transparency, Data privacy, security and responsible AI, Case studies: AI/ML in healthcare, e-commerce, agriculture, education"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

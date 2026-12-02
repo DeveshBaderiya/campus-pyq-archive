@@ -1,0 +1,72 @@
+{
+  "course_slug": "engineering-graphics",
+  "course_code": "MET1003",
+  "course_name": "Engineering Graphics",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing and Engineering Curves: Principles of Engineering Graphics",
+      "hours": null,
+      "topics": [
+        "and their significance",
+        "usage of drawing instruments",
+        "Lettering and dimensioning",
+        "Engineering Curves - Conic sections",
+        "Cycloid and Involute etc"
+      ],
+      "raw_text": "and their significance, usage of drawing instruments, Lettering and dimensioning, Engineering Curves - Conic sections, Cycloid and Involute etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthographic Projections: Theory of Projections, Concept of Projection, First & Third angle",
+      "hours": null,
+      "topics": [
+        "projection methods",
+        "Orthographic Projections: Conversion of given 3-dimensional view to 2-dimensional representation"
+      ],
+      "raw_text": "projection methods. Orthographic Projections: Conversion of given 3-dimensional view to 2-dimensional representation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Lines and Planes: Projections of lines (line inclined to both planes), Projections of",
+      "hours": null,
+      "topics": [
+        "planes (inclined to both the planes",
+        "Concept of auxiliary plane method for projections of the plane"
+      ],
+      "raw_text": "planes (inclined to both the planes), Concept of auxiliary plane method for projections of the plane."
+    },
+    {
+      "unit_number": 4,
+      "title": "Projections of Solids: Projections of regular solids inclined to both the Planes (including Auxiliary",
+      "hours": null,
+      "topics": [
+        "Views) \u2013 Prism, Pyramid, Cylinder, Cone"
+      ],
+      "raw_text": "Views) \u2013 Prism, Pyramid, Cylinder, Cone."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sections of Solids and Development of Surfaces: Sections of Solids - Prism, Pyramid, Cylinder, Cone",
+      "hours": null,
+      "topics": [
+        "and Development of lateral surfaces of solids"
+      ],
+      "raw_text": "and Development of lateral surfaces of solids."
+    },
+    {
+      "unit_number": 6,
+      "title": "Isometric Projections: Principles of Isometric projection - Isometric Scale, Isometric View, and",
+      "hours": null,
+      "topics": [
+        "Conversion of Orthographic views to Isometric Views / Projection"
+      ],
+      "raw_text": "Conversion of Orthographic views to Isometric Views / Projection."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

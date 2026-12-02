@@ -1,0 +1,62 @@
+{
+  "course_slug": "retail-management",
+  "course_code": "25SM01TH0606-3",
+  "course_name": "Retail Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Introduction to retail management, retail in India, theories of retail",
+      "hours": null,
+      "topics": [
+        "development, international retail, retail formats"
+      ],
+      "raw_text": "development, international retail, retail formats."
+    },
+    {
+      "unit_number": 2,
+      "title": "Strategy &Planning Understanding retail consumer, strategic retail, store site",
+      "hours": null,
+      "topics": [
+        "selection, franchising, understandings hoppers and shopping"
+      ],
+      "raw_text": "selection, franchising, understandings hoppers and shopping."
+    },
+    {
+      "unit_number": 3,
+      "title": "Merchandise Management Basics of merchandising, process of merchandising,",
+      "hours": null,
+      "topics": [
+        "merchandise procurement methods",
+        "merchandise performance",
+        "Managing Retail Private labels",
+        "category management"
+      ],
+      "raw_text": "merchandise procurement methods, merchandise performance, Managing Retail Private labels, category management."
+    },
+    {
+      "unit_number": 4,
+      "title": "Creating and Sustaining Value Designing a store and visual merchandising,",
+      "hours": null,
+      "topics": [
+        "servicing the retail customer",
+        "establish in gap pricing strategy",
+        "supply chain Management"
+      ],
+      "raw_text": "servicing the retail customer, establish in gap pricing strategy, supply chain Management."
+    },
+    {
+      "unit_number": 5,
+      "title": "Marketing & Technology Retail marketing and branding, information systems,",
+      "hours": null,
+      "topics": [
+        "human interface, E-retailing, sustainability in retail, use of IT in retail"
+      ],
+      "raw_text": "human interface, E-retailing, sustainability in retail, use of IT in retail."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

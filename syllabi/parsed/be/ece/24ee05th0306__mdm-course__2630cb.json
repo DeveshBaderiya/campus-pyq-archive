@@ -1,0 +1,109 @@
+{
+  "course_slug": "mdm-course",
+  "course_code": "24EE05TH0306",
+  "course_name": "(MDM Course)",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Digital Communication System and Coding Methods",
+      "hours": null,
+      "topics": [
+        "Elements of basic digital communication system",
+        "advantages and disadvantages of digital communication",
+        "Communication channel characteristics: bit rate",
+        "baudrate",
+        "bandwidth",
+        "Concept of entropy and information rate",
+        "channel",
+        "capacity: Hartley\u201fs law and Shannon- Hartley theorem forchannel capacity",
+        "Source coding: Huffman coding",
+        "Error detection codes: Vertical Redundancy Check,(VRC) code",
+        "Longitudinal Redundancy Check (VRC)code",
+        "Cyclic Redundancy Check (CRC) code and Checksum code",
+        "Linear block code",
+        "error correction capability",
+        "Line coding"
+      ],
+      "raw_text": "Elements of basic digital communication system, advantages and disadvantages of digital communication, Communication channel characteristics: bit rate, baudrate, bandwidth, Concept of entropy and information rate, channel, capacity: Hartley\u201fs law and Shannon- Hartley theorem forchannel capacity, Source coding: Huffman coding, Error detection codes: Vertical Redundancy Check,(VRC) code, Longitudinal Redundancy Check (VRC)code, Cyclic Redundancy Check (CRC) code and Checksum code, Linear block code, error correction capability, Line coding"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pulse Code Modulation Techniques",
+      "hours": null,
+      "topics": [
+        "Sampling & quantization process: Nyquist samplingtheorem",
+        "types of sampling (natural & flat top sampling",
+        "aliasing effect",
+        "quantization process",
+        "quantization error,companding",
+        "PAM",
+        "PWM",
+        "PPM",
+        "Pulse code modulation (PCM",
+        "Differential pulse codemodulation (DPCM",
+        "Delta modulation (DM",
+        "Adaptive Delta modulation (ADM"
+      ],
+      "raw_text": "Sampling & quantization process: Nyquist samplingtheorem, types of sampling (natural & flat top sampling), aliasing effect, quantization process, quantization error,companding, PAM, PWM, PPM, Pulse code modulation (PCM), Differential pulse codemodulation (DPCM), Delta modulation (DM), Adaptive Delta modulation (ADM)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Digital Modulation Techniques",
+      "hours": null,
+      "topics": [
+        "Types of digital modulation techniques",
+        "coherent and non-coherent",
+        "detection,shift keying techniques: Amplitude ShiftKeying (ASK",
+        "Frequency Shift keying (FSK",
+        "Phase Shiftkeying (PSK",
+        "Differential Phase Shift keying (DPSK",
+        "Quadrature Phase Shift keying (QPSK",
+        "M- ary FSK and M-ary PSK",
+        "Quadrature amplitude modulation (QAM) Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 123"
+      ],
+      "raw_text": "Types of digital modulation techniques, coherent and non-coherent, detection,shift keying techniques: Amplitude ShiftKeying (ASK), Frequency Shift keying (FSK), Phase Shiftkeying (PSK), Differential Phase Shift keying (DPSK), Quadrature Phase Shift keying (QPSK), M- ary FSK and M-ary PSK, Quadrature amplitude modulation (QAM) Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 123"
+    },
+    {
+      "unit_number": 4,
+      "title": "Multiplexing and Multiple Access Technique",
+      "hours": null,
+      "topics": [
+        "Time DivisionMultiplexing (TDM",
+        "Frequency Division Multiplexing(FDM",
+        "Code Division Multiplexing (CDM",
+        "Time DivisionMultiple Access (TDMA",
+        "Frequency Division MultipleAccess (FDMA",
+        "Code Division Multiple Access(CDMA",
+        "Space Division Multiple Access (SDMA"
+      ],
+      "raw_text": "Time DivisionMultiplexing (TDM), Frequency Division Multiplexing(FDM), Code Division Multiplexing (CDM), Time DivisionMultiple Access (TDMA), Frequency Division MultipleAccess (FDMA), Code Division Multiple Access(CDMA), Space Division Multiple Access (SDMA),"
+    },
+    {
+      "unit_number": 5,
+      "title": "Spread Spectrum (SS) Modulation",
+      "hours": null,
+      "topics": [
+        "application of spreadspectrum modulation",
+        "model of spread spectrummodulation system",
+        "Pseudo-noise (PN) sequences",
+        "Direct sequence spreadspectrum (DSSS",
+        "jamming margin",
+        "processing gain",
+        "Eb/No ratio",
+        "Frequency hopped spread spectrum",
+        "slow andfast frequency hopping",
+        "Communication Technologies: SONET",
+        "Digital Switching Technologies",
+        "Video Compression"
+      ],
+      "raw_text": "application of spreadspectrum modulation, model of spread spectrummodulation system, Pseudo-noise (PN) sequences, Direct sequence spreadspectrum (DSSS), jamming margin, processing gain, Eb/No ratio, Frequency hopped spread spectrum, slow andfast frequency hopping, Communication Technologies: SONET, Digital Switching Technologies, Video Compression"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

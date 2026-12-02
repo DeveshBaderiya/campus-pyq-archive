@@ -1,0 +1,48 @@
+{
+  "course_slug": "positive-psychology",
+  "course_code": "25SM50TH1279",
+  "course_name": "Positive Psychology",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Positive Psychology: Definition, Assumptions, Goals, and",
+      "hours": null,
+      "topics": [
+        "Terminologies, Psychology of Well-Being, Hedonic Happiness and Eudaimonic Happiness"
+      ],
+      "raw_text": "Terminologies, Psychology of Well-Being, Hedonic Happiness and Eudaimonic Happiness"
+    },
+    {
+      "unit_number": 2,
+      "title": "Positive Emotions, Positive Traits and Wellbeing: Defining Positive Emotions,",
+      "hours": null,
+      "topics": [
+        "Well Being, Cultivating Positive Emotions, Positive Traits and Beliefs"
+      ],
+      "raw_text": "Well Being, Cultivating Positive Emotions, Positive Traits and Beliefs"
+    },
+    {
+      "unit_number": 3,
+      "title": "Resilience: Definition, Sources; Personal Goals and related motivational concepts",
+      "hours": null,
+      "topics": [
+        "measurement, organization, contribution to well-being, Universal Human Motives"
+      ],
+      "raw_text": "measurement, organization, contribution to well-being, Universal Human Motives"
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Regulation and Strengths of Character: Self-Regulation: plans and",
+      "hours": null,
+      "topics": [
+        "challenges, Goal disengagement, Classification of Human Virtues"
+      ],
+      "raw_text": "challenges, Goal disengagement, Classification of Human Virtues."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

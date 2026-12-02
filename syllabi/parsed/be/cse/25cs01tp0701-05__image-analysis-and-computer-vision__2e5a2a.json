@@ -1,0 +1,84 @@
+{
+  "course_slug": "image-analysis-and-computer-vision",
+  "course_code": "25CS01TP0701-05",
+  "course_name": "Image Analysis and Computer Vision",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Image processing system, Digital Image Formation and Camera Geometry, sampling",
+      "hours": null,
+      "topics": [
+        "and quantization of an Image",
+        "Basic relationship between pixels",
+        "Image representation",
+        "types of images (binary, grayscale, color, indexed",
+        "and Mathematical operations"
+      ],
+      "raw_text": "and quantization of an Image, Basic relationship between pixels, Image representation, types of images (binary, grayscale, color, indexed), and Mathematical operations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Alignment: Physically and digitally corresponding points, Feature detection",
+      "hours": null,
+      "topics": [
+        "and description: Line detectors (Hough Transform",
+        "Corners - Harris and Hessian Affine",
+        "SIFT",
+        "SURF",
+        "HOG",
+        "Feature matching and model fitting",
+        "RANSAC",
+        "Control point based image alignment using least squares - derivation for pseudo-inverse",
+        "Applications of image alignment"
+      ],
+      "raw_text": "and description: Line detectors (Hough Transform), Corners - Harris and Hessian Affine, SIFT, SURF, HOG, Feature matching and model fitting, RANSAC, Control point based image alignment using least squares - derivation for pseudo-inverse, Applications of image alignment."
+    },
+    {
+      "unit_number": 3,
+      "title": "Morphological Image Processing: Erosion, Dilation, Opening, Closing, Hit or Miss",
+      "hours": null,
+      "topics": [
+        "Transformation, Boundary Extraction, Hole Filing, Extraction of Connected components",
+        "Image Segmentation: Point",
+        "Line",
+        "edge detection",
+        "boundary detection",
+        "Thresholding",
+        "region based segmentation"
+      ],
+      "raw_text": "Transformation, Boundary Extraction, Hole Filing, Extraction of Connected components. Image Segmentation: Point, Line, edge detection, boundary detection, Thresholding, region based segmentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Adaboost algorithm: binary classification, face detection, Adaboost for Computation",
+      "hours": null,
+      "topics": [
+        "of Haar-like features",
+        "Image Segmentation",
+        "Object recognition and shape representation",
+        "Pattern Analysis: Clustering: K-Means",
+        "K-Medoids",
+        "Classification: Supervised",
+        "Un-supervised",
+        "Semi-supervised"
+      ],
+      "raw_text": "of Haar-like features; Image Segmentation; Object recognition and shape representation, Pattern Analysis: Clustering: K-Means, K-Medoids, Classification: Supervised, Un-supervised, Semi-supervised."
+    },
+    {
+      "unit_number": 5,
+      "title": "Classifiers: KNN, ANN models; Viola Jones algorithm for face detection and",
+      "hours": null,
+      "topics": [
+        "Boosting: Features, Integral images, Boosting, cascade",
+        "Activity Recognition in videos, Dimensionality Reduction: PCA, LDA, ICA",
+        "Non-parametric methods, deep neural architectures and applications"
+      ],
+      "raw_text": "Boosting: Features, Integral images, Boosting, cascade; Activity Recognition in videos, Dimensionality Reduction: PCA, LDA, ICA; Non-parametric methods, deep neural architectures and applications."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

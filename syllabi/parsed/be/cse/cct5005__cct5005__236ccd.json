@@ -1,0 +1,107 @@
+{
+  "course_slug": "cct5005",
+  "course_code": "CCT5005",
+  "course_name": "CCT5005",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to AI & ML",
+      "hours": 6,
+      "topics": [
+        "Introduction to AI: History and Evolution of AI, Strong AI vs",
+        "Weak AI, AI Applications in various domains like Healthcare, Finance, and Robotics",
+        "Problem-Solving and Search Strategies: AI as a Problem-Solving Tool",
+        "State Space Representation",
+        "Problem Formulation in AI",
+        "Search Strategies in AI: Uninformed Search: Breadth-First Search (BFS",
+        "Depth-First Search (DFS",
+        "Informed Search (Heuristic Search): A* Algorithm",
+        "Greedy Best-First Search"
+      ],
+      "raw_text": "Introduction to AI: History and Evolution of AI, Strong AI vs. Weak AI, AI Applications in various domains like Healthcare, Finance, and Robotics. Problem-Solving and Search Strategies: AI as a Problem-Solving Tool, State Space Representation, Problem Formulation in AI. Search Strategies in AI: Uninformed Search: Breadth-First Search (BFS), Depth-First Search (DFS), Informed Search (Heuristic Search): A* Algorithm, Greedy Best-First Search"
+    },
+    {
+      "unit_number": 2,
+      "title": "Knowledge Representation and Reasoning",
+      "hours": 8,
+      "topics": [
+        "Knowledge Representation Techniques: Representation of Facts",
+        "Knowledge",
+        "and Logic",
+        "Semantic Networks",
+        "Frames",
+        "and Scripts",
+        "Logic-Based Representation: Propositional Logic: Syntax and Semantics",
+        "First-Order Logic (FOL): Syntax",
+        "Semantics",
+        "and Inference",
+        "Reasoning in AI: Forward Chaining & Backward Chaining",
+        "Resolution in Logic Handling Uncertainty in AI: Probability-Based Reasoning: Bayesian Networks Fuzzy Logic: Fuzzy Sets",
+        "Membership Functions",
+        "and Applications Expert Systems: Definition and Structure of Expert Systems",
+        "Case Study of an AI-Based Expert System"
+      ],
+      "raw_text": "Knowledge Representation Techniques: Representation of Facts, Knowledge, and Logic, Semantic Networks, Frames, and Scripts. Logic-Based Representation: Propositional Logic: Syntax and Semantics, First-Order Logic (FOL): Syntax, Semantics, and Inference. Reasoning in AI: Forward Chaining & Backward Chaining, Resolution in Logic Handling Uncertainty in AI: Probability-Based Reasoning: Bayesian Networks Fuzzy Logic: Fuzzy Sets, Membership Functions, and Applications Expert Systems: Definition and Structure of Expert Systems, Case Study of an AI-Based Expert System"
+    },
+    {
+      "unit_number": 3,
+      "title": "Fundamentals of Machine Learning",
+      "hours": 9,
+      "topics": [
+        "Introduction to Machine Learning: Definition and Need",
+        "Types of ML: Supervised",
+        "Unsupervised",
+        "and Reinforcement Learning",
+        "Regression Techniques: Linear Regression",
+        "Polynomial Regression",
+        "Logistic Regression Classification Techniques: Decision Trees",
+        "Na\u00efve Bayes Classifier",
+        "k-Nearest Neighbors",
+        "Support Vector Machines (SVM",
+        "Model Evaluation Metrics: Overfitting & Underfitting, Bias-Variance Trade-off",
+        "Performance Metrics: Accuracy, Precision, Recall, F1-Score, ROC Curve",
+        "Unsupervised Learning: Clustering Techniques: k-Means Clustering",
+        "Hierarchical Clustering",
+        "DBSCAN"
+      ],
+      "raw_text": "Introduction to Machine Learning: Definition and Need, Types of ML: Supervised, Unsupervised, and Reinforcement Learning. Regression Techniques: Linear Regression, Polynomial Regression, Logistic Regression Classification Techniques: Decision Trees, Na\u00efve Bayes Classifier, k-Nearest Neighbors, Support Vector Machines (SVM). Model Evaluation Metrics: Overfitting & Underfitting, Bias-Variance Trade-off. Performance Metrics: Accuracy, Precision, Recall, F1-Score, ROC Curve. Unsupervised Learning: Clustering Techniques: k-Means Clustering, Hierarchical Clustering, DBSCAN."
+    },
+    {
+      "unit_number": 4,
+      "title": "Neural Networks & Deep Learning",
+      "hours": 9,
+      "topics": [
+        "Introduction to Neural Networks: Biological Neurons vs",
+        "Artificial Neurons, Perceptron Model",
+        "Multi-Layer Perceptron (MLP) and Backpropagation: Structure of a Multi-Layer Neural Network",
+        "Backpropagation Algorithm Deep Learning Overview: Introduction to Deep Learning Architectures",
+        "Convolutional Neural Networks (CNNs): CNN Architecture",
+        "Convolution and Pooling Layers Applications in Image Processing",
+        "Recurrent Neural Networks (RNNs): Basics of RNNs",
+        "Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU",
+        "Applications in Time-Series Forecasting"
+      ],
+      "raw_text": "Introduction to Neural Networks: Biological Neurons vs. Artificial Neurons, Perceptron Model. Multi-Layer Perceptron (MLP) and Backpropagation: Structure of a Multi-Layer Neural Network, Backpropagation Algorithm Deep Learning Overview: Introduction to Deep Learning Architectures, Convolutional Neural Networks (CNNs): CNN Architecture, Convolution and Pooling Layers Applications in Image Processing. Recurrent Neural Networks (RNNs): Basics of RNNs, Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU), Applications in Time-Series Forecasting."
+    },
+    {
+      "unit_number": 5,
+      "title": "Reinforcement Learning & Natural Language Processing",
+      "hours": 8,
+      "topics": [
+        "Reinforcement Learning (RL): Basics of Reinforcement Learning",
+        "Markov Decision Process (MDP",
+        "Q-Learning and Deep Q-Networks",
+        "Applications of RL in Gaming and Robotics",
+        "Introduction to Natural Language Processing (NLP): NLP Overview and Applications",
+        "NLP Techniques and Applications: Sentiment Analysis using ML and Deep Learning",
+        "Text Generation using NLP Models (GPT, Transformers), Chatbots and Virtual Assistants"
+      ],
+      "raw_text": "Reinforcement Learning (RL): Basics of Reinforcement Learning, Markov Decision Process (MDP), Q-Learning and Deep Q-Networks, Applications of RL in Gaming and Robotics. Introduction to Natural Language Processing (NLP): NLP Overview and Applications. NLP Techniques and Applications: Sentiment Analysis using ML and Deep Learning. Text Generation using NLP Models (GPT, Transformers), Chatbots and Virtual Assistants."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

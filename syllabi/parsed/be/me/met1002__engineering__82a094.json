@@ -1,0 +1,109 @@
+{
+  "course_slug": "engineering",
+  "course_code": "MET1002",
+  "course_name": "Engineering",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic concepts of Engineering Mechanics",
+      "hours": null,
+      "topics": [
+        "Introduction and need of Engineering Mechanics",
+        "Units of Measurement",
+        "Force Vectors",
+        "Vector Addition of Forces",
+        "Equilibrium of a Particle",
+        "Rigid Body equilibrium",
+        "System of Forces",
+        "Coplanar Concurrent Forces",
+        "Components in Space \u2013 Resultant- Moment of Forces and its Application",
+        "Couples and Resultant of Force System",
+        "Equilibrium of System of Forces",
+        "Free body diagrams (FBD",
+        "Equations of Equilibrium of Coplanar Systems and Spatial Systems",
+        "Static Indeterminacy"
+      ],
+      "raw_text": "Introduction and need of Engineering Mechanics, Units of Measurement, Force Vectors, Vector Addition of Forces, Equilibrium of a Particle, Rigid Body equilibrium; System of Forces, Coplanar Concurrent Forces, Components in Space \u2013 Resultant- Moment of Forces and its Application; Couples and Resultant of Force System, Equilibrium of System of Forces, Free body diagrams (FBD), Equations of Equilibrium of Coplanar Systems and Spatial Systems; Static Indeterminacy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Trusses and Friction",
+      "hours": null,
+      "topics": [
+        "Structural Analysis of Simple Trusses by joint and section method",
+        "Introduction to space trusses, frames",
+        "Friction: Types of friction",
+        "Limiting friction",
+        "Laws of Friction",
+        "Static and Dynamic Friction",
+        "Motion of Bodies",
+        "wedge friction",
+        "Problems Involving Dry Friction in various applications",
+        "Rolling friction. 27 28"
+      ],
+      "raw_text": "Structural Analysis of Simple Trusses by joint and section method. Introduction to space trusses, frames. Friction: Types of friction, Limiting friction, Laws of Friction, Static and Dynamic Friction; Motion of Bodies, wedge friction, Problems Involving Dry Friction in various applications, Rolling friction. 27 28"
+    },
+    {
+      "unit_number": 3,
+      "title": "Center of Gravity, Centroid and Moments of Inertia",
+      "hours": null,
+      "topics": [
+        "Centroid and Centre of Gravity covering",
+        "Centroid of simple figures from first principle",
+        "centroid of composite sections",
+        "Centre of Gravity and its implications",
+        "Area moment of inertia- Definition",
+        "Moment of inertia of plane sections from first principles",
+        "Theorems of moment of inertia",
+        "Moment of inertia of standard sections and composite sections",
+        "Mass moment inertia"
+      ],
+      "raw_text": "Centroid and Centre of Gravity covering, Centroid of simple figures from first principle, centroid of composite sections; Centre of Gravity and its implications; Area moment of inertia- Definition, Moment of inertia of plane sections from first principles, Theorems of moment of inertia, Moment of inertia of standard sections and composite sections; Mass moment inertia."
+    },
+    {
+      "unit_number": 4,
+      "title": "Kinematics and Kinetics of a Particle",
+      "hours": null,
+      "topics": [
+        "Rectilinear Kinematics",
+        "General Curvilinear Motion",
+        "Motion of a Projectile",
+        "Newton's Second Law of Motion and its application",
+        "Force and Acceleration"
+      ],
+      "raw_text": "Rectilinear Kinematics, General Curvilinear Motion, Motion of a Projectile, Newton's Second Law of Motion and its application, Force and Acceleration"
+    },
+    {
+      "unit_number": 5,
+      "title": "Kinetics of particle by Work and Energy principle and Impulse and Momentum",
+      "hours": null,
+      "topics": [
+        "The Work of a Force",
+        "Principle of Work and Energy",
+        "Power and Efficiency",
+        "Principle of Linear Impulse and Momentum",
+        "Angular Momentum",
+        "Relation Between Moment of a Force and Angular Momentum",
+        "Principle of Angular Impulse and Momentum"
+      ],
+      "raw_text": "The Work of a Force, Principle of Work and Energy, Power and Efficiency, Principle of Linear Impulse and Momentum, Angular Momentum, Relation Between Moment of a Force and Angular Momentum, Principle of Angular Impulse and Momentum."
+    },
+    {
+      "unit_number": 6,
+      "title": "Kinematics of a Rigid Body",
+      "hours": null,
+      "topics": [
+        "Introduction to Kinetics of Rigid bodies",
+        "Kinetics of rigid body rotation",
+        "Circular motion of rigid bodies",
+        "Kinetics of rolling bodies"
+      ],
+      "raw_text": "Introduction to Kinetics of Rigid bodies; Kinetics of rigid body rotation, Circular motion of rigid bodies, Kinetics of rolling bodies."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

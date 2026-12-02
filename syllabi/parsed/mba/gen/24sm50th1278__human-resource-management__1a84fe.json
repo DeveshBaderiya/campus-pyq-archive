@@ -1,0 +1,99 @@
+{
+  "course_slug": "human-resource-management",
+  "course_code": "24SM50TH1278",
+  "course_name": "Human Resource Management",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to HRM: HRM Models, Evolution of HRM, Line and Staff Aspects of",
+      "hours": null,
+      "topics": [
+        "HRM, Changing Environment of HR Management, Technology and HRM"
+      ],
+      "raw_text": "HRM, Changing Environment of HR Management, Technology and HRM."
+    },
+    {
+      "unit_number": 2,
+      "title": "Job Analysis & Design: Job, Role, Competency and Skills Analysis \u2013 Definitions;",
+      "hours": null,
+      "topics": [
+        "Job Analysis",
+        "Basics of Job Analysis",
+        "Methods of collecting Job Information",
+        "Writing JD",
+        "Job Specification",
+        "Job design, Factors & Techniques of job design"
+      ],
+      "raw_text": "Job Analysis, Basics of Job Analysis, Methods of collecting Job Information, Writing JD, Job Specification; Job design, Factors & Techniques of job design"
+    },
+    {
+      "unit_number": 3,
+      "title": "Human Resource Planning & Talent Acquisition: Concept, Need of Human",
+      "hours": null,
+      "topics": [
+        "Resource Planning, Human resource Planning process",
+        "Recruitment",
+        "Sourcing Choices",
+        "On Demand Recruiting",
+        "Designing effective Internet recruitment programs",
+        "Selection",
+        "selection process",
+        "Employees testing",
+        "Basic Testing Concepts",
+        "Types of tests",
+        "Interviewing candidates",
+        "Induction program"
+      ],
+      "raw_text": "Resource Planning, Human resource Planning process. Recruitment, Sourcing Choices, On Demand Recruiting, Designing effective Internet recruitment programs. Selection, selection process, Employees testing, Basic Testing Concepts, Types of tests, Interviewing candidates, Induction program"
+    },
+    {
+      "unit_number": 4,
+      "title": "Talent Development: Training and Development, Nature of Training and",
+      "hours": null,
+      "topics": [
+        "Development",
+        "Analysing",
+        "Needs and Designing the Program",
+        "Methods and Implementation of Training Program"
+      ],
+      "raw_text": "Development, Analysing, Needs and Designing the Program, Methods and Implementation of Training Program,"
+    },
+    {
+      "unit_number": 5,
+      "title": "PMS & Compensation: Performance Management and Appraisal, Appraisal Process,",
+      "hours": null,
+      "topics": [
+        "Compensation",
+        "establishing pay rates",
+        "Incentives and benefits",
+        "Incentive and Recognition Program",
+        "CTC"
+      ],
+      "raw_text": "Compensation, establishing pay rates, Incentives and benefits, Incentive and Recognition Program, CTC"
+    },
+    {
+      "unit_number": 6,
+      "title": "Employee Experience Management & Introduction to IR: Employee experience",
+      "hours": null,
+      "topics": [
+        "Management: Organization Citizenship Behaviour",
+        "Employee Engagement",
+        "HR Audit",
+        "Basics of Competency Mapping",
+        "Introduction to IR: Employee Relations",
+        "Labour relations",
+        "Collective Bargaining",
+        "Grievances",
+        "Features of Employee welfare",
+        "objectives of employee welfare",
+        "types of welfare measures/schemes"
+      ],
+      "raw_text": "Management: Organization Citizenship Behaviour, Employee Engagement, HR Audit, Basics of Competency Mapping, Introduction to IR: Employee Relations, Labour relations, Collective Bargaining, Grievances, Features of Employee welfare, objectives of employee welfare, types of welfare measures/schemes"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

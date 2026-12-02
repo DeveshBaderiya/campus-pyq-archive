@@ -1,0 +1,82 @@
+{
+  "course_slug": "consumer-behaviour",
+  "course_code": "25SM01TH0401",
+  "course_name": "Consumer Behaviour",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Consumer Behaviour: An Overview: Introduction, meaning, definition, scope,",
+      "hours": null,
+      "topics": [
+        "relevance of consumer behaviour",
+        "development of consumer behaviour study",
+        "growth of consumer research",
+        "consumer behaviour & marketing management"
+      ],
+      "raw_text": "relevance of consumer behaviour, development of consumer behaviour study, growth of consumer research, consumer behaviour & marketing management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Consumer Research: Methods of research and research process, data collection",
+      "hours": null,
+      "topics": [
+        "techniques",
+        "sources of secondary data for marketing decisions",
+        "relevance of secondary data",
+        "marketing metrics"
+      ],
+      "raw_text": "techniques, sources of secondary data for marketing decisions, relevance of secondary data, marketing metrics"
+    },
+    {
+      "unit_number": 3,
+      "title": "Market Segmentation: Who uses market segmentation? How does market",
+      "hours": null,
+      "topics": [
+        "segmentation operate? Bases for segmentation",
+        "criteria for effective targeting of market segments",
+        "implementing segmentation strategies",
+        "Consumer Decision Making: Consumer Decision Making- Meaning",
+        "views",
+        "types of decision making in buying",
+        "process of decision making",
+        "consumer information processing",
+        "models of consumer decision making"
+      ],
+      "raw_text": "segmentation operate? Bases for segmentation, criteria for effective targeting of market segments, implementing segmentation strategies, Consumer Decision Making: Consumer Decision Making- Meaning, views, types of decision making in buying, process of decision making, consumer information processing, models of consumer decision making."
+    },
+    {
+      "unit_number": 4,
+      "title": "Consumer Motivation, Personality: Motivation as psychological force, the",
+      "hours": null,
+      "topics": [
+        "dynamics of motivation, theories of personality, brand personality",
+        "Consumer Perception",
+        "Attitude formation and Change: Elements",
+        "dynamics",
+        "imagery",
+        "what are attitudes? Structural models",
+        "attitude formation",
+        "and strategies of attitude change"
+      ],
+      "raw_text": "dynamics of motivation, theories of personality, brand personality. Consumer Perception, Attitude formation and Change: Elements, dynamics, imagery, what are attitudes? Structural models, attitude formation, and strategies of attitude change."
+    },
+    {
+      "unit_number": 5,
+      "title": "Consumer Behaviour: Groups and Consumer Behaviour, Organizational and",
+      "hours": null,
+      "topics": [
+        "Institutional Consumer Behaviour",
+        "Culture and Consumer Behaviour",
+        "Consumer Behaviour in the networked era",
+        "Alternative views on Consumer Behaviour",
+        "Alternative Views on Consumer Behaviour-Marketing Ethics and Consumer Behaviour"
+      ],
+      "raw_text": "Institutional Consumer Behaviour, Culture and Consumer Behaviour, Consumer Behaviour in the networked era, Alternative views on Consumer Behaviour. Alternative Views on Consumer Behaviour-Marketing Ethics and Consumer Behaviour."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

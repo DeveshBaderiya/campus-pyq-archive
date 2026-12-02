@@ -1,0 +1,66 @@
+{
+  "course_slug": "computer-graphics",
+  "course_code": "25CS01TH0506-02",
+  "course_name": "Computer Graphics",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Graphics: Importance of Computer Graphics, Graphics Hardware,",
+      "hours": null,
+      "topics": [
+        "Application of Computer Graphics",
+        "Raster and Vector Graphics",
+        "Raster scan display system",
+        "Raster graphics Algorithm"
+      ],
+      "raw_text": "Application of Computer Graphics, Raster and Vector Graphics, Raster scan display system, Raster graphics Algorithm."
+    },
+    {
+      "unit_number": 2,
+      "title": "Polygon filling methods: Scan Conversion Algorithms: Simple Ordered edge list, Edge Fill,",
+      "hours": null,
+      "topics": [
+        "Fence Fill and Edge Flag Algorithm",
+        "Seed Fill Algorithms: Simple and Scan Line Seed Fill Algorithm"
+      ],
+      "raw_text": "Fence Fill and Edge Flag Algorithm, Seed Fill Algorithms: Simple and Scan Line Seed Fill Algorithm"
+    },
+    {
+      "unit_number": 3,
+      "title": "2D Clipping algorithms for regular and irregular windows: Sutherland Cohen Out code,",
+      "hours": null,
+      "topics": [
+        "Sutherland Cohen Subdivision",
+        "Mid-Point subdivision",
+        "Cyrus Beck",
+        "Liang\u2013Barsky Algorithm",
+        "Polygon Clipping Algorithms"
+      ],
+      "raw_text": "Sutherland Cohen Subdivision, Mid-Point subdivision, Cyrus Beck, Liang\u2013Barsky Algorithm, Polygon Clipping Algorithms."
+    },
+    {
+      "unit_number": 4,
+      "title": "2D Transformations, Normalized Device Coordinates, Viewing Transformations, 3D System",
+      "hours": null,
+      "topics": [
+        "Basics and 3D Transformations and Projections"
+      ],
+      "raw_text": "Basics and 3D Transformations and Projections."
+    },
+    {
+      "unit_number": 5,
+      "title": "Hidden line & hidden surface removal algorithms, Painter's algorithm, Z-buffer, Warnock\u2019s",
+      "hours": null,
+      "topics": [
+        "algorithm, and Back face detection",
+        "Rendering, Shading, Ray tracing techniques, Illumination methods, Color models"
+      ],
+      "raw_text": "algorithm, and Back face detection. Rendering, Shading, Ray tracing techniques, Illumination methods, Color models."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

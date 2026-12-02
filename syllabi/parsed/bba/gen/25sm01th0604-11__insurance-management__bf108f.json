@@ -1,0 +1,112 @@
+{
+  "course_slug": "insurance-management",
+  "course_code": "25SM01TH0604-11",
+  "course_name": "Insurance Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Insurance: Definition of Insurance, Concept of Insurance / How",
+      "hours": null,
+      "topics": [
+        "insurance works",
+        "Insurance Act",
+        "1938",
+        "Insurance Regulatory and Development Authority (IRDA",
+        "Insurance Advertisements and Disclosure Regulations",
+        "2000",
+        "Protection of Policy Holders Interest Regulations",
+        "2002",
+        "Third Party Administrators ( PA",
+        "Insurance Contract",
+        "Terminology",
+        "Elements and Principles: Contract Terminology",
+        "Elements of a Valid Contract \u2013 Offer and Acceptance",
+        "Consideration",
+        "Capacity",
+        "Legal Purpose",
+        "Distinguishing Characteristic s of Insurance Contract",
+        "Common clauses and sections in an insurance contract",
+        "Insurance Intermediaries: Introduction",
+        "Individual agent",
+        "Corporate agent",
+        "Code of Conduct",
+        "Broking regulations",
+        "Indian Insurance Market"
+      ],
+      "raw_text": "insurance works, Insurance Act, 1938 , Insurance Regulatory and Development Authority (IRDA), Insurance Advertisements and Disclosure Regulations, 2000, Protection of Policy Holders Interest Regulations, 2002, Third Party Administrators ( PA), Insurance Contract, Terminology, Elements and Principles: Contract Terminology, Elements of a Valid Contract \u2013 Offer and Acceptance , Consideration, Capacity, Legal Purpose, Distinguishing Characteristic s of Insurance Contract, Common clauses and sections in an insurance contract, Insurance Intermediaries: Introduction, Individual agent, Corporate agent, Code of Conduct, Broking regulations, Indian Insurance Market"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fundamentals of Risk Management: Definition of Risk, Classification of Risks,",
+      "hours": null,
+      "topics": [
+        "Definition of Risk Management",
+        "Stages of Risk Management",
+        "AI-based underwriting and risk assessment",
+        "Role of AI in Claims Processing"
+      ],
+      "raw_text": "Definition of Risk Management, Stages of Risk Management, AI-based underwriting and risk assessment, Role of AI in Claims Processing."
+    },
+    {
+      "unit_number": 3,
+      "title": "General Insurance: Classification \u2013 Life Insurance & Non-Life Insurance, Non",
+      "hours": null,
+      "topics": [
+        "Life Insurance classification - Property Insurance",
+        "Personal Insurance",
+        "& Liability Insurance",
+        "Types of Property Insurance - Fire Insurance",
+        "Marine Insurance",
+        "Various types of Engineering Insurance",
+        "Con tractor's All Risks (CAR) Insurance",
+        "Marine cargo insurance",
+        "Features of motor insurance",
+        "Bur glary insurance",
+        "Money insurance"
+      ],
+      "raw_text": "Life Insurance classification - Property Insurance, Personal Insurance, & Liability Insurance, Types of Property Insurance - Fire Insurance, Marine Insurance, Various types of Engineering Insurance, Con tractor's All Risks (CAR) Insurance, Marine cargo insurance, Features of motor insurance, Bur glary insurance, Money insurance"
+    },
+    {
+      "unit_number": 4,
+      "title": "Personal and Liability Insurance: Personal Insurance, Mediclaim Policies, Group",
+      "hours": null,
+      "topics": [
+        "Mediclaim policy",
+        "Personal Accident Insurance (PA",
+        "Liability Insurance",
+        "Employers Liability Insurance",
+        "Public Liability Insurance",
+        "Professional Indemnity Insurance",
+        "Product Liability Insurance",
+        "Nagpur"
+      ],
+      "raw_text": "Mediclaim policy, Personal Accident Insurance (PA), Liability Insurance, Employers Liability Insurance, Public Liability Insurance, Professional Indemnity Insurance, Product Liability Insurance , Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Financial Planning and Life Insurance: Financial Planning, Ratios as a tool for",
+      "hours": null,
+      "topics": [
+        "financial analysis",
+        "Definition of Life Insurance",
+        "Law of large numbers",
+        "Principles of Insurance and Life Insurance",
+        "Term Insurance",
+        "Types of Term Life Insurance",
+        "Whole Life Insurance",
+        "Endowment policy",
+        "Children's policies",
+        "Annuities",
+        "Group Insurance",
+        "Industrial Life Assurance",
+        "Life insurance premium and tax benefits"
+      ],
+      "raw_text": "financial analysis, Definition of Life Insurance, Law of large numbers, Principles of Insurance and Life Insurance. Term Insurance, Types of Term Life Insurance, Whole Life Insurance, Endowment policy, Children's policies, Annuities, Group Insurance, Industrial Life Assurance, Life insurance premium and tax benefits"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

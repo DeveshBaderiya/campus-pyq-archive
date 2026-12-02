@@ -1,0 +1,73 @@
+{
+  "course_slug": "computer-networks-lab",
+  "course_code": "CCP204",
+  "course_name": "Computer Networks Lab",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "( 10 Lectures)",
+      "hours": null,
+      "topics": [
+        "Introduction \u2013 Divisibility",
+        "Greatest common divisor",
+        "Prime numbers",
+        "Fundamental theorem of arithmetic",
+        "Fermat numbers",
+        "Euclidean algorithm",
+        "Fermat\u2019s theorem",
+        "Euler totient function",
+        "Euler\u2019s theorem"
+      ],
+      "raw_text": "Introduction \u2013 Divisibility, Greatest common divisor, Prime numbers, Fundamental theorem of arithmetic, Fermat numbers, Euclidean algorithm, Fermat\u2019s theorem, Euler totient function, Euler\u2019s theorem."
+    },
+    {
+      "unit_number": 2,
+      "title": "( 10 Lectures)",
+      "hours": null,
+      "topics": [
+        "Congruences: Definition",
+        "Basic properties of congruences ,Chinese remainder theorem",
+        "Quadratic Residues"
+      ],
+      "raw_text": "Congruences: Definition , Basic properties of congruences ,Chinese remainder theorem, Quadratic Residues."
+    },
+    {
+      "unit_number": 3,
+      "title": "( 10 Lectures)",
+      "hours": null,
+      "topics": [
+        "Euler\u2019s formula and roots modulo pq with its application",
+        "Discrete Logarithms and the Discrete Log Problem",
+        "Pollard\u2019s \u03c1-Algorithm",
+        "Primality Testing-Sieving Methods",
+        "Fermat\u2019s Primality Testing",
+        "Pseudoprimes and Probabilistic Primality Testing"
+      ],
+      "raw_text": "Euler\u2019s formula and roots modulo pq with its application, Discrete Logarithms and the Discrete Log Problem, Pollard\u2019s \u03c1-Algorithm, Primality Testing-Sieving Methods, Fermat\u2019s Primality Testing, Pseudoprimes and Probabilistic Primality Testing."
+    },
+    {
+      "unit_number": 4,
+      "title": "( 10 Lectures)",
+      "hours": null,
+      "topics": [
+        "Groups",
+        "Subgroup",
+        "Cyclic groups",
+        "group homomorphisms",
+        "Permutation groups",
+        "Cosets",
+        "Field",
+        "Finite field",
+        "Factorization of polynomials over a field",
+        "Elliptic curves",
+        "Elliptic curves over finite field"
+      ],
+      "raw_text": "Groups, Subgroup, Cyclic groups, group homomorphisms, Permutation groups, Cosets, Field , Finite field, Factorization of polynomials over a field, Elliptic curves, Elliptic curves over finite field."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

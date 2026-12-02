@@ -1,0 +1,109 @@
+{
+  "course_slug": "social-network-and-recommendation",
+  "course_code": "25CS01TH0704-04",
+  "course_name": "Social Network and Recommendation",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "What is social network analysis, Why Study Social Networks, Applications, Levels of Social",
+      "hours": null,
+      "topics": [
+        "Network Analysis",
+        "Graph Visualization Tools",
+        "Network Measures: Network Basics",
+        "Node Centrality",
+        "Assortativity",
+        "Transitive and Reciprocity",
+        "Similarity",
+        "Degeneracy"
+      ],
+      "raw_text": "Network Analysis, Graph Visualization Tools, Network Measures: Network Basics, Node Centrality, Assortativity, Transitive and Reciprocity, Similarity, Degeneracy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Network growth models, Properties of real world networks, Random network model, Ring",
+      "hours": null,
+      "topics": [
+        "Lattice Network Model",
+        "Watts Strogatz model",
+        "Preferential Attachment model",
+        "Price's model",
+        "Local -world network growth model",
+        "Link analysis",
+        "Applications",
+        "Signed networks",
+        "Strong and weak Ties",
+        "Link analysis and algorithms",
+        "Page Rank",
+        "Personalized Page Rank",
+        "Divrank",
+        "Simrank",
+        "PathSim"
+      ],
+      "raw_text": "Lattice Network Model, Watts Strogatz model, Preferential Attachment model, Price's model, Local -world network growth model, Link analysis, Applications, Signed networks, Strong and weak Ties, Link analysis and algorithms, Page Rank, Personalized Page Rank, Divrank, Simrank, PathSim."
+    },
+    {
+      "unit_number": 3,
+      "title": "Community structure in networks, Applications, Types of communities, Community detection",
+      "hours": null,
+      "topics": [
+        "methods",
+        "Disjoint community detection",
+        "overlapping community detection",
+        "local community detection",
+        "community detection vs community search",
+        "evaluation",
+        "Link prediction",
+        "Applications",
+        "temporal changes in a network",
+        "Problem definition",
+        "Evaluating link prediction networks",
+        "Heuristic Models",
+        "probabilistic Models",
+        "Supervised Random walk",
+        "Information- theoretic model"
+      ],
+      "raw_text": "methods, Disjoint community detection, overlapping community detection, local community detection, community detection vs community search; evaluation. Link prediction, Applications, temporal changes in a network, Problem definition, Evaluating link prediction networks, Heuristic Models, probabilistic Models, Supervised Random walk, Information- theoretic model."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Recommender Systems, Goals of Recommender Systems, Basic Models of",
+      "hours": null,
+      "topics": [
+        "Recommender Systems",
+        "Domain-Specific Challenges",
+        "Applications",
+        "Model-Based Collaborative Filtering",
+        "Decision and Regression Trees",
+        "Rule-Based Collaborative Filtering",
+        "Naive Bayes Collaborative Filtering",
+        "Using an Arbitrary Classification Model as a Black-Box"
+      ],
+      "raw_text": "Recommender Systems, Domain-Specific Challenges, Applications, Model-Based Collaborative Filtering, Decision and Regression Trees, Rule-Based Collaborative Filtering, Naive Bayes Collaborative Filtering, Using an Arbitrary Classification Model as a Black-Box."
+    },
+    {
+      "unit_number": 5,
+      "title": "Content-Based",
+      "hours": null,
+      "topics": [
+        "Recommender Systems",
+        "Components of Content-Based Systems",
+        "Preprocessing and Feature Extraction",
+        "Learning User Profiles and Filtering",
+        "Content-Based Versus Collaborative Recommendations",
+        "Using Content-Based Models for Collaborative Filtering",
+        "Constraint-Based Recommender Systems",
+        "Case-Based Recommenders",
+        "Evaluating Recommender Systems",
+        "General Goals of Evaluation Design",
+        "Accuracy Metrics in Offline Evaluation"
+      ],
+      "raw_text": "Recommender Systems, Components of Content-Based Systems, Preprocessing and Feature Extraction, Learning User Profiles and Filtering, Content-Based Versus Collaborative Recommendations, Using Content-Based Models for Collaborative Filtering, Constraint-Based Recommender Systems, Case-Based Recommenders, Evaluating Recommender Systems, General Goals of Evaluation Design, Accuracy Metrics in Offline Evaluation."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

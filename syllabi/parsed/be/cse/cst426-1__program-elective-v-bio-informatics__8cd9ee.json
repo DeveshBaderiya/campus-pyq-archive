@@ -1,0 +1,83 @@
+{
+  "course_slug": "program-elective-v-bio-informatics",
+  "course_code": "CST426-1",
+  "course_name": "Program Elective-V: Bio-Informatics",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Bioinformatics: Genome Sequences ORFs, Genes, Introns, Exons, Splice Variants",
+      "hours": null,
+      "topics": [
+        "DNA/RNA Secondary Structure",
+        "Retrieval methods for DNA sequence",
+        "protein sequence and protein structure information"
+      ],
+      "raw_text": "DNA/RNA Secondary Structure, Retrieval methods for DNA sequence, protein sequence and protein structure information."
+    },
+    {
+      "unit_number": 2,
+      "title": "Databases \u2013 Format and Annotation: Conventions for database indexing and specification of search terms,",
+      "hours": null,
+      "topics": [
+        "Common sequence file formats",
+        "Annotated sequence databases - primary sequence databases",
+        "protein sequence and structure databases",
+        "Organism specific databases",
+        "Data retrieval tools \u2013 Entrez",
+        "DBGET and SRS",
+        "Submission of (new and revised) data"
+      ],
+      "raw_text": "Common sequence file formats. Annotated sequence databases - primary sequence databases, protein sequence and structure databases; Organism specific databases, Data retrieval tools \u2013 Entrez, DBGET and SRS, Submission of (new and revised) data."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequence Similarity Searches: Local versus global, Distance metrics, Similarity and homology, scoring",
+      "hours": null,
+      "topics": [
+        "matrices, PAM, BLOSUM, PSSM, Dot Plot"
+      ],
+      "raw_text": "matrices, PAM, BLOSUM, PSSM, Dot Plot."
+    },
+    {
+      "unit_number": 4,
+      "title": "Dynamic programming algorithms: Needleman-Wunsch and Smith-waterman, Heuristic Methods of",
+      "hours": null,
+      "topics": [
+        "sequence alignment, FASTA, BLAST and PSI BLAST",
+        "Multiple Sequence Alignment and software tools for pair wise and multiple sequence alignment",
+        "ClustalW algorithm - Feng Doolittle algorithm"
+      ],
+      "raw_text": "sequence alignment, FASTA, BLAST and PSI BLAST. Multiple Sequence Alignment and software tools for pair wise and multiple sequence alignment, ClustalW algorithm - Feng Doolittle algorithm."
+    },
+    {
+      "unit_number": 5,
+      "title": "Phylogenetic Analysis: Methods of phylogenetic analysis, UPGMA, WPGMA, neighbour joining method,",
+      "hours": null,
+      "topics": [
+        "Fitch/Margoliash method, Character Based Methods",
+        "Whole genome analysis",
+        "existing software tools",
+        "Genome Annotation and Gene Prediction",
+        "Comparative genomics",
+        "orthologs",
+        "paralogs"
+      ],
+      "raw_text": "Fitch/Margoliash method, Character Based Methods. Whole genome analysis, existing software tools, Genome Annotation and Gene Prediction, Comparative genomics, orthologs, paralogs."
+    },
+    {
+      "unit_number": 6,
+      "title": "Genome Analysis: Whole genome analysis, existing software tools, Genome Annotation and Gene",
+      "hours": null,
+      "topics": [
+        "Prediction, Comparative genomics, orthologs, paralogs",
+        "Bioinformatics in the Pharmaceutical Industry- Drug discovery"
+      ],
+      "raw_text": "Prediction, Comparative genomics, orthologs, paralogs. Bioinformatics in the Pharmaceutical Industry- Drug discovery."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,60 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "25SM50TH1376-4",
+  "course_name": "Course Objective",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to sales management, selling skills and selling strategies, selling",
+      "hours": null,
+      "topics": [
+        "process"
+      ],
+      "raw_text": "process."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sales organizational design, Management of Sales territory, Management of sales",
+      "hours": null,
+      "topics": [
+        "quota",
+        "Recruitment and selection of sales force",
+        "determining size of the sales force",
+        "training the sales force"
+      ],
+      "raw_text": "quota. Recruitment and selection of sales force, determining size of the sales force, training the sales force."
+    },
+    {
+      "unit_number": 3,
+      "title": "Types of compensation plans and designing a compensation plan, sales force",
+      "hours": null,
+      "topics": [
+        "performance evaluation-steps in sales force performance appraisal"
+      ],
+      "raw_text": "performance evaluation-steps in sales force performance appraisal."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to distribution channel management, Distribution channel strategies,",
+      "hours": null,
+      "topics": [
+        "Designing Customer oriented marketing channels, business through e-commerce (Self study"
+      ],
+      "raw_text": "Designing Customer oriented marketing channels, business through e-commerce (Self study)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Managing Channel member behaviour : Channel relationship, channel control,",
+      "hours": null,
+      "topics": [
+        "channel power and channel conflict"
+      ],
+      "raw_text": "channel power and channel conflict."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

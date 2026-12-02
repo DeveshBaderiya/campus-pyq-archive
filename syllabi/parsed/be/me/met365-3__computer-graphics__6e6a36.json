@@ -1,0 +1,77 @@
+{
+  "course_slug": "computer-graphics",
+  "course_code": "MET365-3",
+  "course_name": "Computer Graphics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to computer graphics and its application, CAD Softwares modules (Operating System,",
+      "hours": null,
+      "topics": [
+        "Graphics, Applications, Programming, Communication",
+        "Product life cycle",
+        "Various techniques to generate the images",
+        "Rasterization Principle",
+        "Rasterization of line",
+        "frame buffer",
+        "N- bit plane buffers",
+        "simple color frame buffer"
+      ],
+      "raw_text": "Graphics, Applications, Programming, Communication). Product life cycle, Various techniques to generate the images, Rasterization Principle, Rasterization of line, frame buffer, N- bit plane buffers, simple color frame buffer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Scan conversion: Scan conversion of a point, scan conversion of a line (DDA and Bresenham's",
+      "hours": null,
+      "topics": [
+        "algorithm), Scan Conversion of circle and ellipse, Region feeling"
+      ],
+      "raw_text": "algorithm), Scan Conversion of circle and ellipse, Region feeling"
+    },
+    {
+      "unit_number": 3,
+      "title": "Two dimensional geometric and co-ordinate transformations like scaling, translation, rotation,",
+      "hours": null,
+      "topics": [
+        "reflection, and shear",
+        "Concept of homogeneous representation and concatenated transformations",
+        "Inverse transformations. (Enumeration of entity on graph paper"
+      ],
+      "raw_text": "reflection, and shear. Concept of homogeneous representation and concatenated transformations. Inverse transformations. (Enumeration of entity on graph paper)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Three dimensional geometric and co-ordinate transformation like scaling, translation, rotation and",
+      "hours": null,
+      "topics": [
+        "reflection",
+        "Projection transformation: Parallel projection",
+        "Perspective projection 110 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "reflection. Projection transformation: Parallel projection, Perspective projection 110 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Geometric Modeling: Introduction to surfaces, surface of revolution. Wire frame modeling, solid",
+      "hours": null,
+      "topics": [
+        "modeling of basic entities like box, cone, cylinder",
+        "CSG & B-rep technique"
+      ],
+      "raw_text": "modeling of basic entities like box, cone, cylinder. CSG & B-rep technique."
+    },
+    {
+      "unit_number": 6,
+      "title": "Mathematical representation of 2-D entities and Surface entities, Bezier Curve (for 4 Control points)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

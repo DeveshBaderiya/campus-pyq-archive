@@ -1,0 +1,46 @@
+{
+  "course_slug": "heat-transfer",
+  "course_code": "MET4005",
+  "course_name": "Heat Transfer",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 5,
+      "title": "Radiation, nature of thermal radiation, black body radiation, radiation intensity, laws of radiation",
+      "hours": null,
+      "topics": [
+        "Kirchoffs",
+        "Planks",
+        "Weins displacement",
+        "Stefen-Boltzmann and Lamberts Cosine law",
+        "Emissivity",
+        "absorptivity",
+        "transmissivity",
+        "reflectivity",
+        "radiosity",
+        "emissive power",
+        "irradiation",
+        "Radiation network",
+        "radiation exchange between surfaces",
+        "idea of shape factor and reciprocity theorem",
+        "radiation between parallel plates",
+        "Cylinder and sphere",
+        "radiation shields",
+        "effect of radiation on temperature measurement",
+        "Unit \u2013 VI: Heat exchanger : Classification",
+        "overall heat transfer coefficient",
+        "Fouling factor",
+        "LMTD method of heat exchanger analysis",
+        "Analysis for parallel",
+        "counter flow and cross flow arrangement",
+        "effectiveness-NTU method",
+        "heat exchanger analysis by NTU method"
+      ],
+      "raw_text": "Kirchoffs, Planks, Weins displacement, Stefen-Boltzmann and Lamberts Cosine law, Emissivity, absorptivity, transmissivity, reflectivity, radiosity, emissive power, irradiation, Radiation network, radiation exchange between surfaces, idea of shape factor and reciprocity theorem, radiation between parallel plates, Cylinder and sphere, radiation shields, effect of radiation on temperature measurement. Unit \u2013 VI: Heat exchanger : Classification, overall heat transfer coefficient, Fouling factor, LMTD method of heat exchanger analysis, Analysis for parallel, counter flow and cross flow arrangement, effectiveness-NTU method, heat exchanger analysis by NTU method"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

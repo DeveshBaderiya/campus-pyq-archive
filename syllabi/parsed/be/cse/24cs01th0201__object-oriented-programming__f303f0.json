@@ -1,0 +1,91 @@
+{
+  "course_slug": "object-oriented-programming",
+  "course_code": "24CS01TH0201",
+  "course_name": "Object Oriented Programming",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object-Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "hours": null,
+      "topics": [
+        "polymorphism, and late binding",
+        "Programming paradigms, Bytecode, JDK, JRE, JVM",
+        "Concept of a class and object",
+        "ways of representing objects",
+        "constructors",
+        "and methods",
+        "Constructor Overloading"
+      ],
+      "raw_text": "polymorphism, and late binding. Programming paradigms, Bytecode, JDK, JRE, JVM. Concept of a class and object, ways of representing objects, constructors, and methods, Constructor Overloading"
+    },
+    {
+      "unit_number": 2,
+      "title": "Method Overloading, Arrays and Array of objects, Wrapper classes (Integer, Double etc.), String",
+      "hours": null,
+      "topics": [
+        "Class",
+        "creating packages",
+        "importing packages",
+        "access specifiers",
+        "static and non-static members"
+      ],
+      "raw_text": "Class, creating packages, importing packages, access specifiers, static and non-static members."
+    },
+    {
+      "unit_number": 3,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in",
+      "hours": null,
+      "topics": [
+        "inheritance",
+        "overriding",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "Lambda Expressions Introduction, Block, Passing Lambda expression as Argument"
+      ],
+      "raw_text": "inheritance, overriding, run time polymorphism, abstract classes and methods, Interface, implementation of interface. Lambda Expressions Introduction, Block, Passing Lambda expression as Argument"
+    },
+    {
+      "unit_number": 4,
+      "title": "Exceptions: Types of exception, use of try-catch block, handling multiple exceptions, using finally,",
+      "hours": null,
+      "topics": [
+        "throw and throws clause, user-defined exceptions",
+        "Introduction to streams",
+        "byte streams",
+        "character streams",
+        "file handling in Java",
+        "Serialization"
+      ],
+      "raw_text": "throw and throws clause, user-defined exceptions. Introduction to streams, byte streams, character streams, file handling in Java, Serialization."
+    },
+    {
+      "unit_number": 5,
+      "title": "Generics: type-safety, generic class with two type parameters, bounded generics, wildcard, and",
+      "hours": null,
+      "topics": [
+        "generic method",
+        "Collection classes: Arraylist",
+        "TreeSet",
+        "HashMap",
+        "Iterator",
+        "ListIterator",
+        "Collections class",
+        "Comparator",
+        "Comparable Introduction to Design Patterns",
+        "Need of Design Pattern",
+        "Classification of Design Patterns",
+        "Role of Design Pattern in Software design",
+        "Creational Patterns",
+        "Structural Design Patterns and Behavioral Patterns"
+      ],
+      "raw_text": "generic method. Collection classes: Arraylist, TreeSet, HashMap, Iterator, ListIterator, Collections class, Comparator, Comparable Introduction to Design Patterns, Need of Design Pattern, Classification of Design Patterns, Role of Design Pattern in Software design, Creational Patterns, Structural Design Patterns and Behavioral Patterns."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

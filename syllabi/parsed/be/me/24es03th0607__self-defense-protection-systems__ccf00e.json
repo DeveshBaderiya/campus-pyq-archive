@@ -1,0 +1,84 @@
+{
+  "course_slug": "self-defense-protection-systems",
+  "course_code": "24ES03TH0607",
+  "course_name": "Self-defense & Protection systems",
+  "source_file": "Mechanical-Scheme-Syllabus-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Self-Defense & Protection Systems",
+      "hours": null,
+      "topics": [
+        "Threat landscape: Civilian and military",
+        "Classification: Personal",
+        "vehicle",
+        "infrastructure protection",
+        "Principles of threat assessment and risk analysis",
+        "Historical evolution of armor and protective technologies"
+      ],
+      "raw_text": "Threat landscape: Civilian and military, Classification: Personal, vehicle, infrastructure protection, Principles of threat assessment and risk analysis, Historical evolution of armor and protective technologies"
+    },
+    {
+      "unit_number": 2,
+      "title": "Personal Protective Equipment (PPE)",
+      "hours": null,
+      "topics": [
+        "Ballistic vests",
+        "helmets",
+        "shields \u2013 materials and manufacturing",
+        "Stab and blast resistant clothing",
+        "Riot gear and tactical suits",
+        "Standards: NIJ",
+        "STANAG",
+        "IS codes"
+      ],
+      "raw_text": "Ballistic vests, helmets, shields \u2013 materials and manufacturing, Stab and blast resistant clothing, Riot gear and tactical suits, Standards: NIJ, STANAG, IS codes"
+    },
+    {
+      "unit_number": 3,
+      "title": "Vehicle Protection Systems",
+      "hours": null,
+      "topics": [
+        "Armoring of military and VIP vehicles",
+        "Design of MRAPs",
+        "blast seats",
+        "and underbody protection",
+        "Transparent armor: bulletproof glass and visors",
+        "Add-on and reactive armor systems"
+      ],
+      "raw_text": "Armoring of military and VIP vehicles, Design of MRAPs, blast seats, and underbody protection, Transparent armor: bulletproof glass and visors, Add-on and reactive armor systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Infrastructure and Perimeter Protection",
+      "hours": null,
+      "topics": [
+        "Blast-proof bunkers and shelters \u2013 structural design",
+        "Perimeter security: fences",
+        "intrusion sensors",
+        "drones",
+        "Access control",
+        "surveillance systems",
+        "and automated countermeasures"
+      ],
+      "raw_text": "Blast-proof bunkers and shelters \u2013 structural design, Perimeter security: fences, intrusion sensors, drones, Access control, surveillance systems, and automated countermeasures"
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced & Smart Protection Technologies",
+      "hours": null,
+      "topics": [
+        "Exoskeletons and wearable robotics",
+        "Active protection systems (APS): Trophy",
+        "Iron Fist",
+        "Drone detection and counter-UAV systems",
+        "AI-based threat detection and emergency response systems"
+      ],
+      "raw_text": "Exoskeletons and wearable robotics, Active protection systems (APS): Trophy, Iron Fist, Drone detection and counter-UAV systems, AI-based threat detection and emergency response systems"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

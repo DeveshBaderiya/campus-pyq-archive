@@ -1,0 +1,84 @@
+{
+  "course_slug": "computer-vision",
+  "course_code": "25CS60TP1378-2",
+  "course_name": "Computer Vision",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Image processing",
+      "hours": null,
+      "topics": [
+        "Image Digitization: Sampling and Quantization",
+        "Neighbourhood and connectivity of pixels",
+        "Histogram based image processing",
+        "Introduction to computer vision"
+      ],
+      "raw_text": "Image Digitization: Sampling and Quantization, Neighbourhood and connectivity of pixels, Histogram based image processing, Introduction to computer vision."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Formation",
+      "hours": null,
+      "topics": [
+        "2D and 3D transformations",
+        "Optics",
+        "The digital camera: Sampling and aliasing",
+        "Colour",
+        "Compression",
+        "Projective Geometry",
+        "Transformations and Estimation: Projective transformations",
+        "Direct Linear Transformation (DLT) algorithm",
+        "Cost functions"
+      ],
+      "raw_text": "2D and 3D transformations, Optics, The digital camera: Sampling and aliasing, Colour, Compression, Projective Geometry, Transformations and Estimation: Projective transformations, Direct Linear Transformation (DLT) algorithm, Cost functions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Camera Geometry",
+      "hours": null,
+      "topics": [
+        "Camera: Pinhole cameras",
+        "Camera models: Elements of Analytical Euclidean Geometry",
+        "Camera Parameters and the Perspective Projection",
+        "Camera matrix",
+        "Epipolar geometry",
+        "Fundamental matrix"
+      ],
+      "raw_text": "Camera: Pinhole cameras, Camera models: Elements of Analytical Euclidean Geometry, Camera Parameters and the Perspective Projection, Camera matrix, Epipolar geometry, Fundamental matrix,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Feature Detection and Matching",
+      "hours": null,
+      "topics": [
+        "Linear Filters: Linear Filters and Convolution",
+        "Points and patches",
+        "Edges and contours",
+        "Hough Transforms for detecting lines",
+        "Texture representation and synthesis"
+      ],
+      "raw_text": "Linear Filters: Linear Filters and Convolution, Points and patches, Edges and contours, Hough Transforms for detecting lines, Texture representation and synthesis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Image Segmentation and Recognition",
+      "hours": null,
+      "topics": [
+        "Edge based segmentation",
+        "Region based segmentation",
+        "Segmentation using Clustering Methods",
+        "Recognition \u2013 object detection",
+        "face recognition",
+        "instance recognition",
+        "category recognition",
+        "Deep learning-based methods for image segmentation and recognition"
+      ],
+      "raw_text": "Edge based segmentation, Region based segmentation, Segmentation using Clustering Methods, Recognition \u2013 object detection, face recognition, instance recognition, category recognition. Deep learning-based methods for image segmentation and recognition."
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

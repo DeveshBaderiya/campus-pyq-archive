@@ -1,0 +1,91 @@
+{
+  "course_slug": "computer-workshop-2",
+  "course_code": "CST124",
+  "course_name": "Computer Workshop-2",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to React",
+      "hours": null,
+      "topics": [
+        "React JS Introduction",
+        "Advantages of React JS",
+        "Introduction to JSX",
+        "Difference between JS and JSX"
+      ],
+      "raw_text": "React JS Introduction, Advantages of React JS, Introduction to JSX, Difference between JS and JSX."
+    },
+    {
+      "unit_number": 2,
+      "title": "Templating using JSX",
+      "hours": null,
+      "topics": [
+        "Working with React",
+        "Create Element",
+        "Expressions",
+        "logical operators",
+        "specifying attributes",
+        "children and Fragments"
+      ],
+      "raw_text": "Working with React, Create Element, Expressions, logical operators, specifying attributes, children and Fragments"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basics in React",
+      "hours": null,
+      "topics": [
+        "React Components overview",
+        "Types of components",
+        "Controlled",
+        "Split Up",
+        "Composable",
+        "Reusable",
+        "Component Declarations and Styling Components"
+      ],
+      "raw_text": "React Components overview, Types of components, Controlled, Split Up, Composable, Reusable, Component Declarations and Styling Components"
+    },
+    {
+      "unit_number": 4,
+      "title": "Props and State",
+      "hours": null,
+      "topics": [
+        "State and it significance",
+        "Read state and set state",
+        "Passing data to component using props",
+        "Validating props using prop Types",
+        "Supplying default values to props using default Props"
+      ],
+      "raw_text": "State and it significance, Read state and set state, Passing data to component using props, Validating props using prop Types, Supplying default values to props using default Props"
+    },
+    {
+      "unit_number": 5,
+      "title": "Lifecycle Methods- EVENT HANDLING",
+      "hours": null,
+      "topics": [
+        "Lifecycle Methods",
+        "Fetching Data",
+        "ES6 Spread Operators",
+        "Conditional Rendering",
+        "Client- or Server-side Search",
+        "Error Handling"
+      ],
+      "raw_text": "Lifecycle Methods, Fetching Data, ES6 Spread Operators, Conditional Rendering, Client- or Server-side Search, Error Handling."
+    },
+    {
+      "unit_number": 6,
+      "title": "Routing with react router",
+      "hours": null,
+      "topics": [
+        "Introduction to React Router",
+        "Routing in single page applications",
+        "Browser Router and Hash Router components Configuring route with Route component"
+      ],
+      "raw_text": "Introduction to React Router, Routing in single page applications, Browser Router and Hash Router components Configuring route with Route component."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

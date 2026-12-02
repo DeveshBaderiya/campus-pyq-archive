@@ -1,0 +1,100 @@
+{
+  "course_slug": "marketing-management",
+  "course_code": "24SM50TH1179",
+  "course_name": "Marketing Management",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Marketing Management: Understanding the concept and scope of",
+      "hours": null,
+      "topics": [
+        "marketing",
+        "Evolution of marketing and its importance in business",
+        "Role of marketing in organizational success",
+        "Understanding the global market environment"
+      ],
+      "raw_text": "marketing. Evolution of marketing and its importance in business. Role of marketing in organizational success. Understanding the global market environment."
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Analysis and Consumer Behavior: Market segmentation, targeting, and",
+      "hours": null,
+      "topics": [
+        "positioning",
+        "Understanding consumer behavior and decision-making process",
+        "Conducting market research and analysis"
+      ],
+      "raw_text": "positioning. Understanding consumer behavior and decision-making process. Conducting market research and analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Marketing Mix: Product strategy and development. Pricing strategies and tactics",
+      "hours": null,
+      "topics": [
+        "Distribution channels and logistics management",
+        "Promotion strategies including advertising",
+        "sales promotion",
+        "public relations",
+        "and digital marketing"
+      ],
+      "raw_text": "Distribution channels and logistics management. Promotion strategies including advertising, sales promotion, public relations, and digital marketing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Marketing Planning and Strategy: Formulating marketing objectives and strategies",
+      "hours": null,
+      "topics": [
+        "Developing marketing plans and budgets",
+        "Implementation and control of marketing plans"
+      ],
+      "raw_text": "Developing marketing plans and budgets. Implementation and control of marketing plans."
+    },
+    {
+      "unit_number": 5,
+      "title": "Marketing Metrics and Performance Measurement: Key performance indicators",
+      "hours": null,
+      "topics": [
+        "(KPIs) in marketing",
+        "Marketing analytics and data-driven decision-making",
+        "Evaluating the effectiveness of marketing campaigns and initiatives"
+      ],
+      "raw_text": "(KPIs) in marketing. Marketing analytics and data-driven decision-making. Evaluating the effectiveness of marketing campaigns and initiatives."
+    },
+    {
+      "unit_number": 6,
+      "title": "Emerging Trends in Marketing: Digital marketing trends and strategies. Social",
+      "hours": null,
+      "topics": [
+        "media marketing",
+        "Influencer marketing and viral campaigns",
+        "Sustainable marketing practices",
+        "Books: 1",
+        "Principles of Marketing by Philip Kotler and Gary Armstrong. 2",
+        "Consumer Behavior: Building Marketing Strategy by Del I",
+        "Hawkins, David L",
+        "Mothersbaugh, and Roger J",
+        "Best 3",
+        "Marketing Management by Philip Kotler and Kevin Lane Keller. 4",
+        "Strategic Marketing Management: Theory and Practice by Alexander Chernev. 5",
+        "Marketing Metrics: The Definitive Guide to Measuring Marketing Performance by Paul W",
+        "Farris, Neil T",
+        "Bendle, Phillip E",
+        "Pfeifer, and David J",
+        "Reibstein. 6",
+        "Digital Marketing: Strategy",
+        "Implementation",
+        "and Practice by Dave Chaffey and Fiona Ellis-Chadwick. 7",
+        "Marketing Management: Knowledge and Skills by J",
+        "Paul Peter and James H",
+        "Donnelly Jr",
+        "Syllabus for Semester I (MBA) Master of Business Administration"
+      ],
+      "raw_text": "media marketing. Influencer marketing and viral campaigns. Sustainable marketing practices. Books: 1. Principles of Marketing by Philip Kotler and Gary Armstrong. 2. Consumer Behavior: Building Marketing Strategy by Del I. Hawkins, David L. Mothersbaugh, and Roger J. Best 3. Marketing Management by Philip Kotler and Kevin Lane Keller. 4. Strategic Marketing Management: Theory and Practice by Alexander Chernev. 5. Marketing Metrics: The Definitive Guide to Measuring Marketing Performance by Paul W. Farris, Neil T. Bendle, Phillip E. Pfeifer, and David J. Reibstein. 6. Digital Marketing: Strategy, Implementation, and Practice by Dave Chaffey and Fiona Ellis-Chadwick. 7. Marketing Management: Knowledge and Skills by J. Paul Peter and James H. Donnelly Jr. Syllabus for Semester I (MBA) Master of Business Administration"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

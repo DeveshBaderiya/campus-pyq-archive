@@ -1,0 +1,72 @@
+{
+  "course_slug": "probability-and-transforms",
+  "course_code": "24HS03TH0304",
+  "course_name": "Probability and Transforms",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Probability spaces",
+      "hours": 6,
+      "topics": [
+        "Probability spaces",
+        "conditional probability",
+        "Discrete and continuous random variables",
+        "expectation and variance of random variable"
+      ],
+      "raw_text": "Probability spaces, conditional probability, Discrete and continuous random variables, expectation and variance of random variable."
+    },
+    {
+      "unit_number": 2,
+      "title": "Binomial distribution",
+      "hours": 6,
+      "topics": [
+        "Binomial distribution",
+        "Poisson distribution",
+        "Normal distribution and their applications",
+        "exponential distribution"
+      ],
+      "raw_text": "Binomial distribution, Poisson distribution, Normal distribution and their applications, exponential distribution"
+    },
+    {
+      "unit_number": 3,
+      "title": "Joint probability function for discrete and continuous random variable",
+      "hours": 8,
+      "topics": [
+        "Joint probability function for discrete and continuous random variables",
+        "Marginal probability functions",
+        "expectation and variance of multivariate random variables",
+        "covariance"
+      ],
+      "raw_text": "Joint probability function for discrete and continuous random variables, Marginal probability functions, expectation and variance of multivariate random variables, covariance."
+    },
+    {
+      "unit_number": 4,
+      "title": "Small and large sampling",
+      "hours": 10,
+      "topics": [
+        "Small and large sampling",
+        "Sampling Distributions",
+        "Point and Interval Estimations",
+        "Testing of Hypothesis for single mean and proportion for both small and large sample size",
+        "Testing of Hypothesis for difference of mean and proportion"
+      ],
+      "raw_text": "Small and large sampling, Sampling Distributions, Point and Interval Estimations, Testing of Hypothesis for single mean and proportion for both small and large sample size, Testing of Hypothesis for difference of mean and proportion."
+    },
+    {
+      "unit_number": 5,
+      "title": "Laplace transforms and its existence",
+      "hours": 8,
+      "topics": [
+        "Laplace transforms and its existence",
+        "properties of Laplace transform",
+        "inverse Laplace transform and application of Laplace Transform to solve differential equations"
+      ],
+      "raw_text": "Laplace transforms and its existence, properties of Laplace transform, inverse Laplace Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications) transform and application of Laplace Transform to solve differential equations"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

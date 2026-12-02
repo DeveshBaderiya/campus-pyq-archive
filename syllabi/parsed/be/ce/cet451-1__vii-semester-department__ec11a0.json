@@ -1,0 +1,51 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET451-1",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Design of RCC two way slab with various end conditions using with IS code coefficient",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Design of RCC retaining wall (Cantilever / Counterfort)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Analysis and design of",
+      "hours": null,
+      "topics": [
+        "columns subjected to biaxial moments",
+        "design of long columns Unit - IV Design of isolated footings for uniaxial and biaxial bending for square",
+        "rectangular and circular columns"
+      ],
+      "raw_text": "columns subjected to biaxial moments, design of long columns Unit - IV Design of isolated footings for uniaxial and biaxial bending for square, rectangular and circular columns"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of combined footing (Rectangular footing / Trapezoidal footing)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of raft foundation",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

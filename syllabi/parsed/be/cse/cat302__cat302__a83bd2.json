@@ -1,0 +1,76 @@
+{
+  "course_slug": "cat302",
+  "course_code": "CAT302",
+  "course_name": "CAT302",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations for ML: ML Techniques overview, Validation Techniques (Cross-Validations), Over",
+      "hours": null,
+      "topics": [
+        "fitting and under-fitting",
+        "Data Normalization",
+        "Hypothesis Evaluation",
+        "Feature Reduction/Dimensionality reduction",
+        "Linear and Logistic regression"
+      ],
+      "raw_text": "fitting and under-fitting, Data Normalization, Hypothesis Evaluation, Feature Reduction/Dimensionality reduction, Linear and Logistic regression"
+    },
+    {
+      "unit_number": 2,
+      "title": "Discriminative Methods: K-nearest neighbor, Linear Discriminant Functions, Decision Tree,",
+      "hours": null,
+      "topics": [
+        "Random Forest algorithm, Bagging and Boosting"
+      ],
+      "raw_text": "Random Forest algorithm, Bagging and Boosting"
+    },
+    {
+      "unit_number": 3,
+      "title": "Artificial Neural Network: Linear threshold units, Perceptron, Multilayer networks, Feature",
+      "hours": null,
+      "topics": [
+        "extraction",
+        "Feature selection techniques: Filter Method",
+        "Wrapper Method",
+        "Dimensionality Reduction techniques: Introduction to PCA",
+        "LDA"
+      ],
+      "raw_text": "extraction, Feature selection techniques: Filter Method, Wrapper Method, Dimensionality Reduction techniques: Introduction to PCA, LDA."
+    },
+    {
+      "unit_number": 4,
+      "title": "Parameter Estimation: Maximum Likelihood and Bayesian Parameter Estimation",
+      "hours": null,
+      "topics": [
+        "Kernel Machines: SVMs (primal and dual forms), Kernel Tricks, Radial Basis function"
+      ],
+      "raw_text": "Kernel Machines: SVMs (primal and dual forms), Kernel Tricks, Radial Basis function"
+    },
+    {
+      "unit_number": 5,
+      "title": "Bayes Decision Theory: Bayes decision rule, Minimum error rate classification, Normal density",
+      "hours": null,
+      "topics": [
+        "and discriminant functions",
+        "Na\u00efve Bayes Classifiers",
+        "probably approximately correct (PAC) learning"
+      ],
+      "raw_text": "and discriminant functions, Na\u00efve Bayes Classifiers, probably approximately correct (PAC) learning"
+    },
+    {
+      "unit_number": 6,
+      "title": "Unsupervised Learning: Clustering (K means, Fuzzy-c means), Hidden Markov Models, Gaussian",
+      "hours": null,
+      "topics": [
+        "Mixture Modeling, EM-algorithms"
+      ],
+      "raw_text": "Mixture Modeling, EM-algorithms"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

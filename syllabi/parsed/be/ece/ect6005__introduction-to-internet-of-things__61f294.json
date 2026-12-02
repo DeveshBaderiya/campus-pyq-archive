@@ -1,0 +1,90 @@
+{
+  "course_slug": "introduction-to-internet-of-things",
+  "course_code": "ECT6005",
+  "course_name": "Introduction to Internet of Things",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Internet of Things: Concept and its need, architecture, scope and",
+      "hours": null,
+      "topics": [
+        "applications, Overview of Networking and protocols applicable to IoT"
+      ],
+      "raw_text": "applications, Overview of Networking and protocols applicable to IoT."
+    },
+    {
+      "unit_number": 2,
+      "title": "Exploring the platforms/ hardware for IoT: Getting Started with Raspberry Pi, Basic",
+      "hours": null,
+      "topics": [
+        "functionality of the Raspberry Pi board and its Processor",
+        "setting and configuring the board",
+        "differentiating Raspberry Pi from other platforms like Arduino",
+        "Over-clocking",
+        "Component overview",
+        "Project 1: Use your Pi as a desktop PC"
+      ],
+      "raw_text": "functionality of the Raspberry Pi board and its Processor, setting and configuring the board, differentiating Raspberry Pi from other platforms like Arduino, Over-clocking, Component overview. Project 1: Use your Pi as a desktop PC"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Linux: Implications of an operating system on the behaviour of the",
+      "hours": null,
+      "topics": [
+        "Raspberry Pi",
+        "Overview of Linux and its terminal command",
+        "apt-get-update",
+        "apt-get-upgrade",
+        "navigating the file system and managing processes",
+        "text-based user interface through the shell",
+        "overview of graphic user interface",
+        "Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc) Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 141"
+      ],
+      "raw_text": "Raspberry Pi, Overview of Linux and its terminal command, apt-get-update, apt-get-upgrade, navigating the file system and managing processes, text-based user interface through the shell, overview of graphic user interface. Project 2: Compilation and Installation of Libraries and packages (GPIO, I2C UART, etc) Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 141"
+    },
+    {
+      "unit_number": 4,
+      "title": "Programming the Raspberry Pi: Python: Introduction to Python programming language",
+      "hours": null,
+      "topics": [
+        "Python Programming Environment",
+        "Python Expressions",
+        "Strings",
+        "Functions",
+        "Function Arguments",
+        "Lists",
+        "List Methods",
+        "Control Flow",
+        "Numpy",
+        "PIP (Python Installation Package) and customized libraries",
+        "Project 3: Basic Scripting using Python-based Project 4: Applications using Python packages"
+      ],
+      "raw_text": "Python Programming Environment, Python Expressions, Strings, Functions, Function Arguments, Lists, List Methods, Control Flow, Numpy, PIP (Python Installation Package) and customized libraries. Project 3: Basic Scripting using Python-based Project 4: Applications using Python packages"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sensors and Actuators (Light Sensors, Ultrasonic, Temperature and humidity,etc) for IoT,",
+      "hours": null,
+      "topics": [
+        "Wired and Wireless communication",
+        "Communication facilities on Raspberry Pi (I2C, SPI, UART",
+        "working with RPi",
+        "GPIO library",
+        "Project 5: Set up a Pi ADC/DAC Project 6: Sensor Interfacing to Pi Communication Using Raspberry Pi for IoT applications: Wired and Wireless communication",
+        "TCP IP configurations",
+        "SSH",
+        "Putty Terminal usage",
+        "Web page applications using Python",
+        "Project 7: Hosting and representation of sensor data on web page Project 8: Case study and Implementation of Real World application"
+      ],
+      "raw_text": "Wired and Wireless communication, Communication facilities on Raspberry Pi (I2C, SPI, UART), working with RPi. GPIO library, Project 5: Set up a Pi ADC/DAC Project 6: Sensor Interfacing to Pi Communication Using Raspberry Pi for IoT applications: Wired and Wireless communication, TCP IP configurations, SSH, Putty Terminal usage, Web page applications using Python. Project 7: Hosting and representation of sensor data on web page Project 8: Case study and Implementation of Real World application"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

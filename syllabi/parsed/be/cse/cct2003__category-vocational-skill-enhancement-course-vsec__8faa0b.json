@@ -1,0 +1,42 @@
+{
+  "course_slug": "category-vocational-skill-enhancement-course-vsec",
+  "course_code": "CCT2003",
+  "course_name": "Category: Vocational & Skill Enhancement Course (VSEC)",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Components in React",
+      "hours": null,
+      "topics": [
+        "React Components overview",
+        "Types of components",
+        "Controlled",
+        "Split Up",
+        "Composable",
+        "Reusable",
+        "Component Declarations and Styling Components State and it significance",
+        "Read state and set state",
+        "Passing data to component using props",
+        "Validating props using prop Types",
+        "Supplying default values to props using default Props"
+      ],
+      "raw_text": "React Components overview, Types of components, Controlled, Split Up, Composable, Reusable, Component Declarations and Styling Components State and it significance, Read state and set state, Passing data to component using props, Validating props using prop Types, Supplying default values to props using default Props"
+    },
+    {
+      "unit_number": 3,
+      "title": "Routing with react router",
+      "hours": null,
+      "topics": [
+        "Introduction to React Router",
+        "Routing in single page applications",
+        "Browser Router and Hash Router components Configuring route with Route component"
+      ],
+      "raw_text": "Introduction to React Router, Routing in single page applications, Browser Router and Hash Router components Configuring route with Route component."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

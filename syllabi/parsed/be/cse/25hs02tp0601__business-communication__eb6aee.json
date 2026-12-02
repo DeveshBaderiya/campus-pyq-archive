@@ -1,0 +1,99 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "25HS02TP0601",
+  "course_name": "Business Communication",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Business Communication",
+      "hours": null,
+      "topics": [
+        "Definition of communication",
+        "Emergence of communication as a key concept in the Corporate and Global world",
+        "Types- Internet",
+        "Blogs",
+        "E-mails",
+        "social media",
+        "Channels- Formal and Informal: Vertical",
+        "Horizontal",
+        "Diagonal",
+        "Grapevine",
+        "Persuasive Communication- Negotiation Skills",
+        "PAC concept"
+      ],
+      "raw_text": "Definition of communication, Emergence of communication as a key concept in the Corporate and Global world, Types- Internet, Blogs, E-mails, social media, Channels- Formal and Informal: Vertical, Horizontal, Diagonal, Grapevine, Persuasive Communication- Negotiation Skills, PAC concept"
+    },
+    {
+      "unit_number": 2,
+      "title": "Business Correspondence",
+      "hours": null,
+      "topics": [
+        "Planning",
+        "Writing",
+        "and Completing Business Messages Personnel Correspondence: Job Application Letter",
+        "Letter of Acceptance of Job Offer",
+        "Letter of Resignation",
+        "Letter of Appointment",
+        "Promotion and Termination",
+        "Letter of Recommendation Trade Correspondence: Inquiry",
+        "Order",
+        "Credit and Status Enquiry",
+        "Complaints",
+        "Claims",
+        "Adjustments",
+        "Consumer Grievance Letters"
+      ],
+      "raw_text": "Planning, Writing, and Completing Business Messages Personnel Correspondence: Job Application Letter, Letter of Acceptance of Job Offer, Letter of Resignation, Letter of Appointment, Promotion and Termination, Letter of Recommendation Trade Correspondence: Inquiry, Order, Credit and Status Enquiry, Complaints, Claims, Adjustments, Consumer Grievance Letters"
+    },
+    {
+      "unit_number": 3,
+      "title": "Visual and Content Creation",
+      "hours": null,
+      "topics": [
+        "Visual design principles",
+        "Ethics of visual communication",
+        "selecting visuals for presenting data",
+        "Content Creation: Website",
+        "Help file",
+        "User Guides",
+        "Promotional leaflets and fliers"
+      ],
+      "raw_text": "Visual design principles, Ethics of visual communication, selecting visuals for presenting data, Content Creation: Website, Help file, User Guides, Promotional leaflets and fliers"
+    },
+    {
+      "unit_number": 4,
+      "title": "Report",
+      "hours": null,
+      "topics": [
+        "Basic formats and types of reports - Feasibility",
+        "Progress",
+        "Project",
+        "Case Study Evaluation",
+        "Agenda",
+        "Notices",
+        "Minutes of Meeting",
+        "Organizational announcements",
+        "Statement of Purpose"
+      ],
+      "raw_text": "Basic formats and types of reports - Feasibility, Progress, Project, Case Study Evaluation, Agenda, Notices, Minutes of Meeting, Organizational announcements, Statement of Purpose."
+    },
+    {
+      "unit_number": 5,
+      "title": "Communication for Employment",
+      "hours": null,
+      "topics": [
+        "Pre-interview technique- NOISE Analysis",
+        "Job Description and Resume",
+        "Creating LinkedIn Profile",
+        "Effective use of job portals",
+        "Business etiquette"
+      ],
+      "raw_text": "Pre-interview technique- NOISE Analysis, Job Description and Resume, Creating LinkedIn Profile, Effective use of job portals, Business etiquette."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

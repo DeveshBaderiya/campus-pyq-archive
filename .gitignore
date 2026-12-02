@@ -19,5 +19,6 @@ shards/
 *.part
 .DS_Store
 
-# Local legacy copy retained during manifest migration
+# Local legacy/backup copies retained during manifest migration
 state/manifest.json
+state/manifest.pre_rename.backup.json

@@ -1,0 +1,82 @@
+{
+  "course_slug": "human-psychology",
+  "course_code": "24SM01TH0102",
+  "course_name": "Human Psychology",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Psychology: Definition of Psychology, Features and Evolution of",
+      "hours": null,
+      "topics": [
+        "Psychology",
+        "Foundation of Individual Behaviour: Personal factors",
+        "Psychological factors",
+        "Organizational systems and resources and environmental factors",
+        "Models of Individual Behaviour"
+      ],
+      "raw_text": "Psychology, Foundation of Individual Behaviour: Personal factors, Psychological factors, Organizational systems and resources and environmental factors. Models of Individual Behaviour."
+    },
+    {
+      "unit_number": 2,
+      "title": "Intelligence: Nature and types of Intelligence, Theories of Intelligence, Measurement of",
+      "hours": null,
+      "topics": [
+        "intelligence",
+        "Factors influencing intelligence",
+        "Concept of emotional intelligence Dimensions of emotional intelligence"
+      ],
+      "raw_text": "intelligence, Factors influencing intelligence, Concept of emotional intelligence Dimensions of emotional intelligence"
+    },
+    {
+      "unit_number": 3,
+      "title": "Perception: Tappers and Listeners Experiment, Attention, Meaning of perception,",
+      "hours": null,
+      "topics": [
+        "Perceptual process, Perception Biases, Stereotypes"
+      ],
+      "raw_text": "Perceptual process, Perception Biases, Stereotypes."
+    },
+    {
+      "unit_number": 4,
+      "title": "Personality: Concept and nature of personality, Shaping of personality, Determinants of",
+      "hours": null,
+      "topics": [
+        "personality, Personality structure- Big five personality model & Myers-Briggs Indicator",
+        "Type A & Type B personality, Concept of Self Efficacy, Self Esteem, Self-Monitoring",
+        "Need for Achievement, Power and Affiliation"
+      ],
+      "raw_text": "personality, Personality structure- Big five personality model & Myers-Briggs Indicator. Type A & Type B personality, Concept of Self Efficacy, Self Esteem, Self-Monitoring. Need for Achievement, Power and Affiliation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Attitude: Concept and nature of Attitude, Components of Attitude, Formation of",
+      "hours": null,
+      "topics": [
+        "Attitude",
+        "Classical Conditioning",
+        "Operant conditioning & Reinforcement Theory",
+        "Changing Attitudes",
+        "Cognitive Dissonance & Functions of Attitude"
+      ],
+      "raw_text": "Attitude, Classical Conditioning, Operant conditioning & Reinforcement Theory, Changing Attitudes, Cognitive Dissonance & Functions of Attitude."
+    },
+    {
+      "unit_number": 6,
+      "title": "Stress and Wellbeing: Concept of stress, Stress Experience, Sources of stress,",
+      "hours": null,
+      "topics": [
+        "Consequences of stress",
+        "Eustress",
+        "Anxiety",
+        "Rational Emotive Therapy",
+        "and Stress Management"
+      ],
+      "raw_text": "Consequences of stress, Eustress, Anxiety, Rational Emotive Therapy, and Stress Management."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,83 @@
+{
+  "course_slug": "electrical-power-system",
+  "course_code": "25EE07TH0402",
+  "course_name": "Electrical Power System",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Concepts",
+      "hours": 6,
+      "topics": [
+        "Evolution of Power Systems and Present-Day Scenario",
+        "Structure of a power system",
+        "Transmission and Distribution Systems",
+        "Single line diagram",
+        "overhead and underground system",
+        "AC and DC transmission",
+        "Introduction to per-unit system and per-unit calculations"
+      ],
+      "raw_text": "Evolution of Power Systems and Present-Day Scenario. Structure of a power system, Transmission and Distribution Systems, Single line diagram, overhead and underground system, AC and DC transmission, Introduction to per-unit system and per-unit calculations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Transmission Line Parameters",
+      "hours": 8,
+      "topics": [
+        "Transmission line parameters",
+        "Electric and Magnetic Fields around conductors",
+        "Capacitance and Inductance calculations for symmetrical and unsymmetrical conductor spacing",
+        "Transposition of line",
+        "Skin and Proximity effect",
+        "bundled conductors",
+        "Corona"
+      ],
+      "raw_text": "Transmission line parameters, Electric and Magnetic Fields around conductors, Capacitance and Inductance calculations for symmetrical and unsymmetrical conductor spacing, Transposition of line, Skin and Proximity effect, bundled conductors, Corona."
+    },
+    {
+      "unit_number": 3,
+      "title": "Performance of Transmission Line",
+      "hours": 10,
+      "topics": [
+        "Sinusoidal Steady state representation of Lines: Short, medium and long lines",
+        "Performance of transmission line and voltage regulation",
+        "Real and reactive power flow in transmission line",
+        "Surge Impedance Loading"
+      ],
+      "raw_text": "Sinusoidal Steady state representation of Lines: Short, medium and long lines. Performance of transmission line and voltage regulation, Real and reactive power flow in transmission line, Surge Impedance Loading."
+    },
+    {
+      "unit_number": 4,
+      "title": "Distribution System and Cables",
+      "hours": 8,
+      "topics": [
+        "Types of distribution system and its topologies",
+        "Feeders",
+        "distributors and service mains",
+        "Quantitative analysis of DC and AC distributor",
+        "Types of Cables, Capacitance of single-phase and three-phase Cable, Grading of Cable"
+      ],
+      "raw_text": "Types of distribution system and its topologies, Feeders, distributors and service mains, Quantitative analysis of DC and AC distributor. Types of Cables, Capacitance of single-phase and three-phase Cable, Grading of Cable."
+    },
+    {
+      "unit_number": 5,
+      "title": "Mechanical Design of Transmission Line",
+      "hours": 8,
+      "topics": [
+        "Line Supports",
+        "Types of towers",
+        "Sag Calculation",
+        "Effect of Wind and Ice loading",
+        "Insulators: Types",
+        "Voltage distribution in insulator string",
+        "improvement of string efficiency",
+        "B.Tech Electrical Engineering Specialization AI and Applications"
+      ],
+      "raw_text": "Line Supports, Types of towers, Sag Calculation, Effect of Wind and Ice loading, Insulators: Types, Voltage distribution in insulator string, improvement of string efficiency. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

@@ -1,0 +1,81 @@
+{
+  "course_slug": "principles-of-management",
+  "course_code": "25CS18TH0305",
+  "course_name": "Principles of Management",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "Meaning",
+        "and Nature of Management",
+        "Management as a Process",
+        "Management Functions (Planning, Organizing, Leading, Controlling",
+        "Levels of Management",
+        "Role of a Manager",
+        "Management vs",
+        "Administration",
+        "Evolution of Management Thought (Classical, Behavioral, Quantitative, etc"
+      ],
+      "raw_text": "Definition, Meaning, and Nature of Management, Management as a Process, Management Functions (Planning, Organizing, Leading, Controlling), Levels of Management, Role of a Manager, Management vs. Administration, Evolution of Management Thought (Classical, Behavioral, Quantitative, etc.)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning and Decision Making",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "Importance",
+        "and Types of Planning",
+        "Planning Process and Steps",
+        "Decision-Making Process",
+        "Decision-Making Models and Techniques",
+        "Strategic",
+        "Tactical",
+        "and Operational Planning",
+        "Setting Objectives and Goals (SMART Goals"
+      ],
+      "raw_text": "Meaning, Importance, and Types of Planning, Planning Process and Steps, Decision-Making Process, Decision-Making Models and Techniques, Strategic, Tactical, and Operational Planning, Setting Objectives and Goals (SMART Goals)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Leading and Motivation",
+      "hours": null,
+      "topics": [
+        "Leadership: Definition",
+        "Styles",
+        "and Qualities of a Leader",
+        "Motivation Theories (Maslow\u2019s Hierarchy of Needs, Herzberg\u2019s Two-Factor Theory, McGregor\u2019s Theory X and Theory Y",
+        "Communication in Management",
+        "Conflict Management and Negotiation",
+        "Team Building and Group Dynamics",
+        "Managerial Leadership in Technology-driven Organizations"
+      ],
+      "raw_text": "Leadership: Definition, Styles, and Qualities of a Leader, Motivation Theories (Maslow\u2019s Hierarchy of Needs, Herzberg\u2019s Two-Factor Theory, McGregor\u2019s Theory X and Theory Y), Communication in Management, Conflict Management and Negotiation, Team Building and Group Dynamics, Managerial Leadership in Technology-driven Organizations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Controlling and Coordination",
+      "hours": null,
+      "topics": [
+        "Controlling: Meaning",
+        "Importance",
+        "and Process",
+        "Control Mechanisms and Tools",
+        "Budgetary Control",
+        "Quality Control",
+        "and Performance Evaluation",
+        "Coordination as a Key to Organizational Effectiveness",
+        "Modern Tools for Control (ERP, AI in Management"
+      ],
+      "raw_text": "Controlling: Meaning, Importance, and Process, Control Mechanisms and Tools, Budgetary Control, Quality Control, and Performance Evaluation, Coordination as a Key to Organizational Effectiveness, Modern Tools for Control (ERP, AI in Management)"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

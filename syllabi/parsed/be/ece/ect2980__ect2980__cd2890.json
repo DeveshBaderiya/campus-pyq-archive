@@ -1,0 +1,66 @@
+{
+  "course_slug": "ect2980",
+  "course_code": "ECT2980",
+  "course_name": "ECT2980",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "General Configuration and Functional Description of measuring instruments: Block",
+      "hours": null,
+      "topics": [
+        "schematic of general instrumentation system (Analog and Digital",
+        "Static and Dynamic Characteristics of Instrumentation system",
+        "errors in instrumentation system",
+        "Standards and calibration",
+        "Active and Passive Transducers and their classification"
+      ],
+      "raw_text": "schematic of general instrumentation system (Analog and Digital), Static and Dynamic Characteristics of Instrumentation system, errors in instrumentation system, Standards and calibration, Active and Passive Transducers and their classification."
+    },
+    {
+      "unit_number": 2,
+      "title": "Motion Transducers: Resistive strain gauge, LVDT, Capacitive transducers, Piezo-electric",
+      "hours": null,
+      "topics": [
+        "transducers, vibrometers and accelerometers",
+        "Temperature Transducers: Thermistor, RTD, Thermocouple and their characteristics",
+        "Piezoelectric Transducers: Piezoelectric phenomenon",
+        "Piezoelectric materials",
+        "Force",
+        "Strain",
+        "Torque",
+        "Pressure and Acceleration transducers"
+      ],
+      "raw_text": "transducers, vibrometers and accelerometers. Temperature Transducers: Thermistor, RTD, Thermocouple and their characteristics. Piezoelectric Transducers: Piezoelectric phenomenon, Piezoelectric materials, Force, Strain, Torque, Pressure and Acceleration transducers."
+    },
+    {
+      "unit_number": 3,
+      "title": "MagnetostrictiveTransducers:Magnetostriction phenomenon, Force, Torsion transducers,",
+      "hours": null,
+      "topics": [
+        "Hall Effect Transducers",
+        "Electromechanical Transducers: Tachometers",
+        "Variable reluctance",
+        "Electrodynamic pressure",
+        "Electromagnetic flow meters"
+      ],
+      "raw_text": "Hall Effect Transducers. Electromechanical Transducers: Tachometers, Variable reluctance, Electrodynamic pressure, Electromagnetic flow meters."
+    },
+    {
+      "unit_number": 4,
+      "title": "Photoelectric Transducers and Sensors: Photoelectric phenomenon, Photoconductive,",
+      "hours": null,
+      "topics": [
+        "Photovoltaic, Photoemmisive",
+        "Sensors: Proximity Devices, Bio-Sensors, Smart-Sensors, Piezo-electric Sensors",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 81"
+      ],
+      "raw_text": "Photovoltaic, Photoemmisive. Sensors: Proximity Devices, Bio-Sensors, Smart-Sensors, Piezo-electric Sensors. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 81"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

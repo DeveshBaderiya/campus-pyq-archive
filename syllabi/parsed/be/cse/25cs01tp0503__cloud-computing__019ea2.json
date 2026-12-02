@@ -1,0 +1,94 @@
+{
+  "course_slug": "cloud-computing",
+  "course_code": "25CS01TP0503",
+  "course_name": "Cloud Computing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Evolution of Cloud Computing \u2013Underlying Principles of Parallel Distributed",
+      "hours": null,
+      "topics": [
+        "Computing",
+        "Cloud Fundamentals: Cloud Definition",
+        "Evolution",
+        "Architecture",
+        "Cloud Characteristics \u2013 Elasticity in Cloud \u2013 On-demand Provisioning",
+        "Applications",
+        "deployment models - Public",
+        "Private and Hybrid Clouds",
+        "and service models- Infrastructure as a Service (IaaS) - Resource Virtualization: Server",
+        "Storage",
+        "Network",
+        "Platform as a Service (PaaS) - Cloud platform & Management: Computation, Storage",
+        "Software as a Service (SaaS) - Anything as a service (XaaS"
+      ],
+      "raw_text": "Computing, Cloud Fundamentals: Cloud Definition, Evolution, Architecture, Cloud Characteristics \u2013 Elasticity in Cloud \u2013 On-demand Provisioning, Applications, deployment models - Public, Private and Hybrid Clouds, and service models- Infrastructure as a Service (IaaS) - Resource Virtualization: Server, Storage, Network. Platform as a Service (PaaS) - Cloud platform & Management: Computation, Storage. Software as a Service (SaaS) - Anything as a service (XaaS)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Virtualization: Definition, Understanding and Benefits of Virtualization. Implementation Level",
+      "hours": null,
+      "topics": [
+        "of Virtualization",
+        "Virtualization Structure/Tools and Mechanisms",
+        "Issues with virtualization",
+        "virtualization technologies and architectures",
+        "Internals of virtual machine monitors/hypervisors",
+        "introduction to Various Hypervisors",
+        "virtualization of data centers",
+        "and Issues with Multi-tenancy"
+      ],
+      "raw_text": "of Virtualization, Virtualization Structure/Tools and Mechanisms, Issues with virtualization, virtualization technologies and architectures, Internals of virtual machine monitors/hypervisors, introduction to Various Hypervisors, virtualization of data centers, and Issues with Multi-tenancy."
+    },
+    {
+      "unit_number": 3,
+      "title": "Resource Management and Load Balancing: Distributed Management of Virtual",
+      "hours": null,
+      "topics": [
+        "Infrastructures",
+        "Server consolidation",
+        "Dynamic provisioning and resource management",
+        "Resource Optimization",
+        "Resource dynamic reconfiguration",
+        "Scheduling Techniques for Advance Reservation",
+        "Capacity Management to meet SLA Requirements",
+        "and Load Balancing",
+        "various load balancing techniques"
+      ],
+      "raw_text": "Infrastructures, Server consolidation, Dynamic provisioning and resource management, Resource Optimization, Resource dynamic reconfiguration, Scheduling Techniques for Advance Reservation, Capacity Management to meet SLA Requirements, and Load Balancing, various load balancing techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interoperability, Migration and Fault Tolerance: Issues with interoperability, Vendor lock-in,",
+      "hours": null,
+      "topics": [
+        "Interoperability approaches",
+        "Broad Aspects of Migration into Cloud",
+        "Migration of virtual Machines and techniques",
+        "Fault Tolerance Mechanisms",
+        "Security: Vulnerability Issues and Security Threats",
+        "Application-level Security",
+        "Data level Security",
+        "and Virtual Machine level Security",
+        "Infrastructure Security",
+        "and Multi-tenancy Issues"
+      ],
+      "raw_text": "Interoperability approaches, Broad Aspects of Migration into Cloud, Migration of virtual Machines and techniques. Fault Tolerance Mechanisms. Security: Vulnerability Issues and Security Threats, Application-level Security, Data level Security, and Virtual Machine level Security, Infrastructure Security, and Multi-tenancy Issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cloud",
+      "hours": null,
+      "topics": [
+        "Programming and Applications: Health care Analytics and Predictive Modelling Financial Data Analysis and Fraud Detection E-commerce Analytics for Customer Insights Smart City Solutions with Cloud (case Studies",
+        "Deployment of Web Services from Inside and Outside a Cloud Architecture"
+      ],
+      "raw_text": "Programming and Applications: Health care Analytics and Predictive Modelling Financial Data Analysis and Fraud Detection E-commerce Analytics for Customer Insights Smart City Solutions with Cloud (case Studies), Deployment of Web Services from Inside and Outside a Cloud Architecture."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

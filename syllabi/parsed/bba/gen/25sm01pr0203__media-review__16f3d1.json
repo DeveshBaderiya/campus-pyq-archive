@@ -1,0 +1,74 @@
+{
+  "course_slug": "media-review",
+  "course_code": "25SM01PR0203",
+  "course_name": "Media Review",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Brands website",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Print Media (Part 1) \u2013 Latest PR in newspapers, blogs etc",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Print Media (Part 2) \u2013 Print Advertisements in Magazines or Newspaper,",
+      "hours": null,
+      "topics": [
+        "Hoardings"
+      ],
+      "raw_text": "Hoardings"
+    },
+    {
+      "unit_number": 4,
+      "title": "Social Media Review",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Outlet Review",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Screening of 15-20-minute short film, Review of the film (What did you like/",
+      "hours": null,
+      "topics": [
+        "dislike), Emotional impact of the film on you"
+      ],
+      "raw_text": "dislike), Emotional impact of the film on you"
+    },
+    {
+      "unit_number": 7,
+      "title": "Success/ Failure factors of the previously screened short film",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 8,
+      "title": "Messaging and impact of factors such as Cinematography, Background Score etc",
+      "hours": null,
+      "topics": [
+        "of the previously screened short film Syllabus for Semester II, BBA"
+      ],
+      "raw_text": "of the previously screened short film Syllabus for Semester II, BBA"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

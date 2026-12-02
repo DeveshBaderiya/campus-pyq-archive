@@ -1,0 +1,115 @@
+{
+  "course_slug": "transportation-engineering",
+  "course_code": "CEP353",
+  "course_name": "Transportation Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Geotechnical Exploration",
+      "hours": null,
+      "topics": [
+        "Principle methods of subsurface exploration",
+        "IS 1892",
+        "geophysical methods",
+        "open pits and shafts",
+        "types of boring",
+        "number",
+        "location and depth of boring for different structures",
+        "types of soil samples and samplers",
+        "Collection & shipments of samples, plotting of bore log and sampling record",
+        "Standard penetration test",
+        "corrections for field N- values &correlations for obtained design soil parameters",
+        "pressure meter test"
+      ],
+      "raw_text": "Principle methods of subsurface exploration, IS 1892, geophysical methods, open pits and shafts, types of boring, number, location and depth of boring for different structures, types of soil samples and samplers. Collection & shipments of samples, plotting of bore log and sampling record. Standard penetration test, corrections for field N- values &correlations for obtained design soil parameters, pressure meter test."
+    },
+    {
+      "unit_number": 2,
+      "title": "Lateral Earth Pressure",
+      "hours": null,
+      "topics": [
+        "Earth pressure at rest",
+        "active and passive pressure",
+        "general & local states of plastic equilibrium in soil",
+        "Rankine's and Coulomb's theories of earth pressure, Effects of surcharge, submergence",
+        "Graphical construction by Culmann for simple cases of wall- soil system for active pressure condition",
+        "Concept of reinforced earth retaining wall"
+      ],
+      "raw_text": "Earth pressure at rest, active and passive pressure, general & local states of plastic equilibrium in soil. Rankine's and Coulomb's theories of earth pressure, Effects of surcharge, submergence.. Graphical construction by Culmann for simple cases of wall- soil system for active pressure condition. Concept of reinforced earth retaining wall."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stability Of Slopes",
+      "hours": null,
+      "topics": [
+        "Causes and types of slope failure",
+        "stability analysis of infinite slopes and finite slopes",
+        "center of critical slip circle",
+        "slices method and friction circle",
+        "Slopes with pore pressure consideration",
+        "Taylor's stability numbers & stability charts",
+        "method of improving stability of slopes",
+        "types",
+        "selection and design of graded filter",
+        "concept of soil nailing. 83 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "Causes and types of slope failure, stability analysis of infinite slopes and finite slopes, center of critical slip circle, slices method and friction circle. Slopes with pore pressure consideration. Taylor's stability numbers & stability charts, method of improving stability of slopes, types, selection and design of graded filter, concept of soil nailing. 83 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Shallow Foundation",
+      "hours": null,
+      "topics": [
+        "Different types of shallow foundation and modes of failure",
+        "Bearing capacity of soil By Terzaghi's theory, Design criteria and codal provisions",
+        "Effect of water table on bearing capacity",
+        "correction factor for shape and depth of footing",
+        "Bearing capacity estimation on sand and clays from N-value",
+        "factor affecting bearing capacity",
+        "Settlement of shallow foundation: elastic and consolidation settlement",
+        "differential settlement",
+        "control of excessive settlement",
+        "Proportioning the footing for equal settlement",
+        "Plate load test: Procedure",
+        "interpretation for bearing capacity and settlement prediction",
+        "limitations",
+        "IS code method"
+      ],
+      "raw_text": "Different types of shallow foundation and modes of failure. Bearing capacity of soil By Terzaghi's theory, Design criteria and codal provisions. Effect of water table on bearing capacity, correction factor for shape and depth of footing. Bearing capacity estimation on sand and clays from N-value, factor affecting bearing capacity. Settlement of shallow foundation: elastic and consolidation settlement, differential settlement, control of excessive settlement. Proportioning the footing for equal settlement. Plate load test: Procedure, interpretation for bearing capacity and settlement prediction, limitations, IS code method."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pile Foundations",
+      "hours": null,
+      "topics": [
+        "Classification of piles",
+        "constructional features of cast-in-situ & pre-cast concrete piles",
+        "Pile driving methods",
+        "Load transfer mechanism of axially loaded piles",
+        "Pile capacity by static formula & dynamic formulae",
+        "Pile load test and interpretation of data",
+        "group action in piles",
+        "spacing of piles",
+        "negative skin friction and its effect on pile capacity",
+        "general feature of under reamed piles",
+        "Settlement of pile group, Introduction to IS2911"
+      ],
+      "raw_text": "Classification of piles, constructional features of cast-in-situ & pre-cast concrete piles. Pile driving methods. Load transfer mechanism of axially loaded piles. Pile capacity by static formula & dynamic formulae. Pile load test and interpretation of data, group action in piles, spacing of piles, negative skin friction and its effect on pile capacity, general feature of under reamed piles. Settlement of pile group, Introduction to IS2911."
+    },
+    {
+      "unit_number": 6,
+      "title": "Ground Improvement",
+      "hours": null,
+      "topics": [
+        "Introduction to different methods of ground improvement"
+      ],
+      "raw_text": "Introduction to different methods of ground improvement."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

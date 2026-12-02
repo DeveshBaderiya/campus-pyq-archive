@@ -1,0 +1,110 @@
+{
+  "course_slug": "cct3001",
+  "course_code": "CCT3001",
+  "course_name": "CCT3001",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Structures and Algorithms Basics",
+      "hours": null,
+      "topics": [
+        "Introduction: basic terminologies",
+        "elementary data organizations",
+        "data structure operations",
+        "abstract data types (ADT) and their characteristics",
+        "Algorithms: definition",
+        "characteristics",
+        "analysis of an algorithm",
+        "asymptotic notations",
+        "time and space tradeoffs",
+        "Array ADT: definition, operations and representations \u2013 row-major and column- major"
+      ],
+      "raw_text": "\u25cf Introduction: basic terminologies, elementary data organizations, data structure operations; abstract data types (ADT) and their characteristics. \u25cf Algorithms: definition, characteristics, analysis of an algorithm, asymptotic notations, time and space tradeoffs. \u25cf Array ADT: definition, operations and representations \u2013 row-major and column- major."
+    },
+    {
+      "unit_number": 2,
+      "title": "Stacks and Queues",
+      "hours": null,
+      "topics": [
+        "Stack ADT: allowable operations",
+        "algorithms and their complexity analysis",
+        "applications of stacks \u2013 expression conversion and evaluation (algorithmic analysis",
+        "multiple stacks",
+        "Queue ADT: allowable operations",
+        "algorithms and their complexity analysis for simple queue and circular queue",
+        "introduction to double-ended queues and priority queues"
+      ],
+      "raw_text": "\u25cf Stack ADT: allowable operations, algorithms and their complexity analysis, applications of stacks \u2013 expression conversion and evaluation (algorithmic analysis), multiple stacks. \u25cf Queue ADT: allowable operations, algorithms and their complexity analysis for simple queue and circular queue, introduction to double-ended queues and priority queues."
+    },
+    {
+      "unit_number": 3,
+      "title": "Linked Lists",
+      "hours": null,
+      "topics": [
+        "Singly Linked Lists: representation in memory",
+        "algorithms of several operations: traversing",
+        "searching",
+        "insertion",
+        "deletion",
+        "reversal",
+        "ordering",
+        "etc",
+        "Doubly and Circular Linked Lists: operations and algorithmic analysis",
+        "Linked representation of stacks and queues, header node linked lists"
+      ],
+      "raw_text": "\u25cf Singly Linked Lists: representation in memory, algorithms of several operations: traversing, searching, insertion, deletion, reversal, ordering, etc. \u25cf Doubly and Circular Linked Lists: operations and algorithmic analysis. Linked representation of stacks and queues, header node linked lists."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sorting and Searching",
+      "hours": null,
+      "topics": [
+        "Sorting: different approaches to sorting",
+        "properties of different sorting algorithms (insertion, Shell, quick, merge, heap, counting",
+        "performance analysis and comparison",
+        "Searching: necessity of a robust search mechanism",
+        "searching linear lists (linear search, binary search) and complexity analysis of search methods"
+      ],
+      "raw_text": "\u25cf Sorting: different approaches to sorting, properties of different sorting algorithms (insertion, Shell, quick, merge, heap, counting), performance analysis and comparison. \u25cf Searching: necessity of a robust search mechanism, searching linear lists (linear search, binary search) and complexity analysis of search methods."
+    },
+    {
+      "unit_number": 5,
+      "title": "Trees",
+      "hours": null,
+      "topics": [
+        "Trees: basic tree terminologies",
+        "binary tree and operations",
+        "binary search tree [BST] and operations with time analysis of algorithms",
+        "threaded binary trees",
+        "Self-balancing Search Trees: tree rotations",
+        "AVL tree and operations",
+        "B+-tree: definitions",
+        "characteristics",
+        "and operations (introductory"
+      ],
+      "raw_text": "\u25cf Trees: basic tree terminologies, binary tree and operations, binary search tree [BST] and operations with time analysis of algorithms, threaded binary trees. \u25cf Self-balancing Search Trees: tree rotations, AVL tree and operations, B+-tree: definitions, characteristics, and operations (introductory)."
+    },
+    {
+      "unit_number": 6,
+      "title": "Graphs and Hashing",
+      "hours": null,
+      "topics": [
+        "Graphs: basic terminologies",
+        "representation of graphs",
+        "traversals (DFS, BFS) with complexity analysis",
+        "path finding (Dijkstra's SSSP, Floyd's APSP",
+        "and spanning tree (Prim's method) algorithms",
+        "Hashing: hash functions and hash tables",
+        "closed and open hashing",
+        "randomization methods (division method, mid-square method, folding",
+        "collision resolution techniques"
+      ],
+      "raw_text": "\u25cf Graphs: basic terminologies, representation of graphs, traversals (DFS, BFS) with complexity analysis, path finding (Dijkstra's SSSP, Floyd's APSP), and spanning tree (Prim's method) algorithms. \u25cf Hashing: hash functions and hash tables, closed and open hashing, randomization methods (division method, mid-square method, folding), collision resolution techniques."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

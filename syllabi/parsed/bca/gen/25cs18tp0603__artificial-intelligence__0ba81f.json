@@ -1,0 +1,81 @@
+{
+  "course_slug": "artificial-intelligence",
+  "course_code": "25CS18TP0603",
+  "course_name": "Artificial Intelligence",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence",
+      "hours": null,
+      "topics": [
+        "Definition",
+        "History",
+        "and Applications of AI",
+        "Intelligent Agents: Structure",
+        "Environment",
+        "Types",
+        "AI vs",
+        "Human Intelligence"
+      ],
+      "raw_text": "Definition, History, and Applications of AI, Intelligent Agents: Structure, Environment, Types, AI vs. Human Intelligence"
+    },
+    {
+      "unit_number": 2,
+      "title": "Problem Solving and Search Techniques",
+      "hours": null,
+      "topics": [
+        "Problem Solving Process",
+        "Uninformed Search Strategies: BFS",
+        "DFS",
+        "Uniform Cost Search",
+        "Informed Search Strategies: Greedy",
+        "Heuristic Functions and Game Playing (Minimax, Alpha-Beta Pruning"
+      ],
+      "raw_text": "Problem Solving Process, Uninformed Search Strategies: BFS, DFS, Uniform Cost Search, Informed Search Strategies: Greedy, A*, Heuristic Functions and Game Playing (Minimax, Alpha-Beta Pruning)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Knowledge Representation and Reasoning",
+      "hours": null,
+      "topics": [
+        "Knowledge Representation: Propositional and Predicate Logic",
+        "Forward and Backward Chaining",
+        "Semantic Networks",
+        "Frames",
+        "Rule-Based Systems"
+      ],
+      "raw_text": "Knowledge Representation: Propositional and Predicate Logic, Forward and Backward Chaining, Semantic Networks, Frames, Rule-Based Systems"
+    },
+    {
+      "unit_number": 4,
+      "title": "Learning in AI",
+      "hours": null,
+      "topics": [
+        "Introduction to Machine Learning",
+        "Supervised and Unsupervised Learning",
+        "Decision Trees",
+        "K- means Clustering",
+        "Neural Networks (Basic Concepts"
+      ],
+      "raw_text": "Introduction to Machine Learning, Supervised and Unsupervised Learning, Decision Trees, K- means Clustering, Neural Networks (Basic Concepts)"
+    },
+    {
+      "unit_number": 5,
+      "title": "AI Applications and Ethics",
+      "hours": null,
+      "topics": [
+        "Introduction of Natural Language Processing",
+        "Expert Systems",
+        "Robotics",
+        "Ethical and Social Issues in AI",
+        "LAB SYLLABUS: Minimum 8-10 practicals based on the syllabus"
+      ],
+      "raw_text": "Introduction of Natural Language Processing, Expert Systems, Robotics, Ethical and Social Issues in AI. LAB SYLLABUS: Minimum 8-10 practicals based on the syllabus ."
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

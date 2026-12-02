@@ -1,0 +1,92 @@
+{
+  "course_slug": "fundamentals-of-programming",
+  "course_code": "24EE03TH0103",
+  "course_name": "Fundamentals of Programming",
+  "source_file": "RBU_Biomedical_2024_25.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to components of a computer system (disks, memory, processor, where a program is stored and executed, operating system, compilers, etc",
+        "Idea of Algorithm: Steps to solve logical and numerical problems",
+        "Representation of Algorithm: Flowchart/Pseudocode with examples",
+        "Arithmetic expressions and precedence"
+      ],
+      "raw_text": "Introduction to components of a computer system (disks, memory, processor, where a program is stored and executed, operating system, compilers, etc.). Idea of Algorithm: Steps to solve logical and numerical problems. Representation of Algorithm: Flowchart/Pseudocode with examples. Arithmetic expressions and precedence."
+    },
+    {
+      "unit_number": 2,
+      "title": "C Programming Language",
+      "hours": null,
+      "topics": [
+        "Introduction to C language: Keywords",
+        "Constants",
+        "Variables",
+        "Data types",
+        "Operators",
+        "Types of Statements",
+        "Pre-processor Directives",
+        "Decision Control Statements: if, if-else, nested if-else statements, switch case",
+        "Loops and writing and evaluation of conditionals and consequent branching"
+      ],
+      "raw_text": "Introduction to C language: Keywords, Constants, Variables, Data types, Operators, Types of Statements, Pre-processor Directives. Decision Control Statements: if, if-else, nested if-else statements, switch case. Loops and writing and evaluation of conditionals and consequent branching."
+    },
+    {
+      "unit_number": 3,
+      "title": "Arrays and Basic Algorithms",
+      "hours": null,
+      "topics": [
+        "Arrays: 1-D, 2-D, Character arrays and Strings",
+        "Searching",
+        "Basic Sorting Algorithms",
+        "Finding roots of equations",
+        "notion of order of complexity through example programs (no formal definition required"
+      ],
+      "raw_text": "Arrays: 1-D, 2-D, Character arrays and Strings. Searching, Basic Sorting Algorithms, Finding roots of equations, notion of order of complexity through example programs (no formal definition required)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Functions and Recursion",
+      "hours": null,
+      "topics": [
+        "User-defined and Library Functions",
+        "Parameter passing in functions",
+        "call by value",
+        "passing arrays to functions: idea of call by reference",
+        "Recursion: A different way of solving problems",
+        "Example programs: Finding Factorial, Fibonacci series"
+      ],
+      "raw_text": "User-defined and Library Functions, Parameter passing in functions, call by value, passing arrays to functions: idea of call by reference. Recursion: A different way of solving problems. Example programs: Finding Factorial, Fibonacci series."
+    },
+    {
+      "unit_number": 5,
+      "title": "Pointers and Structures",
+      "hours": null,
+      "topics": [
+        "Structures: Defining structures, Array of Structures",
+        "Introduction to pointers: Defining pointers, Pointer arithmetic, Pointer operators",
+        "Use of Pointers in self-referential structures"
+      ],
+      "raw_text": "Structures: Defining structures, Array of Structures. Introduction to pointers: Defining pointers, Pointer arithmetic, Pointer operators. Use of Pointers in self-referential structures."
+    },
+    {
+      "unit_number": 6,
+      "title": "File Handling",
+      "hours": null,
+      "topics": [
+        "Streams in C",
+        "Types of Files",
+        "File Input/Output Operations: Modes of file opening",
+        "Reading and writing the file",
+        "Closing the files using fflush("
+      ],
+      "raw_text": "Streams in C, Types of Files, File Input/Output Operations: Modes of file opening, Reading and writing the file, Closing the files using fflush()."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

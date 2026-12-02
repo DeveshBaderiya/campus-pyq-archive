@@ -1,0 +1,83 @@
+{
+  "course_slug": "fog-computing",
+  "course_code": "25CS01TH0702-03",
+  "course_name": "Fog Computing",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction of Edge and Fog Computing: Internet of Things (IoT) and New computing",
+      "hours": null,
+      "topics": [
+        "paradigms",
+        "Fog computing: A platform for Internet of Things and analytics",
+        "Emergence of edge computing",
+        "Legal aspects of operating IoT applications in the fog",
+        "Edge Architecture: Multi- Tier cloud computing framework",
+        "Data services with clouds at home",
+        "Characteristics and features of Fog Computing",
+        "Benefits and Challenges of Fog Computing",
+        "Comparison: Cloud vs Edge vs Fog"
+      ],
+      "raw_text": "paradigms, Fog computing: A platform for Internet of Things and analytics, Emergence of edge computing, Legal aspects of operating IoT applications in the fog. Edge Architecture: Multi- Tier cloud computing framework; Data services with clouds at home; Characteristics and features of Fog Computing, Benefits and Challenges of Fog Computing, Comparison: Cloud vs Edge vs Fog"
+    },
+    {
+      "unit_number": 2,
+      "title": "Networking for Edge & Fog: Integrating IoT + Fog + Cloud Infrastructures: System modeling",
+      "hours": null,
+      "topics": [
+        "and research Challenges",
+        "Management and Orchestration of network slices in 5G",
+        "Fog",
+        "Edge",
+        "and Clouds",
+        "Real-time and Latency-sensitive Applications"
+      ],
+      "raw_text": "and research Challenges, Management and Orchestration of network slices in 5G, Fog, Edge, and Clouds, Real-time and Latency-sensitive Applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "System Design: Optimization problems in fog and edge computing, Middleware for fog and",
+      "hours": null,
+      "topics": [
+        "edge Computing: Design issues",
+        "A Lightweight container middleware for edge cloud architectures",
+        "Communication Protocols: MQTT",
+        "CoAP",
+        "HTTP",
+        "Resource Management and Scheduling in Fog Computing"
+      ],
+      "raw_text": "edge Computing: Design issues, A Lightweight container middleware for edge cloud architectures, Communication Protocols: MQTT, CoAP, HTTP, Resource Management and Scheduling in Fog Computing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Processing: Data management in fog computing, Predictive analysis to support fog",
+      "hours": null,
+      "topics": [
+        "application deployment",
+        "Using machine learning for protecting the security and privacy of Internet of Things (IoT) systems",
+        "fog Computing realization for Big data analytics",
+        "Open-source Tools for Fog Simulation: iFogSim"
+      ],
+      "raw_text": "application deployment, Using machine learning for protecting the security and privacy of Internet of Things (IoT) systems, fog Computing realization for Big data analytics, Open-source Tools for Fog Simulation: iFogSim"
+    },
+    {
+      "unit_number": 5,
+      "title": "Applications and Case Studies: Fog computing realization for Big data analytics, Smart Cities",
+      "hours": null,
+      "topics": [
+        "and Transportation",
+        "Smart Healthcare Systems",
+        "Industrial IoT (IIoT) and Industry 4.0",
+        "Smart Agriculture and Environmental Monitoring",
+        "Smart Grid and Energy Management",
+        "Video Surveillance and Security Systems"
+      ],
+      "raw_text": "and Transportation, Smart Healthcare Systems, Industrial IoT (IIoT) and Industry 4.0, Smart Agriculture and Environmental Monitoring, Smart Grid and Energy Management, Video Surveillance and Security Systems"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

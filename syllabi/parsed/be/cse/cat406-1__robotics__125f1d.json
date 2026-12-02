@@ -1,0 +1,100 @@
+{
+  "course_slug": "robotics",
+  "course_code": "CAT406-1",
+  "course_name": "Robotics",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Robot Basics",
+      "hours": null,
+      "topics": [
+        "Robot-Basic concepts, need, Law, history, anatomy, specifications",
+        "Robot configurations- Cartesian",
+        "cylinder",
+        "polar and articulate",
+        "robot wrist mechanism",
+        "precision and accuracy of robot"
+      ],
+      "raw_text": "Robot-Basic concepts, need, Law, history, anatomy, specifications. Robot configurations- Cartesian, cylinder, polar and articulate, robot wrist mechanism, precision and accuracy of robot."
+    },
+    {
+      "unit_number": 2,
+      "title": "Robot Elements",
+      "hours": null,
+      "topics": [
+        "End effectors-Classification",
+        "Types of Mechanical actuation",
+        "Gripper design",
+        "Robot drive system Types",
+        "Position and velocity feedback devices-Robot joints and links-Types",
+        "Motion interpolation"
+      ],
+      "raw_text": "End effectors-Classification, Types of Mechanical actuation, Gripper design, Robot drive system Types, Position and velocity feedback devices-Robot joints and links-Types, Motion interpolation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Robot Kinematics and Control",
+      "hours": null,
+      "topics": [
+        "Robot kinematics \u2013 Basics of direct and inverse kinematics",
+        "Robot trajectories",
+        "2D and 3D Transformation-Scaling",
+        "Rotation",
+        "Translation Homogeneous transformation",
+        "Control of robot manipulators \u2013 Point to point",
+        "Continuous Path Control",
+        "Robot programming"
+      ],
+      "raw_text": "Robot kinematics \u2013 Basics of direct and inverse kinematics, Robot trajectories, 2D and 3D Transformation-Scaling, Rotation, Translation Homogeneous transformation. Control of robot manipulators \u2013 Point to point, Continuous Path Control, Robot programming"
+    },
+    {
+      "unit_number": 4,
+      "title": "Robot Sensors",
+      "hours": null,
+      "topics": [
+        "Sensors in robot \u2013 Touch sensors-Tactile sensor \u2013 Proximity and range sensors",
+        "Force sensor-Light sensors",
+        "Pressure sensors",
+        "Introduction to Machine Vision and Artificial Intelligence"
+      ],
+      "raw_text": "Sensors in robot \u2013 Touch sensors-Tactile sensor \u2013 Proximity and range sensors. Force sensor-Light sensors, Pressure sensors, Introduction to Machine Vision and Artificial Intelligence."
+    },
+    {
+      "unit_number": 5,
+      "title": "Robot Vision and Perception",
+      "hours": null,
+      "topics": [
+        "Image processing for robot vision",
+        "Stereo vision",
+        "optical flow",
+        "and range sensing",
+        "Object recognition and tracking",
+        "3D perception and reconstruction 47",
+        "P a g e"
+      ],
+      "raw_text": "Image processing for robot vision, Stereo vision, optical flow, and range sensing, Object recognition and tracking, 3D perception and reconstruction 47 | P a g e"
+    },
+    {
+      "unit_number": 6,
+      "title": "Robot Applications",
+      "hours": null,
+      "topics": [
+        "Industrial applications of robots",
+        "Medical",
+        "Household",
+        "Entertainment",
+        "Space",
+        "Underwater",
+        "Defense",
+        "Disaster management",
+        "Applications, Micro and Nanorobots, Future Applications"
+      ],
+      "raw_text": "Industrial applications of robots, Medical, Household, Entertainment, Space, Underwater, Defense, Disaster management. Applications, Micro and Nanorobots, Future Applications."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

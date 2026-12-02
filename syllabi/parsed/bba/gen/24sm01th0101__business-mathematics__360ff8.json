@@ -1,0 +1,69 @@
+{
+  "course_slug": "business-mathematics",
+  "course_code": "24SM01TH0101",
+  "course_name": "Business Mathematics",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Accounting: Meaning, Objectives, Scope, and Importance,",
+      "hours": null,
+      "topics": [
+        "Accounting Concepts & Conventions, Types of Accounts and Golden Rules",
+        "Double entry system"
+      ],
+      "raw_text": "Accounting Concepts & Conventions, Types of Accounts and Golden Rules. Double entry system."
+    },
+    {
+      "unit_number": 2,
+      "title": "Journal, Ledger, Trial Balance: Recording Transactions in the Journal, Ledger Posting",
+      "hours": null,
+      "topics": [
+        "and Balancing, Preparation of Trial Balance"
+      ],
+      "raw_text": "and Balancing, Preparation of Trial Balance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Bank Reconciliation Statement: Meaning and Purpose of Bank Reconciliation, Causes",
+      "hours": null,
+      "topics": [
+        "of Differences between Cash Book and Pass Book",
+        "Preparation of Bank Reconciliation Statement"
+      ],
+      "raw_text": "of Differences between Cash Book and Pass Book, Preparation of Bank Reconciliation Statement."
+    },
+    {
+      "unit_number": 4,
+      "title": "Depreciation and Inventory: Depreciation: Meaning, Causes, and Need for",
+      "hours": null,
+      "topics": [
+        "Depreciation",
+        "Methods: Straight Line Method (SLM",
+        "Written Down Value Method (WDV",
+        "Inventory: Inventory Valuation Methods: FIFO",
+        "LIFO",
+        "Numerical Problems on Depreciation and Inventory"
+      ],
+      "raw_text": "Depreciation, Methods: Straight Line Method (SLM), Written Down Value Method (WDV), Inventory: Inventory Valuation Methods: FIFO, LIFO, Numerical Problems on Depreciation and Inventory."
+    },
+    {
+      "unit_number": 5,
+      "title": "Final Accounts of Sole Proprietorship: Trading Account, Profit & Loss Account,",
+      "hours": null,
+      "topics": [
+        "Balance Sheet (T Format",
+        "Balance Sheet and Income Statement as per Companies Act",
+        "2013 Schedule III of the Act (Vertical Format",
+        "Adjustments: Closing Stock",
+        "Depreciation",
+        "Outstanding & Prepaid Items (Unit I: Theory, Unit II, III, IV, V: Numerical Problems"
+      ],
+      "raw_text": "Balance Sheet (T Format), Balance Sheet and Income Statement as per Companies Act, 2013 Schedule III of the Act (Vertical Format), Adjustments: Closing Stock, Depreciation, Outstanding & Prepaid Items (Unit I: Theory, Unit II, III, IV, V: Numerical Problems)"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,88 @@
+{
+  "course_slug": "commercial-banking-in-india",
+  "course_code": "25SM50TH1377-6",
+  "course_name": "Commercial Banking in India",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Meaning and Definition of Banking",
+      "hours": null,
+      "topics": [
+        "Evolution and History of Banking in India",
+        "The Role of Banks in the Financial System",
+        "Financial Intermediation by the Banks",
+        "The Indian Banking Structure-Types of Banks in India",
+        "Concepts of Banking-Unit Banking, Branch Banking, Narrow Banking, Universal Banking",
+        "Channels of Banking- Branch Banking-Online Banking",
+        "Mobile Banking",
+        "Digital Wallets",
+        "Neo-banks",
+        "Green banking",
+        "Emerging Technologies in Banking \u2013 AI, Blockchain, IoT in Banking, Embedded Finance"
+      ],
+      "raw_text": "Evolution and History of Banking in India; The Role of Banks in the Financial System; Financial Intermediation by the Banks; The Indian Banking Structure-Types of Banks in India; Concepts of Banking-Unit Banking, Branch Banking, Narrow Banking, Universal Banking; Channels of Banking- Branch Banking-Online Banking, Mobile Banking, Digital Wallets, Neo-banks, Green banking. Emerging Technologies in Banking \u2013 AI, Blockchain, IoT in Banking, Embedded Finance"
+    },
+    {
+      "unit_number": 2,
+      "title": "The Regulatory Structure of Banking",
+      "hours": null,
+      "topics": [
+        "The Banking Regulation Act 1949 and amendments",
+        "The Central Bank- Functions of a central Bank",
+        "The Reserve Bank of India Functions and powers of RBI",
+        "RBI-the Monetary Policy and Reserve Ratio Requirements",
+        "RBI Guidelines for Digital Banking and FinTech"
+      ],
+      "raw_text": "The Banking Regulation Act 1949 and amendments, The Central Bank- Functions of a central Bank; The Reserve Bank of India Functions and powers of RBI; RBI-the Monetary Policy and Reserve Ratio Requirements. RBI Guidelines for Digital Banking and FinTech."
+    },
+    {
+      "unit_number": 3,
+      "title": "Commercial Banks",
+      "hours": null,
+      "topics": [
+        "Scheduled",
+        "Non-Scheduled Banks",
+        "Functions of a Commercial Bank- Primary",
+        "Secondary and Agency functions",
+        "General Utility Services, Other Ancillary Services",
+        "Fund Transfer: RTGS, NEFT, IMPS",
+        "Products: Types and sub types",
+        "Term deposits \u2013calculation of interest and maturity value - Non-Residential Indian Deposits",
+        "Foreign Currency Deposits-KYC Norms",
+        "Central Bank Digital Currency (CBDC"
+      ],
+      "raw_text": "Scheduled, Non-Scheduled Banks, Functions of a Commercial Bank- Primary, Secondary and Agency functions; General Utility Services, Other Ancillary Services; Fund Transfer: RTGS, NEFT, IMPS; - Products: Types and sub types; Term deposits \u2013calculation of interest and maturity value - Non-Residential Indian Deposits, Foreign Currency Deposits-KYC Norms, Central Bank Digital Currency (CBDC)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Investment Policy of a Bank",
+      "hours": null,
+      "topics": [
+        "Credit Creation-Loan Products \u2013 Fund Based and Fee Based",
+        "Types of Fund Based credit \u2013Based on Nature (Business Loans and Retail Loan Products",
+        "Tenure",
+        "Purpose and Security",
+        "Non-Fund Based Credit-Letter of Credits, Guarantee Issued, Indemnities",
+        "RBI's Guidelines to Banks for advances and NPAs"
+      ],
+      "raw_text": "Credit Creation-Loan Products \u2013 Fund Based and Fee Based; Types of Fund Based credit \u2013Based on Nature (Business Loans and Retail Loan Products), Tenure, Purpose and Security; Non-Fund Based Credit-Letter of Credits, Guarantee Issued, Indemnities. RBI's Guidelines to Banks for advances and NPAs"
+    },
+    {
+      "unit_number": 5,
+      "title": "The Financial Statements of Banks",
+      "hours": null,
+      "topics": [
+        "Form A and Form B-The Structure of Balance Sheet and Income Statement",
+        "Schedules to the Financial Statements",
+        "Off Balance Sheet items",
+        "Analysis of Bank's Financial Statements: Ratios (CAMEL & EAGLE"
+      ],
+      "raw_text": "Form A and Form B-The Structure of Balance Sheet and Income Statement; Schedules to the Financial Statements; Off Balance Sheet items; Analysis of Bank's Financial Statements: Ratios (CAMEL & EAGLE)"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

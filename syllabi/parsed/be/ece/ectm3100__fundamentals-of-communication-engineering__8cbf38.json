@@ -1,0 +1,62 @@
+{
+  "course_slug": "fundamentals-of-communication-engineering",
+  "course_code": "ECTM3100",
+  "course_name": "Fundamentals of Communication Engineering",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Communication System, Classification of electronic communication system, Need of",
+      "hours": null,
+      "topics": [
+        "modulation",
+        "Principles of Amplitude Modulation Systems- DSB",
+        "SSB",
+        "Angle Modulation",
+        "Representation of FM and PM signals"
+      ],
+      "raw_text": "modulation, Principles of Amplitude Modulation Systems- DSB, SSB, Angle Modulation, Representation of FM and PM signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Noise, Types of Noise, Noise Calculation, Noise factor, Noise Temperature,",
+      "hours": null,
+      "topics": [
+        "Pre-Emphasis and De-Emphasis"
+      ],
+      "raw_text": "Pre-Emphasis and De-Emphasis"
+    },
+    {
+      "unit_number": 3,
+      "title": "Pulse modulation, Pulse code modulation (PCM), Differential pulse code modulation, Delta",
+      "hours": null,
+      "topics": [
+        "modulation and Adaptive Delta Modulation"
+      ],
+      "raw_text": "modulation and Adaptive Delta Modulation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Modulation schemes- Amplitude shift Keying, Phase Shift Keying, and Frequency",
+      "hours": null,
+      "topics": [
+        "Shift Keying"
+      ],
+      "raw_text": "Shift Keying."
+    },
+    {
+      "unit_number": 5,
+      "title": "Spread \u2013 Spectrum Communication: - Study of PN sequences, direct sequence methods,",
+      "hours": null,
+      "topics": [
+        "Frequency hop methods, slow and fast frequency hop",
+        "Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments"
+      ],
+      "raw_text": "Frequency hop methods, slow and fast frequency hop. Code Division Multiple Access (CDMA), GSM, LTE, Recent Trends/Developments"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

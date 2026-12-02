@@ -1,0 +1,68 @@
+{
+  "course_slug": "digital-signal-processing",
+  "course_code": "ECT5002",
+  "course_name": "Digital Signal Processing",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Discrete Fourier Transform (DFT), Properties of DFT, Inverse Discrete Fourier Transform",
+      "hours": null,
+      "topics": [
+        "(IDFT), Circular Convolution using DFT/IDFT, Use of DFT in linear filtering",
+        "Fast Fourier Transform (FFT) Algorithms"
+      ],
+      "raw_text": "(IDFT), Circular Convolution using DFT/IDFT, Use of DFT in linear filtering. Fast Fourier Transform (FFT) Algorithms."
+    },
+    {
+      "unit_number": 2,
+      "title": "Structures for realization of LTI discrete-time systems in z domain: IIR systems: Direct",
+      "hours": null,
+      "topics": [
+        "Form-I, Direct Form-II, Cascade form and parallel form",
+        "FIR systems: Direct form, cascade form and linear phase realization"
+      ],
+      "raw_text": "Form-I, Direct Form-II, Cascade form and parallel form. FIR systems: Direct form, cascade form and linear phase realization."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design of discrete time IIR filters from continuous time filters, IIR filter design by the",
+      "hours": null,
+      "topics": [
+        "Bilinear Transformation, Butterworth filters, Chebyshev filters",
+        "Design of FIR filters by windowing method \u2013 Bartlet",
+        "Blackman",
+        "Hanning",
+        "Hamming and Kaiser"
+      ],
+      "raw_text": "Bilinear Transformation, Butterworth filters, Chebyshev filters. Design of FIR filters by windowing method \u2013 Bartlet, Blackman, Hanning, Hamming and Kaiser."
+    },
+    {
+      "unit_number": 4,
+      "title": "Multirate signal processing, Sampling Rate Conversion, Decimation, Interpolation,",
+      "hours": null,
+      "topics": [
+        "Multistage Decimators and Interpolators design",
+        "Applications of multirate signal processing such as subband coding",
+        "digital filter banks",
+        "QMF filter banks",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 111"
+      ],
+      "raw_text": "Multistage Decimators and Interpolators design, Applications of multirate signal processing such as subband coding, digital filter banks, QMF filter banks. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 111"
+    },
+    {
+      "unit_number": 5,
+      "title": "DSP processor memory Architecture, Some examples of DSP Processors, Overview of",
+      "hours": null,
+      "topics": [
+        "TMS320 Family DSP processors"
+      ],
+      "raw_text": "TMS320 Family DSP processors."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,94 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET452-7",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Definition and scope of remote sensing : electromagnetic energy and its wavelengths. Remote sensing",
+      "hours": null,
+      "topics": [
+        "systems",
+        "sensors and scanners",
+        "resolution of sensors",
+        "multi-spectral",
+        "thermal and radar scanners",
+        "radiometers spectral response curve and spectral signatures"
+      ],
+      "raw_text": "systems, sensors and scanners, resolution of sensors, multi-spectral, thermal and radar scanners, radiometers spectral response curve and spectral signatures ."
+    },
+    {
+      "unit_number": 2,
+      "title": "Elements of sensing system : Terrestrial, airborne and space borne platforms, Sun-synchronous and geo",
+      "hours": null,
+      "topics": [
+        "stationary satellites, advantages and disadvantages",
+        "Various earth Resources satellites, Indian remote sensing program",
+        "Remote sensing data products and their types: analogues and digital data formats",
+        "Thermal and radar imageries"
+      ],
+      "raw_text": "stationary satellites, advantages and disadvantages. Various earth Resources satellites, Indian remote sensing program. Remote sensing data products and their types: analogues and digital data formats, Thermal and radar imageries."
+    },
+    {
+      "unit_number": 3,
+      "title": "Interpretation techniques : Elements of aerial photo interpretation and methods, interpretation keys,",
+      "hours": null,
+      "topics": [
+        "stereoscope",
+        "Relief displacement",
+        "image parallax and vertical -exaggeration",
+        "Determination and calculation of elevation from RS data"
+      ],
+      "raw_text": "stereoscope. Relief displacement, image parallax and vertical -exaggeration, Determination and calculation of elevation from RS data."
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital image processing : Image rectification and restoration, image enhancement, contrast",
+      "hours": null,
+      "topics": [
+        "manipulations",
+        "spatial feature manipulation",
+        "multi-image manipulation",
+        "image classification",
+        "supervised and unsupervised classification",
+        "accuracy assessments and data merging. 159 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering"
+      ],
+      "raw_text": "manipulations, spatial feature manipulation, multi-image manipulation, image classification, supervised and unsupervised classification, accuracy assessments and data merging. 159 Programme Scheme & Syllabi B. Tech. (Civil Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Geographical Information System: Raster and vector data, concepts and basic characteristics of",
+      "hours": null,
+      "topics": [
+        "vectorization, topology generation, attribute data attachment, editing and analysis",
+        "Global Positioning System: Introduction to Global Positioning System (GPS) - Fundamental concepts",
+        "GPS system elements and signals",
+        "Classification of GPS receivers"
+      ],
+      "raw_text": "vectorization, topology generation, attribute data attachment, editing and analysis. Global Positioning System: Introduction to Global Positioning System (GPS) - Fundamental concepts, GPS system elements and signals, Classification of GPS receivers."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications : Integrated approach of RS and GIS application: Application in Geological",
+      "hours": null,
+      "topics": [
+        "Investigations",
+        "water resources management",
+        "environmental studies",
+        "EIA based studies",
+        "Land use planning",
+        "soil studies and transportation planning",
+        "Application in civil engineering projects damns and bridges",
+        "site investigations",
+        "landslide studies"
+      ],
+      "raw_text": "Investigations, water resources management, environmental studies, EIA based studies, Land use planning, soil studies and transportation planning. Application in civil engineering projects damns and bridges, site investigations, landslide studies."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

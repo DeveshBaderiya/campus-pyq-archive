@@ -1,0 +1,62 @@
+{
+  "course_slug": "viii-semester-department",
+  "course_code": "CET457-2",
+  "course_name": "VIII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Irrigation Development in India : National water policy, State water policy, Planning of irrigation Projects,",
+      "hours": null,
+      "topics": [
+        "classification of projects",
+        "LIS and necessity of moving towards Piped irrigation networks"
+      ],
+      "raw_text": "classification of projects, LIS and necessity of moving towards Piped irrigation networks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Irrigation practices : Water Application Methods, Irrigation scheduling, Rotational water Distribution",
+      "hours": null,
+      "topics": [
+        "Crop water Requirement: Cropping Patterns",
+        "methods and determination Evaporation and Evapo transpiration",
+        "Determination of Net Irrigation Requirement at the field level and at the head works level",
+        "Water Requirements of Crops, Micro Irrigation systems and its importance"
+      ],
+      "raw_text": "Crop water Requirement: Cropping Patterns, methods and determination Evaporation and Evapo transpiration, Determination of Net Irrigation Requirement at the field level and at the head works level. Water Requirements of Crops, Micro Irrigation systems and its importance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydraulic principles, Field layout, Components of Irrigation Networks, dimensioning and Design of",
+      "hours": null,
+      "topics": [
+        "Irrigation Networks and its optimization (assignment on design of lift irrigation scheme, Water Network"
+      ],
+      "raw_text": "Irrigation Networks and its optimization (assignment on design of lift irrigation scheme, Water Network)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Participatory Irrigation Management, Water users' associations (WUAs), WUA Act and provisions",
+      "hours": null,
+      "topics": [
+        "(Assignment: Case study of WUAs"
+      ],
+      "raw_text": "(Assignment: Case study of WUAs)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Diagnostic / Performance analysis of piped Irrigation System, Performance Evaluation criteria and",
+      "hours": null,
+      "topics": [
+        "benchmarking of Irrigation project. 174 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "benchmarking of Irrigation project. 174 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

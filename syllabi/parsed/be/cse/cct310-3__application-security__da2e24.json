@@ -1,0 +1,97 @@
+{
+  "course_slug": "application-security",
+  "course_code": "CCT310-3",
+  "course_name": "Application Security",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Application Security",
+      "hours": null,
+      "topics": [
+        "The History of Software Security",
+        "Introduction to Types of Modern-day Applications",
+        "Application Architectures-Web Apps",
+        "Android Apps",
+        "iOS Apps",
+        "Thick-Client Apps",
+        "Application Testing Methodologies",
+        "Application Security Testing Lab Setup"
+      ],
+      "raw_text": "The History of Software Security, Introduction to Types of Modern-day Applications, Application Architectures-Web Apps, Android Apps, iOS Apps, Thick-Client Apps, Application Testing Methodologies, Application Security Testing Lab Setup"
+    },
+    {
+      "unit_number": 2,
+      "title": "Web Application Security - I",
+      "hours": null,
+      "topics": [
+        "Web App Reconnaissance",
+        "API Analysis",
+        "Third-Party Dependencies",
+        "Architecture Weak Points",
+        "OWASP Top 10 & SANS 25",
+        "Hacking Web Applications"
+      ],
+      "raw_text": "Web App Reconnaissance, API Analysis, Third-Party Dependencies, Architecture Weak Points, OWASP Top 10 & SANS 25, Hacking Web Applications"
+    },
+    {
+      "unit_number": 3,
+      "title": "Web Application Security \u2013 II",
+      "hours": null,
+      "topics": [
+        "Securing Modern Web Applications",
+        "Secure Application Architecture",
+        "reviewing code for Security",
+        "Vulnerability Management",
+        "Defending Against Attacks",
+        "Securing Third-Party Dependencies"
+      ],
+      "raw_text": "Securing Modern Web Applications, Secure Application Architecture, reviewing code for Security, Vulnerability Management, Defending Against Attacks, Securing Third-Party Dependencies"
+    },
+    {
+      "unit_number": 4,
+      "title": "Android Application Security - I",
+      "hours": null,
+      "topics": [
+        "Current State of Android Application Security",
+        "Android App Permissions",
+        "Basic Android Testing",
+        "OWASP Mobile Top 10",
+        "Hacking Android Applications"
+      ],
+      "raw_text": "Current State of Android Application Security, Android App Permissions, Basic Android Testing, OWASP Mobile Top 10, Hacking Android Applications"
+    },
+    {
+      "unit_number": 5,
+      "title": "Android Application Security \u2013 II",
+      "hours": null,
+      "topics": [
+        "Application Security Essentials",
+        "Permissions & Policy File",
+        "Crypto APIs",
+        "Securing Application Data",
+        "Securing Server Interactions",
+        "Future of Android App Security"
+      ],
+      "raw_text": "Application Security Essentials, Permissions & Policy File, Crypto APIs, Securing Application Data, Securing Server Interactions, Future of Android App Security"
+    },
+    {
+      "unit_number": 6,
+      "title": "iOS Application Security",
+      "hours": null,
+      "topics": [
+        "iOS Security Model",
+        "Debugging with LLDB",
+        "Networking & Interprocess Communication",
+        "Data Leakage & Injection Attacks",
+        "Encryption and Authentication",
+        "Mobile Privacy concerns"
+      ],
+      "raw_text": "iOS Security Model, Debugging with LLDB, Networking & Interprocess Communication, Data Leakage & Injection Attacks, Encryption and Authentication, Mobile Privacy concerns."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

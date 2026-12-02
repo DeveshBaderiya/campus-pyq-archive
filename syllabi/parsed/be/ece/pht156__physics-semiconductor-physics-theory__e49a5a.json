@@ -1,0 +1,125 @@
+{
+  "course_slug": "physics-semiconductor-physics-theory",
+  "course_code": "PHT156",
+  "course_name": "PHYSICS : Semiconductor Physics (Theory)",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Quantum Mechanics Introduction",
+      "hours": null,
+      "topics": [
+        "Wave-particle duality",
+        "Heisenberg uncertainty relations",
+        "the quantum state wave function and its probability interpretation",
+        "Schrodinger's equation",
+        "Energies and wave functions of a single electron in one-dimensional infinite potentials: formulae",
+        "function graphs",
+        "number of bound states",
+        "tunneling",
+        "One electron atom",
+        "periodic table",
+        "Quantum confinement effects in nanosystems"
+      ],
+      "raw_text": "Wave-particle duality, Heisenberg uncertainty relations, the quantum state wave function and its probability interpretation, Schrodinger's equation, Energies and wave functions of a single electron in one-dimensional infinite potentials: formulae, function graphs, number of bound states, tunneling, One electron atom, periodic table, Quantum confinement effects in nanosystems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronic Materials",
+      "hours": null,
+      "topics": [
+        "Free electron theory",
+        "Extension of idea of energy level splitting in molecules to bonding in solids",
+        "Energy bands in solids",
+        "Kronig-Penny model (to better demonstrate origin of band gaps",
+        "Band gap based classification of electronic materials: metals",
+        "semiconductors",
+        "and insulators",
+        "E-k diagram",
+        "Direct and indirect bandgaps",
+        "Valence and conduction bands",
+        "Density of states",
+        "Fermi-Dirac statistics: Occupation probability of states",
+        "Fermi level",
+        "Effective mass"
+      ],
+      "raw_text": "Free electron theory, Extension of idea of energy level splitting in molecules to bonding in solids, Energy bands in solids, Kronig-Penny model (to better demonstrate origin of band gaps), Band gap based classification of electronic materials: metals, semiconductors, and insulators, E-k diagram, Direct and indirect bandgaps, Valence and conduction bands, Density of states, Fermi-Dirac statistics: Occupation probability of states, Fermi level, Effective mass."
+    },
+    {
+      "unit_number": 3,
+      "title": "Intrinsic and Extrinsic Semiconductors",
+      "hours": null,
+      "topics": [
+        "Intrinsic and extrinsic semiconductors",
+        "Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics",
+        "Carrier transport: diffusion and drift"
+      ],
+      "raw_text": "Intrinsic and extrinsic semiconductors, Dependence of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics), Carrier transport: diffusion and drift."
+    },
+    {
+      "unit_number": 4,
+      "title": "Non-Equilibrium Semiconductors",
+      "hours": null,
+      "topics": [
+        "Carrier generation and recombination",
+        "Continuity equation",
+        "Ambipolar transport equation",
+        "Quasi- Fermi Energy levels",
+        "Excess Carrier Lifetime",
+        "Qualitative introduction to recombination mechanisms",
+        "Shorkley- Read-Hall Recombination",
+        "Surface Recombination"
+      ],
+      "raw_text": "Carrier generation and recombination, Continuity equation, Ambipolar transport equation, Quasi- Fermi Energy levels, Excess Carrier Lifetime, Qualitative introduction to recombination mechanisms, Shorkley- Read-Hall Recombination, Surface Recombination"
+    },
+    {
+      "unit_number": 5,
+      "title": "Junction Physics",
+      "hours": null,
+      "topics": [
+        "p-n junction",
+        "Zero applied bias",
+        "forward bias",
+        "reverse bias",
+        "Metal-semiconductor junction",
+        "Shottky barrier",
+        "Ideal junction properties",
+        "Ohmic contacts",
+        "ideal non-rectifying barrier",
+        "tunneling barrier",
+        "Heterojunctions",
+        "Nanostructures",
+        "Energy band diagram",
+        "two dimensional electron gas"
+      ],
+      "raw_text": "p-n junction, Zero applied bias, forward bias, reverse bias, Metal-semiconductor junction, Shottky barrier, Ideal junction properties, Ohmic contacts, ideal non-rectifying barrier, tunneling barrier, Heterojunctions, Nanostructures, Energy band diagram, two dimensional electron gas"
+    },
+    {
+      "unit_number": 6,
+      "title": "Light - Semiconductors Interaction",
+      "hours": null,
+      "topics": [
+        "Optical absorption in semiconductors",
+        "Light emitting diodes",
+        "Principles",
+        "Device Structures",
+        "Materials",
+        "High Intensity LEDs",
+        "Characteristics",
+        "LASERS",
+        "Stimulated emission and photon amplification",
+        "Einstein Coefficients",
+        "Laser oscillation conditions",
+        "Laser diode",
+        "Solar Energy Spectrum",
+        "photovoltaic device principles",
+        "Solar Cells"
+      ],
+      "raw_text": "Optical absorption in semiconductors, Light emitting diodes, Principles, Device Structures, Materials, High Intensity LEDs, Characteristics, LASERS, Stimulated emission and photon amplification, Einstein Coefficients, Laser oscillation conditions, Laser diode, Solar Energy Spectrum, photovoltaic device principles, Solar Cells"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

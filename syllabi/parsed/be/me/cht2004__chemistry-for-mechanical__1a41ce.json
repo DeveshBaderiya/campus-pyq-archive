@@ -1,0 +1,80 @@
+{
+  "course_slug": "chemistry-for-mechanical",
+  "course_code": "CHT2004",
+  "course_name": "Chemistry for Mechanical",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Water Technology",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "sources and impurities",
+        "Hardness of water",
+        "Alkalinity of Water",
+        "Process for Potable water",
+        "Membrane technology: Desalination of seawater by reverse osmosis using Polysulfone membrane",
+        "Softening of Water for Boiler Feed Water using Ion-Exchange Resins"
+      ],
+      "raw_text": "Introduction, sources and impurities, Hardness of water, Alkalinity of Water, Process for Potable water, Membrane technology: Desalination of seawater by reverse osmosis using Polysulfone membrane, Softening of Water for Boiler Feed Water using Ion-Exchange Resins."
+    },
+    {
+      "unit_number": 2,
+      "title": "Energy Storage",
+      "hours": null,
+      "topics": [
+        "Batteries: Classification of batteries",
+        "components",
+        "constructions and working of Li-ion battery (Li-CoO2",
+        "Fuel Cell: Introduction",
+        "construction and working of Hydrogen-Air and Methanol-Oxygen Fuel Cell",
+        "Green Fuel: Hydrogen production (Photocatalytic water splitting",
+        "storage and its applications",
+        "Solar Energy: Introduction",
+        "photovoltaic cells",
+        "construction and working of dye sensitized solar cell",
+        "Fuels: Knocking in IC engines, octane and cetane number, flash and fire point"
+      ],
+      "raw_text": "Batteries: Classification of batteries, components, constructions and working of Li-ion battery (Li-CoO2). Fuel Cell: Introduction, construction and working of Hydrogen-Air and Methanol-Oxygen Fuel Cell. Green Fuel: Hydrogen production (Photocatalytic water splitting), storage and its applications. Solar Energy: Introduction, photovoltaic cells, construction and working of dye sensitized solar cell. Fuels: Knocking in IC engines, octane and cetane number, flash and fire point."
+    },
+    {
+      "unit_number": 3,
+      "title": "Characterization of Materials using Analytical Techniques",
+      "hours": null,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "Electromagnetic spectrum Spectroscopic methods: UV-visible spectroscopy- Beer\u2019s law",
+        "Double Beam spectrophotometer",
+        "Instrumentation",
+        "NMR Spectroscopy: Principle",
+        "Chemical Shift",
+        "Splitting of signals and applications of NMR",
+        "Electron microscopy: Scanning electron microscopy (SEM",
+        "Tunneling electron microscope",
+        "applications. 49 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 50 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, Electromagnetic spectrum Spectroscopic methods: UV-visible spectroscopy- Beer\u2019s law, Double Beam spectrophotometer, Instrumentation, NMR Spectroscopy: Principle, Chemical Shift, Splitting of signals and applications of NMR. Electron microscopy: Scanning electron microscopy (SEM), Tunneling electron microscope, Instrumentation, applications. 49 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering) 50 Programme Scheme & Syllabi B.Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Engineering Materials and Corrosion Science",
+      "hours": null,
+      "topics": [
+        "Nanomaterials: Introduction",
+        "Size-dependent properties (Surface area to volume ratio, optical and catalytic properties",
+        "classification of nanomaterials",
+        "Synthesis of nanomaterials",
+        "Top Down and Bottom-up approach",
+        "application of nanomaterial in energy and hydrogen storage",
+        "Polymers: Classification, properties and various important polymers for solar panels, etc",
+        "Corrosion of Steel: Introduction, Types of Corrosion, Prevention of Corrosion"
+      ],
+      "raw_text": "Nanomaterials: Introduction, Size-dependent properties (Surface area to volume ratio, optical and catalytic properties), classification of nanomaterials, Synthesis of nanomaterials, Top Down and Bottom-up approach, application of nanomaterial in energy and hydrogen storage. Polymers: Classification, properties and various important polymers for solar panels, etc. Corrosion of Steel: Introduction, Types of Corrosion, Prevention of Corrosion."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,68 @@
+{
+  "course_slug": "ccp3005",
+  "course_code": "CCP3005",
+  "course_name": "CCP3005",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Design Thinking and Ideation, Understanding the design thinking process,",
+      "hours": null,
+      "topics": [
+        "Empathy and user-centered design",
+        "Ideation techniques: brainstorming",
+        "mind mapping",
+        "etc",
+        "Identifying market needs and opportunities"
+      ],
+      "raw_text": "Empathy and user-centered design, Ideation techniques: brainstorming, mind mapping, etc., Identifying market needs and opportunities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Prototyping Fundamentals, Introduction to rapid prototyping tools and techniques, Hands-on",
+      "hours": null,
+      "topics": [
+        "exercises in prototyping using low-fidelity materials",
+        "Iterative design process: testing and refining prototypes"
+      ],
+      "raw_text": "exercises in prototyping using low-fidelity materials, Iterative design process: testing and refining prototypes"
+    },
+    {
+      "unit_number": 3,
+      "title": "Entrepreneurship Essentials, Introduction to entrepreneurship and lean startup methodology,",
+      "hours": null,
+      "topics": [
+        "developing a value proposition and business model canvas",
+        "Identifying target customers and validating market demand"
+      ],
+      "raw_text": "developing a value proposition and business model canvas, Identifying target customers and validating market demand"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Development and Pitching, crafting persuasive pitches and presentations, Financial",
+      "hours": null,
+      "topics": [
+        "modeling and revenue projections",
+        "Pitching prototypes and business concepts to a panel of experts"
+      ],
+      "raw_text": "modeling and revenue projections, Pitching prototypes and business concepts to a panel of experts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Implementation and Showcase, implementing prototypes and gathering user feedback,",
+      "hours": null,
+      "topics": [
+        "Iterating based on feedback and improving prototypes",
+        "Final showcase event: presenting prototypes and business ventures to peers",
+        "faculty",
+        "and industry",
+        "professionals"
+      ],
+      "raw_text": "Iterating based on feedback and improving prototypes, Final showcase event: presenting prototypes and business ventures to peers, faculty, and industry, professionals."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,74 @@
+{
+  "course_slug": "course-objective-to-enable-learners-to-develop-analyze-and-visualize-data-driven-insights",
+  "course_code": "25SM50TH1379-9",
+  "course_name": "Course Objective: To enable learners to develop, analyze, and visualize data-driven insights",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Python: python variables and data types, Operator understanding and its",
+      "hours": null,
+      "topics": [
+        "usage, detail study of python blocks",
+        "Different types of Functions used python",
+        "Hands on with conditional blocks using if",
+        "else and elif",
+        "Hands on examples and study of looping with range",
+        "list and dictionaries"
+      ],
+      "raw_text": "usage, detail study of python blocks. Different types of Functions used python. Hands on with conditional blocks using if, else and elif, Hands on examples and study of looping with range, list and dictionaries."
+    },
+    {
+      "unit_number": 2,
+      "title": "Python programming: basics, along with libraries like NumPy, Pandas, and",
+      "hours": null,
+      "topics": [
+        "Matplotlib for data manipulation and visualization",
+        "Key concepts such as data handling",
+        "data cleaning",
+        "and preparation and visualizing business data"
+      ],
+      "raw_text": "Matplotlib for data manipulation and visualization. Key concepts such as data handling, data cleaning, and preparation and visualizing business data."
+    },
+    {
+      "unit_number": 3,
+      "title": "Statistical functions used in python for data driven decision making: Descriptive",
+      "hours": null,
+      "topics": [
+        "Statistics",
+        "Inferential Statistics",
+        "Probability Distributions",
+        "Regression & Predictive Modeling",
+        "Hypothesis Testing",
+        "Data Visualization (for statistical interpretation"
+      ],
+      "raw_text": "Statistics, Inferential Statistics, Probability Distributions, Regression & Predictive Modeling, Hypothesis Testing, Data Visualization (for statistical interpretation)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Statistical visualization: Distribution Plots, Relationship Plots, Categorical Data",
+      "hours": null,
+      "topics": [
+        "Visualizations",
+        "Time Series Visualizations",
+        "Heatmaps & Correlation Matrices",
+        "Probability & Confidence Visualizations",
+        "Custom Statistical Plots"
+      ],
+      "raw_text": "Visualizations, Time Series Visualizations, Heatmaps & Correlation Matrices, Probability & Confidence Visualizations, Custom Statistical Plots"
+    },
+    {
+      "unit_number": 5,
+      "title": "Interactive dashboards in python: Dash (by Plotly), Streamlit, Voila + Jupyter",
+      "hours": null,
+      "topics": [
+        "Widgets, Panel (from HoloViz), Plotly (for Interactive Graphs"
+      ],
+      "raw_text": "Widgets, Panel (from HoloViz), Plotly (for Interactive Graphs)"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

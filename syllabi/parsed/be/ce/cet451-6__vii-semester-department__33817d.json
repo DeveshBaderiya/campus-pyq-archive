@@ -1,0 +1,90 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "CET451-6",
+  "course_name": "VII Semester Department",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Preparation of Tender Documents and its submission, Evaluation of Tender and Award of contract \u2013",
+      "hours": null,
+      "topics": [
+        "Letter of Award",
+        "Letter of Intent",
+        "Issues in tendering process: Pre - Registration",
+        "Pre \u2013 Qualification",
+        "Nominated Tendering",
+        "Rejection of Tenders",
+        "Repeat Orders",
+        "Revocation of Tenders and Unbalanced Bidding"
+      ],
+      "raw_text": "Letter of Award, Letter of Intent, Issues in tendering process: Pre - Registration, Pre \u2013 Qualification, Nominated Tendering, Rejection of Tenders, Repeat Orders, Revocation of Tenders and Unbalanced Bidding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bids & Proposals; Bid Evaluation; General Principles of Contracts Management: Indian Contract Act, Valid",
+      "hours": null,
+      "topics": [
+        "& Voidable Contracts",
+        "Prime and sub-contracts",
+        "Joint Ventures & Consortium, Build-Own- Operate & variations",
+        "Public- Private Partnerships",
+        "International Commercial Terms, Breach of contract"
+      ],
+      "raw_text": "& Voidable Contracts; Prime and sub-contracts; Joint Ventures & Consortium, Build-Own- Operate & variations; Public- Private Partnerships; International Commercial Terms, Breach of contract."
+    },
+    {
+      "unit_number": 3,
+      "title": "Essentials for a legally valid contract, Documents for an Engineering Contract; Types of contracts",
+      "hours": null,
+      "topics": [
+        "relative merits",
+        "general and special conditions",
+        "termination of contracts",
+        "extra work and Changes",
+        "R.A",
+        "Bill & Final Bill, Payment of advance, insurance, claims, price variation, etc"
+      ],
+      "raw_text": "relative merits, general and special conditions, termination of contracts, extra work and Changes, R.A. Bill & Final Bill, Payment of advance, insurance, claims, price variation, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "General, Methods for dispute resolution\u2212Negotiations, Mediation, Conciliation, Dispute Resolution",
+      "hours": null,
+      "topics": [
+        "Boards (DRB",
+        "Arbitration : \u2013 appointment",
+        "challenge",
+        "jurisdiction",
+        "powers",
+        "grounds of challenge",
+        "procedure and court assistance",
+        "Award including Form and content",
+        "Grounds for setting aside an award",
+        "Enforcement",
+        "Appeal and Revision"
+      ],
+      "raw_text": "Boards (DRB), Arbitration : \u2013 appointment, challenge, jurisdiction, powers, grounds of challenge, procedure and court assistance; Award including Form and content, Grounds for setting aside an award, Enforcement, Appeal and Revision."
+    },
+    {
+      "unit_number": 5,
+      "title": "Variations & Changes in Contracts; Differing site conditions; Cost escalation; Delays, Suspensions &",
+      "hours": null,
+      "topics": [
+        "Terminations",
+        "Time extensions & Force Majeure",
+        "Delay Analysis",
+        "Damage Assessment, and Claims for Damages",
+        "Liquidated damages & Penalties",
+        "Insurance & Taxation",
+        "Introduction to FIDIC. 138 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Terminations; Time extensions & Force Majeure; Delay Analysis; Damage Assessment, and Claims for Damages. Liquidated damages & Penalties; Insurance & Taxation; Introduction to FIDIC. 138 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

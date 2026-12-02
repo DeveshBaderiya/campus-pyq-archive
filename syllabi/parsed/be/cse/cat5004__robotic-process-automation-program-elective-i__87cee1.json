@@ -1,0 +1,89 @@
+{
+  "course_slug": "robotic-process-automation-program-elective-i",
+  "course_code": "CAT5004",
+  "course_name": "Robotic Process Automation(Program Elective-I)",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robotic Process Automation (RPA): Overview of RPA: Definition, Scope,",
+      "hours": null,
+      "topics": [
+        "and Benefits",
+        "Automation Techniques: What and How to Automate?",
+        "Components and Platforms of RPA",
+        "Introduction to UiPath: Installation and Setup",
+        "Recording and Playback: Task Recorder",
+        "Automating Gmail Trash & Recycle Bin"
+      ],
+      "raw_text": "and Benefits, Automation Techniques: What and How to Automate?, Components and Platforms of RPA, Introduction to UiPath: Installation and Setup, Recording and Playback: Task Recorder, Automating Gmail Trash & Recycle Bin"
+    },
+    {
+      "unit_number": 2,
+      "title": "Workflow and Data Manipulation: Workflow Design: Sequences, Flowcharts, and Control",
+      "hours": null,
+      "topics": [
+        "Flow",
+        "Looping and Decision-Making Mechanisms",
+        "Data Manipulation: Variables",
+        "Scope",
+        "Collections",
+        "Arguments",
+        "Working with Data Tables",
+        "Clipboard Management",
+        "and File Operations",
+        "CSV/Excel Integration: Data Table Conversion"
+      ],
+      "raw_text": "Flow, Looping and Decision-Making Mechanisms, Data Manipulation: Variables, Scope, Collections, Arguments, Working with Data Tables, Clipboard Management, and File Operations, CSV/Excel Integration: Data Table Conversion"
+    },
+    {
+      "unit_number": 3,
+      "title": "UI Interaction and Plugins: Identifying and Interacting with UI Controls, Techniques for",
+      "hours": null,
+      "topics": [
+        "Waiting and Acting on Controls",
+        "Screen Scraping and Optical Character Recognition (OCR",
+        "Integrating Plugins: SAP",
+        "Java",
+        "Citrix",
+        "Mail",
+        "PDF",
+        "Web",
+        "Excel",
+        "Word",
+        "Credential Management and Security Considerations"
+      ],
+      "raw_text": "Waiting and Acting on Controls, Screen Scraping and Optical Character Recognition (OCR), Integrating Plugins: SAP, Java, Citrix, Mail, PDF, Web, Excel, Word, Credential Management and Security Considerations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bot Development and Exception Handling: Assistant Bots and Event Monitoring,",
+      "hours": null,
+      "topics": [
+        "Exception Handling: Common Errors and Debugging Techniques",
+        "Logging and Crash Reporting",
+        "Debugging Strategies and Error Reporting"
+      ],
+      "raw_text": "Exception Handling: Common Errors and Debugging Techniques, Logging and Crash Reporting, Debugging Strategies and Error Reporting"
+    },
+    {
+      "unit_number": 5,
+      "title": "Deployment and Maintenance of RPA Bots: Project Organization and Workflow",
+      "hours": null,
+      "topics": [
+        "Reusability",
+        "Best Practices: Commenting",
+        "Config Files",
+        "State Machines",
+        "Publishing and Deploying Bots Using UiPath",
+        "Orchestration Server: Bot Management and Control",
+        "Monitoring and Maintaining Automated Processes"
+      ],
+      "raw_text": "Reusability, Best Practices: Commenting, Config Files, State Machines, Publishing and Deploying Bots Using UiPath, Orchestration Server: Bot Management and Control, Monitoring and Maintaining Automated Processes"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

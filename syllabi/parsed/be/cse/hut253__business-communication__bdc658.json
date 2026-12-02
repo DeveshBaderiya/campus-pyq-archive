@@ -1,0 +1,97 @@
+{
+  "course_slug": "business-communication",
+  "course_code": "HUT253",
+  "course_name": "Business Communication",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Business Communication",
+      "hours": null,
+      "topics": [
+        "Definition of communication and business communication",
+        "Objectives of Business Communication",
+        "Audience recognition",
+        "Barriers of Communication",
+        "Product Promotion",
+        "Usage of Social Media",
+        "Negotiation Skills",
+        "Persuasive Communication",
+        "PAC concept"
+      ],
+      "raw_text": "Definition of communication and business communication, Objectives of Business Communication, Audience recognition, Barriers of Communication, Product Promotion, Usage of Social Media, Negotiation Skills, Persuasive Communication, PAC concept."
+    },
+    {
+      "unit_number": 2,
+      "title": "Technical Writing",
+      "hours": null,
+      "topics": [
+        "Process of Technical Writing, Types of Technical Writing",
+        "Letters: Job application",
+        "Job Description and CV",
+        "enquiry",
+        "complaint",
+        "order",
+        "follow-up",
+        "cover/transmittal letters",
+        "and e-mails",
+        "Writing to Persuade: Proposals and Sales Letters",
+        "Other Forms of Technical Writing: Notices",
+        "Circulars",
+        "Memos",
+        "Organizational announcements",
+        "Minutes of Meeting"
+      ],
+      "raw_text": "Process of Technical Writing, Types of Technical Writing. Letters: Job application, Job Description and CV, enquiry, complaint, order, follow-up, cover/transmittal letters, and e-mails. Writing to Persuade: Proposals and Sales Letters. Other Forms of Technical Writing: Notices, Circulars, Memos, Organizational announcements, Minutes of Meeting."
+    },
+    {
+      "unit_number": 3,
+      "title": "Grammar for Writing",
+      "hours": null,
+      "topics": [
+        "Functional Grammar: Punctuations",
+        "Mechanics",
+        "Active/ Passive",
+        "Transformation of Sentences",
+        "Subject- Verb Agreement",
+        "Articles",
+        "Prepositions"
+      ],
+      "raw_text": "Functional Grammar: Punctuations, Mechanics, Active/ Passive, Transformation of Sentences, Subject- Verb Agreement, Articles, Prepositions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Reports",
+      "hours": null,
+      "topics": [
+        "Basic formats and types (Annual",
+        "Progress",
+        "Project (Project Charter, Project Timeline), Market Search, Sales, Feasibility/Recommendation",
+        "Case Study evaluation"
+      ],
+      "raw_text": "Basic formats and types (Annual, Progress, Project (Project Charter, Project Timeline), Market Search, Sales, Feasibility/Recommendation), Case Study evaluation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Preparation of Documents",
+      "hours": null,
+      "topics": [
+        "Visual Appeal: Document Design, Graphics, Tables, User Manuals, Brochures, Fliers"
+      ],
+      "raw_text": "Visual Appeal: Document Design, Graphics, Tables, User Manuals, Brochures, Fliers."
+    },
+    {
+      "unit_number": 6,
+      "title": "Effective Oral Communication",
+      "hours": null,
+      "topics": [
+        "Non-Verbal Communication, Public speaking, Presentation, Group Discussion"
+      ],
+      "raw_text": "Non-Verbal Communication, Public speaking, Presentation, Group Discussion."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

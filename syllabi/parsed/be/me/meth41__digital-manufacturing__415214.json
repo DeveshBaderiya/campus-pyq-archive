@@ -1,0 +1,94 @@
+{
+  "course_slug": "digital-manufacturing",
+  "course_code": "METH41",
+  "course_name": "Digital Manufacturing",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Digital manufacturing process",
+      "hours": null,
+      "topics": [
+        "Introduction to Digital Manufacturing Science",
+        "Operation mode and architecture",
+        "Operation reference model",
+        "System Architecture",
+        "Computation in Digital Manufacturing",
+        "case studies"
+      ],
+      "raw_text": "Introduction to Digital Manufacturing Science, Operation mode and architecture, Operation reference model, System Architecture, Computation in Digital Manufacturing, case studies."
+    },
+    {
+      "unit_number": 2,
+      "title": "CNC machines and Programming",
+      "hours": null,
+      "topics": [
+        "Introduction to Numerical Control",
+        "Components of NC System",
+        "NC system Controls",
+        "Adaptive Control for NC System",
+        "N Words",
+        "NC programming",
+        "Examples,CNC",
+        "DNC combined DNC/CNC system",
+        "Computer Integrated manufacturing system",
+        "Machine Tools and relatedEquipment",
+        "Materials Handling and Storage system",
+        "computer system Tool Path Generation in CAM Software for different operations"
+      ],
+      "raw_text": "Introduction to Numerical Control, Components of NC System, NC system Controls, Adaptive Control for NC System, N Words, NC programming, Examples,CNC, DNC combined DNC/CNC system, Computer Integrated manufacturing system, Machine Tools and relatedEquipment, Materials Handling and Storage system, computer system Tool Path Generation in CAM Software for different operations"
+    },
+    {
+      "unit_number": 3,
+      "title": "CAD CAM Modelling and Machine Control",
+      "hours": null,
+      "topics": [
+        "Basics of Computer Graphics",
+        "Elementary Transformations in CAD",
+        "computer programming for graphics",
+        "Computer graphics Software and Database: Configuration",
+        "Graphics Packages",
+        "Constructing theGeometry",
+        "Design process and role of CAD",
+        "Types and applications of design models",
+        "Solid modelling -Parametric modelling"
+      ],
+      "raw_text": "Basics of Computer Graphics, Elementary Transformations in CAD, computer programming for graphics, Computer graphics Software and Database: Configuration, Graphics Packages, Constructing theGeometry, Design process and role of CAD, Types and applications of design models, Solid modelling -Parametric modelling,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Additive Manufacturing Process",
+      "hours": null,
+      "topics": [
+        "Introduction to different methods for manufacturing components by additive manufacturing",
+        "Overview of different RP Processes",
+        "STL filegeneration",
+        "file verification & repair",
+        "STL/AMF Slicing CURA",
+        "Pre-processing andpostprocessing techniques"
+      ],
+      "raw_text": "Introduction to different methods for manufacturing components by additive manufacturing, Overview of different RP Processes, STL filegeneration; file verification & repair, STL/AMF Slicing CURA, Pre-processing andpostprocessing techniques"
+    },
+    {
+      "unit_number": 5,
+      "title": "Microfabrication and Nanofabrication Methods",
+      "hours": null,
+      "topics": [
+        "Thin Film Deposition Methods",
+        "Introduction to Etching",
+        "PVD",
+        "CVD",
+        "Sputtering",
+        "Methods",
+        "System architecture",
+        "Operating Process parameters for System Control",
+        "Application Areas for Micro and Nano Manufacturing"
+      ],
+      "raw_text": "Thin Film Deposition Methods, Introduction to Etching, PVD, CVD, Sputtering, Methods, System architecture, Operating Process parameters for System Control, Application Areas for Micro and Nano Manufacturing ."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,80 @@
+{
+  "course_slug": "cat399",
+  "course_code": "CAT399",
+  "course_name": "CAT399",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Definitions and Analysis Techniques",
+      "hours": null,
+      "topics": [
+        "Elements",
+        "Variables",
+        "and Data categorization",
+        "Levels of Measurement",
+        "Data management and indexing"
+      ],
+      "raw_text": "Elements, Variables, and Data categorization, Levels of Measurement, Data management and indexing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Descriptive Statistics",
+      "hours": null,
+      "topics": [
+        "Measures of central tendency, Measures of location of dispersions"
+      ],
+      "raw_text": "Measures of central tendency, Measures of location of dispersions"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Analysis Techniques",
+      "hours": null,
+      "topics": [
+        "Statistical hypothesis generation and testing",
+        "Chi-Square test",
+        "t-Test",
+        "Analysis of variance,Correlation analysis,Maximum likelihood test"
+      ],
+      "raw_text": "Statistical hypothesis generation and testing, Chi-Square test, t-Test, Analysis of variance,Correlation analysis,Maximum likelihood test"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data analysis techniques",
+      "hours": null,
+      "topics": [
+        "Regression analysis,Classification techniques,Clustering,Association rules analysis"
+      ],
+      "raw_text": "Regression analysis,Classification techniques,Clustering,Association rules analysis"
+    },
+    {
+      "unit_number": 5,
+      "title": "Time Series Analysis",
+      "hours": null,
+      "topics": [
+        "Time Series Analysis : Box-Jenkins Methodology",
+        "ARIMA (Auto Regressive Integrated Moving Average) Model",
+        "Choice of a Model",
+        "Overview of ARMAX",
+        "Spectral Analysis and GARCH"
+      ],
+      "raw_text": "Time Series Analysis : Box-Jenkins Methodology, ARIMA (Auto Regressive Integrated Moving Average) Model, Choice of a Model, Overview of ARMAX, Spectral Analysis and GARCH."
+    },
+    {
+      "unit_number": 6,
+      "title": "Creating Stories with Data",
+      "hours": null,
+      "topics": [
+        "Why Planning?",
+        "Creating Interesting Stories with Data \u2013 Reader-driven Narratives",
+        "Author-driven Narratives",
+        "Perceptions and Presentation Methods"
+      ],
+      "raw_text": "Why Planning?, Creating Interesting Stories with Data \u2013 Reader-driven Narratives, Author-driven Narratives; Perceptions and Presentation Methods"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

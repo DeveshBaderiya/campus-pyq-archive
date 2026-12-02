@@ -1,0 +1,89 @@
+{
+  "course_slug": "object-oriented-programming",
+  "course_code": "ECT2003",
+  "course_name": "Object Oriented Programming",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation,",
+      "hours": null,
+      "topics": [
+        "Inheritance",
+        "polymorphism and late binding",
+        "Concept of a class",
+        "Access control of members of a class",
+        "instantiating a class",
+        "constructor and method overloading and overriding"
+      ],
+      "raw_text": "Inheritance, polymorphism and late binding, Concept of a class, Access control of members of a class, instantiating a class, constructor and method overloading and overriding."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final",
+      "hours": null,
+      "topics": [
+        "keyword in inheritance",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "creating packages",
+        "importing packages",
+        "static and non-static members",
+        "Lambda Expressions Introduction",
+        "Block",
+        "Passing Lambda expression as Argument"
+      ],
+      "raw_text": "keyword in inheritance, run time polymorphism, abstract classes and methods, Interface, implementation of interface, creating packages, importing packages, static and non-static members, Lambda Expressions Introduction, Block, Passing Lambda expression as Argument."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple",
+      "hours": null,
+      "topics": [
+        "exceptions",
+        "using finally",
+        "throw and throws clause",
+        "user defined exceptions",
+        "file handling in Java",
+        "Serialization",
+        "Generics",
+        "generic class with two type parameter",
+        "bounded generics",
+        "Collection classes: Arraylist, Linked List, Hashset, Treeset",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 60"
+      ],
+      "raw_text": "exceptions, using finally, throw and throws clause, user defined exceptions, file handling in Java, Serialization, Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist, Linked List, Hashset, Treeset. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 60"
+    },
+    {
+      "unit_number": 4,
+      "title": "Multithreading: Java Thread models, creating thread using runnable interface and",
+      "hours": null,
+      "topics": [
+        "extending Thread",
+        "thread priorities",
+        "Thread Synchronization",
+        "Inter Thread communications"
+      ],
+      "raw_text": "extending Thread, thread priorities, Thread Synchronization, Inter Thread communications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Design Patterns, Need of Design Pattern, Classification of Design",
+      "hours": null,
+      "topics": [
+        "Patterns",
+        "and Role of Design Pattern in Software design",
+        "Creational Patterns",
+        "Structural Design Patterns and Behavioral Patterns"
+      ],
+      "raw_text": "Patterns, and Role of Design Pattern in Software design, Creational Patterns, Structural Design Patterns and Behavioral Patterns."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,75 @@
+{
+  "course_slug": "foundational-literature-of-indian-civilization",
+  "course_code": "24HS02TH0203",
+  "course_name": "Foundational Literature of Indian Civilization",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System",
+      "hours": null,
+      "topics": [
+        "Importance of ancient knowledge",
+        "defining IKS",
+        "IKS classification framework",
+        "Historicity of IKS",
+        "Some unique aspects of IKS"
+      ],
+      "raw_text": "Importance of ancient knowledge, defining IKS, IKS classification framework, Historicity of IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic corpus",
+      "hours": null,
+      "topics": [
+        "Introduction of Vedas",
+        "four Vedas",
+        "divisions of four Vedas",
+        "six Vedangas",
+        "Distinct features of Vedic life"
+      ],
+      "raw_text": "Introduction of Vedas, four Vedas, divisions of four Vedas, six Vedangas, Distinct features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical systems",
+      "hours": null,
+      "topics": [
+        "Development and unique features",
+        "Vedic schools of philosophy",
+        "Samkhya and Yoga School of philosophy",
+        "Nayay and Vaisesika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "Development and unique features, Vedic schools of philosophy, Samkhya and Yoga School of philosophy, Nayay and Vaisesika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Indian wisdom through ages",
+      "hours": null,
+      "topics": [
+        "Panchtantras",
+        "Purans: contents and issues of interests",
+        "Itihasa: uniqueness of the two epics (Ramayan and Mahabharata",
+        "Key issues and messages from Ramayana",
+        "Mahabharata \u2013 a source of worldly wisdom",
+        "Indian ancient Sanskrit literature: Kalidas",
+        "Vishakadutta",
+        "Bhavbhuti",
+        "Shudraka* *any one text as decided by the course teacher Reference material 1 B",
+        "Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R",
+        "N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2 S.C",
+        "Chatterjee and D.M",
+        "Datta, An introduction to Indian Philosophy, University of Calcutta, 1984 Semester II"
+      ],
+      "raw_text": "Panchtantras, Purans: contents and issues of interests, Itihasa: uniqueness of the two epics (Ramayan and Mahabharata), Key issues and messages from Ramayana, Mahabharata \u2013 a source of worldly wisdom; Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti, Shudraka* *any one text as decided by the course teacher Reference material 1 B. Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R. N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2 S.C. Chatterjee and D.M. Datta, An introduction to Indian Philosophy, University of Calcutta, 1984 Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications) Semester II"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

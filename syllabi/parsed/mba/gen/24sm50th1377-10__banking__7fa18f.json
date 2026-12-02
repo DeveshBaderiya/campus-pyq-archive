@@ -1,0 +1,64 @@
+{
+  "course_slug": "banking",
+  "course_code": "24SM50TH1377-10",
+  "course_name": "Banking",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Services - Overview of financial services and their",
+      "hours": null,
+      "topics": [
+        "importance in the economy",
+        "Types of financial services: Banking",
+        "insurance",
+        "investment management",
+        "and more",
+        "Role of financial intermediaries and regulators in the financial services industry"
+      ],
+      "raw_text": "importance in the economy, Types of financial services: Banking, insurance, investment management, and more, Role of financial intermediaries and regulators in the financial services industry"
+    },
+    {
+      "unit_number": 2,
+      "title": "Marketing of Financial Services : Conceptual Framework, Distribution Pricing,",
+      "hours": null,
+      "topics": [
+        "Promotion, Attracting & retaining customers"
+      ],
+      "raw_text": "Promotion, Attracting & retaining customers."
+    },
+    {
+      "unit_number": 3,
+      "title": "Financial Services Market : Concept, Constituents, Growth of financial services",
+      "hours": null,
+      "topics": [
+        "in India, problems of finance services sector, Regulatory framework"
+      ],
+      "raw_text": "in India, problems of finance services sector, Regulatory framework."
+    },
+    {
+      "unit_number": 4,
+      "title": "Merchant Banking : Introduction, nature, Role of Merchant Bankers in",
+      "hours": null,
+      "topics": [
+        "Economy, Functions of merchant bankers, Code of conduct for merchant bankers"
+      ],
+      "raw_text": "Economy, Functions of merchant bankers, Code of conduct for merchant bankers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Merchant Banking in India : Legal & Regulatory Framework and relevant",
+      "hours": null,
+      "topics": [
+        "Provisions",
+        "SEBI guidelines for Merchant Bankers",
+        "present state of Merchant banking in India"
+      ],
+      "raw_text": "Provisions, SEBI guidelines for Merchant Bankers, present state of Merchant banking in India."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

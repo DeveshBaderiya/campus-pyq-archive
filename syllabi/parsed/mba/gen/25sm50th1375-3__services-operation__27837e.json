@@ -1,0 +1,110 @@
+{
+  "course_slug": "services-operation",
+  "course_code": "25SM50TH1375-3",
+  "course_name": "Services Operation",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Services",
+      "hours": null,
+      "topics": [
+        "The role of services in an economy - dependency of manufacturing on services",
+        "economic evolution",
+        "stages of economic development",
+        "nature of the service sector",
+        "sources of service sector growth",
+        "Nature of Services - characteristics and classification of services",
+        "the service package"
+      ],
+      "raw_text": "The role of services in an economy - dependency of manufacturing on services, economic evolution, stages of economic development, nature of the service sector, sources of service sector growth. Nature of Services - characteristics and classification of services, the service package."
+    },
+    {
+      "unit_number": 2,
+      "title": "Service Strategy",
+      "hours": null,
+      "topics": [
+        "Strategic service vision",
+        "competitive service strategies",
+        "competitive role of information in services",
+        "limits in use of information",
+        "New Service Development - The NSD process cycle",
+        "service design elements",
+        "service blueprinting",
+        "service positioning through process structure",
+        "Taxonomy for service process design",
+        "Generic approaches to service system design",
+        "Customer value equation"
+      ],
+      "raw_text": "Strategic service vision, competitive service strategies, competitive role of information in services, limits in use of information. New Service Development - The NSD process cycle, service design elements, service blueprinting, service positioning through process structure, Taxonomy for service process design, Generic approaches to service system design, Customer value equation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Service Quality",
+      "hours": null,
+      "topics": [
+        "SERVQUAL",
+        "Dimensions of service quality",
+        "Scope of service quality",
+        "Stages in quality development",
+        "the service quality ladder",
+        "Gap Model",
+        "Gaps in service quality",
+        "Service Recovery - Service recovery framework",
+        "approaches to service recovery",
+        "Service Encounter - Service encounter triad",
+        "the service organization",
+        "Contact personnel",
+        "The customer",
+        "Creating a customer service orientation, service profit chain"
+      ],
+      "raw_text": "SERVQUAL, Dimensions of service quality, Scope of service quality, Stages in quality development, the service quality ladder, Gap Model, Gaps in service quality. Service Recovery - Service recovery framework, approaches to service recovery, Service Encounter - Service encounter triad, the service organization, Contact personnel, The customer. Creating a customer service orientation, service profit chain."
+    },
+    {
+      "unit_number": 4,
+      "title": "The Supporting Facility",
+      "hours": null,
+      "topics": [
+        "Servicescape framework",
+        "Factors that influence facility design",
+        "Process analysis",
+        "Facility Layout",
+        "Product layout and the work allocation problem",
+        "Process layout and the relative location problem",
+        "Operations sequence analysis",
+        "Service Facility Location - Location Considerations",
+        "Geographic representations",
+        "Optimization criteria",
+        "Estimation of geographic demand",
+        "Facility location techniques - site considerations",
+        "Managing Capacity and Demand - Strategies for managing demand",
+        "strategies for managing capacity"
+      ],
+      "raw_text": "Servicescape framework, Factors that influence facility design, Process analysis, Facility Layout, Product layout and the work allocation problem, Process layout and the relative location problem, Operations sequence analysis. Service Facility Location - Location Considerations, Geographic representations, Optimization criteria, Estimation of geographic demand, Facility location techniques - site considerations. Managing Capacity and Demand - Strategies for managing demand, strategies for managing capacity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Technology in Services",
+      "hours": null,
+      "topics": [
+        "Technology in service encounter",
+        "emergence of self-service",
+        "automation in services",
+        "internet services",
+        "electronic and traditional services",
+        "economics of scalability",
+        "technological innovation in services",
+        "Managing Service supply Relationships - Customer-supplier duality",
+        "managerial implications of bidirectional relationships",
+        "sources of value in service supply relationships",
+        "outsourcing services",
+        "managerial considerations with service outsourcing"
+      ],
+      "raw_text": "Technology in service encounter, emergence of self-service, automation in services, internet services, electronic and traditional services, economics of scalability, technological innovation in services. Managing Service supply Relationships - Customer-supplier duality, managerial implications of bidirectional relationships, sources of value in service supply relationships, outsourcing services, managerial considerations with service outsourcing."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

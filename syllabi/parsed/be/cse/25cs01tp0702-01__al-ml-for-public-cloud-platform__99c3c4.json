@@ -1,0 +1,80 @@
+{
+  "course_slug": "al-ml-for-public-cloud-platform",
+  "course_code": "25CS01TP0702-01",
+  "course_name": "AL & ML for Public Cloud Platform",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Artificial Intelligence and Azure AI Services",
+      "hours": null,
+      "topics": [
+        "Overview of Artificial Intelligence and Machine Learning",
+        "AI in daily life and industry applications",
+        "Introduction to Microsoft Azure",
+        "Azure Cognitive Services overview",
+        "Use cases of Azure AI services (vision, speech, language, decision-making"
+      ],
+      "raw_text": "\u2022 Overview of Artificial Intelligence and Machine Learning \u2022 AI in daily life and industry applications \u2022 Introduction to Microsoft Azure \u2022 Azure Cognitive Services overview \u2022 Use cases of Azure AI services (vision, speech, language, decision-making)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Machine Learning on Azure",
+      "hours": null,
+      "topics": [
+        "What is machine learning? Types of ML: supervised, unsupervised, reinforcement",
+        "Azure Machine Learning basics",
+        "Create and run ML models using Azure ML Studio",
+        "Data preprocessing, training, and deployment",
+        "Hands-on: Build a basic regression/classification model using Azure ML"
+      ],
+      "raw_text": "\u2022 What is machine learning? Types of ML: supervised, unsupervised, reinforcement \u2022 Azure Machine Learning basics \u2022 Create and run ML models using Azure ML Studio \u2022 Data preprocessing, training, and deployment \u2022 Hands-on: Build a basic regression/classification model using Azure ML"
+    },
+    {
+      "unit_number": 3,
+      "title": "Computer Vision and Image Analysis",
+      "hours": null,
+      "topics": [
+        "Introduction to Computer Vision APIs",
+        "Image classification, object detection, facial recognition",
+        "OCR and form recognizer",
+        "Hands-on: Use Azure Cognitive Services for image analysis"
+      ],
+      "raw_text": "\u2022 Introduction to Computer Vision APIs \u2022 Image classification, object detection, facial recognition \u2022 OCR and form recognizer \u2022 Hands-on: Use Azure Cognitive Services for image analysis"
+    },
+    {
+      "unit_number": 4,
+      "title": "Natural Language Processing (NLP) and Conversational AI",
+      "hours": null,
+      "topics": [
+        "Text analytics: sentiment analysis, key phrase extraction",
+        "Translator and language detection services",
+        "Azure Bot Service and QnA Maker",
+        "Hands-on: Build a chatbot using Azure Bot Framework and Language Studio"
+      ],
+      "raw_text": "\u2022 Text analytics: sentiment analysis, key phrase extraction \u2022 Translator and language detection services \u2022 Azure Bot Service and QnA Maker \u2022 Hands-on: Build a chatbot using Azure Bot Framework and Language Studio"
+    },
+    {
+      "unit_number": 5,
+      "title": "Responsible AI and AI-900 Exam Preparation",
+      "hours": null,
+      "topics": [
+        "Principles of responsible AI: fairness, reliability, privacy, security",
+        "Challenges in deploying ethical AI solutions",
+        "Cost management and monitoring in Azure AI",
+        "AI-900 certification preparation and mock tests",
+        "Final capstone project: Build and deploy a complete AI solution using Azure Suggested Lab Exercises",
+        "Create an ML model with Azure ML Studio",
+        "Perform sentiment analysis on a dataset",
+        "Build a facial recognition system with Computer Vision API",
+        "Develop a multilingual chatbot using Azure Bot Services",
+        "Apply content moderation and text translation APIs"
+      ],
+      "raw_text": "\u2022 Principles of responsible AI: fairness, reliability, privacy, security \u2022 Challenges in deploying ethical AI solutions \u2022 Cost management and monitoring in Azure AI \u2022 AI-900 certification preparation and mock tests \u2022 Final capstone project: Build and deploy a complete AI solution using Azure Suggested Lab Exercises \u2022 Create an ML model with Azure ML Studio \u2022 Perform sentiment analysis on a dataset \u2022 Build a facial recognition system with Computer Vision API \u2022 Develop a multilingual chatbot using Azure Bot Services \u2022 Apply content moderation and text translation APIs"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

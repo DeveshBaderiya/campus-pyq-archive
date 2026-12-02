@@ -1,0 +1,63 @@
+{
+  "course_slug": "generative-ai-and-its-applications",
+  "course_code": "25CS60TP1476-2",
+  "course_name": "Generative AI and its Applications",
+  "source_file": "MCAAIML-Coursebook-2025-26-2572025-.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Course Introduction, Introduction to NLP (NLP Pipeline, Applications of NLP), Word",
+      "hours": null,
+      "topics": [
+        "Embeddings, Word2Vec, Types of Word2Vec, Continuous Bag of Words [CBOW], Skip- gram"
+      ],
+      "raw_text": "Embeddings, Word2Vec, Types of Word2Vec, Continuous Bag of Words [CBOW], Skip- gram."
+    },
+    {
+      "unit_number": 2,
+      "title": "Neural Language Models, CNN, RNN, LSTM, GRU, Encoder Decoder Architecture, Problems",
+      "hours": null,
+      "topics": [
+        "in encoder decoder Architecture"
+      ],
+      "raw_text": "in encoder decoder Architecture."
+    },
+    {
+      "unit_number": 3,
+      "title": "Attention Mechanism in Encoder Decoder Architecture, Attention Mechanism, Bahdanau",
+      "hours": null,
+      "topics": [
+        "Attention Vs Luong Attention",
+        "Introduction to Transformers",
+        "Problems in encoder decoder architecture with LSTM"
+      ],
+      "raw_text": "Attention Vs Luong Attention, Introduction to Transformers, Problems in encoder decoder architecture with LSTM."
+    },
+    {
+      "unit_number": 4,
+      "title": "Self-Attention, The Problem of average meaning, Query, Key and Value Vectors in self",
+      "hours": null,
+      "topics": [
+        "attention, Scaled dot product Attention",
+        "Multi-Head Attention"
+      ],
+      "raw_text": "attention, Scaled dot product Attention. Multi-Head Attention."
+    },
+    {
+      "unit_number": 5,
+      "title": "Positional Encoding, Requirements of the Positional Embedding, Formulation of Positional",
+      "hours": null,
+      "topics": [
+        "Embedding Vectors",
+        "Layer Normalization: Batch Normalization",
+        "Internal covariate shift",
+        "Implementation of Transformers using PyTorch"
+      ],
+      "raw_text": "Embedding Vectors, Layer Normalization: Batch Normalization, Internal covariate shift, Implementation of Transformers using PyTorch."
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

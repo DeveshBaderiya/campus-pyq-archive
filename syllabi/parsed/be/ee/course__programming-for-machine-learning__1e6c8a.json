@@ -1,0 +1,120 @@
+{
+  "course_slug": "programming-for-machine-learning",
+  "course_code": "COURSE",
+  "course_name": "Programming for Machine Learning",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "INTRODUCTION TO PYTHON",
+      "hours": 6,
+      "topics": [
+        "Python Basics: Python as scripting Language",
+        "Python\u2019s building blocks- Identifiers",
+        "Keywords",
+        "Variables",
+        "Constants",
+        "Indentation",
+        "Comments in python",
+        "Data Types",
+        "Input and Output statements in python Operators in Python",
+        "Operator precedence and Associativity",
+        "Types of Control Statements : Decision Making Statements: - if",
+        "if\u2026. else",
+        "else-if ladder",
+        "nested if and switch statement",
+        "Looping statement: - while loop",
+        "for loop",
+        "nested loop Manipulating Loops- use of break",
+        "continue and pass statements"
+      ],
+      "raw_text": "Python Basics: Python as scripting Language, Python\u2019s building blocks- Identifiers, Keywords, Variables, Constants, Indentation, Comments in python, Data Types, Input and Output statements in python Operators in Python, Operator precedence and Associativity. Types of Control Statements : Decision Making Statements: - if, if\u2026. else, else-if ladder, nested if and switch statement; Looping statement: - while loop, for loop, nested loop Manipulating Loops- use of break, continue and pass statements."
+    },
+    {
+      "unit_number": 2,
+      "title": "LISTS, TUPLES, DICTIONARIES, SETS",
+      "hours": 7,
+      "topics": [
+        "Lists: create",
+        "access",
+        "slicing",
+        "negative indices",
+        "list comprehension Tuples: create",
+        "indexing and slicing",
+        "operation on tuple Dictionaries: create",
+        "add and replace values",
+        "Sets: Create and operations"
+      ],
+      "raw_text": "Lists: create, access, slicing, negative indices, list comprehension Tuples: create, indexing and slicing, operation on tuple Dictionaries: create, add and replace values ;Sets: Create and operations"
+    },
+    {
+      "unit_number": 3,
+      "title": "STRINGS, FUNCTIONS, FILES",
+      "hours": 7,
+      "topics": [
+        "Strings: Comparison",
+        "formatting",
+        "slicing",
+        "splitting",
+        "stripping",
+        "string matching",
+        "search and replace Functions: Parameters and arguments: positional argument",
+        "keyword argument",
+        "parameters with default values-local and global scope of variable",
+        "recursive function",
+        "lamda function Files and exception: create",
+        "open",
+        "read",
+        "write",
+        "append and close",
+        "errors and exceptions handling"
+      ],
+      "raw_text": "Strings: Comparison, formatting, slicing, splitting, stripping, string matching, search and replace Functions: Parameters and arguments: positional argument, keyword argument, parameters with default values-local and global scope of variable, recursive function, lamda function Files and exception: create, open, read, write, append and close, errors and exceptions handling"
+    },
+    {
+      "unit_number": 4,
+      "title": "MODULES, PACKAGES and DATA VISUALIZATION",
+      "hours": 6,
+      "topics": [
+        "Modules - Defining Modules and importing modules",
+        "Packages - Defining packages, importing packages",
+        "Standard Packages - Using standard packages/libraries Matplotlib & Seaborn : Introduction to Data Visualization",
+        "Histograms",
+        "Line Plots",
+        "scatter plots",
+        "Heatmaps"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications) Modules - Defining Modules and importing modules; Packages - Defining packages, importing packages; Standard Packages - Using standard packages/libraries Matplotlib & Seaborn : Introduction to Data Visualization, Histograms, Line Plots, scatter plots, Heatmaps."
+    },
+    {
+      "unit_number": 5,
+      "title": "ESSENTIAL PYTHON LIBRARIES FOR MACHINE LEARNING",
+      "hours": null,
+      "topics": [
+        "NUMPY (06 Hours) Introduction to NumPy-Arrays",
+        "Indexing",
+        "Advanced array manipulation",
+        "Broadcasting",
+        "Mathematical Operations"
+      ],
+      "raw_text": "NUMPY (06 Hours) Introduction to NumPy-Arrays, Indexing, Advanced array manipulation, Broadcasting, Mathematical Operations."
+    },
+    {
+      "unit_number": 6,
+      "title": "ESSENTIAL PYTHON LIBRARIES FOR MACHINE LEARNING",
+      "hours": null,
+      "topics": [
+        "PANDAS (06 Hours) Introduction to Pandas: Data Frames",
+        "Data loading",
+        "Data cleaning preparation",
+        "Data wrangling",
+        "Exploratory data analysis"
+      ],
+      "raw_text": "PANDAS (06 Hours) Introduction to Pandas: Data Frames, Data loading, Data cleaning preparation, Data wrangling, Exploratory data analysis."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

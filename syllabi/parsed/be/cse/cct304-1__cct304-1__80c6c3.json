@@ -1,0 +1,82 @@
+{
+  "course_slug": "cct304-1",
+  "course_code": "CCT304-1",
+  "course_name": "CCT304-1",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction and Ethics: Ethical Hacking, Types of Hackers, Phases of Ethical Hacking,",
+      "hours": null,
+      "topics": [
+        "Fundamentals of computer networking",
+        "TCP/IP protocol stack, IP addressing and routing, Common Network Threats/Attacks"
+      ],
+      "raw_text": "Fundamentals of computer networking. TCP/IP protocol stack, IP addressing and routing, Common Network Threats/Attacks"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cryptography: Introduction to cryptography, private-key encryption, public-key encryption,",
+      "hours": null,
+      "topics": [
+        "Key exchange protocols",
+        "cryptographic hash functions",
+        "applications",
+        "Digital signatures",
+        "Attacks on cryptosystems"
+      ],
+      "raw_text": "Key exchange protocols, cryptographic hash functions, applications, Digital signatures, Attacks on cryptosystems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Vulnerability Analysis & System Hacking: Vulnerability Analysis, Types of Vulnerability",
+      "hours": null,
+      "topics": [
+        "Analysis",
+        "Vulnerability Assessment Tools",
+        "System Hacking",
+        "Password Cracking",
+        "Penetration testing",
+        "Hiding Files",
+        "Clearing logs"
+      ],
+      "raw_text": "Analysis, Vulnerability Assessment Tools, System Hacking, Password Cracking, Penetration testing, Hiding Files, Clearing logs"
+    },
+    {
+      "unit_number": 4,
+      "title": "DoS and Session Hijacking: DoS attack, DDoS attack, Common symptoms of DoS/DDoS",
+      "hours": null,
+      "topics": [
+        "attack Categories of DoS/DDoS Attack Vectors",
+        "session hijacking",
+        "Application and Network level session hijacking"
+      ],
+      "raw_text": "attack Categories of DoS/DDoS Attack Vectors, session hijacking, Application and Network level session hijacking"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sniffing: Malware and its propagation ways, Malware components, Types of malware,",
+      "hours": null,
+      "topics": [
+        "Concept of sniffing, Types of sniffing, Types of sniffing attacks"
+      ],
+      "raw_text": "Concept of sniffing, Types of sniffing, Types of sniffing attacks"
+    },
+    {
+      "unit_number": 6,
+      "title": "IDS & Firewall: Intrusion Detection System (IDS), Types of Intrusion Detection Systems,",
+      "hours": null,
+      "topics": [
+        "Introduction to Firewalls",
+        "Types of Firewalls",
+        "Introduction to Honeypots",
+        "Case studies: various attacks scenarios and their remedies"
+      ],
+      "raw_text": "Introduction to Firewalls, Types of Firewalls, Introduction to Honeypots, Case studies: various attacks scenarios and their remedies."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

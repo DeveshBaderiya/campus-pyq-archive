@@ -1,0 +1,99 @@
+{
+  "course_slug": "chemistry",
+  "course_code": "CHT154",
+  "course_name": "Chemistry",
+  "source_file": "RCOEM-Non-NEP-2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Atomic and Molecular Structure",
+      "hours": 6,
+      "topics": [
+        "Equations for atomic and molecular orbitals",
+        "Energy level diagrams of diatomic",
+        "HOMO",
+        "LUMO",
+        "Crystal field theory and the energy level diagrams for transition metal ions and their optical and magnetic properties",
+        "Band Theory"
+      ],
+      "raw_text": "Equations for atomic and molecular orbitals. Energy level diagrams of diatomic. HOMO, LUMO, Crystal field theory and the energy level diagrams for transition metal ions and their optical and magnetic properties. Band Theory"
+    },
+    {
+      "unit_number": 2,
+      "title": "Nanomaterials for Advanced Computing",
+      "hours": 6,
+      "topics": [
+        "Basics of Nanochemistry",
+        "classification",
+        "synthesis and Industrial applications",
+        "quantum dots for quantum computers",
+        "Doping of nanocrystals",
+        "Nanowires",
+        "Nanofibers",
+        "Nanotechnological advancements for computing"
+      ],
+      "raw_text": "Basics of Nanochemistry, classification, synthesis and Industrial applications, quantum dots for quantum computers, Doping of nanocrystals, Nanowires, Nanofibers, Nanotechnological advancements for computing."
+    },
+    {
+      "unit_number": 3,
+      "title": "Characterization Techniques and computational tools",
+      "hours": 6,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "Electronic Spectroscopy",
+        "Nuclear Magnetic Resonance Spectroscopy",
+        "Basics of Nuclear magnetic resonance quantum computer Synthesis of drugs",
+        "basic soft-wares for bio- chemical assessment of drugs"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, Electronic Spectroscopy, Nuclear Magnetic Resonance Spectroscopy. Basics of Nuclear magnetic resonance quantum computer Synthesis of drugs, basic soft-wares for bio- chemical assessment of drugs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Green Computing and Chemistry",
+      "hours": 6,
+      "topics": [
+        "Metal extraction from E-wastes: Constraints and opportunities",
+        "Chemical exposure (Lead, Mercury, Cadmium, Chromium etc.) and contamination",
+        "Principles of Green Chemistry and Green Computing",
+        "Role of Green Computing in Environment and Research",
+        "Green devices and Green data Server",
+        "Suggested Text Books: 1",
+        "Shikha Agrawal",
+        "Engineering Chemistry : Fundamentals and Applications",
+        "Cambridge University Press. 2",
+        "Rajshree Khare, A Textbook of Engineering Chemistry(AICTE), S.K",
+        "Kataria & Sons. 3",
+        "Dara, A Textbook of Engineering Chemistry, S",
+        "Chand Publications. 4",
+        "Das and M",
+        "Das",
+        "An introduction to nanomaterials and nanoscience",
+        "CBS Publishers and Distributors 10",
+        "P a g e 5",
+        "M Afshar Alam",
+        "Sapna Jain",
+        "Hena Parveen",
+        "Green Computing Approach Towards Sustainable Development",
+        "Wiley Interscience Publications Suggested Reference Books: 1",
+        "Cramer",
+        "Essentials of Computational Chemistry: Theories and Models",
+        "Second Edition",
+        "Wiley Interscience Publications. 2",
+        "Hans-Eckhardt Schaefer",
+        "Nanoscience: The Science of the Small in Physics",
+        "Engineering",
+        "Chemistry",
+        "Biology and Medicine",
+        "Springer-Verlag Berlin Heidelberg. 11",
+        "P a g e Syllabus for Semester I, B",
+        "Tech",
+        "Computer Science & Engineering"
+      ],
+      "raw_text": "Metal extraction from E-wastes: Constraints and opportunities, Chemical exposure (Lead, Mercury, Cadmium, Chromium etc.) and contamination, Principles of Green Chemistry and Green Computing, Role of Green Computing in Environment and Research, Green devices and Green data Server. Suggested Text Books: 1. Shikha Agrawal , Engineering Chemistry : Fundamentals and Applications, Cambridge University Press. 2. Dr. Rajshree Khare, A Textbook of Engineering Chemistry(AICTE), S.K. Kataria & Sons. 3. S. S. Dara, A Textbook of Engineering Chemistry, S. Chand Publications. 4. A. K. Das and M. Das, An introduction to nanomaterials and nanoscience, CBS Publishers and Distributors 10 | P a g e 5. M Afshar Alam, Sapna Jain, Hena Parveen, Green Computing Approach Towards Sustainable Development, Wiley Interscience Publications Suggested Reference Books: 1. C. J. Cramer, Essentials of Computational Chemistry: Theories and Models, Second Edition, Wiley Interscience Publications. 2. Hans-Eckhardt Schaefer, Nanoscience: The Science of the Small in Physics, Engineering, Chemistry, Biology and Medicine, Springer-Verlag Berlin Heidelberg. 11 | P a g e Syllabus for Semester I, B. Tech. Computer Science & Engineering"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

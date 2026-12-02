@@ -1,0 +1,83 @@
+{
+  "course_slug": "ect357",
+  "course_code": "ECT357",
+  "course_name": "ECT357",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to computer networks and the Internet, Network types: LAN, MAN, WAN,",
+      "hours": null,
+      "topics": [
+        "Layered architecture",
+        "Reference models- OSI and TCP/IP",
+        "design issues for layers",
+        "protocols and standards"
+      ],
+      "raw_text": "Layered architecture, Reference models- OSI and TCP/IP, design issues for layers, protocols and standards."
+    },
+    {
+      "unit_number": 2,
+      "title": "Circuit Switching, Packet Switching: Virtual circuit and Datagram networks, Message",
+      "hours": null,
+      "topics": [
+        "Switching",
+        "connection oriented and connection less services",
+        "Connecting Devices: Switches",
+        "Bridges",
+        "routers",
+        "Transmission media",
+        "Multiple Access Resolution. 99",
+        "P a g e"
+      ],
+      "raw_text": "Switching, connection oriented and connection less services, Connecting Devices: Switches, Bridges, routers, Transmission media, Multiple Access Resolution. 99 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Link Control- Framing, Error Control and Flow Control: sliding Window Protocols,",
+      "hours": null,
+      "topics": [
+        "LAN standards IEEE 802",
+        "WAN technologies - ATM and SONET"
+      ],
+      "raw_text": "LAN standards IEEE 802. WAN technologies - ATM and SONET"
+    },
+    {
+      "unit_number": 4,
+      "title": "Network Layer: IP Addressing: IPv4, IPv6, Routing Algorithm, Internetworking",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Transport layer protocols, Congestion control and Quality of Service in transport layer",
+      "hours": null,
+      "topics": [
+        "Application Layer: The Web and Hyper Text Transfer Protocol",
+        "File transfer",
+        "Domain name system"
+      ],
+      "raw_text": "Application Layer: The Web and Hyper Text Transfer Protocol, File transfer, Domain name system."
+    },
+    {
+      "unit_number": 6,
+      "title": "Principles of cryptography, security and cryptography algorithms, authentication, key",
+      "hours": null,
+      "topics": [
+        "distribution and certification",
+        "symmetric key algorithm",
+        "public key algorithm",
+        "digital signature",
+        "management of public keys",
+        "communication security",
+        "email security"
+      ],
+      "raw_text": "distribution and certification, symmetric key algorithm, public key algorithm, digital signature, management of public keys, communication security, email security."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,51 @@
+{
+  "course_slug": "foundational-course-in-universal-human-value",
+  "course_code": "24HS02TH0104",
+  "course_name": "Foundational course in Universal Human Value",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aspirations and concerns",
+      "hours": null,
+      "topics": [
+        "Need for Value Education: Guidelines and content of value education",
+        "Exploring our aspirations and concerns: Knowing yourself",
+        "Basic human aspirations Need for a holistic perspective",
+        "Role of UHV",
+        "Self-Management: harmony in human being"
+      ],
+      "raw_text": "Need for Value Education: Guidelines and content of value education. Exploring our aspirations and concerns: Knowing yourself, Basic human aspirations Need for a holistic perspective, Role of UHV; Self-Management: harmony in human being."
+    },
+    {
+      "unit_number": 2,
+      "title": "Health",
+      "hours": null,
+      "topics": [
+        "Harmony of the Self and Body, Mental and physical health",
+        "Health for family, friends and society"
+      ],
+      "raw_text": "Harmony of the Self and Body, Mental and physical health; Health for family, friends and society."
+    },
+    {
+      "unit_number": 3,
+      "title": "Relationships and Society",
+      "hours": null,
+      "topics": [
+        "Harmony in relationships",
+        "Foundational values: Trust",
+        "Respect",
+        "Reverence for excellence",
+        "Gratitude and love",
+        "harmony in society",
+        "harmony with nature",
+        "Reference Material The primary resource material for teaching this course consists of"
+      ],
+      "raw_text": "Harmony in relationships, Foundational values: Trust, Respect, Reverence for excellence, Gratitude and love; harmony in society; harmony with nature. Reference Material The primary resource material for teaching this course consists of"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

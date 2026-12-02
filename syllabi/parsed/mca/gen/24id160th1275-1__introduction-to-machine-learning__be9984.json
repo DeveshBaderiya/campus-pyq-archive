@@ -1,0 +1,64 @@
+{
+  "course_slug": "introduction-to-machine-learning",
+  "course_code": "24ID160TH1275-1",
+  "course_name": "Introduction to Machine Learning",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction - Types of machine learning: Supervised, Unsupervised and Reinforcement learning,",
+      "hours": null,
+      "topics": [
+        "Concept Learning",
+        "Version spaces",
+        "Inductive bias",
+        "Under-fitting and Over-fitting",
+        "Evaluation and Validation Techniques"
+      ],
+      "raw_text": "Concept Learning, Version spaces, Inductive bias, Under-fitting and Over-fitting, Evaluation and Validation Techniques"
+    },
+    {
+      "unit_number": 2,
+      "title": "Decision Tree Learning: Representation, Basic Decision Tree Learning Algorithm",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Artificial Neural Network basics - Introduction to artificial neural networks, Linear Perceptron and",
+      "hours": null,
+      "topics": [
+        "Multi-Layer Perceptron, Feed Forward Network, Backpropagation"
+      ],
+      "raw_text": "Multi-Layer Perceptron, Feed Forward Network, Backpropagation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning:Basics of sampling theory, Bayesian Learning: Bayes theorem and",
+      "hours": null,
+      "topics": [
+        "concept learning",
+        "Maximum Likelihood Estimation",
+        "MAP",
+        "Naive Bayes Classifier",
+        "Bayesian belief networks",
+        "Instance based learning: k-nearest neighbor"
+      ],
+      "raw_text": "concept learning, Maximum Likelihood Estimation, MAP, Naive Bayes Classifier, Bayesian belief networks. Instance based learning: k-nearest neighbor"
+    },
+    {
+      "unit_number": 5,
+      "title": "Linear Regression and predictive analysis, Support Vector Machines,Clustering: Distance measures,",
+      "hours": null,
+      "topics": [
+        "Different clustering methods (Distance, Density, Hierarchical) k-means clustering"
+      ],
+      "raw_text": "Different clustering methods (Distance, Density, Hierarchical) k-means clustering,"
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

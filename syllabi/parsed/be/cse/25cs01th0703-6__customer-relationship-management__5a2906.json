@@ -1,0 +1,107 @@
+{
+  "course_slug": "customer-relationship-management",
+  "course_code": "25CS01TH0703-6",
+  "course_name": "Customer Relationship Management",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to CRM and Salesforce : Definition and importance of CRM, Key CRM concepts,",
+      "hours": null,
+      "topics": [
+        "Benefits of CRM for businesses",
+        "Introduction to Salesforce",
+        "Salesforce's role in business processes",
+        "Salesforce Cloud offerings",
+        "Overview of Salesforce architecture",
+        "Multi-tenant cloud architecture",
+        "Salesforce Data Model (Objects, Records, Fields",
+        "Understanding Tabs",
+        "Apps",
+        "and Objects"
+      ],
+      "raw_text": "Benefits of CRM for businesses, Introduction to Salesforce, Salesforce's role in business processes, Salesforce Cloud offerings , Overview of Salesforce architecture, Multi-tenant cloud architecture, Salesforce Data Model (Objects, Records, Fields), Understanding Tabs, Apps, and Objects"
+    },
+    {
+      "unit_number": 2,
+      "title": "Salesforce Administration Basics : Understanding Salesforce Setup menu, Creating and",
+      "hours": null,
+      "topics": [
+        "managing users",
+        "Profiles",
+        "Roles",
+        "and Permission Sets",
+        "Organizing security settings (Organization-Wide Defaults, Sharing Rules",
+        "Data Validation Rules",
+        "Creating and customizing Objects",
+        "Object Relationships",
+        "Creating and managing Fields",
+        "Workflow Rules",
+        "Process Builder",
+        "and Flow"
+      ],
+      "raw_text": "managing users, Profiles, Roles, and Permission Sets, Organizing security settings (Organization-Wide Defaults, Sharing Rules), Data Validation Rules, Creating and customizing Objects, Object Relationships, Creating and managing Fields, Workflow Rules, Process Builder, and Flow."
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction to Apex Programming : Apex basics (Syntax, Variables, Methods), Apex classes",
+      "hours": null,
+      "topics": [
+        "and triggers",
+        "Working with SOQL and SOSL (Salesforce Object Query Language",
+        "Handling exceptions in Apex",
+        "Apex Triggers",
+        "Writing Apex triggers to handle database events",
+        "Trigger context variables and best practices",
+        "Governor limits and optimization techniques"
+      ],
+      "raw_text": "and triggers, Working with SOQL and SOSL (Salesforce Object Query Language, Handling exceptions in Apex, Apex Triggers, Writing Apex triggers to handle database events, Trigger context variables and best practices, Governor limits and optimization techniques."
+    },
+    {
+      "unit_number": 4,
+      "title": "Advanced Salesforce Development \u2013 Lightning Web Components (LWC) : Overview of",
+      "hours": null,
+      "topics": [
+        "Lightning Web Components (LWC",
+        "LWC architecture and lifecycle",
+        "Creating and deploying LWC components",
+        "Handling events in LWC",
+        "Working with Apex from LWC",
+        "LWC Integration with Salesforce Data",
+        "Displaying Salesforce data in LWC",
+        "Handling record pages and lightning layouts",
+        "Best practices for LWC development"
+      ],
+      "raw_text": "Lightning Web Components (LWC), LWC architecture and lifecycle, Creating and deploying LWC components, Handling events in LWC, Working with Apex from LWC, LWC Integration with Salesforce Data, Displaying Salesforce data in LWC, Handling record pages and lightning layouts, Best practices for LWC development."
+    },
+    {
+      "unit_number": 5,
+      "title": "Salesforce Integration and Deployment, Salesforce Reports: Overview of integration in",
+      "hours": null,
+      "topics": [
+        "Salesforce",
+        "Integration tools: REST API",
+        "SOAP API",
+        "and Bulk API",
+        "Salesforce Connect",
+        "Introduction to Mulesoft for Salesforce integration",
+        "Introduction to Salesforce DX",
+        "Source- driven development and version control",
+        "Continuous Integration and Continuous Delivery (CI/CD) in Salesforce",
+        "Introduction to reports",
+        "types of reports",
+        "report builder",
+        "formatting reports",
+        "dashboard introduction",
+        "dashboard generation",
+        "charts in dashboards",
+        "limitations of Salesforce reports"
+      ],
+      "raw_text": "Salesforce, Integration tools: REST API, SOAP API, and Bulk API, Salesforce Connect, Introduction to Mulesoft for Salesforce integration, Introduction to Salesforce DX, Source- driven development and version control, Continuous Integration and Continuous Delivery (CI/CD) in Salesforce., Introduction to reports, types of reports, report builder, formatting reports, dashboard introduction, dashboard generation, charts in dashboards, limitations of Salesforce reports."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

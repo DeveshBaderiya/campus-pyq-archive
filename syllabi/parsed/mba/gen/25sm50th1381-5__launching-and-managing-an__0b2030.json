@@ -1,0 +1,66 @@
+{
+  "course_slug": "launching-and-managing-an",
+  "course_code": "25SM50TH1381-5",
+  "course_name": "Launching and Managing an",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Establishing your Venture: Identification of Business opportunities, feasibility",
+      "hours": null,
+      "topics": [
+        "assessment",
+        "financing",
+        "selecting infrastructure",
+        "buying machinery",
+        "technology",
+        "recruitment",
+        "project implementation"
+      ],
+      "raw_text": "assessment, financing, selecting infrastructure, buying machinery, technology, recruitment, project implementation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Your Market: marketing for small businesses, sales promotion, export environment",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Production planning and productivity: production planning and control,",
+      "hours": null,
+      "topics": [
+        "innovations, quality control"
+      ],
+      "raw_text": "innovations, quality control."
+    },
+    {
+      "unit_number": 4,
+      "title": "Managing People & Processes: Decision making, measuring and evaluating",
+      "hours": null,
+      "topics": [
+        "organizational performance",
+        "introducing change",
+        "HRM issues",
+        "motivating employees",
+        "work teams and leadership",
+        "conflict management"
+      ],
+      "raw_text": "organizational performance, introducing change, HRM issues, motivating employees, work teams and leadership, conflict management."
+    },
+    {
+      "unit_number": 5,
+      "title": "Managing IPR\u2019s: Patent, Trade mark, Copyright; who may apply?; process,",
+      "hours": null,
+      "topics": [
+        "implication for entrepreneurs"
+      ],
+      "raw_text": "implication for entrepreneurs."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

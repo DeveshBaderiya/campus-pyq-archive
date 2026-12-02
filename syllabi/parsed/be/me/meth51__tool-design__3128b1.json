@@ -1,0 +1,140 @@
+{
+  "course_slug": "tool-design",
+  "course_code": "METH51",
+  "course_name": "Tool Design",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Theory of metal Cutting: Introduction, Mechanics of chip formation, Cutting tool",
+      "hours": null,
+      "topics": [
+        "materials",
+        "Single point cutting tool",
+        "Designation of cutting tools",
+        "ASA system",
+        "Importance of Tool angles",
+        "Orthogonal rake system",
+        "Classification of cutting tools",
+        "Types of chips",
+        "determination of shear angle",
+        "velocity relationship",
+        "force relations",
+        "Merchant's Theory",
+        "Cutting power",
+        "Energy consideration in metal cutting",
+        "Tool wear",
+        "Tool life",
+        "Tool life criteria",
+        "variable affecting tool life",
+        "Machinability. (7"
+      ],
+      "raw_text": "materials, Single point cutting tool, Designation of cutting tools, ASA system, Importance of Tool angles, Orthogonal rake system, Classification of cutting tools, Types of chips, determination of shear angle, velocity relationship, force relations, Merchant's Theory, Cutting power, Energy consideration in metal cutting, Tool wear, Tool life, Tool life criteria, variable affecting tool life, Machinability. (7)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Design of single Point Cutting Tool: Form tools- Introduction, Types, design of form tools. Drills",
+      "hours": null,
+      "topics": [
+        "Introduction, Types, Geometry, Design of drill",
+        "Milling cutters - Introduction, Types, Geometry, and Design of milling cutters. (6"
+      ],
+      "raw_text": "Introduction, Types, Geometry, Design of drill. Milling cutters - Introduction, Types, Geometry, and Design of milling cutters. (6)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Introduction, Press operations - Blanking, piercing, Notching, Perforating, Trimming, Shaving, Slitting,",
+      "hours": null,
+      "topics": [
+        "Lancing, Nibbling , Bending, Drawing , Squeezing",
+        "Press working equipment - Classification",
+        "Rating of a press",
+        "Press tool equipments",
+        "arrangement of guide posts",
+        "Press selection",
+        "press working terminology",
+        "Working of a cutting die",
+        "Types of dies. 233 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur Principle of metal cutting",
+        "clearance",
+        "angular clearance",
+        "cutting forces",
+        "method of reducing cutting forces",
+        "Die block",
+        "Die block thickness",
+        "Die opening",
+        "Fastening of die block",
+        "back up plate",
+        "Punch",
+        "Methods of holding punches",
+        "Blanking & Piercing die design - Single & progressive dies. (7"
+      ],
+      "raw_text": "Lancing, Nibbling , Bending, Drawing , Squeezing . Press working equipment - Classification, Rating of a press, Press tool equipments, arrangement of guide posts . Press selection, press working terminology, Working of a cutting die , Types of dies. 233 Shri Ramdeobaba College Of Engineering and Management, Nagpur Principle of metal cutting, clearance, angular clearance, cutting forces, method of reducing cutting forces, Die block, Die block thickness, Die opening, Fastening of die block, back up plate, Punch, Methods of holding punches, Blanking & Piercing die design - Single & progressive dies. (7)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Bending Forming & Drawing dies, Bending methods - Bending Terminology, V- Bending, Air",
+      "hours": null,
+      "topics": [
+        "bending, bottoming dies, Wiping dies, spring back & its prevention, channel dies",
+        "Forming Dies- Introduction",
+        "Types - solid form dies",
+        "pad type form dies",
+        "curling dies",
+        "Embossing dies",
+        "coining dies",
+        "Bulging dies",
+        "Assembly dies",
+        "Drawing Dies - Introduction",
+        "Difference between blending",
+        "forming & drawing",
+        "Metal flow during drawing and design considerations. (7"
+      ],
+      "raw_text": "bending, bottoming dies, Wiping dies, spring back & its prevention, channel dies. Forming Dies- Introduction, Types - solid form dies, pad type form dies, curling dies, Embossing dies, coining dies , Bulging dies, Assembly dies. Drawing Dies - Introduction, Difference between blending, forming & drawing, Metal flow during drawing and design considerations. (7)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Forging Die Design & mould Design: Introduction, Classification of forging dies, Single impression dies,",
+      "hours": null,
+      "topics": [
+        "Multiple Impression dies and Forging design factors",
+        "Preliminary forging operation - fullering",
+        "edging",
+        "bending",
+        "drawing",
+        "flattering",
+        "blacking finishing",
+        "cutoff",
+        "Die design for machine forging in closed & open die forging, materials of forging dies",
+        "Mould Design: of Simple Blow Moulds for Articles such as bottles",
+        "cans Design of simple two plate injection moulds",
+        "Mould Materials. (6"
+      ],
+      "raw_text": "Multiple Impression dies and Forging design factors. Preliminary forging operation - fullering, edging, bending, drawing, flattering, blacking finishing, cutoff. Die design for machine forging in closed & open die forging, materials of forging dies . Mould Design: of Simple Blow Moulds for Articles such as bottles, cans Design of simple two plate injection moulds , Mould Materials. (6)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of jigs & fixture :- Introduction, locating & clamping - principle of location, principle of pin",
+      "hours": null,
+      "topics": [
+        "location, locating devices, radial or angular location, V - location, bush location",
+        "Design principle for location purpose",
+        "principle for clamping purposes",
+        "clamping devices",
+        "design principles common to jigs & fixtures",
+        "Drilling Jigs:- Design principles",
+        "drill bushes",
+        "design principles for drill bushings",
+        "Types of drilling jigs",
+        "Milling Fixtures:- Essential features of a milling fixtures",
+        "milling machine vice",
+        "Design principles for milling fixtures. (7"
+      ],
+      "raw_text": "location, locating devices, radial or angular location, V - location, bush location. Design principle for location purpose, principle for clamping purposes, clamping devices, design principles common to jigs & fixtures. Drilling Jigs:- Design principles, drill bushes, design principles for drill bushings, Types of drilling jigs. Milling Fixtures:- Essential features of a milling fixtures, milling machine vice, Design principles for milling fixtures. (7)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

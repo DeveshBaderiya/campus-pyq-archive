@@ -1,0 +1,99 @@
+{
+  "course_slug": "data-structures",
+  "course_code": "CAT3001",
+  "course_name": "Data Structures",
+  "source_file": "RCOEM-CSE-AIML-NEP-2023-24_2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Data Structures and Algorithms Basics",
+      "hours": null,
+      "topics": [
+        "Introduction: Basic terminologies",
+        "elementary data organizations",
+        "data structure operations",
+        "abstract data types (ADT) and their characteristics",
+        "Algorithms: Definition",
+        "characteristics",
+        "analysis of an algorithm",
+        "asymptotic notations",
+        "time and space trade-offs",
+        "Array ADT: Definition, operations and representations \u2013 row-major and column- major"
+      ],
+      "raw_text": "Introduction: Basic terminologies, elementary data organizations, data structure operations; abstract data types (ADT) and their characteristics. Algorithms: Definition, characteristics, analysis of an algorithm, asymptotic notations, time and space trade-offs. Array ADT: Definition, operations and representations \u2013 row-major and column- major."
+    },
+    {
+      "unit_number": 2,
+      "title": "Sorting, Searching and Hashing",
+      "hours": null,
+      "topics": [
+        "Sorting: Different approaches to sorting",
+        "properties of different sorting algorithms (insertion, Shell, quick, merge, heap, counting",
+        "performance analysis and comparison",
+        "Searching: Necessity of a robust search mechanism",
+        "searching linear lists (linear search, binary search) and complexity analysis of search methods",
+        "Hashing: Hash functions and hash tables",
+        "closed and open hashing",
+        "randomization methods (division method, mid-square method, folding",
+        "collision resolution techniques"
+      ],
+      "raw_text": "Sorting: Different approaches to sorting, properties of different sorting algorithms (insertion, Shell, quick, merge, heap, counting), performance analysis and comparison. Searching: Necessity of a robust search mechanism, searching linear lists (linear search, binary search) and complexity analysis of search methods. Hashing: Hash functions and hash tables, closed and open hashing, randomization methods (division method, mid-square method, folding), collision resolution techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Stacks and Queues",
+      "hours": null,
+      "topics": [
+        "Stack ADT: Allowable operations",
+        "algorithms and their complexity analysis",
+        "applications of stacks\u2013expression conversion and evaluation (algorithmic analysis",
+        "multiple stacks",
+        "Queue ADT: Allowable operations",
+        "algorithms and their complexity analysis for simple queue and circular queue",
+        "introduction to double-ended queues and priority queues"
+      ],
+      "raw_text": "Stack ADT: Allowable operations, algorithms and their complexity analysis, applications of stacks\u2013expression conversion and evaluation (algorithmic analysis), multiple stacks. Queue ADT: Allowable operations, algorithms and their complexity analysis for simple queue and circular queue, introduction to double-ended queues and priority queues."
+    },
+    {
+      "unit_number": 4,
+      "title": "Linked Lists",
+      "hours": null,
+      "topics": [
+        "Singly Linked Lists: Representation in memory",
+        "algorithms of several operations: traversing",
+        "searching",
+        "insertion",
+        "deletion",
+        "reversal",
+        "ordering",
+        "etc",
+        "Doubly and Circular Linked Lists: Operations and algorithmic analysis",
+        "Linked representation of stacks and queues"
+      ],
+      "raw_text": "Singly Linked Lists: Representation in memory, algorithms of several operations: traversing, searching, insertion, deletion, reversal, ordering, etc. Doubly and Circular Linked Lists: Operations and algorithmic analysis. Linked representation of stacks and queues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Trees and Graphs",
+      "hours": null,
+      "topics": [
+        "Trees: Basic tree terminologies",
+        "binary tree and operations",
+        "binary search tree (BST) and operations with time analysis of algorithms",
+        "threaded binary trees",
+        "Self-balancing Search Trees: Tree rotations",
+        "AVL tree and operations",
+        "Graphs: Basic terminologies",
+        "representation of graphs",
+        "traversals (DFS, BFS) with complexity analysis",
+        "path finding (Dijkstra's SSSP, Floyd's APSP",
+        "and spanning tree (Prim's and Kruskal's algorithms"
+      ],
+      "raw_text": "Trees: Basic tree terminologies, binary tree and operations, binary search tree (BST) and operations with time analysis of algorithms, threaded binary trees. Self-balancing Search Trees: Tree rotations, AVL tree and operations, Graphs: Basic terminologies, representation of graphs, traversals (DFS, BFS) with complexity analysis, path finding (Dijkstra's SSSP, Floyd's APSP), and spanning tree (Prim's and Kruskal's algorithms)."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

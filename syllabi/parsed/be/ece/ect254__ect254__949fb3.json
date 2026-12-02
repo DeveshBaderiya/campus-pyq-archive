@@ -1,0 +1,74 @@
+{
+  "course_slug": "ect254",
+  "course_code": "ECT254",
+  "course_name": "ECT254",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Node and Mesh Analysis, matrix approach of networks containing voltage sources, current",
+      "hours": null,
+      "topics": [
+        "sources",
+        "reactances",
+        "coupled circuits",
+        "source transformation",
+        "duality properties in the electrical networks"
+      ],
+      "raw_text": "sources, reactances, coupled circuits, source transformation, duality properties in the electrical networks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Network theorems: Superposition, reciprocity, Thevenin\u201fs, Norton\u201fs, Maximum power",
+      "hours": null,
+      "topics": [
+        "Transfer, compensation and Tellegen's theorem as applied to D.C. and AC. circuits"
+      ],
+      "raw_text": "Transfer, compensation and Tellegen's theorem as applied to D.C. and AC. circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "Analysis of RC, RL, and RLC networks with and without initial conditions using Laplace",
+      "hours": null,
+      "topics": [
+        "transform, transient behavior, evaluation of initial conditions, Waveform synthesis. 54",
+        "P a g e"
+      ],
+      "raw_text": "transform, transient behavior, evaluation of initial conditions, Waveform synthesis. 54 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Steady state response of electrical networks to non-sinusoidal periodic inputs, three phase",
+      "hours": null,
+      "topics": [
+        "unbalanced circuit, power calculation, power factor, effective values"
+      ],
+      "raw_text": "unbalanced circuit, power calculation, power factor, effective values."
+    },
+    {
+      "unit_number": 5,
+      "title": "Concept of complex frequency, Driving points and transfer functions poles and zeros of",
+      "hours": null,
+      "topics": [
+        "immittance function",
+        "their properties",
+        "sinusoidal response from pole-zero locations",
+        "convolution theorems"
+      ],
+      "raw_text": "immittance function, their properties, sinusoidal response from pole-zero locations, convolution theorems"
+    },
+    {
+      "unit_number": 6,
+      "title": "Two port network and interconnections, Behaviors of series and parallel resonant circuits,",
+      "hours": null,
+      "topics": [
+        "Introduction to band pass, low pass, high pass and band reject filters"
+      ],
+      "raw_text": "Introduction to band pass, low pass, high pass and band reject filters."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

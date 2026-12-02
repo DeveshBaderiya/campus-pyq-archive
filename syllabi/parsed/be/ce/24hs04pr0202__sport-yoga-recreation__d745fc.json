@@ -1,0 +1,39 @@
+{
+  "course_slug": "sport-yoga-recreation",
+  "course_code": "24HS04PR0202",
+  "course_name": "Sport-Yoga-Recreation",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Practical-ExercisesforHealthandWellness",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Warm-UpandCoolDown -General&SpecificExercises \uf0b7 PhysicalFitnessActivities \uf0b7 StretchingExercises \uf0b7 General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinativeabilities \uf0b7 CardiovascularExercises \uf0b7 AssessmentofBMI \uf0b7 Relaxationtechniques \uf0b7 PhysicalEfficiencyTests"
+      ],
+      "raw_text": "\uf0b7 Warm-UpandCoolDown -General&SpecificExercises \uf0b7 PhysicalFitnessActivities \uf0b7 StretchingExercises \uf0b7 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinativeabilities \uf0b7 CardiovascularExercises \uf0b7 AssessmentofBMI \uf0b7 Relaxationtechniques \uf0b7 PhysicalEfficiencyTests"
+    },
+    {
+      "unit_number": 2,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "\uf0b7 ShukshmaVyayam \uf0b7 Suryanamaskar \uf0b7 BasicSetofYogasanas\u2013Sitting,standing,supineandproneposition \uf0b7 BasicSetofPranayama&Meditation References: 1",
+        "Russell,R.P.(1994).HealthandFitnessThroughPhysicalEducation.USA:HumanKinetics. 2",
+        "Uppal,A.K.(1992).PhysicalFitness.NewDelhi:FriendsPublication. 3",
+        "AAPHERD\u201cHealthrelatedPhysicalFitnessTestManual.\u201d1980PublishedbyAssociationdriveRe ston Virginia 4",
+        "Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5",
+        "Dr.DevinderK.Kansal,ATextbookofTestEvaluation,Accreditation,MeasurementsandStandar ds(TEAMS\u2018Science) Syllabus for Semester B.Tech III"
+      ],
+      "raw_text": "\uf0b7 ShukshmaVyayam \uf0b7 Suryanamaskar \uf0b7 BasicSetofYogasanas\u2013Sitting,standing,supineandproneposition \uf0b7 BasicSetofPranayama&Meditation References: 1. Russell,R.P.(1994).HealthandFitnessThroughPhysicalEducation.USA:HumanKinetics. 2. Uppal,A.K.(1992).PhysicalFitness.NewDelhi:FriendsPublication. 3. AAPHERD\u201cHealthrelatedPhysicalFitnessTestManual.\u201d1980PublishedbyAssociationdriveRe ston Virginia 4. Kumar,Ajith.(1984)YogaPravesha.Bengaluru:RashtrothannaPrakashana. 5. Dr.DevinderK.Kansal,ATextbookofTestEvaluation,Accreditation,MeasurementsandStandar ds(TEAMS\u2018Science) Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech III"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

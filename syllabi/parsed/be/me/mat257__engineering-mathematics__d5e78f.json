@@ -1,0 +1,94 @@
+{
+  "course_slug": "engineering-mathematics",
+  "course_code": "MAT257",
+  "course_name": "Engineering Mathematics",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Definition of Partial Differential Equations",
+      "hours": null,
+      "topics": [
+        "Definition of Partial Differential Equations",
+        "First order partial differential equations",
+        "solutions of first order linear PDEs",
+        "Solution to homogenous and non-homogenous linear partial differential equations of second order by complimentary function and particular integral method",
+        "Second-order linear equations and their classification",
+        "Initial and boundary conditions",
+        "D'Alembert's solution of the wave equation",
+        "Heat diffusion and vibration problems",
+        "Separation of variables method to simple problems in Cartesian coordinates",
+        "One dimensional diffusion equation and its solution by separation of variables"
+      ],
+      "raw_text": "Definition of Partial Differential Equations, First order partial differential equations, solutions of first order linear PDEs; Solution to homogenous and non-homogenous linear partial differential equations of second order by complimentary function and particular integral method. Second-order linear equations and their classification, Initial and boundary conditions, D'Alembert's solution of the wave equation; Heat diffusion and vibration problems, Separation of variables method to simple problems in Cartesian coordinates. One dimensional diffusion equation and its solution by separation of variables."
+    },
+    {
+      "unit_number": 2,
+      "title": "Discrete random variables",
+      "hours": null,
+      "topics": [
+        "Discrete random variables",
+        "Independent random variables",
+        "the multinomial distribution",
+        "Poisson approximation to the binomial distribution",
+        "infinite sequences of Bernoulli trials",
+        "sums of independent random variables",
+        "Expectation of Discrete Random Variables",
+        "Moments",
+        "Variance of a sum",
+        "Correlation coefficient",
+        "Chebyshev's Inequality",
+        "Continuous random variables and their properties",
+        "distribution functions and densities",
+        "normal",
+        "exponential and gamma densities",
+        "Bivariate distributions and their properties",
+        "distribution of sums and quotients",
+        "conditional densities. 50 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Discrete random variables, Independent random variables, the multinomial distribution, Poisson approximation to the binomial distribution, infinite sequences of Bernoulli trials, sums of independent random variables; Expectation of Discrete Random Variables, Moments, Variance of a sum, Correlation coefficient, Chebyshev's Inequality. Continuous random variables and their properties, distribution functions and densities, normal, exponential and gamma densities. Bivariate distributions and their properties, distribution of sums and quotients, conditional densities. 50 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic Statistics",
+      "hours": null,
+      "topics": [
+        "Basic Statistics",
+        "Measures of Central tendency: Moments",
+        "skewness and Kurtosis - Probability distributions: Binomial",
+        "Poisson and Normal - evaluation of statistical parameters for these three distributions",
+        "Test of significance: Large sample test for single proportion",
+        "difference of proportions",
+        "Tests for single mean",
+        "difference of means",
+        "and difference of standard deviations",
+        "Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes"
+      ],
+      "raw_text": "Basic Statistics, Measures of Central tendency: Moments, skewness and Kurtosis - Probability distributions: Binomial, Poisson and Normal - evaluation of statistical parameters for these three distributions. Test of significance: Large sample test for single proportion, difference of proportions, Tests for single mean, difference of means, and difference of standard deviations. Test for ratio of variances - Chi-square test for goodness of fit and independence of attributes."
+    },
+    {
+      "unit_number": 4,
+      "title": "Differentiation",
+      "hours": null,
+      "topics": [
+        "Differentiation",
+        "Cauchy-Riemann equations",
+        "analytic functions",
+        "harmonic functions",
+        "finding harmonic conjugate",
+        "elementary analytic functions Contour integrals",
+        "Cauchy Integral formula (Without proof",
+        "Taylor's series",
+        "zeros of analytic functions",
+        "singularities",
+        "Residues, Cauchy Residue theorem (without proof"
+      ],
+      "raw_text": "Differentiation, Cauchy-Riemann equations, analytic functions, harmonic functions, finding harmonic conjugate; elementary analytic functions Contour integrals, Cauchy Integral formula (Without proof), Taylor's series, zeros of analytic functions, singularities; Residues, Cauchy Residue theorem (without proof)."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

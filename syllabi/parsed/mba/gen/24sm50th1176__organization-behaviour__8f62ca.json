@@ -1,0 +1,86 @@
+{
+  "course_slug": "organization-behaviour",
+  "course_code": "24SM50TH1176",
+  "course_name": "Organization Behaviour",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Organization Behaviour: Importance, Fundamental concepts of OB,",
+      "hours": null,
+      "topics": [
+        "Developing an OB Model, Foundations of Individual Behaviour"
+      ],
+      "raw_text": "Developing an OB Model, Foundations of Individual Behaviour"
+    },
+    {
+      "unit_number": 2,
+      "title": "Personality, and Perception",
+      "hours": null,
+      "topics": [
+        "Personality \u2013 Meaning",
+        "Personality Frameworks",
+        "Personality and Situations Perceptions \u2013 Meaning",
+        "Factors Influencing Perception",
+        "Perception Process",
+        "Perceptual Errors"
+      ],
+      "raw_text": "Personality \u2013 Meaning, Personality Frameworks, Personality and Situations Perceptions \u2013 Meaning, Factors Influencing Perception, Perception Process, Perceptual Errors"
+    },
+    {
+      "unit_number": 3,
+      "title": "Attitudes, Motivation, and Values",
+      "hours": null,
+      "topics": [
+        "Attitude \u2013 Components of Attitudes",
+        "Attitudes and Cognitive Consistency",
+        "Workplace Attitudes: Organizational Commitment",
+        "Job Satisfaction Motivation \u2013 Definition",
+        "Early Theories of Motivation",
+        "Contemporary Theories of Motivation",
+        "Values \u2013 Sources and Types of Values (Values will be for self-study"
+      ],
+      "raw_text": "Attitude \u2013 Components of Attitudes, Attitudes and Cognitive Consistency, Workplace Attitudes: Organizational Commitment, Job Satisfaction Motivation \u2013 Definition, Early Theories of Motivation, Contemporary Theories of Motivation, Values \u2013 Sources and Types of Values (Values will be for self-study)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Group Dynamics, and Conflict Management",
+      "hours": null,
+      "topics": [
+        "Concept of Group & Team",
+        "Process of Group Formation - Formal and Informal groups",
+        "Conflict Management: Traditional vis-\u00e0-vis Modern View of Conflict",
+        "Types of Conflict: Intrapersonal",
+        "Interpersonal",
+        "Group & Organizational"
+      ],
+      "raw_text": "Concept of Group & Team, Process of Group Formation - Formal and Informal groups, Conflict Management: Traditional vis-\u00e0-vis Modern View of Conflict, Types of Conflict: Intrapersonal, Interpersonal, Group & Organizational"
+    },
+    {
+      "unit_number": 5,
+      "title": "Organization Culture: Creation of Culture, Organization Culture - Levels, Types,",
+      "hours": null,
+      "topics": [
+        "Strategies for Sustaining Culture"
+      ],
+      "raw_text": "Strategies for Sustaining Culture"
+    },
+    {
+      "unit_number": 6,
+      "title": "Organization Change: Nature, Levels, Types, Pressures for Change, Force-field",
+      "hours": null,
+      "topics": [
+        "Theory for Change",
+        "The Domino Effect",
+        "Responses to Change",
+        "Change Process",
+        "Resistance to Change"
+      ],
+      "raw_text": "Theory for Change, The Domino Effect, Responses to Change, Change Process, Resistance to Change"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

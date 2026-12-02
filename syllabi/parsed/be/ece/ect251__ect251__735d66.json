@@ -1,0 +1,97 @@
+{
+  "course_slug": "ect251",
+  "course_code": "ECT251",
+  "course_name": "ECT251",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "P-N junction as a Diode: \u2013 Characteristics, resistance, capacitance, small signal switching models,",
+      "hours": null,
+      "topics": [
+        "diode switching time",
+        "Diode Circuits",
+        "Rectifiers",
+        "Zener diode",
+        "shunt voltage regulator",
+        "Schottky diode",
+        "Varacter Diode",
+        "Tunnel Diode"
+      ],
+      "raw_text": "diode switching time; Diode Circuits, Rectifiers, Zener diode, shunt voltage regulator, Schottky diode, Varacter Diode, Tunnel Diode."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bipolar Junction Transistor: - Basics of BJT, configurations, Operation and Input/Output",
+      "hours": null,
+      "topics": [
+        "characteristics",
+        "Load line concept",
+        "Biasing Schemes",
+        "Bias stabilization",
+        "Compensation Techniques"
+      ],
+      "raw_text": "characteristics, Load line concept, Biasing Schemes, Bias stabilization, Compensation Techniques."
+    },
+    {
+      "unit_number": 3,
+      "title": "Field effect Transistor: - JFET \u2013 Classification, construction, Operation, Characteristics;",
+      "hours": null,
+      "topics": [
+        "various configurations of FET amplifier (CS, CD, CG) and their features",
+        "Biasing schemes for FET amplifier",
+        "FET as VVR. 46",
+        "P a g e"
+      ],
+      "raw_text": "various configurations of FET amplifier (CS, CD, CG) and their features, Biasing schemes for FET amplifier, FET as VVR. 46 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Frequency analysis of Amplifier: - Hybrid model, Determination of h-parameters from Input",
+      "hours": null,
+      "topics": [
+        "and Output characteristics",
+        "Analysis of amplifier circuit using h-parameters",
+        "simplified Hybrid model",
+        "estimation of voltage gain",
+        "current gain",
+        "input resistance",
+        "output resistance etc"
+      ],
+      "raw_text": "and Output characteristics, Analysis of amplifier circuit using h-parameters, simplified Hybrid model, estimation of voltage gain, current gain, input resistance, output resistance etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to MOS Technology and VLSI: - Classification of ICs, MOS transistor, MOS",
+      "hours": null,
+      "topics": [
+        "capacitance",
+        "C-V characteristics",
+        "MOSFET I-V characteristics",
+        "Body Effect",
+        "Electrical properties of MOS",
+        "Introduction to MESFET and HFET"
+      ],
+      "raw_text": "capacitance, C-V characteristics, MOSFET I-V characteristics, Body Effect, Electrical properties of MOS, Introduction to MESFET and HFET."
+    },
+    {
+      "unit_number": 6,
+      "title": "CMOS Technology: - Digital Logic, MOSFET Approximations, CMOS Logic gates, CMOS",
+      "hours": null,
+      "topics": [
+        "Inverter",
+        "Pass Transistors and Transmission Gates",
+        "Tri-states",
+        "Pseudo-nMOS logic",
+        "CMOS domino logic",
+        "Dynamic CMOS Logic",
+        "Clocked CMOS (C2MOS) Logic"
+      ],
+      "raw_text": "Inverter, Pass Transistors and Transmission Gates, Tri-states, Pseudo-nMOS logic, CMOS domino logic, Dynamic CMOS Logic, Clocked CMOS (C2MOS) Logic."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

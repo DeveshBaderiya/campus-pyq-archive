@@ -1,0 +1,101 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET452-3",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Performance Characteristics of Vehicle : SAE Vehicle axis system, Forces & moments affecting vehicle,",
+      "hours": null,
+      "topics": [
+        "Earth Fixed coordinate system",
+        "Dynamic axle loads",
+        "Equations of motion",
+        "transmission characteristics",
+        "vehicle performance",
+        "power limited and traction limited acceleration",
+        "braking performance",
+        "Brake proportioning",
+        "braking efficiency"
+      ],
+      "raw_text": "Earth Fixed coordinate system, Dynamic axle loads, Equations of motion, transmission characteristics, vehicle performance, power limited and traction limited acceleration, braking performance, Brake proportioning, braking efficiency."
+    },
+    {
+      "unit_number": 2,
+      "title": "Tire Mechanics : Tire Construction, Size and Load Rating, Terminology and Axis System, Tractive",
+      "hours": null,
+      "topics": [
+        "Properties",
+        "Cornering Properties",
+        "Camber Thrust",
+        "Aligning Moment",
+        "Combined Braking and Cornering",
+        "Conicity and Ply Steer",
+        "Slip",
+        "Skid",
+        "Rolling Resistance",
+        "Elastic Band Model for longitudinal slip",
+        "Simple model for lateral slip",
+        "Combined longitudinal/lateral slip (friction ellipse",
+        "Taut string model for lateral slip",
+        "Magic Tire Formula. 165 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Properties, Cornering Properties, Camber Thrust, Aligning Moment, Combined Braking and Cornering, Conicity and Ply Steer, Slip, Skid, Rolling Resistance, Elastic Band Model for longitudinal slip, Simple model for lateral slip, Combined longitudinal/lateral slip (friction ellipse), Taut string model for lateral slip, Magic Tire Formula. 165 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 3,
+      "title": "Suspensions : Suspension Kinematics, Suspension types, Solid Axles, Independent Suspensions, Anti",
+      "hours": null,
+      "topics": [
+        "Squat and Anti-Pitch Suspension Geometry",
+        "Anti-Dive Suspension Geometry",
+        "Roll Center Analysis",
+        "Suspension Dynamics",
+        "Multi-body vibration",
+        "Body and Wheel hop modes",
+        "Invariant points"
+      ],
+      "raw_text": "Squat and Anti-Pitch Suspension Geometry, Anti-Dive Suspension Geometry, Roll Center Analysis, Suspension Dynamics, Multi-body vibration, Body and Wheel hop modes, Invariant points."
+    },
+    {
+      "unit_number": 4,
+      "title": "The Steering System : The Steering Linkages, Steering System Forces and Moments, Steering System",
+      "hours": null,
+      "topics": [
+        "Models",
+        "Steering Geometry",
+        "Steady Handling (2 DOF steady state model",
+        "Understeer and Oversteer",
+        "Effect of Tire Camber and Vehicle Roll (3 DOF steady-state model",
+        "Transient Handling and Directional Stability (2 DOF unsteady model",
+        "Effect of Vehicle Roll on Transient Handling (3 DOF unsteady model",
+        "Steady-State and Transient Handling of Articulated Vehicles"
+      ],
+      "raw_text": "Models, Steering Geometry, Steady Handling (2 DOF steady state model), Understeer and Oversteer, Effect of Tire Camber and Vehicle Roll (3 DOF steady-state model), Transient Handling and Directional Stability (2 DOF unsteady model), Effect of Vehicle Roll on Transient Handling (3 DOF unsteady model), Steady-State and Transient Handling of Articulated Vehicles."
+    },
+    {
+      "unit_number": 5,
+      "title": "Aerodynamics : Mechanics of Air Flow Around a Vehicle, Pressure Distribution on a Vehicle,",
+      "hours": null,
+      "topics": [
+        "Aerodynamic Forces, Drag Components, Aerodynamics Aids"
+      ],
+      "raw_text": "Aerodynamic Forces, Drag Components, Aerodynamics Aids."
+    },
+    {
+      "unit_number": 6,
+      "title": "Rollover : Quasi-Static Rollover of a Rigid Vehicle, Quasi-Static Rollover of a Suspended Vehicle,",
+      "hours": null,
+      "topics": [
+        "Transient Rollover, ride response, recent advancements"
+      ],
+      "raw_text": "Transient Rollover, ride response, recent advancements"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

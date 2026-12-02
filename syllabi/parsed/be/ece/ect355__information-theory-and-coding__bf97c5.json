@@ -1,0 +1,77 @@
+{
+  "course_slug": "information-theory-and-coding",
+  "course_code": "ECT355",
+  "course_name": "Information Theory and Coding",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Information Theory, Concept of information, entropy, conditional and joint",
+      "hours": null,
+      "topics": [
+        "entropies, mutual information, information rate",
+        "Source coding: Markov sources",
+        "Huffman codes",
+        "Kraft\u201es inequality",
+        "coding efficiency and redundancy"
+      ],
+      "raw_text": "entropies, mutual information, information rate. Source coding: Markov sources, Huffman codes, Kraft\u201es inequality, coding efficiency and redundancy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Shannon's noisy coding theorem and converse for discrete channels, channel capacity,",
+      "hours": null,
+      "topics": [
+        "calculation of channel capacity and bounds for discrete channels",
+        "application to continuous channels",
+        "redundancy and efficiency of binary symmetric channel (BSC). 86",
+        "P a g e"
+      ],
+      "raw_text": "calculation of channel capacity and bounds for discrete channels, application to continuous channels, redundancy and efficiency of binary symmetric channel (BSC). 86 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Codes for error detection and correction, parity check coding, linear block codes, error detecting",
+      "hours": null,
+      "topics": [
+        "and correcting capabilities, generator and parity check matrices"
+      ],
+      "raw_text": "and correcting capabilities, generator and parity check matrices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Perfect codes, Hamming codes, encoding and decoding Cyclic codes, polynomial and matrix",
+      "hours": null,
+      "topics": [
+        "descriptions",
+        "generation of cyclic codes",
+        "decoding of cyclic codes BCH codes",
+        "Construction and decoding",
+        "Reed Solomon codes"
+      ],
+      "raw_text": "descriptions, generation of cyclic codes, decoding of cyclic codes BCH codes, Construction and decoding, Reed Solomon codes."
+    },
+    {
+      "unit_number": 5,
+      "title": "Convolutional Codes \u2013 encoding \u2013 time and frequency domain approaches, State Tree & Trellis",
+      "hours": null,
+      "topics": [
+        "diagrams \u2013 transfer function and minimum free distance"
+      ],
+      "raw_text": "diagrams \u2013 transfer function and minimum free distance ."
+    },
+    {
+      "unit_number": 6,
+      "title": "Maximum likelihood decoding of convolutional codes \u2013 The Viterbi Algorithm, Sequential",
+      "hours": null,
+      "topics": [
+        "decoding"
+      ],
+      "raw_text": "decoding."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,83 @@
+{
+  "course_slug": "soft-computing",
+  "course_code": "25CS01TH0802-03",
+  "course_name": "Soft Computing",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Unit I: Introduction to Soft Computing: Soft computing vs. hard computing,",
+      "hours": null,
+      "topics": [
+        "Characteristics of soft computing",
+        "Components of soft computing: Neural Networks",
+        "Fuzzy Logic",
+        "Genetic Algorithms",
+        "Swarm Intelligence",
+        "Typical applications in engineering and AI systems"
+      ],
+      "raw_text": "Characteristics of soft computing, Components of soft computing: Neural Networks, Fuzzy Logic, Genetic Algorithms, Swarm Intelligence, Typical applications in engineering and AI systems."
+    },
+    {
+      "unit_number": 2,
+      "title": "Artificial Neural Networks: Biological neuron vs. artificial neuron, Activation functions",
+      "hours": null,
+      "topics": [
+        "and network architecture (single-layer, MLP, etc",
+        "Learning rules: Hebbian",
+        "Gradient descent",
+        "Perceptron",
+        "Delta",
+        "Adaline",
+        "Madaline models",
+        "Hopfield networks",
+        "RBF networks",
+        "Self-Organizing Maps",
+        "Counter-Propagation networks",
+        "Recurrent and associative memory networks"
+      ],
+      "raw_text": "and network architecture (single-layer, MLP, etc.), Learning rules: Hebbian, Gradient descent, Perceptron, Delta, Adaline, Madaline models, Hopfield networks, RBF networks, Self-Organizing Maps, Counter-Propagation networks, Recurrent and associative memory networks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fuzzy Systems: Crisp sets vs. fuzzy sets, membership functions, Fuzzy set operations",
+      "hours": null,
+      "topics": [
+        "and relations, Fuzzy if-then rules (e.g., Mamdani",
+        "fuzzy inference systems",
+        "Fuzzification and defuzzification techniques",
+        "Fuzzy controllers and applications"
+      ],
+      "raw_text": "and relations, Fuzzy if-then rules (e.g., Mamdani ); fuzzy inference systems, Fuzzification and defuzzification techniques, Fuzzy controllers and applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Genetic Algorithm: Basic Genetic Algorithm, Fitness function, Evaluation, Selection,",
+      "hours": null,
+      "topics": [
+        "Crossover and Mutation",
+        "Chromosome Encoding",
+        "Roulette wheel selection",
+        "genotype and phenotype",
+        "Optimization problem solving using Genetic Algorithm"
+      ],
+      "raw_text": "Crossover and Mutation, Chromosome Encoding, Roulette wheel selection, genotype and phenotype. Optimization problem solving using Genetic Algorithm."
+    },
+    {
+      "unit_number": 5,
+      "title": "Swarm Intelligence: Collective Behavior and Swarm Intelligence, Social Insects,",
+      "hours": null,
+      "topics": [
+        "Particle Swarm Optimization (PSO) Algorithm, Optimization using PSO",
+        "Ant Colony Optimization (ACO) concepts",
+        "Artificial Pheromone",
+        "Ant model to solve the traveling salesman problem"
+      ],
+      "raw_text": "Particle Swarm Optimization (PSO) Algorithm, Optimization using PSO. Ant Colony Optimization (ACO) concepts, Artificial Pheromone, Ant model to solve the traveling salesman problem."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

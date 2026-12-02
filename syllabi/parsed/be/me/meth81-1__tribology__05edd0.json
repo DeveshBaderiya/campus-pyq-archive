@@ -1,0 +1,125 @@
+{
+  "course_slug": "tribology",
+  "course_code": "METH81-1",
+  "course_name": "Tribology",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Tribology in design - bearing material its properties and construction",
+      "hours": 8,
+      "topics": [
+        "Tribology in design - bearing material its properties and construction Tribological design of oil seals and gasket",
+        "Tribology in industry (Maintenance",
+        "Basic modes of lubrication",
+        "properties of lubricants",
+        "additives",
+        "EP lubricants",
+        "Recycling of used oil",
+        "oil conservation",
+        "oil emulsion",
+        "Bearing Terminology -Types of Sliding contact, rolling contact bearings",
+        "Comparison between sliding and rolling contact bearing. (Theoretical treatment only"
+      ],
+      "raw_text": "Tribology in design - bearing material its properties and construction Tribological design of oil seals and gasket. Tribology in industry (Maintenance). Basic modes of lubrication, properties of lubricants, additives, EP lubricants, Recycling of used oil, oil conservation, oil emulsion. Bearing Terminology -Types of Sliding contact, rolling contact bearings. Comparison between sliding and rolling contact bearing. (Theoretical treatment only)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Friction and wear",
+      "hours": 8,
+      "topics": [
+        "Friction- classification",
+        "causes of friction",
+        "Theories of dry friction",
+        "Friction measurement",
+        "Stick-slip motion and friction instabilities",
+        "Wear - classification",
+        "wear between solids",
+        "wear between solid and liquids",
+        "factors affecting wear",
+        "Theories of wear",
+        "Wear measurement",
+        "Approaches to friction control and wear prevention.(Numericals"
+      ],
+      "raw_text": "Friction- classification, causes of friction, Theories of dry friction, Friction measurement, Stick-slip motion and friction instabilities. Wear - classification, wear between solids, wear between solid and liquids, factors affecting wear, Theories of wear, Wear measurement. Approaches to friction control and wear prevention.(Numericals)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Hydrodynamic lubrication",
+      "hours": 10,
+      "topics": [
+        "Theory of hydrodynamic lubrication, mechanism of pressure development in oil film",
+        "Two dimensional Reynold's equation and its limitations",
+        "Petroff`'s equation. 239 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur Infinitely long journal bearing",
+        "infinitely short journal bearing and finite bearing",
+        "Designing journal bearing using Raimondi and Boyd approach",
+        "Hydrodynamic thrust bearing-Introduction, types",
+        "Flat plate thrust bearing-Pressure equation",
+        "load",
+        "centre of pressure",
+        "frictional force equation",
+        "Tiltling pad thrust bearing \u2013 bearing-Pressure equation",
+        "frictional force equation.(Numericals on Raimondi and Boyd approach and thrust bearing only"
+      ],
+      "raw_text": "Theory of hydrodynamic lubrication, mechanism of pressure development in oil film. Two dimensional Reynold's equation and its limitations, Petroff`'s equation. 239 Shri Ramdeobaba College Of Engineering and Management, Nagpur Infinitely long journal bearing, infinitely short journal bearing and finite bearing, Designing journal bearing using Raimondi and Boyd approach. Hydrodynamic thrust bearing-Introduction, types. Flat plate thrust bearing-Pressure equation, load, centre of pressure, frictional force equation. Tiltling pad thrust bearing \u2013 bearing-Pressure equation, load, centre of pressure, frictional force equation.(Numericals on Raimondi and Boyd approach and thrust bearing only)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Hydrostatic lubrication",
+      "hours": 8,
+      "topics": [
+        "Hydrostatic lubrication- viscous flow through rectangular slot",
+        "load carrying capacity",
+        "flow requirement of hydrostatic step bearing",
+        "energy losses",
+        "optimum design of stepped bearing",
+        "compensators and their actions",
+        "Squeeze film lubrication-Basic concept",
+        "circular and rectangular plate approaching a plane (Numericals on hydrostatic bearing, Squeeze film lubrication"
+      ],
+      "raw_text": "Hydrostatic lubrication- viscous flow through rectangular slot, load carrying capacity, flow requirement of hydrostatic step bearing, energy losses, optimum design of stepped bearing, compensators and their actions. Squeeze film lubrication-Basic concept, circular and rectangular plate approaching a plane (Numericals on hydrostatic bearing, Squeeze film lubrication)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Elasto hydrodynamic lubrication and Gas (Air) lubrication",
+      "hours": 8,
+      "topics": [
+        "Elasto - hydrodynamic lubrication-Principle and applications",
+        "pressure viscosity term in Reynold's equation",
+        "Hertz theory",
+        "Ertel - Grubin equation",
+        "lubrication of spheres",
+        "Gas(air) lubricated bearings-Introduction",
+        "advantages",
+        "disadvantages",
+        "applications of tilting pad bearing",
+        "hydrostatic and hydrodynamic bearing with air lubrication",
+        "Active and passive magnetic bearings(working principle, types and advantages over conventional bearing).(Theoretical treatment only"
+      ],
+      "raw_text": "Elasto - hydrodynamic lubrication-Principle and applications, pressure viscosity term in Reynold's equation, Hertz theory, Ertel - Grubin equation, lubrication of spheres. Gas(air) lubricated bearings-Introduction, advantages, disadvantages, applications of tilting pad bearing, hydrostatic and hydrodynamic bearing with air lubrication, Active and passive magnetic bearings(working principle, types and advantages over conventional bearing).(Theoretical treatment only)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Tribological Aspects",
+      "hours": null,
+      "topics": [
+        "Lubrication in rolling, forging, drawing and extrusion",
+        "Mechanics of tyre road interaction, road grip, wheel on rail road",
+        "Surface engineering for wear and corrosion resistance-diffusion",
+        "plating and coating methods",
+        "selection of coatings",
+        "properties and parameters of coatings",
+        "Other bearings-porous bearing",
+        "foil bearing",
+        "Lobe",
+        "hybrid bearing.(Theoretical treatment only"
+      ],
+      "raw_text": "Lubrication in rolling, forging, drawing and extrusion. Mechanics of tyre road interaction, road grip, wheel on rail road. Surface engineering for wear and corrosion resistance-diffusion, plating and coating methods, selection of coatings, properties and parameters of coatings. Other bearings-porous bearing, foil bearing, Lobe, hybrid bearing.(Theoretical treatment only)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

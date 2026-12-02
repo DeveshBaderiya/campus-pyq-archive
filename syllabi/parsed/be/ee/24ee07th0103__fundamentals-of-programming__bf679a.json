@@ -1,0 +1,84 @@
+{
+  "course_slug": "fundamentals-of-programming",
+  "course_code": "24EE07TH0103",
+  "course_name": "Fundamentals of Programming",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Programming",
+      "hours": null,
+      "topics": [
+        "Algorithm building, Steps to solve logical and numerical problems",
+        "Representation of Algorithm: Flowchart/Pseudo code with examples",
+        "Introduction to C language: Comments",
+        "Header files",
+        "Keywords",
+        "Constant",
+        "Variable",
+        "data types",
+        "constants and variables",
+        "operators",
+        "Types of Statements",
+        "Pre-processor Directives",
+        "Control statements, Looping statements and Nesting of control structures"
+      ],
+      "raw_text": "Algorithm building, Steps to solve logical and numerical problems. Representation of Algorithm: Flowchart/Pseudo code with examples. Introduction to C language: Comments, Header files, Keywords, Constant, Variable, data types, constants and variables, operators, Types of Statements, Pre-processor Directives. Control statements, Looping statements and Nesting of control structures."
+    },
+    {
+      "unit_number": 2,
+      "title": "Arrays and Functions",
+      "hours": null,
+      "topics": [
+        "Concepts of array",
+        "one- and two-dimensional arrays",
+        "declaration and initialization of arrays for algorithm building",
+        "User defined and Library Functions",
+        "Parameter passing in functions",
+        "call by value",
+        "passing arrays to functions",
+        "call by reference",
+        "Difference between functions and recursion"
+      ],
+      "raw_text": "Concepts of array, one- and two-dimensional arrays, declaration and initialization of arrays for algorithm building. User defined and Library Functions, Parameter passing in functions, call by value, passing arrays to functions, call by reference, Difference between functions and recursion."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pointers and Structures",
+      "hours": null,
+      "topics": [
+        "Basics of pointers",
+        "pointer to pointer",
+        "pointer and array",
+        "pointer to array",
+        "array to pointer",
+        "function returning pointer",
+        "Basics of structure",
+        "structure members",
+        "accessing structure members",
+        "nested structures",
+        "array of structures",
+        "structure and functions",
+        "structures and pointers"
+      ],
+      "raw_text": "Basics of pointers, pointer to pointer, pointer and array, pointer to array, array to pointer, function returning pointer. Basics of structure, structure members, accessing structure members, nested structures, array of structures, structure and functions, structures and pointers."
+    },
+    {
+      "unit_number": 4,
+      "title": "File handling",
+      "hours": null,
+      "topics": [
+        "Streams in C",
+        "Types of Files",
+        "FileInput/output Operations: Modes of file opening",
+        "Reading and writing the file",
+        "Closing the files"
+      ],
+      "raw_text": "Streams in C, Types of Files, FileInput/output Operations: Modes of file opening, Reading and writing the file, Closing the files. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

@@ -1,0 +1,83 @@
+{
+  "course_slug": "data-engineering-and-cloud",
+  "course_code": "25CS01TH0704-03",
+  "course_name": "Data Engineering and Cloud",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Data Engineering",
+      "hours": null,
+      "topics": [
+        "Data engineering fundamentals and roles",
+        "Overview of cloud data platforms: AWS, Azure, GCP",
+        "Data pipeline concepts: Batch vs Streaming",
+        "Cloud-based data architecture: lake house, warehouse, data lake",
+        "Case studies and use cases from various industries"
+      ],
+      "raw_text": "\u2022 Data engineering fundamentals and roles \u2022 Overview of cloud data platforms: AWS, Azure, GCP \u2022 Data pipeline concepts: Batch vs Streaming \u2022 Cloud-based data architecture: lake house, warehouse, data lake \u2022 Case studies and use cases from various industries"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Ingestion and Storage",
+      "hours": null,
+      "topics": [
+        "Batch ingestion using Azure Data Factory, AWS Glue, GCP Dataflow",
+        "Streaming ingestion using Kafka, Azure Event Hubs, Amazon Kinesis, Pub/Sub",
+        "Cloud Storage Solutions: S3, Azure Blob, GCS, HDFS",
+        "Structured, semi-structured, and unstructured data handling",
+        "Hands-on: Ingest and store data in AWS S3 / Azure Data Lake / GCS"
+      ],
+      "raw_text": "\u2022 Batch ingestion using Azure Data Factory, AWS Glue, GCP Dataflow \u2022 Streaming ingestion using Kafka, Azure Event Hubs, Amazon Kinesis, Pub/Sub \u2022 Cloud Storage Solutions: S3, Azure Blob, GCS, HDFS \u2022 Structured, semi-structured, and unstructured data handling \u2022 Hands-on: Ingest and store data in AWS S3 / Azure Data Lake / GCS"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Transformation and Processing",
+      "hours": null,
+      "topics": [
+        "ETL/ELT design patterns",
+        "Processing with Spark (Databricks, EMR, Synapse Spark Pools",
+        "SQL-based transformation tools: Big Query, Redshift, Azure Synapse",
+        "Handling schema evolution, partitioning, and clustering",
+        "Hands-on: Build a Spark pipeline to transform CSV/JSON data on cloud"
+      ],
+      "raw_text": "\u2022 ETL/ELT design patterns \u2022 Processing with Spark (Databricks, EMR, Synapse Spark Pools) \u2022 SQL-based transformation tools: Big Query, Redshift, Azure Synapse \u2022 Handling schema evolution, partitioning, and clustering \u2022 Hands-on: Build a Spark pipeline to transform CSV/JSON data on cloud"
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Orchestration and Workflow Automation",
+      "hours": null,
+      "topics": [
+        "Scheduling and orchestration: AWS Step Functions",
+        "Azure Data Factory Pipelines",
+        "GCP Composer (Airflow",
+        "Error handling and retries, notifications",
+        "Workflow monitoring and logging",
+        "Hands-on: Build a multi-stage data pipeline using orchestration tools"
+      ],
+      "raw_text": "\u2022 Scheduling and orchestration: AWS Step Functions, Azure Data Factory Pipelines, GCP Composer (Airflow) \u2022 Error handling and retries, notifications \u2022 Workflow monitoring and logging \u2022 Hands-on: Build a multi-stage data pipeline using orchestration tools"
+    },
+    {
+      "unit_number": 5,
+      "title": "Real-Time Data Processing and Analytics",
+      "hours": null,
+      "topics": [
+        "Introduction to real-time analytics and Lambda architecture",
+        "Real-time data pipelines using Kinesis / Azure Stream Analytics / Dataflow",
+        "Data quality, governance, lineage, and compliance",
+        "Visualization and reporting: Power BI, Quick Sight, Looker Studio",
+        "Capstone Project: Design and implement a data pipeline from ingestion to visualization Suggested Lab Exercises",
+        "Load IoT/CSV data to cloud storage and run Spark job",
+        "Real-time data stream ingestion using Kafka or Kinesis",
+        "Use Azure Synapse or Big Query to run complex queries",
+        "Build ETL pipelines with AWS Glue or ADF",
+        "Monitor and orchestrate workflows with Airflow or Step Functions"
+      ],
+      "raw_text": "\u2022 Introduction to real-time analytics and Lambda architecture \u2022 Real-time data pipelines using Kinesis / Azure Stream Analytics / Dataflow \u2022 Data quality, governance, lineage, and compliance \u2022 Visualization and reporting: Power BI, Quick Sight, Looker Studio \u2022 Capstone Project: Design and implement a data pipeline from ingestion to visualization Suggested Lab Exercises \u2022 Load IoT/CSV data to cloud storage and run Spark job \u2022 Real-time data stream ingestion using Kafka or Kinesis \u2022 Use Azure Synapse or Big Query to run complex queries \u2022 Build ETL pipelines with AWS Glue or ADF \u2022 Monitor and orchestrate workflows with Airflow or Step Functions"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

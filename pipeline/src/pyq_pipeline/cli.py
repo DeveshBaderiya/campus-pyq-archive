@@ -21,7 +21,8 @@ from .ftp_crawler import (
     normalize_ftp_path,
     save_manifest,
 )
-from .metadata import extract_paper_metadata
+from .metadata import extract_paper_metadata, load_page_texts_map
+from .naming import build_asset_base_key
 from .notifier import (
     read_github_gist_json,
     send_change_email,
@@ -30,7 +31,12 @@ from .notifier import (
 )
 from .ocr_worker import process_pdf
 from .question_ai import split_questions
-from .release_sync import upload_pdf_to_release
+from .release_sync import (
+    parse_release_url,
+    upload_pdf_to_release,
+    upload_pdf_with_unique_counter,
+)
+from .rename_releases import _load_syllabus_titles, execute_release_renames
 from .syllabus_parser import ingest_syllabi_directory
 
 
@@ -40,19 +46,7 @@ def _text_archive_path(config: PipelineConfig, program_slug: str) -> Path:
 
 def load_text_cache(config: PipelineConfig) -> dict[str, list[str]]:
     """Load all cached per-paper page texts keyed by paper_id."""
-    cache: dict[str, list[str]] = {}
-    texts_dir = config.state_dir / "texts"
-    if not texts_dir.exists():
-        return cache
-    for gz_path in sorted(texts_dir.glob("*.jsonl.gz")):
-        with gzip.open(gz_path, "rt", encoding="utf-8") as fh:
-            for line in fh:
-                line = line.strip()
-                if not line:
-                    continue
-                obj = json.loads(line)
-                cache[obj["paper_id"]] = obj.get("page_texts", [])
-    return cache
+    return load_page_texts_map(config.state_dir / "texts")
 
 
 def save_text_cache_by_program(config: PipelineConfig, texts_by_program: dict[str, dict[str, list[str]]]) -> None:
@@ -219,6 +213,8 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
     client = ResilientFTPClient(host=used_host, port=config.ftp_port, user=config.ftp_user, password=config.ftp_password, timeout=config.ftp_timeout)
     shard_records: dict[str, dict] = {}
     texts_by_program: dict[str, dict[str, list[str]]] = {}
+    known_records: dict[str, dict] = dict(records)
+    syllabus_titles = _load_syllabus_titles(config)
 
     try:
         with tempfile.TemporaryDirectory() as tmp_dir_str:
@@ -227,6 +223,7 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                 path_info = normalize_ftp_path(item.ftp_path)
                 raw_pdf = tmp_dir / "raw" / f"{path_info.paper_id}.pdf"
                 ocr_pdf = tmp_dir / "ocr" / path_info.release_asset_name
+                prev = records.get(item.ftp_path)
 
                 try:
                     client.download_file(item.ftp_path, raw_pdf)
@@ -236,7 +233,28 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                         min_chars_for_digital_pdf=config.min_chars_for_digital_pdf,
                         jobs=args.ocr_jobs,
                     )
-                    meta = extract_paper_metadata(path_info, ocr_res.page_texts)
+                    meta = extract_paper_metadata(
+                        path_info,
+                        ocr_res.page_texts,
+                        existing_records=known_records,
+                        syllabus_titles=syllabus_titles,
+                    )
+                    meta_dict = meta.to_dict()
+                    base_key = build_asset_base_key(meta_dict)
+
+                    # Reuse existing asset slot only when replacing the exact same FTP file's unchanged slot
+                    reused_slot = False
+                    if prev and not prev.get("error"):
+                        prev_tag, prev_asset = parse_release_url(prev.get("release_url"))
+                        prev_meta = prev.get("metadata") or {}
+                        prev_tag = prev_tag or prev_meta.get("release_tag")
+                        prev_asset = prev_asset or prev_meta.get("release_asset_name") or ""
+                        if prev_asset.startswith(f"{base_key}_") and prev_asset.lower().endswith(".pdf"):
+                            meta.release_asset_name = prev_asset
+                            if prev_tag:
+                                meta.release_tag = prev_tag
+                            reused_slot = True
+
                     questions = split_questions(
                         page_texts=ocr_res.page_texts,
                         paper_id=meta.paper_id,
@@ -247,18 +265,38 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                     )
                     release_url = ""
                     if args.upload_releases:
-                        release_url = upload_pdf_to_release(
-                            repo=config.github_repo,
-                            tag=meta.release_tag,
-                            asset_name=meta.release_asset_name,
-                            pdf_path=ocr_res.output_pdf_path,
-                        )
+                        if reused_slot:
+                            release_url = upload_pdf_to_release(
+                                repo=config.github_repo,
+                                tag=meta.release_tag,
+                                asset_name=meta.release_asset_name,
+                                pdf_path=ocr_res.output_pdf_path,
+                                allow_clobber=True,
+                            )
+                            actual_tag, _ = parse_release_url(release_url)
+                            if actual_tag:
+                                meta.release_tag = actual_tag
+                        else:
+                            tail = meta.release_asset_name[len(f"{base_key}_") : -4]
+                            start_counter = int(tail) if tail.isdigit() else 1
+                            release_url, actual_tag, final_asset = upload_pdf_with_unique_counter(
+                                repo=config.github_repo,
+                                tag=meta.release_tag,
+                                base_key=base_key,
+                                start_counter=start_counter,
+                                pdf_path=ocr_res.output_pdf_path,
+                                allow_clobber=False,
+                            )
+                            meta.release_tag = actual_tag
+                            meta.release_asset_name = final_asset
                     elif args.local_pdf_out:
                         local_target = Path(args.local_pdf_out) / meta.release_tag / meta.release_asset_name
                         local_target.parent.mkdir(parents=True, exist_ok=True)
                         local_target.write_bytes(ocr_res.output_pdf_path.read_bytes())
                         release_url = str(local_target)
 
+                    final_meta_dict = meta.to_dict()
+                    known_records[item.ftp_path] = {"metadata": final_meta_dict, "release_url": release_url}
                     shard_records[item.ftp_path] = {
                         "ftp_path": item.ftp_path,
                         "size": item.size,
@@ -269,7 +307,7 @@ def cmd_sync_shard(args: argparse.Namespace, config: PipelineConfig) -> int:
                         "ocr_engine": ocr_res.ocr_engine,
                         "low_confidence": ocr_res.low_confidence,
                         "release_url": release_url,
-                        "metadata": meta.to_dict(),
+                        "metadata": final_meta_dict,
                         "questions": [q.to_dict() for q in questions],
                     }
                     texts_by_program.setdefault(meta.program_slug, {})[meta.paper_id] = ocr_res.page_texts
@@ -349,6 +387,17 @@ def cmd_build_web(args: argparse.Namespace, config: PipelineConfig) -> int:
     return 0
 
 
+def cmd_rename_releases(args: argparse.Namespace, config: PipelineConfig) -> int:
+    summary = execute_release_renames(
+        config=config,
+        apply=bool(args.apply),
+        offline=bool(args.offline),
+        checkpoint_every=args.checkpoint_every,
+    )
+    print(json.dumps(summary, indent=2))
+    return 1 if summary["errors"] and not args.apply else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="pyq", description="Campus PYQ Archive CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -384,6 +433,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_syl.add_argument("--ocr-scanned", action="store_true", help="Run OCR on image-only syllabus PDFs")
 
     sub.add_parser("build-web", help="Build sharded frontend JSON + Pagefind stubs")
+
+    p_ren = sub.add_parser("rename-releases", help="Normalize departments/titles and rename release assets in place")
+    p_ren.add_argument("--apply", action="store_true", help="Apply live GitHub Release PATCH renames and update state/manifest/")
+    p_ren.add_argument("--offline", action="store_true", help="Dry-run collision check without querying live GitHub Release API")
+    p_ren.add_argument("--checkpoint-every", type=int, default=200)
     return parser
 
 
@@ -400,6 +454,7 @@ def main(argv: list[str] | None = None) -> int:
         "merge-shards": cmd_merge_shards,
         "ingest-syllabi": cmd_ingest_syllabi,
         "build-web": cmd_build_web,
+        "rename-releases": cmd_rename_releases,
     }
     return dispatch[args.command](args, config)
 

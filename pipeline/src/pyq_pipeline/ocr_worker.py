@@ -8,8 +8,6 @@ import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 
-import pymupdf
-
 
 @dataclass(frozen=True)
 class OcrResult:
@@ -36,6 +34,8 @@ def sha256_file(path: Path) -> str:
 
 def extract_pdf_text_pages(pdf_path: Path) -> tuple[list[str], bool]:
     """Extract embedded text for every page using PyMuPDF; returns (pages, locked)."""
+    import pymupdf
+
     pages: list[str] = []
     with pymupdf.open(pdf_path) as doc:
         if doc.needs_pass and not doc.authenticate(""):
@@ -47,6 +47,7 @@ def extract_pdf_text_pages(pdf_path: Path) -> tuple[list[str], bool]:
 
 def _run_rapidocr_pages(pdf_path: Path) -> list[str]:
     """Local pure-Python OCR fallback via rapidocr_onnxruntime when ocrmypdf isn't installed."""
+    import pymupdf
     from rapidocr_onnxruntime import RapidOCR  # type: ignore
 
     ocr = RapidOCR()

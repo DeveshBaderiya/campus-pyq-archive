@@ -1,0 +1,85 @@
+{
+  "course_slug": "business-history",
+  "course_code": "25SM01TH0103",
+  "course_name": "Business History",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Global Business Shifts \u2013 1914 to 1945: WWI: Changes in production, trade, and",
+      "hours": null,
+      "topics": [
+        "economic alliances",
+        "The Great Depression: Collapse of businesses",
+        "financial systems",
+        "WWII: War industries",
+        "global supply disruptions",
+        "and the emergence of state capitalism"
+      ],
+      "raw_text": "economic alliances, The Great Depression: Collapse of businesses, financial systems, WWII: War industries, global supply disruptions, and the emergence of state capitalism"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cold War and Economic Reorientation \u2013 1945 to 1990: Capitalist vs. Socialist",
+      "hours": null,
+      "topics": [
+        "economic models",
+        "Marshall Plan and post-war recovery",
+        "Rise of multilateral institutions: IMF",
+        "World Bank",
+        "GATT",
+        "Oil shocks and economic restructuring",
+        "Global supply chain evolution and MNCs' emergence"
+      ],
+      "raw_text": "economic models, Marshall Plan and post-war recovery, Rise of multilateral institutions: IMF, World Bank, GATT, Oil shocks and economic restructuring, Global supply chain evolution and MNCs' emergence"
+    },
+    {
+      "unit_number": 3,
+      "title": "Globalization and Financial Crises \u2013 1990 to 2010: Fall of USSR and opening",
+      "hours": null,
+      "topics": [
+        "of global markets",
+        "Y2K",
+        "tech boom",
+        "and offshoring",
+        "2008 Subprime Mortgage Crisis: Causes",
+        "corporate collapses",
+        "and global implications"
+      ],
+      "raw_text": "of global markets, Y2K, tech boom, and offshoring, 2008 Subprime Mortgage Crisis: Causes, corporate collapses, and global implications"
+    },
+    {
+      "unit_number": 4,
+      "title": "Disruption and Reinvention \u2013 2010 Onwards: Industry 4.0: AI, robotics, digital",
+      "hours": null,
+      "topics": [
+        "transformation",
+        "COVID-19: Business continuity",
+        "WFH culture",
+        "crisis management",
+        "Rise of ESG investing and purpose-driven business",
+        "Generative AI and future business models"
+      ],
+      "raw_text": "transformation, COVID-19: Business continuity, WFH culture, crisis management, Rise of ESG investing and purpose-driven business, Generative AI and future business models"
+    },
+    {
+      "unit_number": 5,
+      "title": "Business History in India \u2013 From Pre-Colonial to Present: State of the Indian",
+      "hours": null,
+      "topics": [
+        "Economy before British Raj",
+        "Colonial deindustrialization",
+        "Drain of Wealth theory",
+        "Five- Year Plans and mixed economy",
+        "Nationalization and License Raj",
+        "Liberalization and India\u2019s economic boom",
+        "Indian start-up ecosystem and digital economy"
+      ],
+      "raw_text": "Economy before British Raj, Colonial deindustrialization, Drain of Wealth theory, Five- Year Plans and mixed economy, Nationalization and License Raj, Liberalization and India\u2019s economic boom, Indian start-up ecosystem and digital economy"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

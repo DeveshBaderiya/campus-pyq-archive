@@ -106,3 +106,40 @@ def test_upload_rolls_over_to_overflow_tag_at_1000_asset_limit(monkeypatch, tmp_
     # Second upload skips full pyqs-be-2025 immediately
     assert sum(args[1:3] == ["release", "upload"] and args[3] == "pyqs-be-2025" for args in calls) == 1
     release_sync.clear_release_caches()
+
+
+def test_upload_with_unique_counter_bumps_on_already_exists(monkeypatch, tmp_path):
+    calls = []
+
+    def fake_run(args, **_kwargs):
+        calls.append(args)
+        if args[1:3] == ["release", "upload"] and any(a.endswith("_1.pdf") for a in args):
+            return subprocess.CompletedProcess(
+                args,
+                1,
+                "",
+                "HTTP 422: already_exists on asset",
+            )
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(release_sync.subprocess, "run", fake_run)
+    release_sync.clear_release_caches()
+    pdf_path = tmp_path / "source.pdf"
+    pdf_path.write_bytes(b"pdf")
+
+    url, tag, final_name = release_sync.upload_pdf_with_unique_counter(
+        repo="owner/repo",
+        tag="pyqs-be-2025",
+        base_key="be_cse_dbms_cst301_sem5_regular_2025-summer",
+        start_counter=1,
+        pdf_path=pdf_path,
+        allow_clobber=False,
+    )
+
+    assert tag == "pyqs-be-2025"
+    assert final_name == "be_cse_dbms_cst301_sem5_regular_2025-summer_2.pdf"
+    assert url.endswith(f"/pyqs-be-2025/{final_name}")
+    upload_cmds = [c for c in calls if c[1:3] == ["release", "upload"]]
+    assert len(upload_cmds) == 2
+    assert all("--clobber" not in c for c in upload_cmds)
+    release_sync.clear_release_caches()

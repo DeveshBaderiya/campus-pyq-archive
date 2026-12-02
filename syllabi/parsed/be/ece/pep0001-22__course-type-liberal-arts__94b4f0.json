@@ -1,0 +1,49 @@
+{
+  "course_slug": "course-type-liberal-arts",
+  "course_code": "PEP0001-22",
+  "course_name": "Course Type: Liberal Arts",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Indian Regional foods and snacks - factors effecting eating habits",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 2,
+      "title": "Indian gravies \u2013 ingredients, their importance",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Sweets - ingredients, their importance",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Presentation of Indian Meals, Menu Planning, Food Costing",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Food Preservatives and Safety",
+      "hours": null,
+      "topics": [
+        "List of experiments: 1) Introduction to cookery : does and don\u201fts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and their importance 5) Preparation of different gravies such as white, yellow or brown gravies with ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and their importance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards"
+      ],
+      "raw_text": "List of experiments: 1) Introduction to cookery : does and don\u201fts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and their importance 5) Preparation of different gravies such as white, yellow or brown gravies with ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and their importance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,85 @@
+{
+  "course_slug": "management-control-system",
+  "course_code": "25SM01TH0604-10",
+  "course_name": "Management Control System",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management Control Systems - Definition and concept of",
+      "hours": null,
+      "topics": [
+        "Management Control",
+        "Subsystems: Strategic control",
+        "Operational control",
+        "Task control",
+        "Role and functions of the management accountant and controller",
+        "Goal congruence",
+        "Cybernetic paradigm of Grissinger",
+        "Requisites for designing and implementing effective control systems",
+        "Impact of the changing business environment on control systems"
+      ],
+      "raw_text": "Management Control, Subsystems: Strategic control, Operational control, Task control, Role and functions of the management accountant and controller, Goal congruence, Cybernetic paradigm of Grissinger, Requisites for designing and implementing effective control systems, Impact of the changing business environment on control systems"
+    },
+    {
+      "unit_number": 2,
+      "title": "Responsibility Accounting and Budgetary Control - Responsibility Centers",
+      "hours": null,
+      "topics": [
+        "Expense",
+        "Profit",
+        "and Investment Centers",
+        "Budgetary control as a tool for management control",
+        "Engineered",
+        "Discretionary",
+        "and Committed Costs",
+        "Budgeting approaches for different cost types",
+        "Benchmarking and Total Cost Management"
+      ],
+      "raw_text": "Expense, Profit, and Investment Centers, Budgetary control as a tool for management control, Engineered, Discretionary, and Committed Costs, Budgeting approaches for different cost types, Benchmarking and Total Cost Management"
+    },
+    {
+      "unit_number": 3,
+      "title": "Performance Measurement and Transfer Pricing - Transfer Pricing: Market",
+      "hours": null,
+      "topics": [
+        "based and cost-based methods",
+        "Numerical applications related to transfer pricing",
+        "ROI",
+        "Economic Value Added (EVA",
+        "Capital Budgeting",
+        "Ratio Analysis as a performance measurement tool"
+      ],
+      "raw_text": "based and cost-based methods, Numerical applications related to transfer pricing, ROI, Economic Value Added (EVA), Capital Budgeting, Ratio Analysis as a performance measurement tool"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sectoral Applications and Performance Metrics - Management control in",
+      "hours": null,
+      "topics": [
+        "service vs. manufacturing sectors",
+        "Financial and Non-financial performance measures",
+        "Balanced Scorecard approach (including Rock Water's Model"
+      ],
+      "raw_text": "service vs. manufacturing sectors, Financial and Non-financial performance measures, Balanced Scorecard approach (including Rock Water's Model)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Control Tools and Information Systems - Management Information System",
+      "hours": null,
+      "topics": [
+        "(MIS) and ERP",
+        "Introduction to Audit Functions: Financial",
+        "Internal",
+        "Cost",
+        "and Management Audits",
+        "Principles and objectives of various audit functions as control tools"
+      ],
+      "raw_text": "(MIS) and ERP, Introduction to Audit Functions: Financial, Internal, Cost, and Management Audits, Principles and objectives of various audit functions as control tools"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

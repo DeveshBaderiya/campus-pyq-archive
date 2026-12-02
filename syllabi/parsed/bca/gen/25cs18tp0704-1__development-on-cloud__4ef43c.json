@@ -1,0 +1,91 @@
+{
+  "course_slug": "development-on-cloud",
+  "course_code": "25CS18TP0704-1",
+  "course_name": "Development on Cloud",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Cloud Development",
+      "hours": null,
+      "topics": [
+        "Cloud service models: IaaS",
+        "PaaS",
+        "SaaS",
+        "Comparison: Traditional vs Cloud-based application development",
+        "Introduction to cloud-native development",
+        "Overview of popular cloud platforms (AWS, Azure, GCP"
+      ],
+      "raw_text": "Cloud service models: IaaS, PaaS, SaaS, Comparison: Traditional vs Cloud-based application development, Introduction to cloud-native development, Overview of popular cloud platforms (AWS, Azure, GCP)"
+    },
+    {
+      "unit_number": 2,
+      "title": "PaaS and Application Hosting",
+      "hours": null,
+      "topics": [
+        "Introduction to PaaS platforms",
+        "Deploying web applications on: AWS Elastic Beanstalk",
+        "Google App Engine",
+        "Azure App Services",
+        "Environment variables",
+        "build & deploy"
+      ],
+      "raw_text": "Introduction to PaaS platforms, Deploying web applications on: AWS Elastic Beanstalk, Google App Engine, Azure App Services, Environment variables, build & deploy"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cloud Databases & Storage",
+      "hours": null,
+      "topics": [
+        "Using managed databases: Amazon RDS",
+        "Firebase",
+        "Azure SQL",
+        "NoSQL in the cloud: DynamoDB",
+        "Firestore",
+        "Integrating blob/file storage in apps: S3",
+        "Azure Blob Storage",
+        "Backup and recovery considerations"
+      ],
+      "raw_text": "Using managed databases: Amazon RDS, Firebase, Azure SQL, NoSQL in the cloud: DynamoDB, Firestore, Integrating blob/file storage in apps: S3, Azure Blob Storage, Backup and recovery considerations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cloud APIs & Authentication",
+      "hours": null,
+      "topics": [
+        "REST APIs & API Gateways",
+        "OAuth 2.0 and cloud-based authentication (Firebase Auth, AWS Cognito",
+        "Role-based access control and permissions",
+        "Serverless Architecture: Introduction to serverless computing",
+        "AWS Lambda",
+        "Azure Functions",
+        "Google Cloud Functions",
+        "Triggers",
+        "events",
+        "and integrations with backend services",
+        "Use cases and limitations"
+      ],
+      "raw_text": "REST APIs & API Gateways, OAuth 2.0 and cloud-based authentication (Firebase Auth, AWS Cognito), Role-based access control and permissions, Serverless Architecture: Introduction to serverless computing, AWS Lambda, Azure Functions, Google Cloud Functions, Triggers, events, and integrations with backend services, Use cases and limitations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Containers and Microservices",
+      "hours": null,
+      "topics": [
+        "Introduction to containers: Docker basics",
+        "Containerizing cloud applications",
+        "Basics of Kubernetes and cloud container orchestration",
+        "Microservices architecture",
+        "CI/CD and DevOps on Cloud: DevOps lifecycle overview",
+        "Continuous Integration with GitHub Actions / AWS CodePipeline / Azure DevOps",
+        "Deployment automation and version control",
+        "Monitoring and logging cloud apps"
+      ],
+      "raw_text": "Introduction to containers: Docker basics, Containerizing cloud applications, Basics of Kubernetes and cloud container orchestration, Microservices architecture, CI/CD and DevOps on Cloud: DevOps lifecycle overview, Continuous Integration with GitHub Actions / AWS CodePipeline / Azure DevOps, Deployment automation and version control, Monitoring and logging cloud apps."
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,109 @@
+{
+  "course_slug": "next-generation-databases",
+  "course_code": "25CS01TP0701-06",
+  "course_name": "Next Generation Databases",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Why NoSQL? The Value of Relational Databases, Getting at Persistent Data, Concurrency,",
+      "hours": null,
+      "topics": [
+        "Integration",
+        "A (Mostly) Standard Model",
+        "Impedance Mismatch",
+        "Application and Integration Databases",
+        "Attack of the Clusters",
+        "The Emergence of NoSQL",
+        "Aggregate Data Models",
+        "Aggregates, Key-Value and Document Data Models, Column-Family Stores, Data Models",
+        "Relationships, Graph Databases, Schemaless Databases"
+      ],
+      "raw_text": "Integration, A (Mostly) Standard Model, Impedance Mismatch, Application and Integration Databases, Attack of the Clusters, The Emergence of NoSQL, Aggregate Data Models; Aggregates, Key-Value and Document Data Models, Column-Family Stores, Data Models; Relationships, Graph Databases, Schemaless Databases"
+    },
+    {
+      "unit_number": 2,
+      "title": "Distribution Models: Single Server, Sharding, Master-Slave Replication, Peer-to-Peer",
+      "hours": null,
+      "topics": [
+        "Replication, Combining Sharding and Replication",
+        "Consistency: Update Consistency",
+        "Read Consistency",
+        "Relaxing Consistency",
+        "The CAP Theorem",
+        "Relaxing Durability",
+        "Quorums",
+        "Version Stamps"
+      ],
+      "raw_text": "Replication, Combining Sharding and Replication. Consistency: Update Consistency, Read Consistency, Relaxing Consistency, The CAP Theorem, Relaxing Durability, Quorums. Version Stamps"
+    },
+    {
+      "unit_number": 3,
+      "title": "What Is a Key-Value Store, Key-Value Store Features, Consistency, Transactions, Query",
+      "hours": null,
+      "topics": [
+        "Features",
+        "Structure of Data",
+        "Scaling",
+        "Suitable Use Cases",
+        "Storing Session Information",
+        "User Profiles",
+        "Preference",
+        "Shopping Cart Data",
+        "When Not to Use",
+        "Relationships among Data",
+        "Multioperation Transactions",
+        "Query by Data",
+        "Operations by Sets"
+      ],
+      "raw_text": "Features, Structure of Data, Scaling, Suitable Use Cases, Storing Session Information, User Profiles, Preference, Shopping Cart Data, When Not to Use, Relationships among Data, Multioperation Transactions, Query by Data, Operations by Sets"
+    },
+    {
+      "unit_number": 4,
+      "title": "Document oriented database: Document, Collection, Naming, Features of document database,",
+      "hours": null,
+      "topics": [
+        "CRUD operation",
+        "querying",
+        "indexing",
+        "Replication",
+        "Sharding",
+        "Consistency Implementation: Distributed consistency",
+        "Eventual Consistency",
+        "Capped Collection"
+      ],
+      "raw_text": "CRUD operation, querying, indexing, Replication, Sharding, Consistency Implementation: Distributed consistency, Eventual Consistency, Capped Collection"
+    },
+    {
+      "unit_number": 5,
+      "title": "Columnar data: Data warehousing schemas: Comparison of columnar and row-oriented",
+      "hours": null,
+      "topics": [
+        "storage",
+        "Column-store Architectures: C-Store and Vector-Wise",
+        "Column-store internals and",
+        "Inserts/updates/deletes",
+        "Indexing",
+        "Adaptive Indexing and Database Cracking Graph Database: Comparison of Relational and Graph Modeling",
+        "What Is a Graph Database",
+        "Features",
+        "Consistency",
+        "Transactions",
+        "Availability",
+        "Query Features",
+        "Scaling",
+        "Suitable Use Cases",
+        "Connected Data",
+        "Routing",
+        "Dispatch",
+        "and Location-Based Services",
+        "Recommendation Engines"
+      ],
+      "raw_text": "storage, Column-store Architectures: C-Store and Vector-Wise, Column-store internals and, Inserts/updates/deletes, Indexing, Adaptive Indexing and Database Cracking Graph Database: Comparison of Relational and Graph Modeling, What Is a Graph Database, Features, Consistency, Transactions, Availability, Query Features, Scaling, Suitable Use Cases, Connected Data, Routing, Dispatch, and Location-Based Services, Recommendation Engines"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

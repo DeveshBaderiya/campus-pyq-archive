@@ -1,0 +1,111 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "MET451-3",
+  "course_name": "Course Objective",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Robots",
+      "hours": null,
+      "topics": [
+        "Robot \u2013 Definition",
+        "Robot Anatomy",
+        "Coordinate Systems",
+        "Work Envelope",
+        "types and classification Specifications \u2013 Pitch",
+        "Yaw",
+        "Roll",
+        "Joint Notations",
+        "Speed of Motion",
+        "Pay Load \u2013Robot Parts and Functions",
+        "Need for Robots",
+        "Different Applications",
+        "Principles and problems in robot design and control"
+      ],
+      "raw_text": "Robot \u2013 Definition, Robot Anatomy, Coordinate Systems, Work Envelope, types and classification Specifications \u2013 Pitch, Yaw, Roll, Joint Notations, Speed of Motion, Pay Load \u2013Robot Parts and Functions, Need for Robots, Different Applications, Principles and problems in robot design and control."
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics of serial robots",
+      "hours": null,
+      "topics": [
+        "Coordinate frame",
+        "mapping and transformation",
+        "Forward & inverse kinematics",
+        "Representation of joints",
+        "link representation using D-H parameters",
+        "Examples of D-H parameters and link transforms"
+      ],
+      "raw_text": "Coordinate frame, mapping and transformation, Forward & inverse kinematics, Representation of joints, link representation using D-H parameters, Examples of D-H parameters and link transforms"
+    },
+    {
+      "unit_number": 3,
+      "title": "Dynamics and trajectory planning of serial robot",
+      "hours": null,
+      "topics": [
+        "Linear and angular velocity of links",
+        "Manipulator Jacobians",
+        "singularity",
+        "dexterity for serial manipulators",
+        "Euler-Lagrangian formulation for equations of motion for serial manipulators",
+        "Joint and Cartesian space trajectory planning and generation"
+      ],
+      "raw_text": "Linear and angular velocity of links, Manipulator Jacobians, singularity, dexterity for serial manipulators, Euler-Lagrangian formulation for equations of motion for serial manipulators, Joint and Cartesian space trajectory planning and generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sensing, Actuation and control",
+      "hours": null,
+      "topics": [
+        "Kinds of actuators \u2013 stepper",
+        "DC servo and brushless motors",
+        "model of a DC servo motor",
+        "Types of transmissions",
+        "Purpose of sensors",
+        "internal and external sensors",
+        "common sensors \u2013 encoders",
+        "tachometers",
+        "strain gauge based force-torque sensors",
+        "proximity and distance measuring sensors",
+        "vision",
+        "Classical control concepts using the example of control of a single link",
+        "Independent joint PID control",
+        "Control of a multi-link manipulator. 148 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Kinds of actuators \u2013 stepper, DC servo and brushless motors, model of a DC servo motor, Types of transmissions, Purpose of sensors, internal and external sensors, common sensors \u2013 encoders, tachometers, strain gauge based force-torque sensors, proximity and distance measuring sensors, vision. Classical control concepts using the example of control of a single link, Independent joint PID control, Control of a multi-link manipulator. 148 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Mobile Robotics",
+      "hours": null,
+      "topics": [
+        "Mobile robotics",
+        "sensing",
+        "control",
+        "navigation",
+        "path planning algorithms (holonomic, non-holonomic) RGV",
+        "AGV",
+        "Implementation of Robots in Industries \u2013 Various Steps",
+        "Safety Considerations for Robot Operations",
+        "Economic Analysis of Robots \u2013 Pay back Method, EUAC Method, Rate of ReturnMethod"
+      ],
+      "raw_text": "Mobile robotics, sensing, control, navigation, path planning algorithms (holonomic, non-holonomic) RGV, AGV; Implementation of Robots in Industries \u2013 Various Steps; Safety Considerations for Robot Operations; Economic Analysis of Robots \u2013 Pay back Method, EUAC Method, Rate of ReturnMethod."
+    },
+    {
+      "unit_number": 6,
+      "title": "Robot Applications Text Books",
+      "hours": null,
+      "topics": [
+        "Mittal,I",
+        "Nagrath, \u201cRobotics and Control\u201d, McGraw Hill Education, 2017"
+      ],
+      "raw_text": "1. R. K. Mittal,I. J. Nagrath, \u201cRobotics and Control\u201d, McGraw Hill Education, 2017."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,141 @@
+{
+  "course_slug": "engineering-graphics-design-lab-l-0",
+  "course_code": "MEP151",
+  "course_name": "Engineering Graphics & Design Lab L:0",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Engineering Drawing",
+      "hours": null,
+      "topics": [
+        "Conic sections including the Rectangular Hyperbola (General method only",
+        "Cycloid, Epicycloids, Hypocycloid and involutes",
+        "Introduction to Scales"
+      ],
+      "raw_text": "Conic sections including the Rectangular Hyperbola (General method only); Cycloid, Epicycloids, Hypocycloid and involutes; Introduction to Scales."
+    },
+    {
+      "unit_number": 2,
+      "title": "Orthographic Projections",
+      "hours": null,
+      "topics": [
+        "Principles of Orthographic Projections -Conventions - Projections of Points and lines inclined to both planes",
+        "Projections of planes - Auxiliary Planes"
+      ],
+      "raw_text": "Principles of Orthographic Projections -Conventions - Projections of Points and lines inclined to both planes; Projections of planes - Auxiliary Planes."
+    },
+    {
+      "unit_number": 3,
+      "title": "Projections of Solids",
+      "hours": null,
+      "topics": [
+        "Inclined to both the Planes Auxiliary Views",
+        "Draw simple annotation",
+        "dimensioning and scale",
+        "Floor plans that include: windows",
+        "doors",
+        "and fixtures such as WC",
+        "bath",
+        "sink",
+        "shower",
+        "etc"
+      ],
+      "raw_text": "Inclined to both the Planes Auxiliary Views; Draw simple annotation, dimensioning and scale, Floor plans that include: windows, doors, and fixtures such as WC, bath, sink, shower, etc."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sections and Sectional Views of Right Angular Solids",
+      "hours": null,
+      "topics": [
+        "Prism Cylinder, Pyramid, Cone - Auxilary Views",
+        "Development of surfaces of Right Regular Solids Prism, Pyramid, Cylinder and Cone",
+        "Draw the sectional orthographic views of geometrical solids",
+        "objects from industry and dwellings (foundation to slab only"
+      ],
+      "raw_text": "Prism Cylinder, Pyramid, Cone - Auxilary Views; Development of surfaces of Right Regular Solids Prism, Pyramid, Cylinder and Cone; Draw the sectional orthographic views of geometrical solids, objects from industry and dwellings (foundation to slab only)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Isometric Projections",
+      "hours": null,
+      "topics": [
+        "Principles of Isometric projection - Isometric Scale, Isometric Views, Conventions",
+        "Isometric Views of Simple Solids",
+        "conversion of Orthographic views to Isometric views / Projection"
+      ],
+      "raw_text": "Principles of Isometric projection - Isometric Scale, Isometric Views, Conventions; Isometric Views of Simple Solids; conversion of Orthographic views to Isometric views / Projection"
+    },
+    {
+      "unit_number": 6,
+      "title": "Overview of Computer Graphics",
+      "hours": null,
+      "topics": [
+        "Demonstrating knowledge of the theory of CAD software such as (the Menu System Toolbars Standard, Object Properties, Draw, Modify and Dimension",
+        "Drawing Area (Background, crosshairs, Coordinate Systems",
+        "Dialog boxes and windows",
+        "Shortcut menus (Button Bars",
+        "The command Line (wherever applicable",
+        "The Status Bar",
+        "Different methods of zoom as used in CAD",
+        "select and erase objects",
+        "Isometric Views of lines, Planes, Simple and compound solids",
+        "21 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+      ],
+      "raw_text": "Demonstrating knowledge of the theory of CAD software such as (the Menu System Toolbars Standard, Object Properties, Draw, Modify and Dimension), Drawing Area (Background, crosshairs, Coordinate Systems), Dialog boxes and windows, Shortcut menus (Button Bars), The command Line (wherever applicable), The Status Bar, Different methods of zoom as used in CAD, select and erase objects; Isometric Views of lines, Planes, Simple and compound solids); 21 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 7,
+      "title": "Customization & CAD Drawing",
+      "hours": null,
+      "topics": [
+        "Setting up drawing page and the printer",
+        "including scale settings",
+        "Setting up of units and Drawing limits",
+        "ISO and ANSI standards for coordinate dimensioning",
+        "Orthographic constraints",
+        "map to objects",
+        "manually and automatically",
+        "Producing drawings by using various coordinate input entry methods to draw straight lines",
+        "Applying various ways of drawing circles"
+      ],
+      "raw_text": "Setting up drawing page and the printer, including scale settings, Setting up of units and Drawing limits; ISO and ANSI standards for coordinate dimensioning; Orthographic constraints, map to objects, manually and automatically, Producing drawings by using various coordinate input entry methods to draw straight lines, Applying various ways of drawing circles;"
+    },
+    {
+      "unit_number": 8,
+      "title": "Annotations Layering & Other Functions",
+      "hours": null,
+      "topics": [
+        "Applying dimensions to objects, applying annotations to drawings",
+        "Changing line lengths through modifying existing lines (extend/lengthen",
+        "Printing documents to paper using the print command",
+        "orthographic projection techniques",
+        "UNIT 9 : Demonstration of a simple team design project that illustrates Geometry and Topology of Engineered Components Creation of Engineering models and their presentation in standard 2D blueprint form and as 3D wire-frame and shaded solids",
+        "Meshed toplogies for engineering",
+        "Introduction to Building Information Modeling (BIM",
+        "Drafting and Design Package",
+        "3D Printing",
+        "List of sheets 1",
+        "Curves (ellipse, Parabola, hyperbola, Cycloid, involute) 2",
+        "Line, Planes, Solids 3",
+        "Application of Section and development of solids 4",
+        "Orthgraphic Projection 5",
+        "Isometric 6",
+        "Auto CAD practice sheet 1 7",
+        "Auto CAD practice sheet 2 8",
+        "Blueprint sheet Suggested Text/ Reference Books i) Bhatt N.D",
+        "Panchal V.M. & Ingle P.R",
+        "(2014), Engineering drawing, Charotar Publiishing house ii) Jolhe D.A",
+        "(2016) Engineering drawing with an Introduction to Auto CAD\"",
+        "Tata McGraw-Hill Publishing Co",
+        "Ltd., New Delhi. iii) Shah M.B. & Rana B.C. (2008), Engineering drawing and Computer Graphic, Pearson Education. iv) Agarwal B & Agarwal C.M. (2012), Engineering Graphics, TMH PUBLICATION v) Narayana K.L & P Kannaiah (2008), Text Book on Engineering Drawing, Scitech Publishers. vi) (Concesponding set of ) CAD Software Theory and USER Manuals. 22 Programme Scheme & Syllabi B",
+        "Tech. (Civil Engineering) Semester I"
+      ],
+      "raw_text": "Applying dimensions to objects, applying annotations to drawings; Changing line lengths through modifying existing lines (extend/lengthen); Printing documents to paper using the print command; orthographic projection techniques. UNIT 9 : Demonstration of a simple team design project that illustrates Geometry and Topology of Engineered Components Creation of Engineering models and their presentation in standard 2D blueprint form and as 3D wire-frame and shaded solids; Meshed toplogies for engineering, Introduction to Building Information Modeling (BIM), Drafting and Design Package, 3D Printing. List of sheets 1. Curves (ellipse, Parabola, hyperbola, Cycloid, involute) 2. Line, Planes, Solids 3. Application of Section and development of solids 4. Orthgraphic Projection 5. Isometric 6. Auto CAD practice sheet 1 7. Auto CAD practice sheet 2 8. Blueprint sheet Suggested Text/ Reference Books i) Bhatt N.D. Panchal V.M. & Ingle P.R., (2014), Engineering drawing, Charotar Publiishing house ii) Jolhe D.A., (2016) Engineering drawing with an Introduction to Auto CAD\", Tata McGraw-Hill Publishing Co. Ltd., New Delhi. iii) Shah M.B. & Rana B.C. (2008), Engineering drawing and Computer Graphic, Pearson Education. iv) Agarwal B & Agarwal C.M. (2012), Engineering Graphics, TMH PUBLICATION v) Narayana K.L & P Kannaiah (2008), Text Book on Engineering Drawing, Scitech Publishers. vi) (Concesponding set of ) CAD Software Theory and USER Manuals. 22 Programme Scheme & Syllabi B. Tech. (Civil Engineering) Semester I Department of Civil Engineering"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

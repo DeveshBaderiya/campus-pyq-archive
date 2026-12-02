@@ -1,0 +1,105 @@
+{
+  "course_slug": "fundamentals-of-digital-image-and",
+  "course_code": "CAT309",
+  "course_name": "Fundamentals of Digital Image and",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Fundamentals of Image processing and Image Transforms: Basic steps of Image processing",
+      "hours": null,
+      "topics": [
+        "system",
+        "Digital Image Formation and Camera Geometry",
+        "sampling and quantization of an Image",
+        "Basic relationship between pixels",
+        "Image representation",
+        "types of images (binary, grayscale, color, indexed",
+        "and Mathematical operations"
+      ],
+      "raw_text": "system, Digital Image Formation and Camera Geometry, sampling and quantization of an Image, Basic relationship between pixels, Image representation, types of images (binary, grayscale, color, indexed), and Mathematical operations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Image Enhancement: Spatial Domain methods- Intensity transformations, Histogram Processing,",
+      "hours": null,
+      "topics": [
+        "Fundamentals of Spatial Filtering, Smoothing Spatial filters, Sharpening Spatial filters",
+        "Frequency Domain methods- Basics of filtering in frequency domain",
+        "The Fourier transform- 2D Discrete Fourier Transform and its inverse",
+        "properties of DFT",
+        "image smoothing",
+        "image sharpening",
+        "Homomorphic filtering",
+        "selective filtering"
+      ],
+      "raw_text": "Fundamentals of Spatial Filtering, Smoothing Spatial filters, Sharpening Spatial filters. Frequency Domain methods- Basics of filtering in frequency domain, The Fourier transform- 2D Discrete Fourier Transform and its inverse, properties of DFT, image smoothing, image sharpening, Homomorphic filtering, selective filtering."
+    },
+    {
+      "unit_number": 3,
+      "title": "Morphological Image Processing: Erosion, Dilation, Opening, Closing, Hit or Miss Transformation,",
+      "hours": null,
+      "topics": [
+        "Boundary Extraction, Hole Filing, Extraction of Connected components",
+        "Image Segmentation: Point",
+        "Line",
+        "edge detection",
+        "boundary detection",
+        "Thresholding",
+        "region based segmentation"
+      ],
+      "raw_text": "Boundary Extraction, Hole Filing, Extraction of Connected components. Image Segmentation: Point, Line, edge detection, boundary detection, Thresholding, region based segmentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Image Compression: Image compression fundamentals, coding Redundancy. Compression models",
+      "hours": null,
+      "topics": [
+        "Huffmann coding",
+        "run length coding",
+        "Bit Plane coding",
+        "and JPEG standards Image restoration: Types of Noise and removal methods \u2013 Mean filter",
+        "Median",
+        "Min",
+        "Max",
+        "Midpoint",
+        "Adaptive filters etc"
+      ],
+      "raw_text": "Huffmann coding, run length coding, Bit Plane coding, and JPEG standards Image restoration: Types of Noise and removal methods \u2013 Mean filter, Median, Min, Max, Midpoint, Adaptive filters etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Video Processing: Digital Video, Time varying Image Formation models: 3D",
+      "hours": null,
+      "topics": [
+        "P a g e motion models",
+        "Geometric Image formation",
+        "Motion Estimation- Optical flow",
+        "general methodologies",
+        "background subtraction and modelling",
+        "pixel based motion estimation",
+        "Lucas- Kanade algorithm",
+        "Kalman filter"
+      ],
+      "raw_text": "90 | P a g e motion models, Geometric Image formation, Motion Estimation- Optical flow, general methodologies, background subtraction and modelling, pixel based motion estimation, Lucas- Kanade algorithm, Kalman filter."
+    },
+    {
+      "unit_number": 6,
+      "title": "Video Segmentation, Object detection in videos: Basics of background modeling and foreground",
+      "hours": null,
+      "topics": [
+        "detection",
+        "connected component labelling",
+        "etc",
+        "Object recognition in images and videos",
+        "Viola Jones algorithm for face detection",
+        "Case study of applications like automated video surveillance"
+      ],
+      "raw_text": "detection, connected component labelling, etc., Object recognition in images and videos, Viola Jones algorithm for face detection, Case study of applications like automated video surveillance."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

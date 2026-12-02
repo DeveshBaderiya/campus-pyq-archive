@@ -1,0 +1,59 @@
+{
+  "course_slug": "decision-support-system-with",
+  "course_code": "25SM50TH1379-13",
+  "course_name": "Decision Support System with",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Decision Support Systems : Fundamentals of DSS, Components and",
+      "hours": null,
+      "topics": [
+        "types of DSS, Spreadsheet as a DSS tool, Basic to advanced spreadsheet functions"
+      ],
+      "raw_text": "types of DSS, Spreadsheet as a DSS tool, Basic to advanced spreadsheet functions"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Analysis and Modeling: Data organization and preparation, Summarizing the data,",
+      "hours": null,
+      "topics": [
+        "Pivot Tables and Data Analysis",
+        "Statistical analysis using spreadsheets",
+        "Scenario and sensitivity analysis"
+      ],
+      "raw_text": "Pivot Tables and Data Analysis, Statistical analysis using spreadsheets, Scenario and sensitivity analysis."
+    },
+    {
+      "unit_number": 3,
+      "title": "Optimization and Decision Models : Linear programming using Solver, Transportation",
+      "hours": null,
+      "topics": [
+        "and assignment problems, Resource allocation models, Goal programming"
+      ],
+      "raw_text": "and assignment problems, Resource allocation models, Goal programming"
+    },
+    {
+      "unit_number": 4,
+      "title": "Risk Analysis and Simulation: Probability distributions, Monte Carlo simulation, Risk",
+      "hours": null,
+      "topics": [
+        "analysis tools"
+      ],
+      "raw_text": "analysis tools"
+    },
+    {
+      "unit_number": 5,
+      "title": "Business Intelligence and Reporting: Data visualization techniques, Interactive",
+      "hours": null,
+      "topics": [
+        "dashboards, Report automation"
+      ],
+      "raw_text": "dashboards, Report automation"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

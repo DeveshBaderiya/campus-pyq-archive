@@ -1,0 +1,92 @@
+{
+  "course_slug": "text-mining-and-modelling",
+  "course_code": "25SM50TH1379-10",
+  "course_name": "Text Mining and Modelling",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introductory overview of Text Mining, Data Mining vs. Text Mining, Text Mining",
+      "hours": null,
+      "topics": [
+        "and Text Characteristics",
+        "Predictive Text Analytics",
+        "Text Mining Problems",
+        "Prediction & Evaluation",
+        "Python as a Data Science Platform",
+        "Python for Analytics"
+      ],
+      "raw_text": "and Text Characteristics, Predictive Text Analytics, Text Mining Problems, Prediction & Evaluation, Python as a Data Science Platform, Python for Analytics"
+    },
+    {
+      "unit_number": 2,
+      "title": "Python Basics, Python Programming Features, Commands for common tasks and",
+      "hours": null,
+      "topics": [
+        "control",
+        "Essential Python programming concepts & language mechanics",
+        "Built in Capabilities of Python",
+        "Data structures: tuples",
+        "lists",
+        "dicts",
+        "and sets",
+        "Local functions",
+        "writing more reusable generic functions",
+        "Working with files"
+      ],
+      "raw_text": "control, Essential Python programming concepts & language mechanics, Built in Capabilities of Python, Data structures: tuples, lists, dicts, and sets, Local functions, writing more reusable generic functions, Working with files"
+    },
+    {
+      "unit_number": 3,
+      "title": "Python pandas, applying functions and methods, Descriptive Statistics, Correlation",
+      "hours": null,
+      "topics": [
+        "and Covariance",
+        "Working with Data in Python",
+        "Working with CSV",
+        "EXCEL files",
+        "Working with Web APIs"
+      ],
+      "raw_text": "and Covariance, Working with Data in Python, Working with CSV, EXCEL files, Working with Web APIs"
+    },
+    {
+      "unit_number": 4,
+      "title": "Working with Data in Python, filtering out missing data, filling in the missing data,",
+      "hours": null,
+      "topics": [
+        "removing duplicates",
+        "perform transformations based on mappings",
+        "String and text processing",
+        "Regular expressions",
+        "Categorical type",
+        "Data Visualization using Python",
+        "Matplotlib Library",
+        "Plots & Subplots"
+      ],
+      "raw_text": "removing duplicates, perform transformations based on mappings, String and text processing, Regular expressions, Categorical type, Data Visualization using Python, Matplotlib Library, Plots & Subplots"
+    },
+    {
+      "unit_number": 5,
+      "title": "Text mining modelling using NLTK, Text Corpus, Sentence Tokenization, Word",
+      "hours": null,
+      "topics": [
+        "Tokenization",
+        "Removing special Characters",
+        "Expanding contractions",
+        "Removing Stopwords",
+        "Correcting words: repeated characters",
+        "Stemming & lemmatization",
+        "Part of Speech Tagging",
+        "Feature Extraction",
+        "Bag of words model",
+        "TF-IDF model",
+        "Text classification problem"
+      ],
+      "raw_text": "Tokenization, Removing special Characters, Expanding contractions, Removing Stopwords, Correcting words: repeated characters, Stemming & lemmatization, Part of Speech Tagging, Feature Extraction, Bag of words model, TF-IDF model, Text classification problem"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

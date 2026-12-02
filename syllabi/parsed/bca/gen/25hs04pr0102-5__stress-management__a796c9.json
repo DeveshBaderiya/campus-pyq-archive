@@ -1,0 +1,52 @@
+{
+  "course_slug": "stress-management",
+  "course_code": "25HS04PR0102-5",
+  "course_name": "Stress Management",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Stress: The Meaning of Stress, types of stress: distress, eustress",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana",
+        "Trikonasana",
+        "Vrikshasana",
+        "Garudasana",
+        "Ardha-Padamasana",
+        "Padamasana",
+        "Vajarasana",
+        "Ushtrasana",
+        "Gomukhasna",
+        "Paschimottanasan",
+        "Ardha Halasana",
+        "Setu- Bandhanasa,Naukasana",
+        "Bhujangasana",
+        "and Dhanurasana",
+        "along with relaxing asanas"
+      ],
+      "raw_text": "Stress Management Techniques I: Treatment 1- (Asanas): Tadasana, Trikonasana, Vrikshasana, Garudasana,, Ardha-Padamasana, Padamasana, Vajarasana, Ushtrasana, Gomukhasna,, Paschimottanasan, ,Ardha Halasana, ,Setu- Bandhanasa,Naukasana, Bhujangasana, and Dhanurasana; along with relaxing asanas"
+    },
+    {
+      "unit_number": 2,
+      "title": "Spiritual approach to stress management",
+      "hours": null,
+      "topics": [
+        "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing",
+        "Yoga",
+        "Mindfulness meditation Rechak",
+        "Purak",
+        "Kumbhak",
+        "Nadi Suddhi and Bhramari Pranayama",
+        "Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011",
+        "Assessment Pattern: Assessment Type Weightage in Marks Total Marks Practical Continuous Assessment \u2013 25 Marks 50 25HS04PR0102-5 / 25HS04PR0202-5 Internal Test Evaluation \u2013 25 Marks Total \u2013 50 Marks Syllabus for Semester I",
+        "Bachelor of Computer Application"
+      ],
+      "raw_text": "Stress Management Techniques II Treatment 2 \u2013 (Prananyam) Deep breathing, Yoga, Mindfulness meditation Rechak, Purak, Kumbhak, Nadi Suddhi and Bhramari Pranayama. Measuring Academic stress- It can be measure using questionnaire: Academic stress Scale (Sun .et al 2011). Assessment Pattern: Assessment Type Weightage in Marks Total Marks Practical Continuous Assessment \u2013 25 Marks 50 25HS04PR0102-5 / 25HS04PR0202-5 Internal Test Evaluation \u2013 25 Marks Total \u2013 50 Marks Syllabus for Semester I, Bachelor of Computer Application"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

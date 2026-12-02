@@ -1,0 +1,77 @@
+{
+  "course_slug": "analog-circuits-design",
+  "course_code": "25EE05TP0302",
+  "course_name": "Analog Circuits Design",
+  "source_file": "EC_RBU_2025-26_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_05-August-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Differential amplifiers, Characteristics of an operational amplifier, Open loop",
+      "hours": null,
+      "topics": [
+        "and closed loop Op-amp Configuration, Op-amp Parameters & their analysis"
+      ],
+      "raw_text": "and closed loop Op-amp Configuration, Op-amp Parameters & their analysis."
+    },
+    {
+      "unit_number": 2,
+      "title": "Simple Op-amp Circuits: inverting, non-inverting amplifiers, summers, integrators and",
+      "hours": null,
+      "topics": [
+        "differentiators",
+        "log",
+        "antilog circuits",
+        "instrumentation amplifiers",
+        "Current to voltage and voltage to current converter"
+      ],
+      "raw_text": "differentiators, log, antilog circuits, instrumentation amplifiers, Current to voltage and voltage to current converter"
+    },
+    {
+      "unit_number": 3,
+      "title": "Precision rectifiers, sinusoidal oscillators:RC phase shift, Wein bridge, Quadrature oscillator,",
+      "hours": null,
+      "topics": [
+        "with frequency and amplitude stabilization",
+        "elementary idea of active filter",
+        "First /second order Low pass and High pass Butterworth filters"
+      ],
+      "raw_text": "with frequency and amplitude stabilization, elementary idea of active filter, First /second order Low pass and High pass Butterworth filters."
+    },
+    {
+      "unit_number": 4,
+      "title": "Op-amp\u201fs non-Linear applications: Clipper, clamper, comparator, zero crossing detector,",
+      "hours": null,
+      "topics": [
+        "Schmitt trigger circuits",
+        "Triangular wave generator",
+        "sample and hold circuits",
+        "D/A converter: Binary weighted resistor type and R-2R ladder",
+        "A/D converter: The parallel comparator (Flash) type",
+        "Successive approximation converter",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 84"
+      ],
+      "raw_text": "Schmitt trigger circuits, Triangular wave generator, sample and hold circuits, D/A converter: Binary weighted resistor type and R-2R ladder, A/D converter: The parallel comparator (Flash) type, Successive approximation converter. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 84"
+    },
+    {
+      "unit_number": 5,
+      "title": "Integrated Circuits: Timer IC LM-555, Internal block schematic, astable, monostable",
+      "hours": null,
+      "topics": [
+        "configurations and its application",
+        "Introduction to PLL and its application",
+        "Integrated Circuit Voltage Regulators",
+        "Serdes\u2013 serializer and deserializer",
+        "Double Data Rate \u2013 DDR",
+        "GDDR",
+        "HBM"
+      ],
+      "raw_text": "configurations and its application, Introduction to PLL and its application, Integrated Circuit Voltage Regulators, Serdes\u2013 serializer and deserializer, Double Data Rate \u2013 DDR, GDDR, HBM"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

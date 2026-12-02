@@ -1,0 +1,55 @@
+{
+  "course_slug": "mechanical-engineering-software-lab-l",
+  "course_code": "MEP265",
+  "course_name": "Mechanical Engineering Software Lab L",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solid Modeling Software's",
+      "hours": null,
+      "topics": [
+        "Machining simulation using CAM software (CREO 2.0, Catia V6, Delmia) Web based Software- On Shape"
+      ],
+      "raw_text": "Machining simulation using CAM software (CREO 2.0, Catia V6, Delmia) Web based Software- On Shape."
+    },
+    {
+      "unit_number": 2,
+      "title": "Programming",
+      "hours": null,
+      "topics": [
+        "Mat LAB Sci LAB"
+      ],
+      "raw_text": "Mat LAB Sci LAB"
+    },
+    {
+      "unit_number": 3,
+      "title": "Project Planning / Business Analytics",
+      "hours": null,
+      "topics": [
+        "Exposure to Project Planning and Business Analytics Tools",
+        "Financial Decision support systems",
+        "Introduction manufacturing execution system"
+      ],
+      "raw_text": "Exposure to Project Planning and Business Analytics Tools. Financial Decision support systems. Introduction manufacturing execution system."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Analytics",
+      "hours": null,
+      "topics": [
+        "Python",
+        "Introduction to Num Py",
+        "Sci Py",
+        "Pandas",
+        "Stats Models",
+        "Matplotlib Introduction to R Programming"
+      ],
+      "raw_text": "Python, Introduction to Num Py , Sci Py, Pandas, Stats Models, Matplotlib Introduction to R Programming."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

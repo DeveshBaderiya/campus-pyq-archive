@@ -1,0 +1,85 @@
+{
+  "course_slug": "engineering-economics",
+  "course_code": "HUT6001",
+  "course_name": "Engineering Economics",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundation of Engineering Economics",
+      "hours": null,
+      "topics": [
+        "(6 Hours) Definition of Economics",
+        "basic concepts of Economics (value, goods, wealth, income, savings, utility",
+        "definition and scope of engineering economics",
+        "demand and supply: Laws and elasticity"
+      ],
+      "raw_text": "(6 Hours) Definition of Economics, basic concepts of Economics (value, goods, wealth, income, savings, utility); definition and scope of engineering economics; demand and supply: Laws and elasticity."
+    },
+    {
+      "unit_number": 2,
+      "title": "Engineering Economic decision",
+      "hours": 5,
+      "topics": [
+        "Rational decision-making process",
+        "Engineer\u201fs role in business",
+        "types of strategic engineering economic decisions",
+        "fundamental principles in engineering economics",
+        "methods to evaluate business and engineering projects (Present worth analysis, Annual equivalence analysis, Rate of Return Analysis, Benefit-Cost-Analysis"
+      ],
+      "raw_text": "Rational decision-making process, Engineer\u201fs role in business, types of strategic engineering economic decisions, fundamental principles in engineering economics, methods to evaluate business and engineering projects (Present worth analysis, Annual equivalence analysis, Rate of Return Analysis, Benefit-Cost-Analysis)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cost and Revenues",
+      "hours": 7,
+      "topics": [
+        "Revenue concepts: Marginal Revenue",
+        "Average revenue",
+        "total revenue",
+        "operating and non- operating revenue",
+        "Cost concepts: Marginal cost",
+        "Average cost",
+        "Sunk cost",
+        "Opportunity cost",
+        "Recurring cost",
+        "Non-recurring cost",
+        "Incremental cost",
+        "Cash cost",
+        "Book costs",
+        "life cycle cost",
+        "direct and indirect costs",
+        "Application of the concepts in business/industry"
+      ],
+      "raw_text": "Revenue concepts: Marginal Revenue, Average revenue, total revenue, operating and non- operating revenue; Cost concepts: Marginal cost, Average cost, Sunk cost, Opportunity cost, Recurring cost, Non-recurring cost, Incremental cost, Cash cost, Book costs, life cycle cost, direct and indirect costs. Application of the concepts in business/industry."
+    },
+    {
+      "unit_number": 4,
+      "title": "Money Management",
+      "hours": 4,
+      "topics": [
+        "Time value of money",
+        "interest \u2013 types and formulas",
+        "Inflation: types, causes, inflation adjusted decisions",
+        "Break-even analysis, measures of inflation - Index numbers",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 146"
+      ],
+      "raw_text": "Time value of money; interest \u2013 types and formulas; Inflation: types, causes, inflation adjusted decisions; Break-even analysis, measures of inflation - Index numbers. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 146"
+    },
+    {
+      "unit_number": 5,
+      "title": "Basic Accounting",
+      "hours": 4,
+      "topics": [
+        "Balance sheet, Income Statement, Ratio analysis, Depreciation",
+        "Financial markets: Call Money, Treasury Bills, Bond, Stock, Derivatives"
+      ],
+      "raw_text": "Balance sheet, Income Statement, Ratio analysis, Depreciation. Financial markets: Call Money, Treasury Bills, Bond, Stock, Derivatives."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -76,6 +76,7 @@ export interface PaperRecord {
   max_marks: number | null;
   duration: string | null;
   pdf_url: string;
+  asset_filename?: string;
   pages: number;
   chars_per_page: number;
   low_confidence: boolean;

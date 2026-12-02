@@ -1,0 +1,70 @@
+{
+  "course_slug": "applied-mathematics-iii",
+  "course_code": "MAT3004",
+  "course_name": "Applied Mathematics \u2013 III",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Laplace transforms and its existence, properties of Laplace transform, inverse Laplace",
+      "hours": null,
+      "topics": [
+        "transform and application of Laplace Transform to solve differential equations"
+      ],
+      "raw_text": "transform and application of Laplace Transform to solve differential equations."
+    },
+    {
+      "unit_number": 2,
+      "title": "Definition and properties of Z- Transform,inverse of \ud835\udc4d\u2212 transform, region of convergence,",
+      "hours": null,
+      "topics": [
+        "and relation with Laplace transform",
+        "application of Z-transform to solve difference equations"
+      ],
+      "raw_text": "and relation with Laplace transform, application of Z-transform to solve difference equations."
+    },
+    {
+      "unit_number": 3,
+      "title": "Fourier Transform \u2013 Fourier Integral Theorem, Fourier Sine and Cosine Integrals, Fourier",
+      "hours": null,
+      "topics": [
+        "transform and its properties,Finite Fourier Sine and Cosine Transforms",
+        "Scheme and Syllabus, Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 84"
+      ],
+      "raw_text": "transform and its properties,Finite Fourier Sine and Cosine Transforms. Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 84"
+    },
+    {
+      "unit_number": 4,
+      "title": "Lagrange\u201fs partial differential equation of first order, Homogeneous PDE of nth order with",
+      "hours": null,
+      "topics": [
+        "constant coefficient",
+        "method of separation of variables",
+        "Applications of partial differential equations to solve the problems of transmission line"
+      ],
+      "raw_text": "constant coefficient, method of separation of variables, Applications of partial differential equations to solve the problems of transmission line."
+    },
+    {
+      "unit_number": 5,
+      "title": "Function of complex variables, Differentiation of function of complex variables, Cauchy",
+      "hours": null,
+      "topics": [
+        "Riemann equations",
+        "analytic functions",
+        "harmonic functions",
+        "findingharmonicconjugate,Cauchy Integral formula (without proof",
+        "Taylor\u201fs series",
+        "zeros of analytic functions",
+        "singularities",
+        "Laurent\u201fs series",
+        "Residues, Cauchy Residue theorem (without proof"
+      ],
+      "raw_text": "Riemann equations, analytic functions, harmonic functions, findingharmonicconjugate,Cauchy Integral formula (without proof), Taylor\u201fs series, zeros of analytic functions, singularities, Laurent\u201fs series; Residues, Cauchy Residue theorem (without proof)."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

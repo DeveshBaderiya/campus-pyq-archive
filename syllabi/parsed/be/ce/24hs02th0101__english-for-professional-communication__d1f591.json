@@ -1,0 +1,71 @@
+{
+  "course_slug": "english-for-professional-communication",
+  "course_code": "24HS02TH0101",
+  "course_name": "English for Professional Communication",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "Importance of using appropriate vocabularyTechniques of vocabulary development commonly used power verbs",
+        "power adjectives and powered verbs",
+        "Synonyms, antonyms, phrases & idioms, one-word substitution sand standard abbreviations"
+      ],
+      "raw_text": "Importance of using appropriate vocabularyTechniques of vocabulary development commonly used power verbs, power adjectives and powered verbs. Synonyms, antonyms, phrases & idioms, one-word substitution sand standard abbreviations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Listening and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "Listening Comprehension: active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "and barriers to effective listening Reading Comprehension: types and strategies"
+      ],
+      "raw_text": "Listening Comprehension: active listening, reasons for poor listening, traits of a good listener, and barriers to effective listening Reading Comprehension: types and strategies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Functional Grammar and Usage",
+      "hours": null,
+      "topics": [
+        "IdentifyingCommonErrorsinuseof:articles,prepositions,modifiers,mod alauxiliaries,redundancies,andclich\u00e9sTense Subject-verb agreement",
+        "noun-pronoun agreement Voic"
+      ],
+      "raw_text": "IdentifyingCommonErrorsinuseof:articles,prepositions,modifiers,mod alauxiliaries,redundancies,andclich\u00e9sTense Subject-verb agreement, noun-pronoun agreement Voic"
+    },
+    {
+      "unit_number": 4,
+      "title": "Writing Skills",
+      "hours": null,
+      "topics": [
+        "Sentence StructuresSentenceTypesParagraph Writing: Principles, Techniques, and Styles"
+      ],
+      "raw_text": "Sentence StructuresSentenceTypesParagraph Writing: Principles, Techniques, and Styles"
+    },
+    {
+      "unit_number": 5,
+      "title": "Writing Practices",
+      "hours": null,
+      "topics": [
+        "Art of Condensation: Pr\u00e9cis",
+        "Summary",
+        "and Note Making Correspondence writing techniques and etiquettes\u2013academic writingEssay Writing Books 1",
+        "Communication Skills.SanjayKumarand PushpLata.OxfordUniversityPress.2011. 2",
+        "PracticalEnglishUsage.MichaelSwan.OUP.1995. 3",
+        "RemedialEnglishGrammar.F.T.Wood.Macmillan.2007 4",
+        "OnWritingWell.WilliamZinsser.HarperResourceBook.2001 5",
+        "StudyWriting.LizHamp-Lyons andBenHeasly.CambridgeUniversityPress.2006. 6",
+        "ExercisesinSpokenEnglish.Parts.I-III.CIEFL,Hyderabad.OxfordUniversityPress Syllabus for Semester B.Tech I"
+      ],
+      "raw_text": "Art of Condensation: Pr\u00e9cis, Summary, and Note Making Correspondence writing techniques and etiquettes\u2013academic writingEssay Writing Books 1. Communication Skills.SanjayKumarand PushpLata.OxfordUniversityPress.2011. 2. PracticalEnglishUsage.MichaelSwan.OUP.1995. 3. RemedialEnglishGrammar.F.T.Wood.Macmillan.2007 4. OnWritingWell.WilliamZinsser.HarperResourceBook.2001 5. StudyWriting.LizHamp-Lyons andBenHeasly.CambridgeUniversityPress.2006. 6. ExercisesinSpokenEnglish.Parts.I-III.CIEFL,Hyderabad.OxfordUniversityPress Ramdeobaba University, Nagpur Department of Civil Engineering Syllabus for Semester B.Tech I"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

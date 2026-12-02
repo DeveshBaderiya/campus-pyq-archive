@@ -1,0 +1,87 @@
+{
+  "course_slug": "econometrics-using-gretl",
+  "course_code": "25SM01TH0601-12",
+  "course_name": "Econometrics Using Gretl",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Econometrics: Nature, meaning and scope of econometrics; Simple and",
+      "hours": null,
+      "topics": [
+        "general linear regression model \u2013 Assumptions",
+        "Estimation (through OLS approach) and properties of estimators",
+        "Gauss - Markov theorem",
+        "Concepts of R-square and adjusted R- square",
+        "Concept and analysis of variance approach and its application in regression analysis",
+        "Estimation of Log-linear models, Semi-log models, and Reciprocal models"
+      ],
+      "raw_text": "general linear regression model \u2013 Assumptions, Estimation (through OLS approach) and properties of estimators; Gauss - Markov theorem; Concepts of R-square and adjusted R- square; Concept and analysis of variance approach and its application in regression analysis; Estimation of Log-linear models, Semi-log models, and Reciprocal models."
+    },
+    {
+      "unit_number": 2,
+      "title": "Problems in Regression Analysis: Multicollinearity: Nature, problem and",
+      "hours": null,
+      "topics": [
+        "remedies",
+        "Auto-correlation: Nature",
+        "problem and remedies",
+        "Heteroscedasticity: Nature",
+        "Specification error: Nature"
+      ],
+      "raw_text": "remedies, Auto-correlation: Nature, problem and remedies, Heteroscedasticity: Nature, problem and remedies, Specification error: Nature, problem and remedies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Regressions with Qualitative Independent Variables: Dummy variable technique",
+      "hours": null,
+      "topics": [
+        "\u2013 Testing structural stability of regression models",
+        "Comparing two regressions",
+        "interaction effects",
+        "seasonal analysis",
+        "piecewise linear regression",
+        "use of dummy variables",
+        "Regression with dummy dependent variables",
+        "The LPM, Logit, Probit and Tobit models \u2013 Applications"
+      ],
+      "raw_text": "\u2013 Testing structural stability of regression models, Comparing two regressions, interaction effects, seasonal analysis, piecewise linear regression, use of dummy variables, Regression with dummy dependent variables. The LPM, Logit, Probit and Tobit models \u2013 Applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Time Series Analysis: Stationarity, Unit roots, co-integration-spurious regression,",
+      "hours": null,
+      "topics": [
+        "Dickey-Fuller test",
+        "Engle-Granger test",
+        "Random walk model",
+        "Forecasting with ARIMA modeling Box-Jenkins methodology",
+        "Vector auto regression",
+        "Problems with VAR modeling \u2013Applications"
+      ],
+      "raw_text": "Dickey-Fuller test, Engle-Granger test, Random walk model, Forecasting with ARIMA modeling Box-Jenkins methodology; Vector auto regression; Problems with VAR modeling \u2013Applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Simultaneous Equation Models: Introduction and examples; the simultaneous",
+      "hours": null,
+      "topics": [
+        "equation bias and inconsistency of OLS estimates",
+        "The identification problem",
+        "Rule of identification \u2013 order and rank Conditions",
+        "Methods of estimating simultaneous equation system",
+        "Recursive methods and OLS",
+        "Indirect least squares (ILS), 2SLS \u2013 Applications",
+        "Panel Data Techniques: Panel data techniques",
+        "Random coefficients model' fix effects model",
+        "Random effect model",
+        "Applications"
+      ],
+      "raw_text": "equation bias and inconsistency of OLS estimates; The identification problem; Rule of identification \u2013 order and rank Conditions; Methods of estimating simultaneous equation system; Recursive methods and OLS; Indirect least squares (ILS), 2SLS \u2013 Applications. Panel Data Techniques: Panel data techniques. Random coefficients model' fix effects model; Random effect model. Applications."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

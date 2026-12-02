@@ -1,0 +1,71 @@
+{
+  "course_slug": "power-converter-for-ev-applications",
+  "course_code": "24EE52TH1376-2",
+  "course_name": "Power Converter for EV Applications",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "AC-DC Converters for EV Charging",
+      "hours": null,
+      "topics": [
+        "Design considerations for EV chargers",
+        "Power Electronic Converter for Battery Charging: Charging methods for battery",
+        "Termination methods",
+        "charging from grid",
+        "High-frequency transformer based isolated charger topology",
+        "Transformer less topology",
+        "Overview of Power conversion techniques",
+        "Converters for wired charging",
+        "Converters for wireless charging"
+      ],
+      "raw_text": "Design considerations for EV chargers. Power Electronic Converter for Battery Charging: Charging methods for battery, Termination methods, charging from grid, High-frequency transformer based isolated charger topology, Transformer less topology. Overview of Power conversion techniques, Converters for wired charging, Converters for wireless charging."
+    },
+    {
+      "unit_number": 2,
+      "title": "Bidirectional Converter Topology for plug in Electric vehicle",
+      "hours": null,
+      "topics": [
+        "Bidirectional AC/DC Converters for plug-in EV with reduced conduction losses",
+        "Plug in charging mode",
+        "propulsion mode",
+        "Bidirectional converter for HEV applications"
+      ],
+      "raw_text": "Bidirectional AC/DC Converters for plug-in EV with reduced conduction losses, Plug in charging mode, propulsion mode. Bidirectional converter for HEV applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "DC-AC converter for BLDC drives",
+      "hours": null,
+      "topics": [
+        "BLDC drives-various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives"
+      ],
+      "raw_text": "BLDC drives-various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives."
+    },
+    {
+      "unit_number": 4,
+      "title": "DC-AC converter for PMSM drives",
+      "hours": null,
+      "topics": [
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Permanent magnet synchronous machine for EV powertrain",
+        "Field Oriented Control",
+        "Various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025 Permanent magnet synchronous machine for EV powertrain, Field Oriented Control. Various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives."
+    },
+    {
+      "unit_number": 5,
+      "title": "DC-AC converter for SRM drives",
+      "hours": null,
+      "topics": [
+        "Switched Reluctance Machine for EV powertrain",
+        "Various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives"
+      ],
+      "raw_text": "Switched Reluctance Machine for EV powertrain, Various speed control strategies \u2013 closed loop control \u2013 Control strategies of regenerative braking in drives."
+    }
+  ],
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

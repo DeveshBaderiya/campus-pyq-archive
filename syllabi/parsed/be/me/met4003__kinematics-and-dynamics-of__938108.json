@@ -1,0 +1,85 @@
+{
+  "course_slug": "kinematics-and-dynamics-of",
+  "course_code": "MET4003",
+  "course_name": "Kinematics and Dynamics of",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Kinematic Analysis of Mechanisms",
+      "hours": null,
+      "topics": [
+        "Displacement",
+        "velocity and acceleration analysis of simple mechanisms",
+        "graphical velocity analysis using instantaneous centers",
+        "kinematic analysis of simple mechanisms- slider crank mechanism",
+        "coincident points- Coriolis component of acceleration (6"
+      ],
+      "raw_text": "Displacement, velocity and acceleration analysis of simple mechanisms, graphical velocity analysis using instantaneous centers, kinematic analysis of simple mechanisms- slider crank mechanism, coincident points- Coriolis component of acceleration (6)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Kinematics of Gear and Gear Trains",
+      "hours": null,
+      "topics": [
+        "Involute and cycloidal gear tooth profiles",
+        "gear terminologies",
+        "fundamental law of gearing and conjugate action",
+        "spur gear",
+        "length of path of contact",
+        "length of arc of contact",
+        "contact ratio and interference/undercutting",
+        "kinematics of regular and epicyclic gear trains (6"
+      ],
+      "raw_text": "Involute and cycloidal gear tooth profiles, gear terminologies, fundamental law of gearing and conjugate action, spur gear, length of path of contact, length of arc of contact, contact ratio and interference/undercutting, kinematics of regular and epicyclic gear trains (6)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Gyroscopic Motion",
+      "hours": null,
+      "topics": [
+        "Rigid body motion in space",
+        "Euler\u2019s equation of motion",
+        "simple precession and gyroscopic couple",
+        "gyroscopic effect on airplane",
+        "ship",
+        "vehicles and grinding mills (6"
+      ],
+      "raw_text": "Rigid body motion in space, Euler\u2019s equation of motion, simple precession and gyroscopic couple, gyroscopic effect on airplane, ship, vehicles and grinding mills (6)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Balancing of Masses",
+      "hours": null,
+      "topics": [
+        "Inertia forces and their balancing for rotating and reciprocating machines",
+        "static & dynamic balancing in rotating machines",
+        "balancing by vector diagram",
+        "balancing of Inline engines",
+        "radial engines",
+        "Multi cylinder radial engines (6) Unit \u2013V: Single degree vibratory Systems Derivation of equation of motion for vibratory system",
+        "free vibration of single-degree of freedom system with and without damping",
+        "Logarithmic decrement and damping estimation Forced vibration of single degree of freedom and vibration isolation",
+        "whirling speed of shaft and Vibration absorbers (6) 106 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering"
+      ],
+      "raw_text": "Inertia forces and their balancing for rotating and reciprocating machines, static & dynamic balancing in rotating machines, balancing by vector diagram, balancing of Inline engines, radial engines, Multi cylinder radial engines (6) Unit \u2013V: Single degree vibratory Systems Derivation of equation of motion for vibratory system, free vibration of single-degree of freedom system with and without damping. Logarithmic decrement and damping estimation Forced vibration of single degree of freedom and vibration isolation, whirling speed of shaft and Vibration absorbers (6) 106 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Two degree vibratory Systems",
+      "hours": null,
+      "topics": [
+        "Equation of motion for two-degree-of-freedom system",
+        "Natural frequencies and mode shapes vibration absorber",
+        "Torsional oscillations of two-disc and three disc rotors",
+        "with varying cross-section and gear ratio (6) (Total: 36 Lectures"
+      ],
+      "raw_text": "Equation of motion for two-degree-of-freedom system, Natural frequencies and mode shapes vibration absorber. Torsional oscillations of two-disc and three disc rotors, with varying cross-section and gear ratio (6) (Total: 36 Lectures)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,49 @@
+{
+  "course_slug": "indian-ethos-and-business-ethics",
+  "course_code": "24SM01TH0204",
+  "course_name": "Indian Ethos and Business Ethics",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Indian Ethos, Ethics and CSR: Significance of Indian Ethos, Ethics and",
+      "hours": null,
+      "topics": [
+        "CSR",
+        "Ethical theories and framework"
+      ],
+      "raw_text": "CSR; Ethical theories and framework."
+    },
+    {
+      "unit_number": 2,
+      "title": "Applying Ethical Theories in Business: Case studies on ethical decision-making;",
+      "hours": null,
+      "topics": [
+        "Ethical reasoning and moral dilemmas"
+      ],
+      "raw_text": "Ethical reasoning and moral dilemmas."
+    },
+    {
+      "unit_number": 3,
+      "title": "CSR Strategies and Practices: CSR frameworks (e.g., ISO 26000, GRI); Corporate",
+      "hours": null,
+      "topics": [
+        "philanthropy vs. strategic CSR"
+      ],
+      "raw_text": "philanthropy vs. strategic CSR."
+    },
+    {
+      "unit_number": 4,
+      "title": "Future Trends in Ethics and CSR: Emerging issues and debates; Reflection on",
+      "hours": null,
+      "topics": [
+        "personal and professional ethical responsibilities"
+      ],
+      "raw_text": "personal and professional ethical responsibilities."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

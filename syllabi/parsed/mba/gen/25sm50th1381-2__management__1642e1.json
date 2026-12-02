@@ -1,0 +1,66 @@
+{
+  "course_slug": "management",
+  "course_code": "25SM50TH1381-2",
+  "course_name": "Management",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Purchase Management: Overview, Purchase organization, Ethical Concepts in",
+      "hours": null,
+      "topics": [
+        "purchases, Purchase Parameters, purchase Methods"
+      ],
+      "raw_text": "purchases, Purchase Parameters, purchase Methods."
+    },
+    {
+      "unit_number": 2,
+      "title": "International Purchasing: Problems, Role in supply chain, documents used,",
+      "hours": null,
+      "topics": [
+        "International purchasing procedures"
+      ],
+      "raw_text": "International purchasing procedures."
+    },
+    {
+      "unit_number": 3,
+      "title": "Vendor Management: Vendor Evaluation - factors, advantages, parameters",
+      "hours": null,
+      "topics": [
+        "Vendor management process"
+      ],
+      "raw_text": "Vendor management process."
+    },
+    {
+      "unit_number": 4,
+      "title": "Materials Handling: Handling Principles, handling costs, unit load concept, flow",
+      "hours": null,
+      "topics": [
+        "pattern",
+        "material handling equipment\u2019s",
+        "evaluation of materials handling performance",
+        "safety in materials handling"
+      ],
+      "raw_text": "pattern, material handling equipment\u2019s, evaluation of materials handling performance, safety in materials handling."
+    },
+    {
+      "unit_number": 5,
+      "title": "Inventory Management: Types of Inventory, Costs Associated with Inventory,",
+      "hours": null,
+      "topics": [
+        "Inventory Control",
+        "Selective Inventory Control",
+        "Economic Order Quantity",
+        "Safety Stocks",
+        "Inventory Management Systems",
+        "Forecasting Techniques",
+        "Material Requirement Planning"
+      ],
+      "raw_text": "Inventory Control, Selective Inventory Control, Economic Order Quantity, Safety Stocks, Inventory Management Systems, Forecasting Techniques, Material Requirement Planning."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

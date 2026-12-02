@@ -1,0 +1,108 @@
+{
+  "course_slug": "electrical-machines",
+  "course_code": "24EE07TH0302",
+  "course_name": "Electrical Machines",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Three Phase Transformer",
+      "hours": 8,
+      "topics": [
+        "Construction of three phase transformer",
+        "connections",
+        "OC & SC test on three phase transformers",
+        "calculation of regulation and efficiency",
+        "all day efficiency",
+        "vector groups",
+        "clock notation of 3-phase transformer",
+        "concept of Inrush current",
+        "Tap changer (on load and off load",
+        "Parallel operation of three phase transformer: Conditions for parallel operation and load sharing between parallel connected transformer"
+      ],
+      "raw_text": "Construction of three phase transformer, connections, OC & SC test on three phase transformers, calculation of regulation and efficiency, all day efficiency, vector groups, clock notation of 3-phase transformer, concept of Inrush current, Tap changer (on load and off load). Parallel operation of three phase transformer: Conditions for parallel operation and load sharing between parallel connected transformer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Three Phase Induction Machine",
+      "hours": 8,
+      "topics": [
+        "Construction,3-phase winding",
+        "production of rotating magnetic field",
+        "slip",
+        "equivalent circuit",
+        "phasor diagram",
+        "torque equation",
+        "power flow",
+        "torque-slip characteristic in all three modes of operation (motor, generator and braking",
+        "No load and blocked rotor tests",
+        "calculation of equivalent circuit parameters",
+        "losses and efficiency"
+      ],
+      "raw_text": "Construction,3-phase winding, production of rotating magnetic field, slip, equivalent circuit, phasor diagram, torque equation, power flow, torque-slip characteristic in all three modes of operation (motor, generator and braking), No load and blocked rotor tests, calculation of equivalent circuit parameters, losses and efficiency."
+    },
+    {
+      "unit_number": 3,
+      "title": "Starting, Speed Control and Braking of 3-Phase Induction Motor",
+      "hours": 8,
+      "topics": [
+        "Starting methods of 3-phase Induction Motor: DOL starting",
+        "Auto-transformer starting",
+        "Star- Delta starting",
+        "Speed control Methods: By change in input voltage",
+        "input frequency",
+        "V/F method",
+        "rotor resistance control and consequent pole changing technique",
+        "Braking methods: Plugging, Regenerative braking, DC and AC braking"
+      ],
+      "raw_text": "Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications) Starting methods of 3-phase Induction Motor: DOL starting, Auto-transformer starting, Star- Delta starting. Speed control Methods: By change in input voltage, input frequency, V/F method, rotor resistance control and consequent pole changing technique. Braking methods: Plugging, Regenerative braking, DC and AC braking."
+    },
+    {
+      "unit_number": 4,
+      "title": "Synchronous Generator",
+      "hours": 8,
+      "topics": [
+        "Construction of cylindrical and salient pole synchronous machines",
+        "induced EMF",
+        "operation as a generator",
+        "voltage equation",
+        "phasor diagrams",
+        "calculation of voltage regulation by synchronous impedance method",
+        "calculation of efficiency",
+        "Condition for parallel operation",
+        "synchronization with infinite bus"
+      ],
+      "raw_text": "Construction of cylindrical and salient pole synchronous machines, induced EMF, operation as a generator, voltage equation, phasor diagrams, calculation of voltage regulation by synchronous impedance method, calculation of efficiency, Condition for parallel operation, synchronization with infinite bus."
+    },
+    {
+      "unit_number": 5,
+      "title": "Synchronous Motor",
+      "hours": 8,
+      "topics": [
+        "Operation as a synchronous motor",
+        "starting of synchronous motor",
+        "effect of change in field current",
+        "calculation of efficiency",
+        "types of losses",
+        "voltage equation",
+        "phasor diagram"
+      ],
+      "raw_text": "Operation as a synchronous motor, starting of synchronous motor, effect of change in field current, calculation of efficiency, types of losses, voltage equation, phasor diagram."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to Special Motor",
+      "hours": 5,
+      "topics": [
+        "Construction",
+        "operation and application of Permanent magnet synchronous motor",
+        "Brushless DC motor"
+      ],
+      "raw_text": "Construction, operation and application of Permanent magnet synchronous motor, Brushless DC motor."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

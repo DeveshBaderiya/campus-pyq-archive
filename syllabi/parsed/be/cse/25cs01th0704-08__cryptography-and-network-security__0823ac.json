@@ -1,0 +1,73 @@
+{
+  "course_slug": "cryptography-and-network-security",
+  "course_code": "25CS01TH0704-08",
+  "course_name": "Cryptography and Network Security",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Security Security Goals, Different Types of Attacks on Networks, Threats,",
+      "hours": null,
+      "topics": [
+        "Vulnerabilities",
+        "Attacks",
+        "Data Integrity",
+        "Confidentiality",
+        "Anonymity Message and Entity Authentication Authorization",
+        "Non repudiation",
+        "Classical Cryptographic Techniques"
+      ],
+      "raw_text": "Vulnerabilities, Attacks, Data Integrity, Confidentiality, Anonymity Message and Entity Authentication Authorization, Non repudiation, Classical Cryptographic Techniques."
+    },
+    {
+      "unit_number": 2,
+      "title": "Symmetry key Cryptography Algebraic Structures, Symmetric Key Cryptography: DES, Block",
+      "hours": null,
+      "topics": [
+        "Cipher Modes of operation, Advanced Encryption Standard",
+        "Key distribution, Attacks"
+      ],
+      "raw_text": "Cipher Modes of operation, Advanced Encryption Standard. Key distribution, Attacks."
+    },
+    {
+      "unit_number": 3,
+      "title": "Public key Cryptography Mathematical background, Number Theory. Modular Inverse,",
+      "hours": null,
+      "topics": [
+        "Extended Euclid Algorithm, Fermat's Little Theorem, Euler Phi-Function, Euler's theorem",
+        "RSA Algorithm, , Elliptic Curve Cryptography"
+      ],
+      "raw_text": "Extended Euclid Algorithm, Fermat's Little Theorem, Euler Phi-Function, Euler's theorem. RSA Algorithm, , Elliptic Curve Cryptography."
+    },
+    {
+      "unit_number": 4,
+      "title": "Message Authentication, Integrity and Key Management Cryptographic Hash functions,",
+      "hours": null,
+      "topics": [
+        "Authentication",
+        "Message Authentication Code (MAC",
+        "Digital Signatures",
+        "DSA Signatures",
+        "Key Management",
+        "Diffie- Hellman Key Exchange Kerberos",
+        "X.509"
+      ],
+      "raw_text": "Authentication, Message Authentication Code (MAC), Digital Signatures, DSA Signatures, Key Management, Diffie- Hellman Key Exchange Kerberos, X.509"
+    },
+    {
+      "unit_number": 5,
+      "title": "Network Security Practices and Wireless Security Electronic Mail Security \u2013 PGP, \u2013 IP",
+      "hours": null,
+      "topics": [
+        "security \u2013 Web Security \u2013 The Secure Sockets Layer (SSL),Security in Wireless Local Area Networks",
+        "Security in Wireless Ad Hoc and Sensor Networks",
+        "Security of the Internet of Things"
+      ],
+      "raw_text": "security \u2013 Web Security \u2013 The Secure Sockets Layer (SSL),Security in Wireless Local Area Networks, Security in Wireless Ad Hoc and Sensor Networks, Security of the Internet of Things."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

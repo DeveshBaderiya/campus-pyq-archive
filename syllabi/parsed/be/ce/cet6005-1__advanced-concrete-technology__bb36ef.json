@@ -1,0 +1,113 @@
+{
+  "course_slug": "advanced-concrete-technology",
+  "course_code": "CET6005-1",
+  "course_name": "Advanced Concrete Technology",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Structure of Concrete : Introduction, Structural Levels, Structure of Concrete in Nanometer",
+      "hours": null,
+      "topics": [
+        "Scale: C \u2013 S \u2013 H Structure, Transition Zone in Concrete, Micro-structural Engineering"
+      ],
+      "raw_text": "Scale: C \u2013 S \u2013 H Structure, Transition Zone in Concrete, Micro-structural Engineering"
+    },
+    {
+      "unit_number": 2,
+      "title": "Fresh Concrete : chemical and physical processes of hydration and interaction; Admixtures",
+      "hours": null,
+      "topics": [
+        "Review of types and classification",
+        "chemical composition",
+        "origin and manufacture",
+        "actions and interactions",
+        "usage",
+        "effects on properties of concretes, methods of test",
+        "applications",
+        "Rheology of concentrated suspensions, pastes, mortars and concretes",
+        "workability, segregation and bleeding",
+        "Theory and principles governing the correct placing and compaction of concrete"
+      ],
+      "raw_text": "Review of types and classification; chemical composition; origin and manufacture; actions and interactions; usage; effects on properties of concretes, methods of test; applications. Rheology of concentrated suspensions, pastes, mortars and concretes; workability, segregation and bleeding. Theory and principles governing the correct placing and compaction of concrete."
+    },
+    {
+      "unit_number": 3,
+      "title": "Hardened Concrete: Strengths of Hardened Concrete, Stress \u2013 Strain Relationship and",
+      "hours": null,
+      "topics": [
+        "Constitutive Equations",
+        "Dimensional Stability\u2014Shrinkage and Creep",
+        "Durability Impact",
+        "Dynamic and fatigue behaviour of concrete",
+        "behaviour of concrete under fire"
+      ],
+      "raw_text": "Constitutive Equations, Dimensional Stability\u2014Shrinkage and Creep, Durability Impact, Dynamic and fatigue behaviour of concrete, behaviour of concrete under fire."
+    },
+    {
+      "unit_number": 4,
+      "title": "Fiber-Reinforced Cementatious Composites, High-Strength Cementatious Composites, Polymers",
+      "hours": null,
+      "topics": [
+        "in Concrete",
+        "Shrinkage-Compensating Concrete",
+        "Self-Compacting Concrete",
+        "Engineered Cementatious Composite",
+        "High-Volume Fly Ash Concrete",
+        "Structural Lightweight Concrete",
+        "high grade concrete"
+      ],
+      "raw_text": "in Concrete, Shrinkage-Compensating Concrete, Self-Compacting Concrete, Engineered Cementatious Composite, High-Volume Fly Ash Concrete, Structural Lightweight Concrete, high grade concrete"
+    },
+    {
+      "unit_number": 5,
+      "title": "Concrete Fracture Mechanics: Introduction, Linear Elastic Fracture Mechanics, The Crack Tip",
+      "hours": null,
+      "topics": [
+        "Plastic Zone, Crack Tip Opening Displacement, Fracture Process in Concrete",
+        "Non Destructive Testing : Rebound hammer",
+        "UPV and core test (method of testing, calculation of output and the interpretation of results"
+      ],
+      "raw_text": "Plastic Zone, Crack Tip Opening Displacement, Fracture Process in Concrete. Non Destructive Testing : Rebound hammer, UPV and core test (method of testing, calculation of output and the interpretation of results)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Concrete mix design, Basic considerations and choice a mix proportions, various methods of mix",
+      "hours": null,
+      "topics": [
+        "designs including IS Code method",
+        "Quality control and quality assurance of concrete",
+        "selection of control procedures",
+        "Measures of dispersion",
+        "Acceptance criteria",
+        "Quality management in concrete construction",
+        "probability and sampling theory",
+        "tests of significance",
+        "curve fitting and regression",
+        "repeatability and reproducibility",
+        "control charts",
+        "Role and limitations of statistics in concrete technology",
+        "References 1",
+        "Concrete: Microstructure, properties and materials, P.K",
+        "Mehta and P.J.M",
+        "Monteiro, McGraw Hill, 2006. 2",
+        "Orchard D.F",
+        "Concrete Technology -Vol I",
+        "Applied Science Publishers (Fourth Edition) 1979. 3",
+        "Neville A.M and J.J",
+        "Brook",
+        "Properties of Concrete, Addison Wesley 1999. 4",
+        "Advance Concrete Technology by Zongjin Li",
+        "Published by John Wiley & Sons",
+        "Inc",
+        "Hoboken",
+        "New Jersey. 114 Syllabus for Semester B.Tech VI"
+      ],
+      "raw_text": "designs including IS Code method. Quality control and quality assurance of concrete, selection of control procedures, Measures of dispersion, Acceptance criteria, Quality management in concrete construction, probability and sampling theory, tests of significance, curve fitting and regression, repeatability and reproducibility, control charts. Role and limitations of statistics in concrete technology. References 1. Concrete: Microstructure, properties and materials, P.K. Mehta and P.J.M. Monteiro, McGraw Hill, 2006. 2. Orchard D.F., Concrete Technology -Vol I., Applied Science Publishers (Fourth Edition) 1979. 3. Neville A.M and J.J. Brook; Properties of Concrete, Addison Wesley 1999. 4. Advance Concrete Technology by Zongjin Li, Published by John Wiley & Sons, Inc., Hoboken, New Jersey. 114 Shri Ramdeobaba College of Engineering and Management Department of Civil Engineering Syllabus for Semester B.Tech VI"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

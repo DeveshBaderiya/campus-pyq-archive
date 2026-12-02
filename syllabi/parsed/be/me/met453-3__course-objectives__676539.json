@@ -1,0 +1,92 @@
+{
+  "course_slug": "course-objectives",
+  "course_code": "MET453-3",
+  "course_name": "Course Objectives",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Electric Vehicles",
+      "hours": null,
+      "topics": [
+        "History",
+        "current perspective of EV",
+        "advantages and challenges",
+        "EV Efficiency",
+        "EV architecture"
+      ],
+      "raw_text": "History, current perspective of EV, advantages and challenges, EV Efficiency, EV architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "EV drives and motors",
+      "hours": null,
+      "topics": [
+        "Tractive effort calculation, Motor Sizing, types of Motor for EV",
+        "their working, salient features, advantages etc., e-Motor Control, selection criteria"
+      ],
+      "raw_text": "Tractive effort calculation, Motor Sizing, types of Motor for EV; their working, salient features, advantages etc., e-Motor Control, selection criteria."
+    },
+    {
+      "unit_number": 3,
+      "title": "EV Energy Storage",
+      "hours": null,
+      "topics": [
+        "Lead Acid battery",
+        "Li-Ion Battery",
+        "different battery chemistry and their comparison",
+        "Types of Cell Construction",
+        "pack and battery modules",
+        "Terminologies related to batteries",
+        "Convertors and Inverters",
+        "Battery Management System 177 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Lead Acid battery, Li-Ion Battery, different battery chemistry and their comparison, Types of Cell Construction, pack and battery modules. Terminologies related to batteries, Convertors and Inverters, Battery Management System 177 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "EV Charging & Charging infrastructure",
+      "hours": null,
+      "topics": [
+        "Types of charging",
+        "charging modes",
+        "charger types",
+        "Communication between vehicle and grid",
+        "G2V",
+        "V2G",
+        "Contactless charging, battery swapping, standards for charging infrastructure"
+      ],
+      "raw_text": "Types of charging, charging modes, charger types, Communication between vehicle and grid, G2V, V2G. Contactless charging, battery swapping, standards for charging infrastructure."
+    },
+    {
+      "unit_number": 5,
+      "title": "EV Safety, Testing and Certification",
+      "hours": null,
+      "topics": [
+        "Standards for Battery",
+        "Motor etc",
+        "testing procedure for 2W",
+        "E Rickshaw",
+        "Functional Safety",
+        "Policy and Business Perspective of EVs"
+      ],
+      "raw_text": "Standards for Battery, Motor etc., testing procedure for 2W, 4W, E Rickshaw, Functional Safety, Policy and Business Perspective of EVs."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advance Topics & Recent Trends",
+      "hours": null,
+      "topics": [
+        "Fuel Cell types and potential of Fuel Cell Electric Vehicle",
+        "Hydrogen as fuel",
+        "Connected Mobility and Autonomous vehicles"
+      ],
+      "raw_text": "Fuel Cell types and potential of Fuel Cell Electric Vehicle, Hydrogen as fuel, Connected Mobility and Autonomous vehicles."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,87 @@
+{
+  "course_slug": "analog-and-digital-communication",
+  "course_code": "24EE05TH0402",
+  "course_name": "Analog and Digital Communication",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Need for modulation, Amplitude Modulation, Linear modulation schemes, Angle",
+      "hours": null,
+      "topics": [
+        "Modulation",
+        "Frequency Modulation",
+        "Non linear effects in FM Systems",
+        "Superheterodyne receiver",
+        "Spectrum Analysis of AM and FM",
+        "Noise in amplitude modulation Systems",
+        "FM Stereo Multiplexing"
+      ],
+      "raw_text": "Modulation, Frequency Modulation, Non linear effects in FM Systems, Superheterodyne receiver, Spectrum Analysis of AM and FM, Noise in amplitude modulation Systems, FM Stereo Multiplexing"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sampling Process, Analog Pulse Modulation Methods, PCM, DPCM, DM and Adaptive DM,",
+      "hours": null,
+      "topics": [
+        "SNR in PCM and DM",
+        "FDM in Telephone System",
+        "Synchronization in TDM System",
+        "Data Multiplexers",
+        "Voice coder (Vocoders"
+      ],
+      "raw_text": "SNR in PCM and DM, FDM in Telephone System, Synchronization in TDM System, Data Multiplexers, Voice coder (Vocoders)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Line Coding Review, Digital Data Transmission, Intersymbol Interference (ISI),Eye",
+      "hours": null,
+      "topics": [
+        "Diagrams for Binary and Quaternary Systems",
+        "Correlative Coding",
+        "Duobinary Encoding",
+        "Partial Response Signaling",
+        "Scramblers",
+        "Digital Receivers and Regenerative Repeaters"
+      ],
+      "raw_text": "Diagrams for Binary and Quaternary Systems, Correlative Coding, Duobinary Encoding, Partial Response Signaling, Scramblers, Digital Receivers and Regenerative Repeaters"
+    },
+    {
+      "unit_number": 4,
+      "title": "Digital Modulation Techniques: ASK, FSK, M-Ary FSK, MSK, Gaussian MSK, PSK,",
+      "hours": null,
+      "topics": [
+        "DPSK",
+        "QPSK",
+        "QAM",
+        "Probability of Error evaluations for ASK",
+        "FSK",
+        "PSK",
+        "Optimum Filter",
+        "Matched Filter",
+        "Signal Space Analysis of Optimum Detection",
+        "Multiuser Detection Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 97"
+      ],
+      "raw_text": "DPSK, QPSK, QAM, Probability of Error evaluations for ASK, FSK, PSK, Optimum Filter, Matched Filter, Signal Space Analysis of Optimum Detection, Multiuser Detection Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 97"
+    },
+    {
+      "unit_number": 5,
+      "title": "Spread Spectrum, Pseudo noise Sequences, Direct Sequence Spread Spectrum, Frequency",
+      "hours": null,
+      "topics": [
+        "hop Spread Spectrum",
+        "ML and Gold codes",
+        "Convolutional Codes",
+        "Decoding Methods of Convolutional Codes: Viterbi Algorithm",
+        "Sequential Decoding"
+      ],
+      "raw_text": "hop Spread Spectrum, ML and Gold codes, Convolutional Codes, Decoding Methods of Convolutional Codes: Viterbi Algorithm, Sequential Decoding"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,88 @@
+{
+  "course_slug": "course",
+  "course_code": "CCT104",
+  "course_name": "Course",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Features of Object Oriented Programming languages, Abstraction, Encapsulation, Inheritance,",
+      "hours": null,
+      "topics": [
+        "polymorphism and late binding",
+        "Concept of a class",
+        "Access control of members of a class",
+        "instantiating a class",
+        "constructor and method overloading"
+      ],
+      "raw_text": "polymorphism and late binding. Concept of a class, Access control of members of a class, instantiating a class, constructor and method overloading."
+    },
+    {
+      "unit_number": 2,
+      "title": "Concept of inheritance, methods of derivation, use of super keyword and final keyword in",
+      "hours": null,
+      "topics": [
+        "inheritance",
+        "run time polymorphism",
+        "abstract classes and methods",
+        "Interface",
+        "implementation of interface",
+        "creating packages",
+        "importing packages",
+        "static and non-static members",
+        "Lambda Expressions Introduction",
+        "Block",
+        "Passing Lambda expression as Argument"
+      ],
+      "raw_text": "inheritance, run time polymorphism, abstract classes and methods, Interface, implementation of interface, creating packages, importing packages, static and non-static members, Lambda Expressions Introduction, Block, Passing Lambda expression as Argument."
+    },
+    {
+      "unit_number": 3,
+      "title": "Exceptions, types of exception, use of try catch block, handling multiple exceptions, using finally,",
+      "hours": null,
+      "topics": [
+        "throw and throws clause",
+        "user defined exceptions",
+        "Introduction to streams",
+        "byte streams",
+        "character streams",
+        "file handling in Java",
+        "Serialization"
+      ],
+      "raw_text": "throw and throws clause, user defined exceptions, Introduction to streams, byte streams, character streams, file handling in Java, Serialization."
+    },
+    {
+      "unit_number": 4,
+      "title": "Generics, generic class with two type parameter, bounded generics. Collection classes: Arraylist,",
+      "hours": null,
+      "topics": [
+        "LinkedList, Hashset, Treeset"
+      ],
+      "raw_text": "LinkedList, Hashset, Treeset."
+    },
+    {
+      "unit_number": 5,
+      "title": "Multithreading: Java Thread models, creating thread using runnable interface and extending",
+      "hours": null,
+      "topics": [
+        "Thread, thread priorities, Thread Synchronization, InterThread communications"
+      ],
+      "raw_text": "Thread, thread priorities, Thread Synchronization, InterThread communications."
+    },
+    {
+      "unit_number": 6,
+      "title": "Introduction to Design Patterns, Need of Design Pattern, Classification of Design Patterns, Role",
+      "hours": null,
+      "topics": [
+        "of Design Pattern in Software design",
+        "Creational Patterns",
+        "Structural Design Patterns and Behavioral Patterns"
+      ],
+      "raw_text": "of Design Pattern in Software design, Creational Patterns, Structural Design Patterns and Behavioral Patterns."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

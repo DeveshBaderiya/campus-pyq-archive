@@ -1,0 +1,71 @@
+{
+  "course_slug": "entrepreneurship-in-electric-mobility",
+  "course_code": "24EE52TH1375-1",
+  "course_name": "Entrepreneurship in Electric Mobility",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_M.Tech-Electrical-Vehicle-Technology-2024-25-onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Market Analysis and Business Development",
+      "hours": 8,
+      "topics": [
+        "EV market analysis",
+        "Market research methodologies for EV startups",
+        "Business model canvas for EV companies",
+        "Identifying potential customer segments and market needs",
+        "pricing strategies for EV products and services"
+      ],
+      "raw_text": "EV market analysis, Market research methodologies for EV startups, Business model canvas for EV companies, Identifying potential customer segments and market needs, pricing strategies for EV products and services."
+    },
+    {
+      "unit_number": 2,
+      "title": "Marketing and Branding for EVs",
+      "hours": 8,
+      "topics": [
+        "Digital marketing strategies for EVs",
+        "Brand positioning and communication for EV companies",
+        "Consumer perception and adoption of EVs",
+        "and Sustainability marketing and messaging"
+      ],
+      "raw_text": "Digital marketing strategies for EVs, Brand positioning and communication for EV companies, Consumer perception and adoption of EVs, and Sustainability marketing and messaging."
+    },
+    {
+      "unit_number": 3,
+      "title": "Financial Management and Investment",
+      "hours": 8,
+      "topics": [
+        "Financial analysis for EV start-ups",
+        "Investment strategies and funding options",
+        "Cost of ownership and total cost of operation for EVs",
+        "Financial modelling for EV ventures"
+      ],
+      "raw_text": "Financial analysis for EV start-ups, Investment strategies and funding options, Cost of ownership and total cost of operation for EVs, Financial modelling for EV ventures"
+    },
+    {
+      "unit_number": 4,
+      "title": "Case Studies and Industry Insights",
+      "hours": 7,
+      "topics": [
+        "Case studies of successful EV start-ups",
+        "Industry trends and future developments",
+        "Challenges and opportunities in the EV market",
+        "and Emerging technologies in electric mobility"
+      ],
+      "raw_text": "Case studies of successful EV start-ups, Industry trends and future developments, Challenges and opportunities in the EV market, and Emerging technologies in electric mobility."
+    },
+    {
+      "unit_number": 5,
+      "title": "Scope of Entrepreneurship in EV",
+      "hours": 5,
+      "topics": [
+        "EV Charging Station, Battery Assembly, EV accessories, Battery swapping business M",
+        "Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+      ],
+      "raw_text": "EV Charging Station, Battery Assembly, EV accessories, Battery swapping business Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering M. Tech in Electrical Engineering (Electric Vehicle Technology) To be implemented from Session: 2024-2025"
+    }
+  ],
+  "program": "M. TECH",
+  "program_slug": "mtech",
+  "department": "Electric Vehicle Tech",
+  "dept_slug": "evt"
+}

@@ -1,0 +1,106 @@
+{
+  "course_slug": "introduction-to-data-science",
+  "course_code": "25CS18TP0501",
+  "course_name": "Introduction to Data Science",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Science",
+      "hours": null,
+      "topics": [
+        "Data Science vs",
+        "Data Analytics vs",
+        "Data Science lifecycle: Collection \u2192 Cleaning \u2192 Analysis \u2192 Communication",
+        "Roles in a Data Science team: Data Engineer",
+        "Data Analyst",
+        "ML Engineer",
+        "Data Scientist",
+        "Real-world applications (healthcare, finance, retail, social media) Overview of data formats (CSV, JSON, database tables"
+      ],
+      "raw_text": "Data Science vs. Data Analytics vs. AI, Data Science lifecycle: Collection \u2192 Cleaning \u2192 Analysis \u2192 Communication, Roles in a Data Science team: Data Engineer, Data Analyst, ML Engineer, Data Scientist, Real-world applications (healthcare, finance, retail, social media) Overview of data formats (CSV, JSON, database tables)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Handling & Exploration",
+      "hours": null,
+      "topics": [
+        "Data sources: files",
+        "APIs",
+        "and public datasets",
+        "Handling missing data",
+        "outliers",
+        "and duplicates Exploratory Data Analysis (EDA): summary statistics",
+        "correlations",
+        "Merging",
+        "concatenating",
+        "and reshaping data tables",
+        "Introduction to data indexing and slicing",
+        "Data quality assessment (checking consistency, detecting anomalies"
+      ],
+      "raw_text": "Data sources: files, APIs, and public datasets, Handling missing data, outliers, and duplicates Exploratory Data Analysis (EDA): summary statistics, correlations, Merging, concatenating, and reshaping data tables, Introduction to data indexing and slicing, Data quality assessment (checking consistency, detecting anomalies)."
+    },
+    {
+      "unit_number": 3,
+      "title": "Statistics for Data Science",
+      "hours": null,
+      "topics": [
+        "Measures of central tendency: mean",
+        "median",
+        "mode",
+        "Variability: range",
+        "variance",
+        "standard deviation",
+        "Probability basics and common distributions (normal, binomial",
+        "Covariance vs. correlation",
+        "scatter plots",
+        "Sampling techniques and sample size basics",
+        "Confidence intervals and basic hypothesis testing"
+      ],
+      "raw_text": "Measures of central tendency: mean, median, mode, Variability: range, variance, standard deviation, Probability basics and common distributions (normal, binomial), Covariance vs. correlation, scatter plots, Sampling techniques and sample size basics, Confidence intervals and basic hypothesis testing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Data Transformation & Feature Handling",
+      "hours": null,
+      "topics": [
+        "Feature extraction: numerical",
+        "categorical",
+        "and datetime data",
+        "encoding techniques: label encoding",
+        "one-hot encoding",
+        "Scaling: normalization and standardization methods",
+        "combining features (feature engineering basics",
+        "Handling categorical vs. continuous features",
+        "Introduction to automated pipelines for preprocessing"
+      ],
+      "raw_text": "Feature extraction: numerical, categorical, and datetime data, encoding techniques: label encoding, one-hot encoding, Scaling: normalization and standardization methods, combining features (feature engineering basics), Handling categorical vs. continuous features, Introduction to automated pipelines for preprocessing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Data Visualization, Communication & Ethics",
+      "hours": null,
+      "topics": [
+        "Visualization principles: clarity",
+        "accuracy",
+        "simplicity",
+        "Plot types: bar",
+        "histogram",
+        "scatter",
+        "boxplots",
+        "heatmaps",
+        "Building simple analytical reports",
+        "Storytelling with data: designing a data narrative",
+        "Introduction to dashboards (basic concept, e.g., Streamlit",
+        "Data privacy",
+        "security",
+        "and bias considerations in projects"
+      ],
+      "raw_text": "Visualization principles: clarity, accuracy, simplicity, Plot types: bar, histogram, scatter, boxplots, heatmaps, Building simple analytical reports, Storytelling with data: designing a data narrative, Introduction to dashboards (basic concept, e.g., Streamlit), Data privacy, security, and bias considerations in projects."
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

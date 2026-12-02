@@ -1,0 +1,84 @@
+{
+  "course_slug": "innovation-entrepreneurship",
+  "course_code": "24SM50TH1280",
+  "course_name": "Innovation, Entrepreneurship",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Innovation, Entrepreneurship & Venture Development",
+      "hours": null,
+      "topics": [
+        "Introduction to innovation and entrepreneurship",
+        "Importance of venture development in the business ecosystem",
+        "Entrepreneurial mindset and key entrepreneurial skills"
+      ],
+      "raw_text": "\u2022 Introduction to innovation and entrepreneurship \u2022 Importance of venture development in the business ecosystem \u2022 Entrepreneurial mindset and key entrepreneurial skills"
+    },
+    {
+      "unit_number": 2,
+      "title": "Opportunity Identification and Evaluation",
+      "hours": null,
+      "topics": [
+        "Techniques for identifying and evaluating entrepreneurial opportunities",
+        "Market analysis and customer discovery",
+        "Value proposition and competitive advantage"
+      ],
+      "raw_text": "\u2022 Techniques for identifying and evaluating entrepreneurial opportunities \u2022 Market analysis and customer discovery \u2022 Value proposition and competitive advantage"
+    },
+    {
+      "unit_number": 3,
+      "title": "Innovative Idea Generation and Refinement",
+      "hours": null,
+      "topics": [
+        "Problem and Solution Fit",
+        "Techniques for generating innovative ideas",
+        "Idea validation and market fit",
+        "Prototyping and iteration"
+      ],
+      "raw_text": "\u2022 Problem and Solution Fit \u2022 Techniques for generating innovative ideas \u2022 Idea validation and market fit \u2022 Prototyping and iteration"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Model Development",
+      "hours": null,
+      "topics": [
+        "Business model canvas and lean start-up methodology",
+        "Revenue models and cost structures",
+        "Intellectual property considerations"
+      ],
+      "raw_text": "\u2022 Business model canvas and lean start-up methodology \u2022 Revenue models and cost structures \u2022 Intellectual property considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Market Validation and Customer Development",
+      "hours": null,
+      "topics": [
+        "Techniques for validating market demand",
+        "Customer segmentation and targeting",
+        "Marketing and sales strategies for start-ups"
+      ],
+      "raw_text": "\u2022 Techniques for validating market demand \u2022 Customer segmentation and targeting \u2022 Marketing and sales strategies for start-ups"
+    },
+    {
+      "unit_number": 6,
+      "title": "Financing and Fundraising for Ventures (1 unit)",
+      "hours": null,
+      "topics": [
+        "Venture financing options: bootstrapping, angel investors, venture capitalists",
+        "Pitching and presenting to investors",
+        "Financial projections and investor relations, Diversity & Inclusion Assessment Methods",
+        "Class participation and engagement",
+        "Individual or group assignments/projects",
+        "Case study analysis and presentations",
+        "Business model development and presentation",
+        "Venture development plan"
+      ],
+      "raw_text": "\u2022 Venture financing options: bootstrapping, angel investors, venture capitalists \u2022 Pitching and presenting to investors \u2022 Financial projections and investor relations, Diversity & Inclusion Assessment Methods: \u2022 Class participation and engagement \u2022 Individual or group assignments/projects \u2022 Case study analysis and presentations \u2022 Business model development and presentation \u2022 Venture development plan"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

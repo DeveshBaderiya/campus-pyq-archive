@@ -1,0 +1,86 @@
+{
+  "course_slug": "internet-of-things",
+  "course_code": "25CS01TP0604-08",
+  "course_name": "Internet of Things",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT: Defining IoT, Characteristics of IoT, Physical design of IoT, Logical",
+      "hours": null,
+      "topics": [
+        "design of IoT, Functional blocks of IoT, Communication models & APIs",
+        "IoT enabled Technologies \u2013 Wireless Sensor Networks",
+        "Cloud Computing",
+        "Embedded Systems",
+        "IoT Levels and Templates"
+      ],
+      "raw_text": "design of IoT, Functional blocks of IoT, Communication models & APIs. IoT enabled Technologies \u2013 Wireless Sensor Networks, Cloud Computing, Embedded Systems, IoT Levels and Templates."
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT & M2M : Machine to Machine, Difference between IoT and M2M, Software define",
+      "hours": null,
+      "topics": [
+        "Network",
+        "Network function virtualization",
+        "the difference between SDN and NFV for IoT",
+        "Basics of IoT System Management with NETCONF",
+        "YANG- NETCONF",
+        "YANG",
+        "SNMP",
+        "NETOPEER"
+      ],
+      "raw_text": "Network. Network function virtualization, the difference between SDN and NFV for IoT, Basics of IoT System Management with NETCONF, YANG- NETCONF, YANG, SNMP, NETOPEER"
+    },
+    {
+      "unit_number": 3,
+      "title": "Network & Communication aspects: Wireless medium access issues, MAC protocol survey,",
+      "hours": null,
+      "topics": [
+        "Survey routing protocols",
+        "Sensor deployment & Node discovery",
+        "Data aggregation & dissemination",
+        "IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation",
+        "Interfaces (serial, SPI, I2C"
+      ],
+      "raw_text": "Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination. IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation, Interfaces (serial, SPI, I2C)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Challenges in IoT Design challenges, Development challenges, Security challenges, other",
+      "hours": null,
+      "topics": [
+        "challenges"
+      ],
+      "raw_text": "challenges."
+    },
+    {
+      "unit_number": 5,
+      "title": "Domain-specific applications of IoT Home automation, City, Environment, Energy,",
+      "hours": null,
+      "topics": [
+        "Agriculture",
+        "Industry applications",
+        "Surveillance applications",
+        "and Other IoT applications Developing IoTs Introduction to Python",
+        "Introduction to different IoT tools",
+        "Developing applications through IoT tools",
+        "Developing sensor-based applications through embedded system platform",
+        "Implementing IoT concepts with python",
+        "Controlling Hardware- Connecting LED",
+        "Buzzer",
+        "Switching High Power devices with transistors",
+        "Controlling AC Power devices with Relays",
+        "Controlling servo motor",
+        "speed control of DC Motor",
+        "unipolar and bipolar Stepper motors"
+      ],
+      "raw_text": "Agriculture, Industry applications, Surveillance applications, and Other IoT applications Developing IoTs Introduction to Python, Introduction to different IoT tools, Developing applications through IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

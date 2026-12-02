@@ -1,0 +1,123 @@
+{
+  "course_slug": "cat303",
+  "course_code": "CAT303",
+  "course_name": "CAT303",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Computer, Microprocessor and Microcontroller",
+      "hours": null,
+      "topics": [
+        "Introduction to components of computer",
+        "microprocessor and microcontroller",
+        "family of microcontrollers",
+        "architecture of 8051",
+        "functional pin diagram and its description",
+        "Internal program and data memory",
+        "organization of internal RAM",
+        "ROM and register banks",
+        "Special function registers",
+        "oscillator and clock circuit",
+        "Reset circuit",
+        "I/O Port",
+        "Memory organization"
+      ],
+      "raw_text": "Introduction to components of computer, microprocessor and microcontroller, family of microcontrollers, architecture of 8051, functional pin diagram and its description, Internal program and data memory, organization of internal RAM, ROM and register banks, Special function registers, oscillator and clock circuit, Reset circuit, I/O Port, Memory organization,."
+    },
+    {
+      "unit_number": 2,
+      "title": "Addressing Modes, Instruction Sets and Assembly Language programming",
+      "hours": null,
+      "topics": [
+        "Instruction Syntax",
+        "Data types",
+        "Subroutines",
+        "addressing modes (register, direct, indirect, Immediate) Instruction set of 8051",
+        "Data transfer Instruction",
+        "Assembly language programming",
+        "assembler directives",
+        "concepts with examples for various software routines"
+      ],
+      "raw_text": "Instruction Syntax, Data types, Subroutines, addressing modes (register, direct, indirect, Immediate) Instruction set of 8051, Data transfer Instruction, Assembly language programming, assembler directives, concepts with examples for various software routines."
+    },
+    {
+      "unit_number": 3,
+      "title": "Hardware Interfacing using I/O ports",
+      "hours": null,
+      "topics": [
+        "Basic I/O concepts",
+        "data transfer techniques",
+        "Input/output technique",
+        "Port structures and operation",
+        "Interfacing commonly used peripherals like switches",
+        "matrix keypads and seven segment LEDs",
+        "matrix keyboard and Alphanumeric LCD",
+        "Interfacing A/D and D/A converter using parallel ports",
+        "Interfacing serial A/D converter",
+        "Interfacing Stepper Motor and DC motor"
+      ],
+      "raw_text": "Basic I/O concepts, data transfer techniques, Input/output technique, Port structures and operation, Interfacing commonly used peripherals like switches, matrix keypads and seven segment LEDs, matrix keyboard and Alphanumeric LCD, Interfacing A/D and D/A converter using parallel ports, Interfacing serial A/D converter, Interfacing Stepper Motor and DC motor."
+    },
+    {
+      "unit_number": 4,
+      "title": "Interrupts, Timer and Counter",
+      "hours": null,
+      "topics": [
+        "Basics of timers",
+        "8051 timers/counters",
+        "Timer/counter operation modes",
+        "Programming timers/counter",
+        "Basics of interrupts",
+        "8051 interrupts",
+        "response time",
+        "interrupt control registers",
+        "example of interrupts applications with programming"
+      ],
+      "raw_text": "Basics of timers, 8051 timers/counters, Timer/counter operation modes, Programming timers/counter, Basics of interrupts, 8051 interrupts, response time, interrupt control registers, example of interrupts applications with programming"
+    },
+    {
+      "unit_number": 5,
+      "title": "ARM Processor Fundamentals",
+      "hours": null,
+      "topics": [
+        "ARM Processor architecture: Register Set",
+        "Modes of operation",
+        "data processing and data transfer Instructions",
+        "control flow instructions",
+        "ARM instructions set",
+        "ARM organization",
+        "3-stage pipeline",
+        "5- stage pipelines",
+        "ARM memory interface",
+        "Arm Processor Families"
+      ],
+      "raw_text": "ARM Processor architecture: Register Set, Modes of operation, data processing and data transfer Instructions, control flow instructions, ARM instructions set, ARM organization, 3-stage pipeline, 5- stage pipelines, ARM memory interface, Arm Processor Families."
+    },
+    {
+      "unit_number": 6,
+      "title": "ARM Applications",
+      "hours": null,
+      "topics": [
+        "Basic Concepts of RTOS",
+        "Hard and Soft Real Time Systems",
+        "Tasks \u2013periodic and aperiodic tasks",
+        "Timing parameters \u2013release time",
+        "execution time",
+        "deadline",
+        "period",
+        "Basic real time Task Scheduling Algorithms",
+        "Resource Contention",
+        "Deadlocks",
+        "Priority Inversion",
+        "Basics of Re-entrancy and Thread 73",
+        "P a g e Safety in Embedded Software Development"
+      ],
+      "raw_text": "Basic Concepts of RTOS, Hard and Soft Real Time Systems, Tasks \u2013periodic and aperiodic tasks, Timing parameters \u2013release time, execution time, deadline, period, Basic real time Task Scheduling Algorithms, Resource Contention, Deadlocks, Priority Inversion, Basics of Re-entrancy and Thread 73 | P a g e Safety in Embedded Software Development."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

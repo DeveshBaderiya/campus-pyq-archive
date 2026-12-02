@@ -10,27 +10,49 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import PipelineConfig
+from .naming import resolve_department
 from .question_ai import ExtractedQuestion, TextSimilarityBackend, analyze_course_questions
-from .syllabus_parser import ParsedSyllabus, load_parsed_syllabi
+from .syllabus_parser import ParsedSyllabus, load_parsed_syllabi, lookup_syllabus
 
 
 def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus]) -> ParsedSyllabus | None:
-    for code in course_record.get("course_codes", []):
-        if code and code.upper() in syllabi_map:
-            return syllabi_map[code.upper()]
-    slug = course_record.get("subject_slug")
-    if slug and slug in syllabi_map:
-        return syllabi_map[slug]
-    return None
+    prog_slug = course_record.get("_program_slug", "")
+    dept_slugs = course_record.get("_dept_slugs") or [""]
+    codes = course_record.get("course_codes", [])
+    slug = course_record.get("subject_slug") or ""
+
+    for dept_slug in dept_slugs:
+        hit = lookup_syllabus(
+            syllabi_map,
+            program_slug=prog_slug,
+            dept_slug=dept_slug,
+            course_codes=codes,
+            subject_slug=slug,
+        )
+        if hit is not None:
+            return hit
+    return lookup_syllabus(syllabi_map, course_codes=codes, subject_slug=slug)
 
 
 def _canonical_course_id(meta: dict, syllabi_map: dict[str, ParsedSyllabus]) -> str:
-    """Group papers with the same syllabus course code (fixes singular/typo filename variants)."""
+    """Group papers with the same syllabus course code while keeping First Year separate."""
+    dept_info = resolve_department(
+        meta["program_slug"],
+        meta.get("raw_branch") or meta.get("branch"),
+        meta.get("course_code"),
+    )
     code = (meta.get("course_code") or "").upper()
-    if code and code in syllabi_map:
-        syl = syllabi_map[code]
-        return f"{meta['program_slug']}__{syl.course_slug}"
-    return meta["course_id"]
+    syl = lookup_syllabus(
+        syllabi_map,
+        program_slug=meta["program_slug"],
+        dept_slug=dept_info.slug,
+        course_codes=[code] if code else (),
+    )
+    raw_slug = meta["course_id"].split("__")[-1]
+    canon_slug = syl.course_slug if syl is not None else raw_slug
+    if dept_info.slug == "fy":
+        return f"{meta['program_slug']}__fy__{canon_slug}"
+    return f"{meta['program_slug']}__{canon_slug}"
 
 
 def build_web_bundle(
@@ -72,8 +94,19 @@ def build_web_bundle(
         if not meta:
             continue
         course_id = _canonical_course_id(meta, syllabi_map)
-        subject_slug = course_id.split("__", 1)[-1]
-        matched_syl = syllabi_map.get((meta.get("course_code") or "").upper()) or syllabi_map.get(subject_slug)
+        subject_slug = course_id.split("__")[-1]
+        dept_info = resolve_department(
+            meta["program_slug"],
+            meta.get("raw_branch") or meta.get("branch"),
+            meta.get("course_code"),
+        )
+        matched_syl = lookup_syllabus(
+            syllabi_map,
+            program_slug=meta["program_slug"],
+            dept_slug=dept_info.slug,
+            course_codes=[meta["course_code"]] if meta.get("course_code") else (),
+            subject_slug=subject_slug,
+        )
         display_name = matched_syl.course_name if (matched_syl and len(matched_syl.course_name) >= 4 and not matched_syl.course_name.upper().startswith("COURSE")) else meta["course_name"]
         bucket = courses_grouped.setdefault(
             course_id,
@@ -82,13 +115,17 @@ def build_web_bundle(
                 "subject_slug": subject_slug,
                 "course_name": display_name,
                 "program": meta["program"],
+                "program_slug": meta["program_slug"],
+                "dept_slugs": set(),
                 "branches": set(),
                 "semesters": set(),
                 "course_codes": set(),
                 "years": set(),
             },
         )
-        bucket["branches"].add(meta["branch"])
+        branch_label = dept_info.ui_label
+        bucket["dept_slugs"].add(dept_info.slug)
+        bucket["branches"].add(branch_label)
         if meta.get("semester"):
             bucket["semesters"].add(meta["semester"])
             facets["semesters"].add(meta["semester"])
@@ -99,7 +136,7 @@ def build_web_bundle(
             facets["years"].add(meta["year"])
 
         facets["programs"].add(meta["program"])
-        facets["branches"].add(meta["branch"])
+        facets["branches"].add(branch_label)
         if meta.get("session") and meta["session"] != "Unknown":
             facets["sessions"].add(meta["session"])
         if meta.get("exam_type") and meta["exam_type"] != "Unknown":
@@ -120,7 +157,14 @@ def build_web_bundle(
             "course_codes": sorted(info["course_codes"]),
             "years": sorted(info["years"], reverse=True),
         }
-        syllabus = _match_syllabus(info_serialized, syllabi_map)
+        syllabus = _match_syllabus(
+            {
+                **info_serialized,
+                "_program_slug": info["program_slug"],
+                "_dept_slugs": sorted(info["dept_slugs"]),
+            },
+            syllabi_map,
+        )
 
         raw_questions: list[ExtractedQuestion] = []
         paper_entries: list[dict] = []
@@ -151,6 +195,13 @@ def build_web_bundle(
                 q_objs = []
 
             raw_questions.extend(q_objs)
+            branch_label = resolve_department(
+                meta["program_slug"],
+                meta.get("raw_branch") or meta.get("branch"),
+                meta.get("course_code"),
+            ).ui_label
+            pdf_url = rec.get("release_url") or ""
+            asset_filename = meta.get("release_asset_name") or (pdf_url.rsplit("/", 1)[-1] if pdf_url else "")
             paper_entries.append(
                 {
                     "paper_id": meta["paper_id"],
@@ -158,14 +209,15 @@ def build_web_bundle(
                     "course_code": meta.get("course_code"),
                     "course_name": meta["course_name"],
                     "program": meta["program"],
-                    "branch": meta["branch"],
+                    "branch": branch_label,
                     "semester": meta.get("semester"),
                     "exam_type": meta.get("exam_type", "Unknown"),
                     "session": meta.get("session", "Unknown"),
                     "year": meta.get("year"),
                     "max_marks": meta.get("max_marks"),
                     "duration": meta.get("duration"),
-                    "pdf_url": rec.get("release_url") or "",
+                    "pdf_url": pdf_url,
+                    "asset_filename": asset_filename,
                     "pages": rec.get("pages", 0),
                     "chars_per_page": rec.get("chars_per_page", 0),
                     "low_confidence": rec.get("low_confidence", False),

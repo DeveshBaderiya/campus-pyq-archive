@@ -1,0 +1,73 @@
+{
+  "course_slug": "learning-and-development",
+  "course_code": "24SM50TH1378-3",
+  "course_name": "Learning and Development",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Foundations of Training, Development & Need Analysis: Concepts & Significance",
+      "hours": null,
+      "topics": [
+        "Nature, scope, objectives, and benefits of training",
+        "principles of adult learning",
+        "differences between training, development, and learning",
+        "Training Need Analysis: Identification of training needs",
+        "Thayer & McGhee Model",
+        "areas of training",
+        "responsibilities for providing training"
+      ],
+      "raw_text": "Nature, scope, objectives, and benefits of training; principles of adult learning; differences between training, development, and learning. Training Need Analysis: Identification of training needs; Thayer & McGhee Model; areas of training; responsibilities for providing training."
+    },
+    {
+      "unit_number": 2,
+      "title": "Training Design & Methods: Perspectives for designing training programs, Methods",
+      "hours": null,
+      "topics": [
+        "of training including on-the-job and off-the-job approaches"
+      ],
+      "raw_text": "of training including on-the-job and off-the-job approaches."
+    },
+    {
+      "unit_number": 3,
+      "title": "Management Development Programs: Concepts and importance of Management",
+      "hours": null,
+      "topics": [
+        "Development Programs (MDP\u2019s",
+        "Steps involved in MDP\u2019s",
+        "potential pitfalls",
+        "and various methods/techniques used in management development"
+      ],
+      "raw_text": "Development Programs (MDP\u2019s). Steps involved in MDP\u2019s, potential pitfalls, and various methods/techniques used in management development."
+    },
+    {
+      "unit_number": 4,
+      "title": "Tools & Techniques for Effective Training: Use of teaching aids and techniques,",
+      "hours": null,
+      "topics": [
+        "including audio-visual supports",
+        "Development of trainer skills: effective communication",
+        "diverse training styles",
+        "commanding body language",
+        "and fostering creativity"
+      ],
+      "raw_text": "including audio-visual supports. Development of trainer skills: effective communication, diverse training styles, commanding body language, and fostering creativity."
+    },
+    {
+      "unit_number": 5,
+      "title": "Cost, Evaluation & Global Perspectives in Training: Analysis of direct and indirect",
+      "hours": null,
+      "topics": [
+        "training costs",
+        "Methods to measure training effectiveness",
+        "models of training evaluation",
+        "Overview of training practices in Indian and international organizations"
+      ],
+      "raw_text": "training costs. Methods to measure training effectiveness; models of training evaluation. Overview of training practices in Indian and international organizations."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

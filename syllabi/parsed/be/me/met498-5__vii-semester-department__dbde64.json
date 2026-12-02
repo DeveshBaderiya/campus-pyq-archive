@@ -1,0 +1,101 @@
+{
+  "course_slug": "vii-semester-department",
+  "course_code": "MET498-5",
+  "course_name": "VII Semester Department",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic layout of steam power plant, vapor power cycle, Rankine cycle, Steam turbine principle of",
+      "hours": null,
+      "topics": [
+        "operation, types of steam turbines, Description of main components of steam turbine i.e",
+        "Turbine Casing",
+        "Rotor",
+        "Blades",
+        "Steam admission Valves",
+        "Couplings",
+        "Bearing",
+        "Barring Gear",
+        "Turbine Velocity Diagrams",
+        "Concepts of turbine Lubrication Oil System"
+      ],
+      "raw_text": "operation, types of steam turbines, Description of main components of steam turbine i.e. Turbine Casing, Rotor, Blades, Steam admission Valves, Couplings, Bearing, Barring Gear, Turbine Velocity Diagrams, Concepts of turbine Lubrication Oil System."
+    },
+    {
+      "unit_number": 2,
+      "title": "Compounding of steam turbines, impulse turbine\u2013velocity diagram, calculation of work, power and",
+      "hours": null,
+      "topics": [
+        "efficiency",
+        "condition for maximum efficiency",
+        "Reaction turbines \u2013velocity diagram",
+        "degree of reaction",
+        "reheat factor",
+        "governing of steam turbine\u2013throttle",
+        "nozzle and bypass governing",
+        "Methods of attachment of blades to turbine rotor",
+        "Labyrinth packing",
+        "Losses in steam turbine"
+      ],
+      "raw_text": "efficiency, condition for maximum efficiency, Reaction turbines \u2013velocity diagram, degree of reaction, reheat factor, governing of steam turbine\u2013throttle, nozzle and bypass governing, Methods of attachment of blades to turbine rotor, Labyrinth packing, Losses in steam turbine"
+    },
+    {
+      "unit_number": 3,
+      "title": "Turbine Gland Sealing System, steam condensation, cooling water (CW), cooling towers (CT), CW",
+      "hours": null,
+      "topics": [
+        "pumps and CT fans",
+        "Constructional details and working principles of condensate extraction pump",
+        "Boiler feed pump",
+        "clarified water pump",
+        "HP & LP Dozing pump",
+        "PA & IA Compressors with dryer",
+        "Concept of Turbine governing system. 205 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "pumps and CT fans. Constructional details and working principles of condensate extraction pump, Boiler feed pump, clarified water pump, HP & LP Dozing pump, PA & IA Compressors with dryer. Concept of Turbine governing system. 205 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "General layout of hydroelectric power plant, energy conversion and different components of",
+      "hours": null,
+      "topics": [
+        "hydroelectric power plant",
+        "Components of hydraulic turbines",
+        "classification and description of different turbine types",
+        "Standardization and selection of turbine"
+      ],
+      "raw_text": "hydroelectric power plant, Components of hydraulic turbines, classification and description of different turbine types, Standardization and selection of turbine."
+    },
+    {
+      "unit_number": 5,
+      "title": "Francis turbine runner design, design of axial turbine runner including bulb turbine, hydraulic",
+      "hours": null,
+      "topics": [
+        "calculations of spiral casing and guide wheel",
+        "draft tube theory",
+        "standardization and applications of draft rube",
+        "Pelton turbine design"
+      ],
+      "raw_text": "calculations of spiral casing and guide wheel, draft tube theory, standardization and applications of draft rube, Pelton turbine design."
+    },
+    {
+      "unit_number": 6,
+      "title": "Characteristic parameters of different hydraulic turbines: Cavitation and net positive suction head",
+      "hours": null,
+      "topics": [
+        "(NPSH",
+        "The speed number covering Kaplan-Francis and Pelton turbines",
+        "The reaction ratio",
+        "analysis for improvement of hydraulic design of turbines to avoid cavitation",
+        "Turbine control systems and regulating requirements of power plants"
+      ],
+      "raw_text": "(NPSH), The speed number covering Kaplan-Francis and Pelton turbines, The reaction ratio, analysis for improvement of hydraulic design of turbines to avoid cavitation. Turbine control systems and regulating requirements of power plants"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

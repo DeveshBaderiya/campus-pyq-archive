@@ -1,0 +1,62 @@
+{
+  "course_slug": "rural-marketing",
+  "course_code": "25SM50TH1376-6",
+  "course_name": "Rural Marketing",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Defining Rural Markets, 4A's of Rural marketing, Rural marketing environment,",
+      "hours": null,
+      "topics": [
+        "Rural Economy: economic scenario in rural India",
+        "Role of Government in rural India",
+        "Recent trends in rural marketing"
+      ],
+      "raw_text": "Rural Economy: economic scenario in rural India, Role of Government in rural India, Recent trends in rural marketing."
+    },
+    {
+      "unit_number": 2,
+      "title": "Rural Consumer Buying Behaviour Characteristics of rural consumer, Factors",
+      "hours": null,
+      "topics": [
+        "influencing consumer behavior",
+        "Buyer Decision Process",
+        "Key Opinion leaders",
+        "Rural Market Research : Rural Marketing Research Process",
+        "Special tools used in Rural Marketing Research",
+        "Unit \u2013 III : Segmentation",
+        "Targeting and Positioning in Rural Market",
+        "Bases for segmenting rural consumer markets",
+        "Targeting and Positioning"
+      ],
+      "raw_text": "influencing consumer behavior, Buyer Decision Process, Key Opinion leaders, Rural Market Research : Rural Marketing Research Process, Special tools used in Rural Marketing Research. Unit \u2013 III : Segmentation, Targeting and Positioning in Rural Market, Bases for segmenting rural consumer markets, Targeting and Positioning."
+    },
+    {
+      "unit_number": 4,
+      "title": "Rural Marketing Strategy Product strategy, Pricing strategy, Distribution strategy,",
+      "hours": null,
+      "topics": [
+        "Communication strategy",
+        "Marketing of Agri- inputs",
+        "Seeds",
+        "Fertilizers",
+        "Pesticides & Tractors"
+      ],
+      "raw_text": "Communication strategy, Marketing of Agri- inputs, Seeds, Fertilizers, Pesticides & Tractors."
+    },
+    {
+      "unit_number": 5,
+      "title": "Rural Services Marketing Telecommunication services, ICT services, Financial",
+      "hours": null,
+      "topics": [
+        "services and Health care services in rural India. 58 Programme Scheme & Syllabi MBA (Master of Business Administration"
+      ],
+      "raw_text": "services and Health care services in rural India. 58 Programme Scheme & Syllabi MBA (Master of Business Administration)"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

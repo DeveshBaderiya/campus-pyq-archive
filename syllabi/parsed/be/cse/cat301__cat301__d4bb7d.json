@@ -1,0 +1,107 @@
+{
+  "course_slug": "cat301",
+  "course_code": "CAT301",
+  "course_name": "CAT301",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Database - Fundamentals and Architecture",
+      "hours": null,
+      "topics": [
+        "Databases and Database Users",
+        "Characteristics of the Database Approach",
+        "Advantages of Using the DBMS Approach",
+        "When Not to Use a DBMS",
+        "Data Models",
+        "Schemas",
+        "and Instances",
+        "Three-Schema Architecture and Data Independence",
+        "Database Languages and Interfaces",
+        "The Database System Environment",
+        "Introduction to NoSQL databases and In-Memory databases"
+      ],
+      "raw_text": "Databases and Database Users, Characteristics of the Database Approach, Advantages of Using the DBMS Approach, When Not to Use a DBMS, Data Models, Schemas, and Instances, Three-Schema Architecture and Data Independence, Database Languages and Interfaces, The Database System Environment. Introduction to NoSQL databases and In-Memory databases."
+    },
+    {
+      "unit_number": 2,
+      "title": "Relational Model and SQL",
+      "hours": null,
+      "topics": [
+        "Relational Model Concepts",
+        "Relational Model Constraints and Relational Database Schemas",
+        "Update Operations",
+        "Transactions",
+        "and Dealing with Constraint Violations",
+        "SQL Data Definition",
+        "Data Types and Constraints",
+        "Data Management in SQL",
+        "Transforming ER Model into Relational Model"
+      ],
+      "raw_text": "Relational Model Concepts, Relational Model Constraints and Relational Database Schemas, Update Operations, Transactions, and Dealing with Constraint Violations, SQL Data Definition, Data Types and Constraints, Data Management in SQL, Transforming ER Model into Relational Model."
+    },
+    {
+      "unit_number": 3,
+      "title": "Database Design and Normalization",
+      "hours": null,
+      "topics": [
+        "Functional Dependencies",
+        "Inference Rules",
+        "Equivalence",
+        "and Minimal Cover",
+        "Properties of Relational Decomposition",
+        "Normal Forms Based on Primary Keys",
+        "General Definitions of Second and Third Normal Forms",
+        "Boyce-Codd Normal Form",
+        "Other Dependencies and Normal Forms"
+      ],
+      "raw_text": "Functional Dependencies, Inference Rules, Equivalence, and Minimal Cover, Properties of Relational Decomposition, Normal Forms Based on Primary Keys, General Definitions of Second and Third Normal Forms, Boyce-Codd Normal Form, Other Dependencies and Normal Forms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Indexing and Hashing",
+      "hours": null,
+      "topics": [
+        "Ordered Indices",
+        "B+-Tree Index Files and its Extensions",
+        "Static Hashing and Dynamic Hashing",
+        "Comparison of Ordered Indexing and Hashing",
+        "Bitmap Indices",
+        "Some General Issues Concerning Indexing"
+      ],
+      "raw_text": "Ordered Indices, B+-Tree Index Files and its Extensions, Static Hashing and Dynamic Hashing, Comparison of Ordered Indexing and Hashing, Bitmap Indices, Some General Issues Concerning Indexing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Query Processing and Optimization",
+      "hours": null,
+      "topics": [
+        "Measures of Query Cost",
+        "Query Operation: Selection",
+        "Sorting and Join Operation",
+        "Transformation of Relational Expressions",
+        "Estimating Statistics of Expression Results",
+        "Choice of Evaluation Plans"
+      ],
+      "raw_text": "Measures of Query Cost, Query Operation: Selection, Sorting and Join Operation, Transformation of Relational Expressions, Estimating Statistics of Expression Results, Choice of Evaluation Plans."
+    },
+    {
+      "unit_number": 6,
+      "title": "Transaction Processing, Concurrency Control and Recovery",
+      "hours": null,
+      "topics": [
+        "Introduction to Transaction Processing",
+        "Characterizing Schedules Based on Recoverability",
+        "Characterizing Schedules Based on Serializability",
+        "Two-Phase Locking Techniques for Concurrency Control",
+        "Deadlock Handling and Multiple Granularity",
+        "Database Recovery Techniques"
+      ],
+      "raw_text": "Introduction to Transaction Processing, Characterizing Schedules Based on Recoverability, Characterizing Schedules Based on Serializability, Two-Phase Locking Techniques for Concurrency Control, Deadlock Handling and Multiple Granularity, Database Recovery Techniques."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

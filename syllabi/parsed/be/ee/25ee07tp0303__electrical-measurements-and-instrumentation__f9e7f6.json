@@ -1,0 +1,90 @@
+{
+  "course_slug": "electrical-measurements-and-instrumentation",
+  "course_code": "25EE07TP0303",
+  "course_name": "Electrical Measurements and Instrumentation",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measurement Systems",
+      "hours": 9,
+      "topics": [
+        "Measurement Systems",
+        "classification of different measuring Instruments",
+        "D.C bridges (Wheat stone, Kelvin and Kelvin\u2019s Double bridge) A.C bridges (Schering Bridge, Maxwell- Inductance- Capacitance Bridge, Hay\u2019s bridge, Owen\u2019s Bridge and DeSauty\u2019s Bridge"
+      ],
+      "raw_text": "Measurement Systems, classification of different measuring Instruments, D.C bridges (Wheat stone, Kelvin and Kelvin\u2019s Double bridge) A.C bridges (Schering Bridge, Maxwell- Inductance- Capacitance Bridge, Hay\u2019s bridge, Owen\u2019s Bridge and DeSauty\u2019s Bridge)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Analog Measurement Techniques",
+      "hours": 9,
+      "topics": [
+        "Analog Measurement Techniques",
+        "Principle of permanent magnet moving coil (PMMC) instrument",
+        "Moving iron (MI) instrument and Electrodynamometer type instruments",
+        "Measurement of three phase and single phase power, loading effect of instruments"
+      ],
+      "raw_text": "Analog Measurement Techniques, Principle of permanent magnet moving coil (PMMC) instrument, Moving iron (MI) instrument and Electrodynamometer type instruments. Measurement of three phase and single phase power, loading effect of instruments."
+    },
+    {
+      "unit_number": 3,
+      "title": "Digital Measurement Techniques",
+      "hours": 6,
+      "topics": [
+        "Digital Measurement Techniques",
+        "True RMS measurement",
+        "measurement of voltage",
+        "Current",
+        "Power",
+        "Frequency and Energy"
+      ],
+      "raw_text": "Digital Measurement Techniques, True RMS measurement, measurement of voltage, Current, Power, Frequency and Energy."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Instrument transformers and its applications",
+      "hours": 7,
+      "topics": [
+        "Introduction to Instrument transformers and its applications",
+        "Working principle of Special Instruments, Insulation Tester, and Earth tester"
+      ],
+      "raw_text": "Introduction to Instrument transformers and its applications. Working principle of Special Instruments, Insulation Tester, and Earth tester."
+    },
+    {
+      "unit_number": 5,
+      "title": "Classification of Transducers",
+      "hours": 9,
+      "topics": [
+        "Classification of Transducers",
+        "Electromechanical transducers",
+        "Potentiometric resistance Transducers",
+        "Inductive type transducers",
+        "Variable inductance transducer",
+        "Piezoelectric transducer",
+        "Strain gauges",
+        "Linear variable differential transformer",
+        "Capacitive type transducer",
+        "resistance strain gauge",
+        "Digital transducers"
+      ],
+      "raw_text": "Classification of Transducers, Electromechanical transducers, Potentiometric resistance Transducers, Inductive type transducers, Variable inductance transducer, , Piezoelectric transducer, Strain gauges, Linear variable differential transformer, Capacitive type transducer, resistance strain gauge, Digital transducers."
+    },
+    {
+      "unit_number": 6,
+      "title": "Measurement of various physical quantities like temperature",
+      "hours": 7,
+      "topics": [
+        "Measurement of various physical quantities like temperature",
+        "flow",
+        "motion",
+        "atmospheric B.Tech Electrical Engineering Specialization AI and Applications parameters and pressure"
+      ],
+      "raw_text": "Measurement of various physical quantities like temperature, flow, motion, atmospheric Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications parameters and pressure."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

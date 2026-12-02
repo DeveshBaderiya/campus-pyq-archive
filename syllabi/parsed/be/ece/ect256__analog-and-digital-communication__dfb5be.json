@@ -1,0 +1,78 @@
+{
+  "course_slug": "analog-and-digital-communication",
+  "course_code": "ECT256",
+  "course_name": "Analog and Digital Communication",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Review of signals and systems, Frequency domain representation of signals, Principles of",
+      "hours": null,
+      "topics": [
+        "Amplitude Modulation Systems- DSB, SSB and VSB modulations",
+        "Angle Modulation",
+        "Representation of FM and PM signals",
+        "Spectral characteristics of angle modulated signals"
+      ],
+      "raw_text": "Amplitude Modulation Systems- DSB, SSB and VSB modulations. Angle Modulation, Representation of FM and PM signals, Spectral characteristics of angle modulated signals."
+    },
+    {
+      "unit_number": 2,
+      "title": "Noise in amplitude modulation systems, Noise in Frequency modulation systems, Pre",
+      "hours": null,
+      "topics": [
+        "emphasis and De- emphasis, Threshold effect in angle modulation"
+      ],
+      "raw_text": "emphasis and De- emphasis, Threshold effect in angle modulation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Pulse modulation, Sampling process, Pulse Amplitude and Pulse code modulation (PCM),",
+      "hours": null,
+      "topics": [
+        "Differential pulse code modulation",
+        "Delta modulation",
+        "Noise considerations in PCM",
+        "Time Division multiplexing",
+        "Digital Multiplexers. 60",
+        "P a g e"
+      ],
+      "raw_text": "Differential pulse code modulation, Delta modulation, Noise considerations in PCM, Time Division multiplexing, Digital Multiplexers. 60 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Elements of Detection Theory, Optimum detection of signals in noise, Coherent communication",
+      "hours": null,
+      "topics": [
+        "with waveforms- Probability of Error evaluations",
+        "Baseband Pulse Transmission- Inter symbol Interference and Nyquist criterion"
+      ],
+      "raw_text": "with waveforms- Probability of Error evaluations, Baseband Pulse Transmission- Inter symbol Interference and Nyquist criterion"
+    },
+    {
+      "unit_number": 5,
+      "title": "Digital Modulation schemes- Phase Shift Keying, Frequency Shift Keying, Quadrature Amplitude",
+      "hours": null,
+      "topics": [
+        "Modulation, Continuous Phase Modulation and Minimum Shift Keying"
+      ],
+      "raw_text": "Modulation, Continuous Phase Modulation and Minimum Shift Keying."
+    },
+    {
+      "unit_number": 6,
+      "title": "Digital Modulation tradeoffs. Optimum demodulation of digital signals over band-limited",
+      "hours": null,
+      "topics": [
+        "channels- Maximum likelihood sequence detection (Viterbi receiver",
+        "Equalization Techniques",
+        "Synchronization and Carrier Recovery for Digital modulation",
+        "Recent trends in modern communication systems"
+      ],
+      "raw_text": "channels- Maximum likelihood sequence detection (Viterbi receiver). Equalization Techniques. Synchronization and Carrier Recovery for Digital modulation. Recent trends in modern communication systems"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

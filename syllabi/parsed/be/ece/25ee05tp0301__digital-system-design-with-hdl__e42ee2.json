@@ -1,0 +1,78 @@
+{
+  "course_slug": "digital-system-design-with-hdl",
+  "course_code": "25EE05TP0301",
+  "course_name": "Digital System Design with HDL",
+  "source_file": "EC_RBU_2025-26_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_05-August-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Verilog, Fundamentals of Verilog including language basics andrelation to",
+      "hours": null,
+      "topics": [
+        "circuit implementation",
+        "Modules and Ports in Verilog",
+        "Modeling techniques in Verilog",
+        "Verilog constructs and codes",
+        "Synthesis and Simulation"
+      ],
+      "raw_text": "circuit implementation, Modules and Ports in Verilog, Modeling techniques in Verilog, Verilog constructs and codes, Synthesis and Simulation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuits Design in Verilog: Comparators, Multiplexers and De-multiplexer,",
+      "hours": null,
+      "topics": [
+        "Encoder",
+        "Decoder",
+        "Half and Full Adders",
+        "Subtractors",
+        "Serial and Parallel Adders",
+        "BCD Adder",
+        "Barrel shifter and ALU"
+      ],
+      "raw_text": "Encoder, Decoder, Half and Full Adders, Subtractors, Serial and Parallel Adders, BCD Adder, Barrel shifter and ALU."
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "Sequential Circuits Design in Verilog: Latches/buffers and Flip-Flops as memory storage elements",
+        "Counters",
+        "Shift registers",
+        "Memory and its internal organization"
+      ],
+      "raw_text": "Sequential Circuits Design in Verilog: Latches/buffers and Flip-Flops as memory storage elements, Counters, Shift registers, Memory and its internal organization."
+    },
+    {
+      "unit_number": 4,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "FSM design",
+        "Task and Functions",
+        "User Defined Primitive",
+        "Timing and delays",
+        "Test bench",
+        "Advanced concepts"
+      ],
+      "raw_text": "FSM design, Task and Functions, User Defined Primitive, Timing and delays, Test bench, Advanced concepts."
+    },
+    {
+      "unit_number": 5,
+      "title": "Concepts and Generic architecture of PAL, PLA, PLD and FPGA, Synthesis and",
+      "hours": null,
+      "topics": [
+        "Implementation of Boolean functions using programmable logic devices",
+        "Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 81"
+      ],
+      "raw_text": "Implementation of Boolean functions using programmable logic devices. Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 81"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

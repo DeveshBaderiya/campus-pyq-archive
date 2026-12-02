@@ -1,0 +1,37 @@
+{
+  "course_slug": "art-of-indian-traditional",
+  "course_code": "CHP0001-31",
+  "course_name": "Art of Indian Traditional",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Indian Regional foods and snacks - factors effecting eating habits.Module 2",
+      "hours": null,
+      "topics": [
+        "Indian gravies \u2013 ingredients, their importance"
+      ],
+      "raw_text": "Indian gravies \u2013 ingredients, their importance"
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Sweets - ingredients, their importance",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Presentation of Indian Meals, Menu Planning, Food CostingModule 5",
+      "hours": null,
+      "topics": [
+        "Food Preservatives and Safety List of experiments: 1) Introduction to cookery : does and don\u2019ts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and theirimportance 5) Preparation of different gravies such as white, yellow or brown gravieswith ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and theirimportance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards"
+      ],
+      "raw_text": "Food Preservatives and Safety List of experiments: 1) Introduction to cookery : does and don\u2019ts 2) Introduction to Indian cuisine, philosophy and classification. 3) Regional influence on Indian Food- factors affecting eating habits 4) Preparation of Garam masala and or Chat masala with ingredients and theirimportance 5) Preparation of different gravies such as white, yellow or brown gravieswith ingredients and theirimportance 6) Preparation of Indian sweets like Besan ke laddu with ingredients and theirimportance 7) Presentation of meal, Menu planning and Food costing 8) Common chemical food preservatives and their safety standards."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,57 @@
+{
+  "course_slug": "course-objective",
+  "course_code": "24SM50TH1381-3",
+  "course_name": "Course Objective",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Traditional Vs. ABC: Traditional absorption costing, Activity based costing,",
+      "hours": null,
+      "topics": [
+        "difference between the traditional and ABC ways, relevance of ABC"
+      ],
+      "raw_text": "difference between the traditional and ABC ways, relevance of ABC."
+    },
+    {
+      "unit_number": 2,
+      "title": "Key Factor (Limiting) Decision Making: Decision making based on key (limiting)",
+      "hours": null,
+      "topics": [
+        "factor of cost \u2013 material, labour etc"
+      ],
+      "raw_text": "factor of cost \u2013 material, labour etc."
+    },
+    {
+      "unit_number": 3,
+      "title": "Incremental & Differential Costing: Decision Making \u2013 Make or Buy, New vs. Old",
+      "hours": null,
+      "topics": [
+        "Machinery / Equipment, Accept or Reject"
+      ],
+      "raw_text": "Machinery / Equipment, Accept or Reject."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transfer Pricing: Concept, Variable Cost Method, Total Cost Method, Market Price",
+      "hours": null,
+      "topics": [
+        "Method, Negotiated Price Method"
+      ],
+      "raw_text": "Method, Negotiated Price Method."
+    },
+    {
+      "unit_number": 5,
+      "title": "Working Capital Management: Working Capital Management & Receivables",
+      "hours": null,
+      "topics": [
+        "Management"
+      ],
+      "raw_text": "Management"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

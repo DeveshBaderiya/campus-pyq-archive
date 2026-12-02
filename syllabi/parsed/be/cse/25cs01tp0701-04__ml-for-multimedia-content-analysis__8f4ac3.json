@@ -1,0 +1,88 @@
+{
+  "course_slug": "ml-for-multimedia-content-analysis",
+  "course_code": "25CS01TP0701-04",
+  "course_name": "ML for Multimedia Content Analysis",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Multimedia and ML Basics",
+      "hours": null,
+      "topics": [
+        "Multimedia data types: images",
+        "audio",
+        "video",
+        "and text \u2013 Challenges in multimedia content analysis \u2013 Overview of machine learning: supervised and unsupervised learning \u2013 Data preprocessing: feature extraction",
+        "normalization",
+        "augmentation \u2013 Evaluation metrics: accuracy",
+        "precision",
+        "recall",
+        "F1-score",
+        "ROC"
+      ],
+      "raw_text": "Multimedia data types: images, audio, video, and text \u2013 Challenges in multimedia content analysis \u2013 Overview of machine learning: supervised and unsupervised learning \u2013 Data preprocessing: feature extraction, normalization, augmentation \u2013 Evaluation metrics: accuracy, precision, recall, F1-score, ROC."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classical ML for Multimedia Content",
+      "hours": null,
+      "topics": [
+        "Feature-based representations: color histograms",
+        "texture features",
+        "MFCCs",
+        "SIFT",
+        "HOG \u2013 Dimensionality reduction: PCA",
+        "LDA",
+        "t-SNE \u2013 Classification algorithms: KNN",
+        "SVM",
+        "Decision Trees",
+        "Random Forest \u2013 Clustering: K-Means",
+        "DBSCAN",
+        "Gaussian Mixture Models \u2013 Applications: CBIR",
+        "speaker recognition",
+        "scene classification"
+      ],
+      "raw_text": "Feature-based representations: color histograms, texture features, MFCCs, SIFT, HOG \u2013 Dimensionality reduction: PCA, LDA, t-SNE \u2013 Classification algorithms: KNN, SVM, Decision Trees, Random Forest \u2013 Clustering: K-Means, DBSCAN, Gaussian Mixture Models \u2013 Applications: CBIR, speaker recognition, scene classification."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deep Learning for Multimedia Analysis",
+      "hours": null,
+      "topics": [
+        "Neural networks and backpropagation \u2013 Convolutional Neural Networks (CNNs) for image and video data \u2013 Recurrent Neural Networks (RNNs) and LSTM for audio/sequential content \u2013 Transfer learning with pre-trained models (VGG, ResNet, MobileNet) \u2013 Use cases: image classification",
+        "object detection",
+        "segmentation"
+      ],
+      "raw_text": "Neural networks and backpropagation \u2013 Convolutional Neural Networks (CNNs) for image and video data \u2013 Recurrent Neural Networks (RNNs) and LSTM for audio/sequential content \u2013 Transfer learning with pre-trained models (VGG, ResNet, MobileNet) \u2013 Use cases: image classification, object detection, segmentation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Multimodal and Temporal Analysis",
+      "hours": null,
+      "topics": [
+        "Multimodal learning: combining audio",
+        "video",
+        "and text \u2013 Feature fusion: early",
+        "late",
+        "and hybrid strategies \u2013 Action and event recognition in video \u2013 Audio-visual emotion recognition \u2013 Temporal modeling: video summarization",
+        "keyframe extraction"
+      ],
+      "raw_text": "Multimodal learning: combining audio, video, and text \u2013 Feature fusion: early, late, and hybrid strategies \u2013 Action and event recognition in video \u2013 Audio-visual emotion recognition \u2013 Temporal modeling: video summarization, keyframe extraction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Advanced Topics and Applications",
+      "hours": null,
+      "topics": [
+        "Generative models: Autoencoders and GANs \u2013 Self-supervised and contrastive learning \u2013 Audio-visual speech recognition \u2013 Streaming and real-time multimedia ML \u2013 Case studies: DeepFake detection",
+        "content moderation",
+        "content recommendation systems"
+      ],
+      "raw_text": "Generative models: Autoencoders and GANs \u2013 Self-supervised and contrastive learning \u2013 Audio-visual speech recognition \u2013 Streaming and real-time multimedia ML \u2013 Case studies: DeepFake detection, content moderation, content recommendation systems."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

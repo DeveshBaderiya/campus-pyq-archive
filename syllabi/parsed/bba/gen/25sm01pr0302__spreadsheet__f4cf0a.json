@@ -1,0 +1,109 @@
+{
+  "course_slug": "spreadsheet",
+  "course_code": "25SM01PR0302",
+  "course_name": "Spreadsheet",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Spreadsheets",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Interface overview: Ribbon",
+        "sheets",
+        "rows",
+        "columns",
+        "cells \uf0b7 Data entry and formatting basics \uf0b7 Basic arithmetic operations"
+      ],
+      "raw_text": "\uf0b7 Interface overview: Ribbon, sheets, rows, columns, cells \uf0b7 Data entry and formatting basics \uf0b7 Basic arithmetic operations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Cell Referencing and Basic Functions",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Types of cell referencing: Relative",
+        "Absolute",
+        "Mixed \uf0b7 Basic formulas: SUM",
+        "AVERAGE",
+        "MIN",
+        "MAX",
+        "COUNT"
+      ],
+      "raw_text": "\uf0b7 Types of cell referencing: Relative, Absolute, Mixed \uf0b7 Basic formulas: SUM, AVERAGE, MIN, MAX, COUNT"
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Formatting and Presentation",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Cell formatting: Number",
+        "text",
+        "date",
+        "currency",
+        "custom formats \uf0b7 Conditional formatting \uf0b7 Merging cells",
+        "text alignment",
+        "wrap text"
+      ],
+      "raw_text": "\uf0b7 Cell formatting: Number, text, date, currency, custom formats \uf0b7 Conditional formatting \uf0b7 Merging cells, text alignment, wrap text"
+    },
+    {
+      "unit_number": 4,
+      "title": "Working with Charts and Graphs",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Types of charts: Column, Bar, Pie, Line \uf0b7 Inserting and customizing charts"
+      ],
+      "raw_text": "\uf0b7 Types of charts: Column, Bar, Pie, Line \uf0b7 Inserting and customizing charts"
+    },
+    {
+      "unit_number": 5,
+      "title": "Sorting, Filtering, and Data Validation",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Sorting data (single and multi-level) \uf0b7 AutoFilter and advanced filters \uf0b7 Data validation: Drop-down lists"
+      ],
+      "raw_text": "\uf0b7 Sorting data (single and multi-level) \uf0b7 AutoFilter and advanced filters \uf0b7 Data validation: Drop-down lists"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intermediate Functions and Logical Operations",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Logical functions: IF",
+        "AND",
+        "NOT \uf0b7 Lookup functions: VLOOKUP",
+        "HLOOKUP \uf0b7 Text functions: LEFT",
+        "RIGHT",
+        "MID",
+        "CONCATENATE",
+        "TEXTJOIN"
+      ],
+      "raw_text": "\uf0b7 Logical functions: IF, AND, OR, NOT \uf0b7 Lookup functions: VLOOKUP, HLOOKUP \uf0b7 Text functions: LEFT, RIGHT, MID, CONCATENATE, TEXTJOIN"
+    },
+    {
+      "unit_number": 7,
+      "title": "PivotTables and Pivot Charts",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Introduction to PivotTables \uf0b7 Creating PivotTables and analysing data \uf0b7 Using filters",
+        "slicers",
+        "and grouping \uf0b7 Creating Pivot Charts"
+      ],
+      "raw_text": "\uf0b7 Introduction to PivotTables \uf0b7 Creating PivotTables and analysing data \uf0b7 Using filters, slicers, and grouping \uf0b7 Creating Pivot Charts"
+    },
+    {
+      "unit_number": 8,
+      "title": "Data Analysis and What-If Tools",
+      "hours": null,
+      "topics": [
+        "\uf0b7 Goal Seek and Scenario Manager \uf0b7 Data Tables (One-Variable and Two-Variable) \uf0b7 Basic use of Solver (optional/advanced"
+      ],
+      "raw_text": "\uf0b7 Goal Seek and Scenario Manager \uf0b7 Data Tables (One-Variable and Two-Variable) \uf0b7 Basic use of Solver (optional/advanced)"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

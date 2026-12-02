@@ -1,0 +1,98 @@
+{
+  "course_slug": "supply-chain",
+  "course_code": "24SM50TH1379-14",
+  "course_name": "Supply Chain",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Supply Chain Management Supply Chain Drivers and Metrics,",
+      "hours": null,
+      "topics": [
+        "Strategic Fit and Scope",
+        "Supply Chain Analysis",
+        "Types of Supply Chains",
+        "Advanced Planning Systems",
+        "Structure of Advanced Planning Systems",
+        "Strategic Network Planning",
+        "Demand Planning",
+        "Master Planning",
+        "Demand fulfilment and Available-to-Promise (ATP",
+        "Production Planning and Scheduling",
+        "Purchasing and Material Requirements Planning",
+        "Distribution and Transport Planning",
+        "Coordination and Integration",
+        "Collaborative Planning"
+      ],
+      "raw_text": "Strategic Fit and Scope, Supply Chain Analysis, Types of Supply Chains, Advanced Planning Systems, Structure of Advanced Planning Systems, Strategic Network Planning, Demand Planning, Master Planning, Demand fulfilment and Available-to-Promise (ATP), Production Planning and Scheduling, Purchasing and Material Requirements Planning, Distribution and Transport Planning, Coordination and Integration, Collaborative Planning."
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Collection and Management Methods for Data Collection, Data Cleaning,",
+      "hours": null,
+      "topics": [
+        "Integration",
+        "and Storage",
+        "Big Data Technologies",
+        "Data Analytics in Supply Chain",
+        "Descriptive Analytics",
+        "Predictive Analytics",
+        "Prescriptive Analytics",
+        "Modelling through programing Language"
+      ],
+      "raw_text": "Integration, and Storage, Big Data Technologies, Data Analytics in Supply Chain, Descriptive Analytics, Predictive Analytics, Prescriptive Analytics, Modelling through programing Language."
+    },
+    {
+      "unit_number": 3,
+      "title": "Forecasting and Demand Planning Time Series Analysis and Forecasting Techniques,",
+      "hours": null,
+      "topics": [
+        "Quantitative Methods (e.g., Exponential Smoothing, ARIMA Models",
+        "Managing Seasonality and Trends",
+        "Demand Planning Strategies",
+        "Demand fulfilment",
+        "Available-to-Promise (ATP"
+      ],
+      "raw_text": "Quantitative Methods (e.g., Exponential Smoothing, ARIMA Models), Managing Seasonality and Trends, Demand Planning Strategies, Demand fulfilment, Available-to-Promise (ATP)."
+    },
+    {
+      "unit_number": 4,
+      "title": "Inventory Management Inventory Models (e.g., Economic Order Quantity), Safety",
+      "hours": null,
+      "topics": [
+        "Stock",
+        "Reorder Points",
+        "Multi-Echelon Inventory Optimization",
+        "Role of Cycle Inventory",
+        "Lot Sizing for a Single Product",
+        "Role of Safety Inventory",
+        "Case Studies in Inventory Management"
+      ],
+      "raw_text": "Stock, Reorder Points, Multi-Echelon Inventory Optimization, Role of Cycle Inventory, Lot Sizing for a Single Product, Role of Safety Inventory, Case Studies in Inventory Management."
+    },
+    {
+      "unit_number": 5,
+      "title": "Network Design and Optimization Principles of Network Design, Optimization Models",
+      "hours": null,
+      "topics": [
+        "and Tools (e.g., Excel Solver",
+        "Design Under Uncertainty",
+        "Transportation Models and Cost Optimization",
+        "Logistics Management and Distribution Strategies",
+        "Role of Technology in Transportation and Logistics",
+        "Supply Chain Analytics Techniques",
+        "Financial Impact and Performance Measurement",
+        "Case Studies and Real-World Applications",
+        "Trends and Future Directions",
+        "Sustainability and Green Supply Chains",
+        "Risk Management",
+        "Digital Transformation"
+      ],
+      "raw_text": "and Tools (e.g., Excel Solver), Design Under Uncertainty, Transportation Models and Cost Optimization, Logistics Management and Distribution Strategies, Role of Technology in Transportation and Logistics, Supply Chain Analytics Techniques, Financial Impact and Performance Measurement, Case Studies and Real-World Applications, Trends and Future Directions, Sustainability and Green Supply Chains, Risk Management, Digital Transformation."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

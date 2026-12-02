@@ -1,0 +1,69 @@
+{
+  "course_slug": "marketing-analytics",
+  "course_code": "25SM01TH0606-10",
+  "course_name": "Marketing Analytics",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Summarizing Marketing Data: Slicing and Dicing Marketing Data, Analyzing",
+      "hours": null,
+      "topics": [
+        "Sales, Using Charts",
+        "Pivot Table, Histograms, Using Statistical Functions to Summarize Marketing Data"
+      ],
+      "raw_text": "Sales, Using Charts. Pivot Table, Histograms, Using Statistical Functions to Summarize Marketing Data."
+    },
+    {
+      "unit_number": 2,
+      "title": "Pricing & Forecasting: Estimating Demand Curves, Price Bundling, Nonlinear",
+      "hours": null,
+      "topics": [
+        "Pricing",
+        "Price Skimming and Sales",
+        "Revenue Management",
+        "Forecasting Using Simple Linear Regression and Correlation",
+        "Using Multiple Regression to Forecast Sales",
+        "Special Event Forecasting",
+        "Forecasting Methods"
+      ],
+      "raw_text": "Pricing, Price Skimming and Sales, Revenue Management, Forecasting Using Simple Linear Regression and Correlation, Using Multiple Regression to Forecast Sales, Special Event Forecasting, Forecasting Methods."
+    },
+    {
+      "unit_number": 3,
+      "title": "What do Customers Want? Conjoint Analysis, Logistic Regression, Customer",
+      "hours": null,
+      "topics": [
+        "Value- Calculating Lifetime Customer Value",
+        "Using Customer Value to Value a Business",
+        "Monte Carlo Simulation",
+        "Allocating Marketing Resources between Customer Acquisition and Retention"
+      ],
+      "raw_text": "Value- Calculating Lifetime Customer Value, Using Customer Value to Value a Business, Monte Carlo Simulation, Allocating Marketing Resources between Customer Acquisition and Retention"
+    },
+    {
+      "unit_number": 4,
+      "title": "Market Segmentation: Cluster Analysis, Using Classification Trees for",
+      "hours": null,
+      "topics": [
+        "Segmentation, Forecasting New Product Sales"
+      ],
+      "raw_text": "Segmentation, Forecasting New Product Sales."
+    },
+    {
+      "unit_number": 5,
+      "title": "Retailing: Market Basket Analysis, RFM Analysis and Optimizing Direct Mail",
+      "hours": null,
+      "topics": [
+        "Campaigns",
+        "Allocating Retail Space and Sales Resources",
+        "Forecasting Sales from Few Data Points"
+      ],
+      "raw_text": "Campaigns, Allocating Retail Space and Sales Resources, Forecasting Sales from Few Data Points."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,76 @@
+{
+  "course_slug": "english-for-professional-communication",
+  "course_code": "24HS02TH0101",
+  "course_name": "English for Professional Communication",
+  "source_file": "EC_RBU_2024-25_EntryBatch_Scheme__Syllabus_1st__2nd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Vocabulary Building",
+      "hours": null,
+      "topics": [
+        "1.1 Importance of using appropriate vocabulary 1.2 Techniques of vocabulary development 1.3 Commonly used power verbs",
+        "power adjectives and power adverbs. 1.4 Synonyms",
+        "antonyms",
+        "phrases & idioms",
+        "one-word substitutions and standard abbreviations"
+      ],
+      "raw_text": "1.1 Importance of using appropriate vocabulary 1.2 Techniques of vocabulary development 1.3 Commonly used power verbs, power adjectives and power adverbs. 1.4 Synonyms, antonyms, phrases & idioms, one-word substitutions and standard abbreviations"
+    },
+    {
+      "unit_number": 2,
+      "title": "Listening and Reading Comprehension",
+      "hours": null,
+      "topics": [
+        "2.1 Listening Comprehension: active listening",
+        "reasons for poor listening",
+        "traits of a good listener",
+        "and barriers to effective listening 2.2 Reading Comprehension: types and strategies"
+      ],
+      "raw_text": "2.1 Listening Comprehension: active listening, reasons for poor listening, traits of a good listener, and barriers to effective listening 2.2 Reading Comprehension: types and strategies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Functional Grammar and Usage",
+      "hours": null,
+      "topics": [
+        "3.1 Identifying Common Errors in use of: articles",
+        "prepositions",
+        "modifiers",
+        "modalauxiliaries",
+        "redundancies",
+        "and clich\u00e9s 3.2 Tenses 3.3 Subject-verb agreement",
+        "noun-pronoun agreement 3.4 Voice"
+      ],
+      "raw_text": "3.1 Identifying Common Errors in use of: articles, prepositions, modifiers, modalauxiliaries, redundancies, and clich\u00e9s 3.2 Tenses 3.3 Subject-verb agreement, noun-pronoun agreement 3.4 Voice"
+    },
+    {
+      "unit_number": 4,
+      "title": "Writing Skills",
+      "hours": null,
+      "topics": [
+        "4.1 Sentence Structures 4.2 Sentence Types 4.3 Paragraph Writing: Principles",
+        "Techniques",
+        "and Styles Scheme and Syllabus B",
+        "Tech",
+        "Electronics and Communication Engineering (RBU) Page 30"
+      ],
+      "raw_text": "4.1 Sentence Structures 4.2 Sentence Types 4.3 Paragraph Writing: Principles, Techniques, and Styles Scheme and Syllabus B. Tech. Electronics and Communication Engineering (RBU) Page 30"
+    },
+    {
+      "unit_number": 5,
+      "title": "Writing Practices",
+      "hours": null,
+      "topics": [
+        "5.1 Art of Condensation: Pr\u00e9cis",
+        "Summary",
+        "and Note Making 5.2 Correspondence writing techniques and etiquettes \u2013 academic writing 5.3 Essay Writing"
+      ],
+      "raw_text": "5.1 Art of Condensation: Pr\u00e9cis, Summary, and Note Making 5.2 Correspondence writing techniques and etiquettes \u2013 academic writing 5.3 Essay Writing"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

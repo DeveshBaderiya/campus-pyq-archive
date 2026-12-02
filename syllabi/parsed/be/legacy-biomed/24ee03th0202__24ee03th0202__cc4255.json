@@ -1,0 +1,73 @@
+{
+  "course_slug": "24ee03th0202",
+  "course_code": "24EE03TH0202",
+  "course_name": "24EE03TH0202",
+  "source_file": "RBU_Biomedical_2024_25.docx.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Node and mesh analysis, matrix approach of networks containing voltage sources, current sources,",
+      "hours": null,
+      "topics": [
+        "reactance",
+        "Dependent sources",
+        "source transformation",
+        "duality properties in the electrical networks"
+      ],
+      "raw_text": "reactance, Dependent sources, source transformation, duality properties in the electrical networks."
+    },
+    {
+      "unit_number": 2,
+      "title": "Network theorems: Superposition theorem, Reciprocity theorem, Thevenin\u2019s theorem, Norton\u2019s",
+      "hours": null,
+      "topics": [
+        "theorem",
+        "Maximum power transfer theorem",
+        "Compensation theorem",
+        "Millman\u2019s theorem",
+        "as applied to D.C. and AC",
+        "Circuits with their applications"
+      ],
+      "raw_text": "theorem, Maximum power transfer theorem, Compensation theorem, Millman\u2019s theorem, as applied to D.C. and AC. Circuits with their applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Evaluation of initial conditions in RL, RC and RLC networks. Laplace transforms and properties",
+      "hours": null,
+      "topics": [
+        "Partial fraction",
+        "inverse Laplace transform",
+        "analysis of RC",
+        "and RLC networks with and without initial conditions using Laplace Transforms",
+        "Steady state response of electrical networks to sinusoidal and non-sinusoidal inputs using Laplace transforms"
+      ],
+      "raw_text": "Partial fraction, inverse Laplace transform, analysis of RC, RL, and RLC networks with and without initial conditions using Laplace Transforms. Steady state response of electrical networks to sinusoidal and non-sinusoidal inputs using Laplace transforms."
+    },
+    {
+      "unit_number": 4,
+      "title": "Concept of complex frequency, driving points and transfer functions of ladder and non-ladder",
+      "hours": null,
+      "topics": [
+        "network structures,Polesandzerosof immittancefunction",
+        "their properties",
+        "sinusoidal response from pole-zero locations",
+        "Behaviors of resonant circuits designed using RLC components"
+      ],
+      "raw_text": "network structures,Polesandzerosof immittancefunction, their properties, sinusoidal response from pole-zero locations. Behaviors of resonant circuits designed using RLC components."
+    },
+    {
+      "unit_number": 5,
+      "title": "Two port network calculations for impedance, admittance, ABCD and hybrid parameters",
+      "hours": null,
+      "topics": [
+        "Interconnections of 2-port networks",
+        "Introduction to passive low-pass, high-pass, band-pass filters using RLC"
+      ],
+      "raw_text": "Interconnections of 2-port networks. Introduction to passive low-pass, high-pass, band-pass filters using RLC."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "Legacy",
+  "dept_slug": "legacy-biomed"
+}

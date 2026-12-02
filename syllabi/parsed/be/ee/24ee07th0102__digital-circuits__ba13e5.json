@@ -1,0 +1,74 @@
+{
+  "course_slug": "digital-circuits",
+  "course_code": "24EE07TH0102",
+  "course_name": "Digital Circuits",
+  "source_file": "Teaching-and-Evaluation-Scheme-and-Syllabi_B.Tech_Electrical_AI_And_Applications_2024_25_Onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics: Motivation for digital systems, Number Systems and Digital",
+      "hours": null,
+      "topics": [
+        "Codes (conversion and arithmetic",
+        "representation of signed numbers",
+        "Boolean algebra",
+        "SOP",
+        "POS forms",
+        "Karnaugh-maps",
+        "Introduction to Logic family"
+      ],
+      "raw_text": "Codes (conversion and arithmetic), representation of signed numbers, Boolean algebra, SOP, POS forms, Karnaugh-maps, Introduction to Logic family"
+    },
+    {
+      "unit_number": 2,
+      "title": "Timing Issues in Digital Circuit: Fan-In, Fan-Out, Propagation Delay, Power dissipation,",
+      "hours": null,
+      "topics": [
+        "Noise Margin, Timing issues"
+      ],
+      "raw_text": "Noise Margin, Timing issues"
+    },
+    {
+      "unit_number": 3,
+      "title": "Combinational Circuit Design: Multiplexers, De-multiplexers, Encoders, Decoders, Code",
+      "hours": null,
+      "topics": [
+        "Converters, Adders, Subtractor, BCD Adder/Subtractor, comparator"
+      ],
+      "raw_text": "Converters, Adders, Subtractor, BCD Adder/Subtractor, comparator."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential Circuit: Latches, Flip Flops \u2013 RS, D, JK, Master Slave JK, T flip flop, their",
+      "hours": null,
+      "topics": [
+        "excitation and truth table",
+        "Conversion of one Flip Flop to another",
+        "Timing and Clocking issues"
+      ],
+      "raw_text": "excitation and truth table, Conversion of one Flip Flop to another, Timing and Clocking issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Sequential circuits Design: Design of asynchronous and synchronous counters, Shift",
+      "hours": null,
+      "topics": [
+        "Registers, Application of shift register"
+      ],
+      "raw_text": "Registers, Application of shift register."
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of synchronous sequential circuit using Mealy model and Moore model: state",
+      "hours": null,
+      "topics": [
+        "transition diagram, State encoding techniques, State reduction techniques"
+      ],
+      "raw_text": "transition diagram, State encoding techniques, State reduction techniques. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech in Electrical Engineering (AI and Applications)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

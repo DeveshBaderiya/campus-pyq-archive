@@ -1,0 +1,107 @@
+{
+  "course_slug": "introduction-to-iot",
+  "course_code": "CAT406-4",
+  "course_name": "Introduction to IOT",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IoT",
+      "hours": null,
+      "topics": [
+        "Defining IoT",
+        "Characteristics of IoT",
+        "Physical design of IoT",
+        "Logical design of IoT",
+        "Functional blocks of IoT",
+        "Communication models & APIs",
+        "IoT enabled Technologies \u2013 Wireless Sensor Networks",
+        "Cloud Computing",
+        "Embedded Systems",
+        "IoT Levels and Templates"
+      ],
+      "raw_text": "Defining IoT, Characteristics of IoT, Physical design of IoT, Logical design of IoT, Functional blocks of IoT, Communication models & APIs. IoT enabled Technologies \u2013 Wireless Sensor Networks, Cloud Computing, Embedded Systems, IoT Levels and Templates."
+    },
+    {
+      "unit_number": 2,
+      "title": "IoT & M2M",
+      "hours": null,
+      "topics": [
+        "Machine to Machine, Difference between IoT and M2M, Software define Network",
+        "Network function virtualization",
+        "the difference between SDN and NFV for IoT",
+        "Basics of IoT System Management with NETCONF",
+        "YANG- NETCONF",
+        "YANG",
+        "SNMP",
+        "NETOPEER"
+      ],
+      "raw_text": "Machine to Machine, Difference between IoT and M2M, Software define Network. Network function virtualization, the difference between SDN and NFV for IoT, Basics of IoT System Management with NETCONF, YANG- NETCONF, YANG, SNMP, NETOPEER"
+    },
+    {
+      "unit_number": 3,
+      "title": "Network & Communication aspects",
+      "hours": null,
+      "topics": [
+        "Wireless medium access issues",
+        "MAC protocol survey",
+        "Survey routing protocols",
+        "Sensor deployment & Node discovery",
+        "Data aggregation & dissemination",
+        "IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation",
+        "Interfaces (serial, SPI, I2C"
+      ],
+      "raw_text": "Wireless medium access issues, MAC protocol survey, Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination. IoT Physical Devices and Endpoints- Introduction to Arduino and Raspberry Pi- Installation, Interfaces (serial, SPI, I2C)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Challenges in IoT",
+      "hours": null,
+      "topics": [
+        "Design challenges, Development challenges, Security challenges, other challenges"
+      ],
+      "raw_text": "Design challenges, Development challenges, Security challenges, other challenges."
+    },
+    {
+      "unit_number": 5,
+      "title": "Domain-specific applications of IoT",
+      "hours": null,
+      "topics": [
+        "Home automation",
+        "City",
+        "Environment",
+        "Energy",
+        "Agriculture",
+        "Industry applications",
+        "Surveillance applications",
+        "and Other IoT applications"
+      ],
+      "raw_text": "Home automation, City, Environment, Energy, Agriculture, Industry applications, Surveillance applications, and Other IoT applications"
+    },
+    {
+      "unit_number": 6,
+      "title": "Developing IoTs",
+      "hours": null,
+      "topics": [
+        "Introduction to Python",
+        "Introduction to different IoT tools",
+        "Developing applications through 53",
+        "P a g e IoT tools",
+        "Developing sensor-based applications through embedded system platform",
+        "Implementing IoT concepts with python",
+        "Controlling Hardware- Connecting LED",
+        "Buzzer",
+        "Switching High Power devices with transistors",
+        "Controlling AC Power devices with Relays",
+        "Controlling servo motor",
+        "speed control of DC Motor",
+        "unipolar and bipolar Stepper motors"
+      ],
+      "raw_text": "Introduction to Python, Introduction to different IoT tools, Developing applications through 53 | P a g e IoT tools, Developing sensor-based applications through embedded system platform, Implementing IoT concepts with python. Controlling Hardware- Connecting LED, Buzzer, Switching High Power devices with transistors, Controlling AC Power devices with Relays, Controlling servo motor, speed control of DC Motor, unipolar and bipolar Stepper motors."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

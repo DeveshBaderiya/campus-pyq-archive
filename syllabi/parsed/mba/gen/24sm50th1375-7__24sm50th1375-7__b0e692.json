@@ -1,0 +1,61 @@
+{
+  "course_slug": "24sm50th1375-7",
+  "course_code": "24SM50TH1375-7",
+  "course_name": "24SM50TH1375-7",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Queuing Theory",
+      "hours": null,
+      "topics": [
+        "Multi Channel Queuing Theory, Erlang Family distribution, Deterministic models"
+      ],
+      "raw_text": "Multi Channel Queuing Theory, Erlang Family distribution, Deterministic models"
+    },
+    {
+      "unit_number": 2,
+      "title": "Parametric Programming & Game Theory",
+      "hours": null,
+      "topics": [
+        "Parametric Changes, Non Zero Sum Games"
+      ],
+      "raw_text": "Parametric Changes, Non Zero Sum Games"
+    },
+    {
+      "unit_number": 3,
+      "title": "Metaheuristics",
+      "hours": null,
+      "topics": [
+        "Tabu Search, Simulated Annealing, Genetic Algorithm"
+      ],
+      "raw_text": "Tabu Search, Simulated Annealing, Genetic Algorithm"
+    },
+    {
+      "unit_number": 4,
+      "title": "Non Linear Programming Algorithms",
+      "hours": null,
+      "topics": [
+        "Direct Search method, Gradient Method, Constrained Algorithms"
+      ],
+      "raw_text": "Direct Search method, Gradient Method, Constrained Algorithms"
+    },
+    {
+      "unit_number": 5,
+      "title": "Replacement Models",
+      "hours": null,
+      "topics": [
+        "Detorative and Non Detorative Items",
+        "Discounting Technique",
+        "Net Present Worth",
+        "Individual Replacement",
+        "Group Replacement"
+      ],
+      "raw_text": "Detorative and Non Detorative Items, Discounting Technique, Net Present Worth, Individual Replacement, Group Replacement"
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

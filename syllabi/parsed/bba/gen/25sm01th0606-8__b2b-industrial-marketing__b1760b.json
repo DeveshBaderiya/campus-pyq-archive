@@ -1,0 +1,74 @@
+{
+  "course_slug": "b2b-industrial-marketing",
+  "course_code": "25SM01TH0606-8",
+  "course_name": "B2B & Industrial Marketing",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Industrial Markets: Introduction to industrial markets, understanding industrial",
+      "hours": null,
+      "topics": [
+        "buying & buyer behavior",
+        "difference between consumer and industrial sales",
+        "buyer seller relationship",
+        "market opportunity identification-analysis & evaluation"
+      ],
+      "raw_text": "buying & buyer behavior, difference between consumer and industrial sales, buyer seller relationship, market opportunity identification-analysis & evaluation."
+    },
+    {
+      "unit_number": 2,
+      "title": "Segmentation, Target and Positioning: Industrial marketing intelligence and",
+      "hours": null,
+      "topics": [
+        "marketing research",
+        "industrial market segmentation",
+        "target marketing and positioning",
+        "building brands"
+      ],
+      "raw_text": "marketing research, industrial market segmentation, target marketing and positioning, building brands."
+    },
+    {
+      "unit_number": 3,
+      "title": "Product strategy and New Product Development: Product strategy, PLC, NPD",
+      "hours": null,
+      "topics": [
+        "Classification, factors, Process, Sustainability and ethical marketing practices"
+      ],
+      "raw_text": "Classification, factors, Process, Sustainability and ethical marketing practices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Industrial Distribution Channels and Personal Selling: Factors affecting choice",
+      "hours": null,
+      "topics": [
+        "of channels, intermediaries, channel design, managing channel members",
+        "personal selling",
+        "selling process",
+        "management of sales force",
+        "development and deployment of the sales force",
+        "environmental changes impacting supply chain power"
+      ],
+      "raw_text": "of channels, intermediaries, channel design, managing channel members; personal selling, selling process, management of sales force, development and deployment of the sales force, environmental changes impacting supply chain power."
+    },
+    {
+      "unit_number": 5,
+      "title": "Industrial Communication and Pricing strategies : Industrial communication and",
+      "hours": null,
+      "topics": [
+        "direct marketing",
+        "managing sales promotion",
+        "Publicity",
+        "role of advertising",
+        "integrating the promotional program",
+        "customer relationship management strategies for business markets",
+        "Industrial pricing strategies and policies"
+      ],
+      "raw_text": "direct marketing, managing sales promotion, Publicity, role of advertising, integrating the promotional program, customer relationship management strategies for business markets, Industrial pricing strategies and policies."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

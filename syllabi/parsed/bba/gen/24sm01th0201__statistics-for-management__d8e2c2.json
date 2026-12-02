@@ -1,0 +1,65 @@
+{
+  "course_slug": "statistics-for-management",
+  "course_code": "24SM01TH0201",
+  "course_name": "Statistics for Management",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measures of Central Tendency Introduction, Mean-Mode-median-Quartiles-Decile",
+      "hours": null,
+      "topics": [
+        "percentile for raw data, frequency table and frequency table with range"
+      ],
+      "raw_text": "percentile for raw data, frequency table and frequency table with range."
+    },
+    {
+      "unit_number": 2,
+      "title": "Measures of Dispersion and Skewness Introduction, range, coefficient of range, inter",
+      "hours": null,
+      "topics": [
+        "quartile range, quartile deviation, mean deviation, standard Deviation, variance"
+      ],
+      "raw_text": "quartile range, quartile deviation, mean deviation, standard Deviation, variance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Correlation Analysis Simple Correlation, Two-way Frequency distribution and Rank",
+      "hours": null,
+      "topics": [
+        "Correlation"
+      ],
+      "raw_text": "Correlation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Regression Analysis: Introduction & meaning, Basic linear regression, numerical on",
+      "hours": null,
+      "topics": [
+        "regression equation of X on Y and regression equation of X on Y",
+        "Method of Least Squares"
+      ],
+      "raw_text": "regression equation of X on Y and regression equation of X on Y. Method of Least Squares"
+    },
+    {
+      "unit_number": 5,
+      "title": "Probability Distributions: Binomial, Poisson and Normal Distributions",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Simulation: Monte Carlo Simulation Technique, Stochastic Simulation and Random",
+      "hours": null,
+      "topics": [
+        "Numbers, Types of Simulation Problems, Advantages and Disadvantages"
+      ],
+      "raw_text": "Numbers, Types of Simulation Problems, Advantages and Disadvantages."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

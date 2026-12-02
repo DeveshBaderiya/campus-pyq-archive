@@ -1,0 +1,69 @@
+{
+  "course_slug": "introduction-to-mems",
+  "course_code": "ECT359",
+  "course_name": "Introduction to MEMS",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to MEMS: Historical background, Scaling effects, Benefits of Miniaturization,",
+      "hours": null,
+      "topics": [
+        "Micro/Nano Sensors, Actuators and Systems overview: Case studies"
+      ],
+      "raw_text": "Micro/Nano Sensors, Actuators and Systems overview: Case studies."
+    },
+    {
+      "unit_number": 2,
+      "title": "Types of MEMS: Optical MEMS, Bio- MEMS, RF- MEMS, Micro fluidics",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "MEMS fabrication modules: Oxidation, Deposition, Lithography, Etching. Micromachining,",
+      "hours": null,
+      "topics": [
+        "Wafer Bonding, recent trends. 108",
+        "P a g e"
+      ],
+      "raw_text": "Wafer Bonding, recent trends. 108 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Mechanics of solids in MEMS/NEMS: Stresses, Strain, Hookes\u201fs law, Poisson effect, Linear",
+      "hours": null,
+      "topics": [
+        "Thermal Expansion, Bending",
+        "Energy methods",
+        "Overview of Finite Element Method",
+        "Modeling of Coupled Electromechanical Systems",
+        "modeling based on case study of a device"
+      ],
+      "raw_text": "Thermal Expansion, Bending; Energy methods, Overview of Finite Element Method, Modeling of Coupled Electromechanical Systems, modeling based on case study of a device."
+    },
+    {
+      "unit_number": 5,
+      "title": "RF MEMS Devices: Capacitor, Inductor, Switches, Resonators, and antennas, RF MEMS",
+      "hours": null,
+      "topics": [
+        "components in communications, space and defense applications"
+      ],
+      "raw_text": "components in communications, space and defense applications."
+    },
+    {
+      "unit_number": 6,
+      "title": "Physical Micro sensors: Classification of physical sensors, Thermal sensors, Electrical Sensors,",
+      "hours": null,
+      "topics": [
+        "Mechanical Sensors, Chemical and Biosensors"
+      ],
+      "raw_text": "Mechanical Sensors, Chemical and Biosensors."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,60 @@
+{
+  "course_slug": "product-and-project-management",
+  "course_code": "25CS01TH0506-08",
+  "course_name": "Product and Project Management",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Product Management, Product Management Lifecycle, Product Manager",
+      "hours": null,
+      "topics": [
+        "vs Project Manager",
+        "Role and Characteristics of a Product Manager",
+        "Ideal Workflow of a Product Manager",
+        "Key terms in product management: Minimum Viable Product (MVP",
+        "Product Requirements Document (PRD",
+        "CI/CD etc"
+      ],
+      "raw_text": "vs Project Manager, Role and Characteristics of a Product Manager, Ideal Workflow of a Product Manager, Key terms in product management: Minimum Viable Product (MVP), Product Requirements Document (PRD), CI/CD etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Market Research, Competitor Analysis, Red Ocean & Blue Ocean, SWOT Analysis,",
+      "hours": null,
+      "topics": [
+        "Segment, Target, Position, Pricing Strategy"
+      ],
+      "raw_text": "Segment, Target, Position, Pricing Strategy"
+    },
+    {
+      "unit_number": 3,
+      "title": "User Persona & Experience, Interview your Users, Persona Builder, Wireframes",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Project Management, Project Manager Role, Triple Constraint, Project",
+      "hours": null,
+      "topics": [
+        "Management Framework, Stakeholder Engagement, Project Cycle Management"
+      ],
+      "raw_text": "Management Framework, Stakeholder Engagement, Project Cycle Management"
+    },
+    {
+      "unit_number": 5,
+      "title": "Project Life Cycle: Project Initiation, Execution and Closure, Project Monitoring and Risk",
+      "hours": null,
+      "topics": [
+        "Management, Case Study for Product and Project Management"
+      ],
+      "raw_text": "Management, Case Study for Product and Project Management"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

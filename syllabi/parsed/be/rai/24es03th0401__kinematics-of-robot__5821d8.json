@@ -1,0 +1,79 @@
+{
+  "course_slug": "kinematics-of-robot",
+  "course_code": "24ES03TH0401",
+  "course_name": "Kinematics of Robot",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to robots, Brief history, laws of robots, Definitions, Robot classifications, Robot anatomy,",
+      "hours": null,
+      "topics": [
+        "Components of robots",
+        "robot sensing",
+        "actuators \u2013 Electric motors",
+        "servo motors",
+        "stepper motors",
+        "work envelope",
+        "End Effectors- Grippers-Types: Pneumatic",
+        "Hydraulic",
+        "Magnetic",
+        "Vacuum Grippers",
+        "Selection and Design Considerations",
+        "resolution",
+        "accuracy and repeatability of robot",
+        "applications",
+        "robot teaching",
+        "specification"
+      ],
+      "raw_text": "Components of robots, robot sensing, actuators \u2013 Electric motors, servo motors, stepper motors, work envelope, End Effectors- Grippers-Types: Pneumatic, Hydraulic, Magnetic, Vacuum Grippers; Selection and Design Considerations, resolution, accuracy and repeatability of robot, applications, robot teaching, specification."
+    },
+    {
+      "unit_number": 2,
+      "title": "Robot manipulator kinematics, Degrees of freedom, links, joints, Rotation matrix, Euler angles, Homogeneous",
+      "hours": null,
+      "topics": [
+        "transformation matrix",
+        "D-H parameters",
+        "Forward and inverse kinematic problems of 2-link and 3-link robot manipulator",
+        "work volume simulation",
+        "singularities",
+        "analysis of singularities",
+        "Robot Exoskeleton",
+        "Jacobian",
+        "Inverse Jacobian"
+      ],
+      "raw_text": "transformation matrix, D-H parameters, Forward and inverse kinematic problems of 2-link and 3-link robot manipulator, work volume simulation, singularities, analysis of singularities, Robot Exoskeleton, Jacobian, Inverse Jacobian."
+    },
+    {
+      "unit_number": 3,
+      "title": "Degrees-of-freedom of parallel mechanisms and manipulators, Active and passive joints, Constraint and",
+      "hours": null,
+      "topics": [
+        "loopclosure equations",
+        "Direct kinematics problem",
+        "Inverse kinematics of parallel manipulators and mechanisms",
+        "Introduction to direct kinematics of Gough-Stewart platform"
+      ],
+      "raw_text": "loopclosure equations, Direct kinematics problem, Inverse kinematics of parallel manipulators and mechanisms, Introduction to direct kinematics of Gough-Stewart platform."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction to Robot Programming Languages, Joint and Cartesian Motion Planning, Offline and Online",
+      "hours": null,
+      "topics": [
+        "Simulation of Industrial Robots",
+        "Robotic applications such as pick-and-place",
+        "assembling",
+        "welding",
+        "painting",
+        "etc"
+      ],
+      "raw_text": "Simulation of Industrial Robots, Robotic applications such as pick-and-place, assembling, welding, painting, etc."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

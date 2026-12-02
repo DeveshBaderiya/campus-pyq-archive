@@ -1,0 +1,82 @@
+{
+  "course_slug": "wealth-management",
+  "course_code": "25SM01TH0604-7",
+  "course_name": "Wealth Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Financial Planning: Background, Role of Financial Planner, Financial",
+      "hours": null,
+      "topics": [
+        "Planning Process",
+        "Contract and Documentation",
+        "Client Data Collection",
+        "Client Data Analysis",
+        "Life Cycle",
+        "Wealth Cycle",
+        "Risk Profiling and Asset Allocation",
+        "Systematic Approach to Investing",
+        "Systematic Investment Plan (SIP",
+        "Systematic Withdrawal Plan (SWP",
+        "Systematic Transfer Plan (STP",
+        "Financial Plan",
+        "Goal-based Financial Plan",
+        "Comprehensive Financial Plan",
+        "Financial Planning in India"
+      ],
+      "raw_text": "Planning Process, Contract and Documentation, Client Data Collection, Client Data Analysis, Life Cycle, Wealth Cycle, Risk Profiling and Asset Allocation, Systematic Approach to Investing, Systematic Investment Plan (SIP), Systematic Withdrawal Plan (SWP), Systematic Transfer Plan (STP), Financial Plan, Goal-based Financial Plan, Comprehensive Financial Plan, Financial Planning in India."
+    },
+    {
+      "unit_number": 2,
+      "title": "Wealth Management & the Economy: Financial Planning to Wealth Management,",
+      "hours": null,
+      "topics": [
+        "Economic Cycles and Indicators: Lag Indicators, Co- incident Indicators, Lead Indicators",
+        "Interest Rate Views",
+        "Currency Exchange Rate",
+        "The Deficits: Revenue Deficit and Fiscal Deficit",
+        "Current Account Deficit"
+      ],
+      "raw_text": "Economic Cycles and Indicators: Lag Indicators, Co- incident Indicators, Lead Indicators; Interest Rate Views, Currency Exchange Rate, The Deficits: Revenue Deficit and Fiscal Deficit, Current Account Deficit."
+    },
+    {
+      "unit_number": 3,
+      "title": "Investment & Risk Management: Equity, Debt, Alternate assets: Gold & Real",
+      "hours": null,
+      "topics": [
+        "Estate",
+        "Role of each instrument, risk associated, return expectations"
+      ],
+      "raw_text": "Estate. Role of each instrument, risk associated, return expectations"
+    },
+    {
+      "unit_number": 4,
+      "title": "Investment Products & Services: Derivatives: Futures, Options; Mutual Fund,",
+      "hours": null,
+      "topics": [
+        "Venture Capital / Private Equity Funds",
+        "Hedge Funds",
+        "Structured Products",
+        "Portfolio Management Services (PMS"
+      ],
+      "raw_text": "Venture Capital / Private Equity Funds, Hedge Funds, Structured Products, Portfolio Management Services (PMS)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Elements of Taxation: Deductions from Income, Long Term and Short Term Capital",
+      "hours": null,
+      "topics": [
+        "Gain / Loss",
+        "Dividend Tax / Tax on Income Distributed by Mutual Funds",
+        "Securities Transaction Tax (STT",
+        "Capital Gains Taxation"
+      ],
+      "raw_text": "Gain / Loss; Dividend Tax / Tax on Income Distributed by Mutual Funds, Securities Transaction Tax (STT). Capital Gains Taxation."
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

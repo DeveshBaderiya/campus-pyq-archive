@@ -1,0 +1,70 @@
+{
+  "course_slug": "computer-proficiency",
+  "course_code": "RTC14",
+  "course_name": "Computer proficiency",
+  "source_file": "NEP-SCHEME-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2013 Machine Drawing and Solid Modeling (45 Hrs, 4 Credits)",
+      "hours": null,
+      "topics": [
+        "Contents"
+      ],
+      "raw_text": "Contents"
+    },
+    {
+      "unit_number": 1,
+      "title": "Conventional representations of standard machine elements like: Bolts, Nuts, Washers, Rivets,",
+      "hours": null,
+      "topics": [
+        "and Keys & Couplings",
+        "Thread terminology, Types of Threads & their representations",
+        "Machining Symbols"
+      ],
+      "raw_text": "and Keys & Couplings. Thread terminology, Types of Threads & their representations. Machining Symbols."
+    },
+    {
+      "unit_number": 2,
+      "title": "Limits: Terminology Fits: Types & Applications of fits. Dimensional Tolerance, Geometrical",
+      "hours": null,
+      "topics": [
+        "Tolerance"
+      ],
+      "raw_text": "Tolerance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Assembly and Dismantling Principles: Study of some Standard Assemblies. Subassembly",
+      "hours": null,
+      "topics": [
+        "Drawing, Full Assembly Drawing, Exploded Views",
+        "Preparation of Bill of material",
+        "Production drawing preparation"
+      ],
+      "raw_text": "Drawing, Full Assembly Drawing, Exploded Views. Preparation of Bill of material. Production drawing preparation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Detailing of Drawings, Introduction to drawings, creating new drawings and views, Adding",
+      "hours": null,
+      "topics": [
+        "details to drawings, Adding notes to drawings, Adding tolerance and symbols"
+      ],
+      "raw_text": "details to drawings, Adding notes to drawings, Adding tolerance and symbols"
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2013 Technical and Soft Skills (45 Hrs. 4 Credits)",
+      "hours": null,
+      "topics": [
+        "Contents"
+      ],
+      "raw_text": "Contents"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

@@ -1,0 +1,87 @@
+{
+  "course_slug": "ect252",
+  "course_code": "ECT252",
+  "course_name": "ECT252",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "Introduction to Logic Gates and implementation in Combinational Logic Design",
+        "Introduction to Verilog",
+        "Fundamentals of Verilog including language basics and relation to circuit implementation",
+        "Concept of SOP,POS and Karnaugh maps"
+      ],
+      "raw_text": "Introduction to Logic Gates and implementation in Combinational Logic Design, Introduction to Verilog, Fundamentals of Verilog including language basics and relation to circuit implementation, Concept of SOP,POS and Karnaugh maps."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "Modules and Ports in Verilog",
+        "modeling techniques in Verilog",
+        "Task and Functions",
+        "Synthesis and Simulation",
+        "Timing and delays",
+        "Verilog constructs and codes for combinational and sequential circuits"
+      ],
+      "raw_text": "Modules and Ports in Verilog, modeling techniques in Verilog, Task and Functions, Synthesis and Simulation, Timing and delays, Verilog constructs and codes for combinational and sequential circuits."
+    },
+    {
+      "unit_number": 3,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "Combinational Circuits (using Verilog): Comparators",
+        "Multiplexers and Demultiplexer",
+        "Encoder",
+        "Decoder",
+        "Halfand Full Adders",
+        "Subtractors",
+        "Serial and Parallel Adders",
+        "BCD Adder",
+        "Barrel shifter and ALU"
+      ],
+      "raw_text": "Combinational Circuits (using Verilog): Comparators, Multiplexers and Demultiplexer, Encoder, Decoder, Halfand Full Adders, Subtractors, Serial and Parallel Adders, BCD Adder, Barrel shifter and ALU."
+    },
+    {
+      "unit_number": 4,
+      "title": "\u2013",
+      "hours": null,
+      "topics": [
+        "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as memory storage elements",
+        "Counters",
+        "Shift registers and its variants",
+        "Memory and its internal organization",
+        "FSM design. 49",
+        "P a g e"
+      ],
+      "raw_text": "Sequential Circuits (using Verilog): Latches/buffers and Flip-Flops as memory storage elements, Counters, Shift registers and its variants, Memory and its internal organization, FSM design. 49 | P a g e"
+    },
+    {
+      "unit_number": 5,
+      "title": "Concepts and Generic architecture of PAL, PLA, PLD and FPGA's, Synthesis and",
+      "hours": null,
+      "topics": [
+        "Implementation of Boolean functions using programable logic devices"
+      ],
+      "raw_text": "Implementation of Boolean functions using programable logic devices."
+    },
+    {
+      "unit_number": 6,
+      "title": "Semiconductor Logic Families: TTL, ECL,CMOS and its study of Performance parameters,",
+      "hours": null,
+      "topics": [
+        "Project activity based on above curriculum"
+      ],
+      "raw_text": "Project activity based on above curriculum."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

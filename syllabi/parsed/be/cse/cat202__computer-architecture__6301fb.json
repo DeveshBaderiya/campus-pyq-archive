@@ -1,0 +1,92 @@
+{
+  "course_slug": "computer-architecture",
+  "course_code": "CAT202",
+  "course_name": "Computer Architecture",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basic Structure Of Computers: Functional units of computer. Instructions set architecture of a CPU",
+      "hours": null,
+      "topics": [
+        "Instruction sequencing",
+        "Addressing modes",
+        "and instruction set classification",
+        "subroutine & parameter passing",
+        "expanding opcode",
+        "RISC and CISC"
+      ],
+      "raw_text": "Instruction sequencing, Addressing modes, and instruction set classification, subroutine & parameter passing, expanding opcode, RISC and CISC."
+    },
+    {
+      "unit_number": 2,
+      "title": "Basic Processing Unit: Bus architecture, Execution of a Complete Instruction, sequencing of control",
+      "hours": null,
+      "topics": [
+        "signals, Hardwired control, Micro-programmed Control"
+      ],
+      "raw_text": "signals, Hardwired control, Micro-programmed Control."
+    },
+    {
+      "unit_number": 3,
+      "title": "Data Representation : signed number representations and their operations, Computer arithmetic",
+      "hours": null,
+      "topics": [
+        "\u2013 integer addition and subtraction",
+        "design of Fast Adders",
+        "Multiplication- shift and add",
+        "booth's Algorithm",
+        "bit-pair recoding",
+        "Integer Division- restoring and non-restoring division",
+        "Floating point numbers- representation, arithmetic, guard bits and rounding"
+      ],
+      "raw_text": "\u2013 integer addition and subtraction, design of Fast Adders, Multiplication- shift and add, booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division. Floating point numbers- representation, arithmetic, guard bits and rounding."
+    },
+    {
+      "unit_number": 4,
+      "title": "Concept of hierarchical memory, Memory System Design: Semiconductor RAM memories,",
+      "hours": null,
+      "topics": [
+        "Static and Dynamic Memories",
+        "ROM",
+        "higher order memory design",
+        "multi-module memories",
+        "Memory interleaving",
+        "Cache memory",
+        "Cache size vs. block size",
+        "mapping functions",
+        "replacement algorithms",
+        "Cache read/write policy",
+        "Virtual Memory",
+        "Secondary storage \u2013 Magnetic disk, Optical disk"
+      ],
+      "raw_text": "Static and Dynamic Memories, ROM, higher order memory design, multi-module memories, Memory interleaving, Cache memory, Cache size vs. block size, mapping functions, replacement algorithms, Cache read/write policy, Virtual Memory. Secondary storage \u2013 Magnetic disk, Optical disk."
+    },
+    {
+      "unit_number": 5,
+      "title": "Input/output Organization: I/O mapped I/O and memories mapped I/O, interrupt and interrupt",
+      "hours": null,
+      "topics": [
+        "handling mechanisms",
+        "vectored interrupts",
+        "synchronous vs. asynchronous data transfer",
+        "Bus Arbitration",
+        "Direct Memory Access"
+      ],
+      "raw_text": "handling mechanisms, vectored interrupts, synchronous vs. asynchronous data transfer, Bus Arbitration, Direct Memory Access,"
+    },
+    {
+      "unit_number": 6,
+      "title": "Pipelining: Basic concepts of pipelining, throughput and speedup, Introduction of Parallel",
+      "hours": null,
+      "topics": [
+        "Computing: SISD, MISD, SIMD, MIMD"
+      ],
+      "raw_text": "Computing: SISD, MISD, SIMD, MIMD"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

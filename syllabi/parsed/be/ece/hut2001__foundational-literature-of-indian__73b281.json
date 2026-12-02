@@ -1,0 +1,74 @@
+{
+  "course_slug": "foundational-literature-of-indian",
+  "course_code": "HUT2001",
+  "course_name": "Foundational Literature of Indian",
+  "source_file": "EC_NEP_2023-24_EntryBatch_Scheme__Syllabus_1st_2nd_3rd_Yr_01-July-2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Overview of Indian Knowledge System: Importance of ancient knowledge,",
+      "hours": null,
+      "topics": [
+        "defining IKS",
+        "IKS classification framework",
+        "Historicity of IKS",
+        "Some unique aspects of IKS"
+      ],
+      "raw_text": "defining IKS, IKS classification framework, Historicity of IKS, Some unique aspects of IKS."
+    },
+    {
+      "unit_number": 2,
+      "title": "The Vedic corpus: Introduction of Vedas, four Vedas, divisions of four Vedas, six",
+      "hours": null,
+      "topics": [
+        "Vedangas, Distinct features of Vedic life"
+      ],
+      "raw_text": "Vedangas, Distinct features of Vedic life."
+    },
+    {
+      "unit_number": 3,
+      "title": "Indian Philosophical systems: Development and unique features, Vedic schools of",
+      "hours": null,
+      "topics": [
+        "philosophy",
+        "Samkhya and Yoga School of philosophy",
+        "Nayay and Vaisesika school of philosophy",
+        "Purva-mimamsa and Vedanta schools of Philosophy",
+        "Non-vedic philosophies: Jainism",
+        "Buddhism",
+        "and other approaches"
+      ],
+      "raw_text": "philosophy, Samkhya and Yoga School of philosophy, Nayay and Vaisesika school of philosophy, Purva-mimamsa and Vedanta schools of Philosophy, Non-vedic philosophies: Jainism, Buddhism, and other approaches"
+    },
+    {
+      "unit_number": 4,
+      "title": "Indian wisdom through ages:Panchtantras, Purans: contents and issues of interests,",
+      "hours": null,
+      "topics": [
+        "Itihasa: uniqueness of the two epics (Ramayan and Mahabharata",
+        "Key issues and messages from Ramayana",
+        "Mahabharata \u2013 a source of worldly wisdom",
+        "Indian ancient Sanskrit literature: Kalidas",
+        "Vishakadutta",
+        "Bhavbhuti",
+        "Shudraka* *any one text as decided by the course teacher Reference material 1",
+        "Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R",
+        "N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2",
+        "S.C",
+        "Chatterjee and D.M",
+        "Datta",
+        "An introduction to Indian Philosophy",
+        "University of Calcutta",
+        "1984 Scheme and Syllabus",
+        "Electronics and Communication Engineering (w. e. f",
+        "AY 2023-24) Page 65 Syllabus for Semester II, B",
+        "Tech. (Electronics and Communication Engineering"
+      ],
+      "raw_text": "Itihasa: uniqueness of the two epics (Ramayan and Mahabharata), Key issues and messages from Ramayana, Mahabharata \u2013 a source of worldly wisdom; Indian ancient Sanskrit literature: Kalidas, Vishakadutta, Bhavbhuti, Shudraka* *any one text as decided by the course teacher Reference material 1. B. Mahadevan, Vinayak Rajat Bhar, Nagendra Pavana R. N., \u201cIntroduction to Indian Knowledge System: Concepts and Applications\u201d PHI, 2022 2. S.C. Chatterjee and D.M. Datta, An introduction to Indian Philosophy, University of Calcutta, 1984 Scheme and Syllabus, Electronics and Communication Engineering (w. e. f. AY 2023-24) Page 65 Syllabus for Semester II, B. Tech. (Electronics and Communication Engineering)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

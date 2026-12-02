@@ -1,0 +1,58 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "25CS01TP0501",
+  "course_name": "Machine Learning",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Instance-Based Learning: K-Nearest neighbor algorithm, Radial basis functions, Case- based",
+      "hours": null,
+      "topics": [
+        "learning",
+        "Computational Learning Theory: probably approximately correct (PAC) learning",
+        "Sample complexity",
+        "Computational complexity of training",
+        "Vapnik Chervonenkis dimension"
+      ],
+      "raw_text": "learning. Computational Learning Theory: probably approximately correct (PAC) learning, Sample complexity, Computational complexity of training, Vapnik Chervonenkis dimension."
+    },
+    {
+      "unit_number": 3,
+      "title": "Artificial Neural Networks: Linear threshold units, Perceptron, Multilayer networks and",
+      "hours": null,
+      "topics": [
+        "backpropagation, recurrent networks"
+      ],
+      "raw_text": "backpropagation, recurrent networks."
+    },
+    {
+      "unit_number": 4,
+      "title": "Probabilistic Machine Learning: Maximum Likelihood Estimation, MAP, Bayes Classifiers",
+      "hours": null,
+      "topics": [
+        "Na\u00efve Bayes, Bayes optimal classifiers, Minimum description length principle",
+        "Bayesian Networks, Inference in Bayesian Networks"
+      ],
+      "raw_text": "Na\u00efve Bayes, Bayes optimal classifiers, Minimum description length principle. Bayesian Networks, Inference in Bayesian Networks."
+    },
+    {
+      "unit_number": 5,
+      "title": "Expectation Maximization algorithm, preventing over fitting, Gaussian Mixture Models, K",
+      "hours": null,
+      "topics": [
+        "means and Hierarchical Clustering",
+        "Hidden Markov Models",
+        "Reinforcement Learning",
+        "Support Vector Machines",
+        "Ensemble learning: boosting",
+        "bagging"
+      ],
+      "raw_text": "means and Hierarchical Clustering. Hidden Markov Models, Reinforcement Learning, Support Vector Machines, Ensemble learning: boosting, bagging."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

@@ -1,0 +1,106 @@
+{
+  "course_slug": "reinforcement-learning",
+  "course_code": "25CS01TH0703-10",
+  "course_name": "Reinforcement Learning",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Reinforcement Learning",
+        "applications",
+        "Elements of Reinforcement learning",
+        "State",
+        "Action",
+        "Reward",
+        "Environment",
+        "Taxonomy of reinforcement learning agents",
+        "fully vs partially observed environment",
+        "limitations and scope",
+        "Extended example of Tic- Tac \u2013 Toe",
+        "Markov Processes",
+        "Markov Decision Processes (MDP",
+        "Markov Reward Process (MRP"
+      ],
+      "raw_text": "Reinforcement Learning, applications, Elements of Reinforcement learning, State, Action, Reward, Environment, Taxonomy of reinforcement learning agents, fully vs partially observed environment, limitations and scope, Extended example of Tic- Tac \u2013 Toe, Markov Processes, Markov Decision Processes (MDP), Markov Reward Process (MRP)."
+    },
+    {
+      "unit_number": 2,
+      "title": "Planning and Exploration of Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Planning: Objective of a decision-making agent environment",
+        "Plan",
+        "Optimal policy",
+        "Comparison of Policies",
+        "Bellman Equation/State-Value Function",
+        "Action-Value Function",
+        "Action-Advantage Function",
+        "Optimality",
+        "Exploitation and Exploration of Reinforcement Learning: Bandits- Single-state decision problem (Multi-Armed Bandit (MAB) problem",
+        "The cost of exploration",
+        "Approaches to solve MAB environments",
+        "Greedy Strategy",
+        "Random Strategy",
+        "Epsilon-Greedy Strategy"
+      ],
+      "raw_text": "Planning: Objective of a decision-making agent environment, Plan, Optimal policy, Comparison of Policies, Bellman Equation/State-Value Function, Action-Value Function, Action-Advantage Function, Optimality. Exploitation and Exploration of Reinforcement Learning: Bandits- Single-state decision problem (Multi-Armed Bandit (MAB) problem), The cost of exploration, Approaches to solve MAB environments, Greedy Strategy, Random Strategy, Epsilon-Greedy Strategy"
+    },
+    {
+      "unit_number": 3,
+      "title": "Model Free Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Monte Carlo Prediction (MC",
+        "First-Visit MC (FVMC",
+        "Every-Visit MC (EVMC",
+        "Temporal Difference Learning (TD",
+        "Learning to estimate from multiple steps",
+        "N-step TD learning",
+        "Forward-view TD(\u03bb",
+        "Backward-view TD(\u03bb",
+        "SARSA: On-Policy TD control",
+        "Q-learning: Off- Policy TD control",
+        "Double Q-learning Model Based Reinforcement Learning: Dyna-Q"
+      ],
+      "raw_text": "Monte Carlo Prediction (MC), First-Visit MC (FVMC), Every-Visit MC (EVMC), Temporal Difference Learning (TD), Learning to estimate from multiple steps, N-step TD learning, Forward-view TD(\u03bb), Backward-view TD(\u03bb), SARSA: On-Policy TD control, Q-learning: Off- Policy TD control, Double Q-learning Model Based Reinforcement Learning: Dyna-Q."
+    },
+    {
+      "unit_number": 4,
+      "title": "Value Based Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Deep reinforcement learning agents with sequential feedback",
+        "evaluative feedback",
+        "sampled feedback",
+        "Function Approximation for Reinforcement Learning",
+        "Neural Fitted Q (NFQ",
+        "Deep Q-Network (DQN",
+        "Double Deep-Q Networks (DDQN",
+        "Dueling DDQN"
+      ],
+      "raw_text": "Deep reinforcement learning agents with sequential feedback, evaluative feedback, sampled feedback, Function Approximation for Reinforcement Learning, Neural Fitted Q (NFQ), Deep Q-Network (DQN), Double Deep-Q Networks (DDQN), Dueling DDQN."
+    },
+    {
+      "unit_number": 5,
+      "title": "Policy Based Reinforcement Learning",
+      "hours": null,
+      "topics": [
+        "Policy Gradient and Actor Critic Methods",
+        "REINFORCE Algorithm and Stochastic Policy Search",
+        "Vanilla Policy Gradient (VPG",
+        "Asynchronous Advantage Actor-Critic (A3C",
+        "Generalized Advantage Estimation (GAE",
+        "Advantage Actor-Critic(A2C",
+        "Deep Deterministic Policy Gradient (DDPG"
+      ],
+      "raw_text": "Policy Gradient and Actor Critic Methods, REINFORCE Algorithm and Stochastic Policy Search, Vanilla Policy Gradient (VPG), Asynchronous Advantage Actor-Critic (A3C), Generalized Advantage Estimation (GAE), Advantage Actor-Critic(A2C), Deep Deterministic Policy Gradient (DDPG)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

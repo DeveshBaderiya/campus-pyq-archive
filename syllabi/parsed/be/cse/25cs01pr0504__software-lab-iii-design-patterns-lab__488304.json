@@ -1,0 +1,86 @@
+{
+  "course_slug": "software-lab-iii-design-patterns-lab",
+  "course_code": "25CS01PR0504",
+  "course_name": "Software Lab-III Design Patterns Lab",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Elements of Design Pattern, Describing Design Pattern, Design Pattern Classification, Role",
+      "hours": null,
+      "topics": [
+        "of design patterns in software design",
+        "Example implementation of design pattern using UML"
+      ],
+      "raw_text": "of design patterns in software design, Example implementation of design pattern using UML."
+    },
+    {
+      "unit_number": 2,
+      "title": "Creational Patterns: Introduction, Role of Creational patterns, Creational Pattern types",
+      "hours": null,
+      "topics": [
+        "Factory method",
+        "Abstract Factory",
+        "Builder",
+        "Prototype",
+        "Singleton",
+        "Comparative study of creational patterns",
+        "and implementations based on real life applications"
+      ],
+      "raw_text": "Factory method, Abstract Factory, Builder, Prototype, Singleton, Comparative study of creational patterns, and implementations based on real life applications."
+    },
+    {
+      "unit_number": 3,
+      "title": "Structural Design Patterns: Introduction, Role of Structural patterns, Encapsulating complex",
+      "hours": null,
+      "topics": [
+        "structures to simplify interactions between components",
+        "Decoupling Components",
+        "Structural Pattern types: Adapter",
+        "Bridge",
+        "Composite",
+        "Decorator",
+        "Fa\u00e7ade",
+        "Proxy",
+        "Comparative study of structural patterns",
+        "and implementations based on real life applications"
+      ],
+      "raw_text": "structures to simplify interactions between components, Decoupling Components, Structural Pattern types: Adapter, Bridge, Composite, Decorator, Fa\u00e7ade, Proxy, Comparative study of structural patterns, and implementations based on real life applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Behavioral Patterns-I: Introduction, Role of Behavioral pattern, Encapsulation of Behavior,",
+      "hours": null,
+      "topics": [
+        "Behavioral Pattern types: Chain of Responsibility",
+        "Template Method",
+        "State",
+        "Strategy",
+        "and Iterator",
+        "Comparative study of Behavioral patterns",
+        "and implementations based on real life applications"
+      ],
+      "raw_text": "Behavioral Pattern types: Chain of Responsibility, Template Method, State, Strategy, and Iterator, Comparative study of Behavioral patterns, and implementations based on real life applications."
+    },
+    {
+      "unit_number": 5,
+      "title": "Behavioral Patterns-II: Effect of single object on set of objects, Analysis of mutual behavior",
+      "hours": null,
+      "topics": [
+        "of classes and object\u2019s state",
+        "Reference control between objects",
+        "Behavioral Pattern types: Observer",
+        "Mediator",
+        "Memento",
+        "Interpreter",
+        "Comparative study of Behavioral patterns",
+        "and implementations based on real life applications"
+      ],
+      "raw_text": "of classes and object\u2019s state, Reference control between objects, Behavioral Pattern types: Observer, Mediator, Memento, Interpreter, Comparative study of Behavioral patterns, and implementations based on real life applications."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

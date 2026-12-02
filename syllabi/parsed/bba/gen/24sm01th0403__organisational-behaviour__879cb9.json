@@ -1,0 +1,80 @@
+{
+  "course_slug": "organisational-behaviour",
+  "course_code": "24SM01TH0403",
+  "course_name": "Organisational Behaviour",
+  "source_file": "BBA-Scheme-Syllabi-12.07.2025.-Syllabi-till-year-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Organization Behaviour: Definition, Importance, Scope, Fundamental",
+      "hours": null,
+      "topics": [
+        "Concepts of OB, And Evolution of OB"
+      ],
+      "raw_text": "Concepts of OB, And Evolution of OB."
+    },
+    {
+      "unit_number": 2,
+      "title": "Motivation: Definition, Importance, Motives- Characteristics, Classification of motives",
+      "hours": null,
+      "topics": [
+        "Primary & Secondary motives, Theories of Motivation"
+      ],
+      "raw_text": "Primary & Secondary motives, Theories of Motivation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Group Dynamics & Leadership: Concept of Leadership, Theories of Leadership,",
+      "hours": null,
+      "topics": [
+        "Concept of Group & Team",
+        "Theories of Group Formation",
+        "Formal and Informal Groups",
+        "Importance of Teambuilding"
+      ],
+      "raw_text": "Concept of Group & Team, Theories of Group Formation, Formal and Informal Groups, Importance of Teambuilding"
+    },
+    {
+      "unit_number": 4,
+      "title": "Power Dynamics & Conflict Management: Concept of Power Dynamics, Bases of",
+      "hours": null,
+      "topics": [
+        "power",
+        "Power Tactics",
+        "Social-network analysis",
+        "how politics affects people",
+        "causes & consequences of political behaviour",
+        "Conflict Management: Definition",
+        "Traditional vis- a\u0300-vis Modern view of conflict-Types of conflict- Intrapersonal",
+        "Interpersonal",
+        "Intra-group and Inter- group",
+        "Constructive and Destructive conflict"
+      ],
+      "raw_text": "power, Power Tactics, Social-network analysis, how politics affects people, causes & consequences of political behaviour, Conflict Management: Definition, Traditional vis- a\u0300-vis Modern view of conflict-Types of conflict- Intrapersonal, Interpersonal, Intra-group and Inter- group, Constructive and Destructive conflict"
+    },
+    {
+      "unit_number": 5,
+      "title": "Organisation Culture and Organizational Change: Organisation Climate, Factors",
+      "hours": null,
+      "topics": [
+        "Affecting Organisation Climate",
+        "Determinants & Measurement of Job Satisfaction",
+        "Characteristics & Objectives",
+        "Nature",
+        "levels of change",
+        "Pressures for change",
+        "The Domino effect",
+        "Responses to change",
+        "Force field analysis",
+        "change process",
+        "Resistance to change",
+        "Dynamics of change"
+      ],
+      "raw_text": "Affecting Organisation Climate, Determinants & Measurement of Job Satisfaction, Characteristics & Objectives, Nature, levels of change, Pressures for change, The Domino effect, Responses to change, Force field analysis, change process, Resistance to change, Dynamics of change"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

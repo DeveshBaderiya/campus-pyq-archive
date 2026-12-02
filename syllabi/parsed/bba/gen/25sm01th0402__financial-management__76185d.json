@@ -1,0 +1,70 @@
+{
+  "course_slug": "financial-management",
+  "course_code": "25SM01TH0402",
+  "course_name": "Financial Management",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Management: Introduce the concept of business",
+      "hours": null,
+      "topics": [
+        "finance",
+        "finance function",
+        "scope",
+        "organization",
+        "Responsibilities of finance executive",
+        "Goals & objectives of financial management",
+        "Introduction to capital markets (Equity + Debt + money markets + MFs + F&O"
+      ],
+      "raw_text": "finance, finance function, scope, organization, Responsibilities of finance executive, Goals & objectives of financial management. Introduction to capital markets (Equity + Debt + money markets + MFs + F&O)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Time Value of Money: Application of Time Value of Money and calculation of",
+      "hours": null,
+      "topics": [
+        "Future and Present value of a single cash flow, multiple cash flows, and an Annuity"
+      ],
+      "raw_text": "Future and Present value of a single cash flow, multiple cash flows, and an Annuity"
+    },
+    {
+      "unit_number": 3,
+      "title": "Capital Structure: Understanding the meaning and concept of optimal capital",
+      "hours": null,
+      "topics": [
+        "structure, Leverage, and EBIT-EPS analysis. (Self-Study: Long-term Sources of Finance"
+      ],
+      "raw_text": "structure, Leverage, and EBIT-EPS analysis. (Self-Study: Long-term Sources of Finance)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Cost of Capital: Understand the Concept, meaning & importance of cost of",
+      "hours": null,
+      "topics": [
+        "capital",
+        "Computation of the cost of different sources of finance",
+        "weighted average cost of capital & factors affecting the cost of capital",
+        "Capital budgeting technique: Net present value (NPV), and Internal rate of return (IRR"
+      ],
+      "raw_text": "capital. Computation of the cost of different sources of finance, weighted average cost of capital & factors affecting the cost of capital. Capital budgeting technique: Net present value (NPV), and Internal rate of return (IRR)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Working Capital Management: Concept of working Capital, significance,",
+      "hours": null,
+      "topics": [
+        "Adequacy of working capital",
+        "Factors affecting working capital needs",
+        "operating cycle",
+        "financing approaches for working capital",
+        "and estimation of working capital requirements. (Self-Study: Short-term sources/Financing approaches for working capital"
+      ],
+      "raw_text": "Adequacy of working capital, Factors affecting working capital needs, operating cycle, financing approaches for working capital, and estimation of working capital requirements. (Self-Study: Short-term sources/Financing approaches for working capital)"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

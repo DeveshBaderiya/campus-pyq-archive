@@ -1,0 +1,65 @@
+{
+  "course_slug": "24cs60th1175",
+  "course_code": "24CS60TH1175",
+  "course_name": "24CS60TH1175",
+  "source_file": "MCAAIML-coursebook-2024-25-2352025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction - Types of OS, Operating system services, system calls",
+      "hours": null,
+      "topics": [
+        "File system introduction",
+        "Access methods",
+        "Allocation methods",
+        "Directory system",
+        "Disk and drum scheduling",
+        "Case study on Unix and Windows Operating System"
+      ],
+      "raw_text": "File system introduction, Access methods, Allocation methods, Directory system, Disk and drum scheduling. Case study on Unix and Windows Operating System."
+    },
+    {
+      "unit_number": 2,
+      "title": "Process: Introduction, Threads, CPU Scheduling algorithms, Inter-process communication,",
+      "hours": null,
+      "topics": [
+        "Critical section problem, Semaphores, Classical process coordination problem"
+      ],
+      "raw_text": "Critical section problem, Semaphores, Classical process coordination problem."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deadlock: Definition, Necessary and sufficient conditions for Deadlock, Deadlock Prevention,",
+      "hours": null,
+      "topics": [
+        "Deadlock Avoidance, Banker's algorithm, Deadlock detection and Recovery"
+      ],
+      "raw_text": "Deadlock Avoidance, Banker's algorithm, Deadlock detection and Recovery."
+    },
+    {
+      "unit_number": 4,
+      "title": "Memory Management: Concept of Fragmentation, Swapping, Paging, Segmentation",
+      "hours": null,
+      "topics": [
+        "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing"
+      ],
+      "raw_text": "Virtual memory: Demand Paging, Page replacement algorithm, Thrashing."
+    },
+    {
+      "unit_number": 5,
+      "title": "Protection: Goal, Domain of protection, Access matrix, Access control",
+      "hours": null,
+      "topics": [
+        "Security: The security problem",
+        "Program threats",
+        "System and network threats",
+        "User authentication"
+      ],
+      "raw_text": "Security: The security problem, Program threats, System and network threats, User authentication."
+    }
+  ],
+  "program": "MCA",
+  "program_slug": "mca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,73 @@
+{
+  "course_slug": "microcontroller-programming-and",
+  "course_code": "25EE07TP0403",
+  "course_name": "Microcontroller Programming and",
+  "source_file": "B.Tech-Electrical_Specilization-AI-and-Applications-Teaching-and-Evaluation-Scheme-and-Syllabi_2025_26_onwards.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Microcontrollers",
+      "hours": 4,
+      "topics": [
+        "Microprocessor and Microcontroller",
+        "Overview of microcontroller applications and major families",
+        "Microcontroller architecture"
+      ],
+      "raw_text": "Microprocessor and Microcontroller, Overview of microcontroller applications and major families; Microcontroller architecture."
+    },
+    {
+      "unit_number": 2,
+      "title": "Instruction Set Introduction: Addressing modes and Instruction set of ",
+      "hours": 8,
+      "topics": [
+        "Instruction Set Introduction: Addressing modes and Instruction set of a ATMEL AVR microcontroller",
+        "Microcontroller hardware connection",
+        "Interfacing with parallel I/O ports"
+      ],
+      "raw_text": "Instruction Set Introduction: Addressing modes and Instruction set of a ATMEL AVR microcontroller, Microcontroller hardware connection; Interfacing with parallel I/O ports."
+    },
+    {
+      "unit_number": 3,
+      "title": "Peripheral Programming",
+      "hours": 10,
+      "topics": [
+        "Timer programming, Analog to digital Conversion, Interfacing of I/O devices",
+        "Interrupt programming, working with memories: SRAM, EEPROM, Flash"
+      ],
+      "raw_text": "Timer programming, Analog to digital Conversion, Interfacing of I/O devices; Interrupt programming, working with memories: SRAM, EEPROM, Flash"
+    },
+    {
+      "unit_number": 4,
+      "title": "Serial Communication",
+      "hours": 6,
+      "topics": [
+        "Serial communication using USART, Introduction to synchronous transmission"
+      ],
+      "raw_text": "Serial communication using USART, Introduction to synchronous transmission."
+    },
+    {
+      "unit_number": 5,
+      "title": "Embedded C Programming",
+      "hours": 6,
+      "topics": [
+        "C language programming of microcontroller using open source /proprietary software packages in Integrated Development Environment"
+      ],
+      "raw_text": "C language programming of microcontroller using open source /proprietary software packages in Integrated Development Environment."
+    },
+    {
+      "unit_number": 6,
+      "title": "Application Development",
+      "hours": 6,
+      "topics": [
+        "Introduction to various interactive applications using microcontroller and peripherals",
+        "LCD interfacing",
+        "B.Tech Electrical Engineering Specialization AI and Applications"
+      ],
+      "raw_text": "Introduction to various interactive applications using microcontroller and peripherals, LCD interfacing. Ramdeobaba University, Nagpur School of Electrical and Electronics Engineering Department of Electrical Engineering B.Tech Electrical Engineering Specialization AI and Applications"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "EE",
+  "dept_slug": "ee"
+}

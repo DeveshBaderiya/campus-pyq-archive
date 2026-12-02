@@ -1,0 +1,92 @@
+{
+  "course_slug": "geotechnical-explorations",
+  "course_code": "CET6004-4",
+  "course_name": "Geotechnical Explorations",
+  "source_file": "NEP-III-year.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "IMPORTANCE AND OBJECTS OF GEOTECHNICAL EXPLORATION",
+      "hours": null,
+      "topics": [
+        "Principle methods of subsurface exploration as per IS 1892",
+        "Methods of open exploration its suitability",
+        "Types of borings, selection of suitable boring method",
+        "stabilization of boreholes",
+        "number",
+        "location and depth of boring for different structures",
+        "Types of soil samples &amp",
+        "their suitability",
+        "precautions in sampling",
+        "parameter for sampler design",
+        "Planning of subsurface exploration program for major civil engineering projects"
+      ],
+      "raw_text": "Principle methods of subsurface exploration as per IS 1892, Methods of open exploration its suitability. Types of borings, selection of suitable boring method; stabilization of boreholes; number, location and depth of boring for different structures, Types of soil samples &amp; their suitability, precautions in sampling, parameter for sampler design, Planning of subsurface exploration program for major civil engineering projects"
+    },
+    {
+      "unit_number": 2,
+      "title": "INDIRECT METHODS OF EXPLORATION",
+      "hours": null,
+      "topics": [
+        "Seismic refraction method",
+        "electrical resistivity method",
+        "qualitative and quantitative interpretation of test results",
+        "limitations"
+      ],
+      "raw_text": "Seismic refraction method, electrical resistivity method, qualitative and quantitative interpretation of test results, limitations."
+    },
+    {
+      "unit_number": 3,
+      "title": "FIELD INVESTIGATION (Sampling Method)",
+      "hours": null,
+      "topics": [
+        "Standard Penetration test as per IS2131",
+        "Static Cone and dynamic cone penetration tests as per IS 4669.3",
+        "interpretation of test results and correlations for obtaining design soil parameters of cohesive and cohesion less soil",
+        "Determination of bearing capacity by above criteria"
+      ],
+      "raw_text": "Standard Penetration test as per IS2131, Static Cone and dynamic cone penetration tests as per IS 4669.3, interpretation of test results and correlations for obtaining design soil parameters of cohesive and cohesion less soil. Determination of bearing capacity by above criteria."
+    },
+    {
+      "unit_number": 4,
+      "title": "FIELD INVESTIGATION (In-situ Method)",
+      "hours": null,
+      "topics": [
+        "Field vane shear test",
+        "Plate load test as per IS 1888",
+        "Pressure meter test \u2013 Principle",
+        "equipment",
+        "use &amp",
+        "interpretation of results"
+      ],
+      "raw_text": "Field vane shear test, Plate load test as per IS 1888, Pressure meter test \u2013 Principle, equipment, use &amp; interpretation of results."
+    },
+    {
+      "unit_number": 5,
+      "title": "ROCK TESTING",
+      "hours": null,
+      "topics": [
+        "Test conducted on rocks",
+        "Core",
+        "RQD",
+        "underwater sampling",
+        "Soil survey and Mapping: methods of soil survey introduction of remote sensing"
+      ],
+      "raw_text": "Test conducted on rocks, Core, RQD, underwater sampling, Soil survey and Mapping: methods of soil survey introduction of remote sensing."
+    },
+    {
+      "unit_number": 6,
+      "title": "REPORT &amp; INSTRUMENTATION",
+      "hours": null,
+      "topics": [
+        "Sub-surface Investigation Report: Salient features and boring logs",
+        "boring and sampling records handling Advance Equipment\u2019s used in boring and samplings"
+      ],
+      "raw_text": "Sub-surface Investigation Report: Salient features and boring logs; boring and sampling records handling Advance Equipment\u2019s used in boring and samplings."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

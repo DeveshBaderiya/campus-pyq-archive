@@ -1,0 +1,77 @@
+{
+  "course_slug": "design-of-heat-exchangers",
+  "course_code": "METH71",
+  "course_name": "Design of Heat Exchangers",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Classification of Heat Exchangers, Constructional Details of Shell & Tube Heat Exchangers, Counter Flow",
+      "hours": null,
+      "topics": [
+        "Exchanger & Parallel Flow Exchanger, Industrial applications"
+      ],
+      "raw_text": "Exchanger & Parallel Flow Exchanger, Industrial applications."
+    },
+    {
+      "unit_number": 2,
+      "title": "Fluid & Heat Transfer Aspects, Basic Thermal Design: LMTD Method, LMTD Correction Factor,",
+      "hours": null,
+      "topics": [
+        "Effectiveness of Heat Exchanger, Heat Capacity Rate Ratio, - NTU Method"
+      ],
+      "raw_text": "Effectiveness of Heat Exchanger, Heat Capacity Rate Ratio, - NTU Method."
+    },
+    {
+      "unit_number": 3,
+      "title": "Heat Exchanger Design Methodology, Process and Design Specifications, Thermal, Hydraulic &",
+      "hours": null,
+      "topics": [
+        "Mechanical Design, Manufacturing Considerations, Heat Exchanger Design Sheets"
+      ],
+      "raw_text": "Mechanical Design, Manufacturing Considerations, Heat Exchanger Design Sheets."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of Shell & Tube Heat Exchanger: Preliminary Analysis, Sizing Analysis, Rating Program, Kerns",
+      "hours": null,
+      "topics": [
+        "Method, Pressure Drop Analysis"
+      ],
+      "raw_text": "Method, Pressure Drop Analysis."
+    },
+    {
+      "unit_number": 5,
+      "title": "Selection of Heat Exchangers & their Components, Selection Criteria Based on Operating Parameters,",
+      "hours": null,
+      "topics": [
+        "Operating Pressures and Temperatures",
+        "General Selection Guidelines for Major Exchanger Types",
+        "Quantitative Considerations",
+        "Fouling and Corrosion",
+        "Testing & Maintenance. 237 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Operating Pressures and Temperatures, General Selection Guidelines for Major Exchanger Types, Quantitative Considerations, Fouling and Corrosion, Testing & Maintenance. 237 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 6,
+      "title": "Heat Exchanger Surface Geometrical Characteristics, Design Considerations for Tube-Fin Heat",
+      "hours": null,
+      "topics": [
+        "Exchangers",
+        "Plate-Fin Heat Exchangers",
+        "Condensers",
+        "Evaporators",
+        "Cooling Tower",
+        "Compact Heat Exchangers etc",
+        "Heat Transfer Enhancement Techniques"
+      ],
+      "raw_text": "Exchangers, Plate-Fin Heat Exchangers, Condensers, Evaporators, Cooling Tower, Compact Heat Exchangers etc. Heat Transfer Enhancement Techniques."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

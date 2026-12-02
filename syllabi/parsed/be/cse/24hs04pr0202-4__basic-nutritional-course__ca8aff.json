@@ -1,0 +1,42 @@
+{
+  "course_slug": "basic-nutritional-course",
+  "course_code": "24HS04PR0202-4",
+  "course_name": "Basic Nutritional Course",
+  "source_file": "RBU-CSE-AIML-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "\uf0b7",
+      "hours": null,
+      "topics": [
+        "Introduction to Nutrition \u2013 Define Balanced Diet",
+        "Nutrition",
+        "Optimum Nutrition",
+        "Nutrients",
+        "Concept of Health",
+        "Recommended Dietary Allowances (RDA) \uf0b7 Carbohydrates (sources, functions and digestion) \uf0b7 Proteins (sources, functions and digestion) \uf0b7 Fats (sources, functions and digestion) \uf0b7 Micronutrients (vitamins and minerals-sources, functions and digestion) Practical I \uf0b7 Display of all the foods with the help of students and while demonstrating teacher will again explain role and importance of nutrition in daily life",
+        "Deficiency will lead to chronic diseases and its prevention is very necessary for the quality of life"
+      ],
+      "raw_text": "Introduction to Nutrition \u2013 Define Balanced Diet, Nutrition, Optimum Nutrition, Nutrients, Concept of Health, Recommended Dietary Allowances (RDA) \uf0b7 Carbohydrates (sources, functions and digestion) \uf0b7 Proteins (sources, functions and digestion) \uf0b7 Fats (sources, functions and digestion) \uf0b7 Micronutrients (vitamins and minerals-sources, functions and digestion) Practical I \uf0b7 Display of all the foods with the help of students and while demonstrating teacher will again explain role and importance of nutrition in daily life. Deficiency will lead to chronic diseases and its prevention is very necessary for the quality of life."
+    },
+    {
+      "unit_number": 2,
+      "title": "\uf0b7",
+      "hours": null,
+      "topics": [
+        "What is Body Mass Index? \uf0b7 What is Basal Metabolic Rate? \uf0b7 What is Ideal Body Weight? (Male/Female) \uf0b7 How to read labels on Food Packets? \uf0b7 How to choose smart food and Concept of Rainbow diet",
+        "My Food Pyramid or My plate given by ICMR-NIN",
+        "Practical II \uf0b7 Calculation of Body Mass Index",
+        "Basal Metabolic Rate",
+        "Ideal Body Weight (Male/Female) with the use of self-body measurements. \uf0b7 Demonstration of Rainbow diet",
+        "My Food Pyramid or My plate in a class",
+        "Pattern of Classes: Theory Classes \u2013 10 Practical Classes \u2013 2"
+      ],
+      "raw_text": "What is Body Mass Index? \uf0b7 What is Basal Metabolic Rate? \uf0b7 What is Ideal Body Weight? (Male/Female) \uf0b7 How to read labels on Food Packets? \uf0b7 How to choose smart food and Concept of Rainbow diet, My Food Pyramid or My plate given by ICMR-NIN. Practical II \uf0b7 Calculation of Body Mass Index, Basal Metabolic Rate, Ideal Body Weight (Male/Female) with the use of self-body measurements. \uf0b7 Demonstration of Rainbow diet, My Food Pyramid or My plate in a class. Pattern of Classes: Theory Classes \u2013 10 Practical Classes \u2013 2"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

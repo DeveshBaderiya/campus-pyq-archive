@@ -1,0 +1,88 @@
+{
+  "course_slug": "design-of-machine-elements-i",
+  "course_code": "MET353",
+  "course_name": "Design of Machine Elements - I",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Machine Design : Definition of Machine Design, types of Machine Design, Basic",
+      "hours": null,
+      "topics": [
+        "procedure of design process",
+        "Failure of machine elements due to deformations, wear, corrosion",
+        "Design consideration in casting & forging",
+        "Mechanical properties of materials",
+        "Designation of steel",
+        "selection of material",
+        "preferred number",
+        "Aesthetic and ergonomic considerations in design",
+        "Theories of failure"
+      ],
+      "raw_text": "procedure of design process. Failure of machine elements due to deformations, wear, corrosion. Design consideration in casting & forging. Mechanical properties of materials, Designation of steel, selection of material, preferred number. Aesthetic and ergonomic considerations in design. Theories of failure."
+    },
+    {
+      "unit_number": 2,
+      "title": "Design against static loads : Design of cotter and Knuckle joint. Design of riveted point, bolted point,",
+      "hours": null,
+      "topics": [
+        "welded point subject to concentric and eccentric loading"
+      ],
+      "raw_text": "welded point subject to concentric and eccentric loading."
+    },
+    {
+      "unit_number": 3,
+      "title": "Design against fluctuating loads : Stress concentration, Fluctuating stresses, Fatigue failure, Notch",
+      "hours": null,
+      "topics": [
+        "sensitivity",
+        "Soderberg and Goodman criterion",
+        "Design of mechanical components subjected to dynamic loading for finite and infinite life"
+      ],
+      "raw_text": "sensitivity, Soderberg and Goodman criterion, Design of mechanical components subjected to dynamic loading for finite and infinite life."
+    },
+    {
+      "unit_number": 4,
+      "title": "Design of Power Screw : Terminology of power screw, types of power screw, Design of screw jack and",
+      "hours": null,
+      "topics": [
+        "toggle jack",
+        "Simple applications of power screw. 78 Programme Scheme & Syllabi B",
+        "Tech. (Mechanical Engineering) Design of Mechanical Spring : Terminology of spring and its types",
+        "Design of helical compression and tension spring",
+        "Design of Leaf Spring"
+      ],
+      "raw_text": "toggle jack. Simple applications of power screw. 78 Programme Scheme & Syllabi B. Tech. (Mechanical Engineering) Design of Mechanical Spring : Terminology of spring and its types. Design of helical compression and tension spring. Design of Leaf Spring."
+    },
+    {
+      "unit_number": 5,
+      "title": "Design of Flywheel : Necessity of flywheel in IC engine and punching press, design parameters,",
+      "hours": null,
+      "topics": [
+        "stresses developed in rim, arm of flywheel",
+        "Design of Brakes: Requirement",
+        "Kinematics of friction drives",
+        "Design of Block brake",
+        "band brake",
+        "band and block brake",
+        "internal expanding shoe brake",
+        "Thermal consideration in braking system"
+      ],
+      "raw_text": "stresses developed in rim, arm of flywheel. Design of Brakes: Requirement, Kinematics of friction drives, Design of Block brake, band brake, band and block brake, internal expanding shoe brake. Thermal consideration in braking system."
+    },
+    {
+      "unit_number": 6,
+      "title": "Design of transmission Keys and Shafts : Design of shaft on the Basis of Strength, rigidity and critical",
+      "hours": null,
+      "topics": [
+        "speed",
+        "ASME Code for shaft Design, Design of splines and keys"
+      ],
+      "raw_text": "speed. ASME Code for shaft Design, Design of splines and keys."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

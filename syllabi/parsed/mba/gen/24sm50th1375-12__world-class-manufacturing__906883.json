@@ -1,0 +1,61 @@
+{
+  "course_slug": "world-class-manufacturing",
+  "course_code": "24SM50TH1375-12",
+  "course_name": "World Class Manufacturing",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Contemporary Practices in WCM",
+      "hours": null,
+      "topics": [
+        "Lean Production: Concepts",
+        "core ideas",
+        "and tools (e.g., 7 Deadly Wastes, SMED) Agile Manufacturing: Concept",
+        "key elements",
+        "and effectiveness Automation in Manufacturing: Fixed",
+        "Flexible",
+        "and Programmable Automation Systems"
+      ],
+      "raw_text": "Lean Production: Concepts, core ideas, and tools (e.g., 7 Deadly Wastes, SMED) Agile Manufacturing: Concept, key elements, and effectiveness Automation in Manufacturing: Fixed, Flexible, and Programmable Automation Systems"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sustainability in Manufacturing",
+      "hours": null,
+      "topics": [
+        "Sustainable Manufacturing Principles: Environmental",
+        "social",
+        "and economic impacts Materiality Assessment: Conducting assessments and setting targets Global Sustainability Regulations: Overview of regulations and reporting requirements Case Studies: Examples of sustainable manufacturing practices and their impact"
+      ],
+      "raw_text": "Sustainable Manufacturing Principles: Environmental, social, and economic impacts Materiality Assessment: Conducting assessments and setting targets Global Sustainability Regulations: Overview of regulations and reporting requirements Case Studies: Examples of sustainable manufacturing practices and their impact"
+    },
+    {
+      "unit_number": 4,
+      "title": "AI and ML in Manufacturing",
+      "hours": null,
+      "topics": [
+        "Introduction to AI and ML: Basic concepts and applications in manufacturing",
+        "Predictive Maintenance: Using AI to forecast equipment failures and schedule maintenance Generative Design: Leveraging ML for design optimization",
+        "Robotics and Automation: AI-driven robotics and their applications in manufacturing"
+      ],
+      "raw_text": "Introduction to AI and ML: Basic concepts and applications in manufacturing. Predictive Maintenance: Using AI to forecast equipment failures and schedule maintenance Generative Design: Leveraging ML for design optimization. Robotics and Automation: AI-driven robotics and their applications in manufacturing"
+    },
+    {
+      "unit_number": 5,
+      "title": "Integrating Sustainability and AI/ML in WCM",
+      "hours": null,
+      "topics": [
+        "Strategic Planning for Sustainability: Integrating sustainability into WCM strategies",
+        "AI/ML for Sustainability: Using AI/ML to enhance sustainability practices",
+        "Future Trends: Emerging trends and innovations in sustainable WCM",
+        "Case Studies: Real-world examples of integrating sustainability and AI/ML in manufacturing"
+      ],
+      "raw_text": "Strategic Planning for Sustainability: Integrating sustainability into WCM strategies. AI/ML for Sustainability: Using AI/ML to enhance sustainability practices. Future Trends: Emerging trends and innovations in sustainable WCM. Case Studies: Real-world examples of integrating sustainability and AI/ML in manufacturing."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

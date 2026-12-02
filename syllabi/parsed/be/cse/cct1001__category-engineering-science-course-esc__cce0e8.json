@@ -1,0 +1,93 @@
+{
+  "course_slug": "category-engineering-science-course-esc",
+  "course_code": "CCT1001",
+  "course_name": "Category: Engineering Science Course (ESC)",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics",
+      "hours": null,
+      "topics": [
+        "Motivation for digital systems: Logic and Boolean algebra, Number Systems",
+        "Logic Gates & Truth Tables",
+        "Demorgan's law",
+        "Minimization of combinational circuits using Karnaugh maps up to five variables",
+        "Map manipulation-essential prime implicants, non-essential prime implicants"
+      ],
+      "raw_text": "Motivation for digital systems: Logic and Boolean algebra, Number Systems. Logic Gates & Truth Tables, Demorgan's law, Minimization of combinational circuits using Karnaugh maps up to five variables. Map manipulation-essential prime implicants, non-essential prime implicants."
+    },
+    {
+      "unit_number": 2,
+      "title": "Combinational Circuit Design",
+      "hours": null,
+      "topics": [
+        "Design procedure: Multiplexers",
+        "Demultiplexer",
+        "Encoders",
+        "Decoders",
+        "Code Converters",
+        "Adders",
+        "Subtractor (Half, Full",
+        "BCD Adder/ Subtractor",
+        "ripple and carry look-ahead addition booth's Algorithm",
+        "bit-pair recoding",
+        "Integer Division- restoring and non-restoring division"
+      ],
+      "raw_text": "Design procedure: Multiplexers, Demultiplexer, Encoders, Decoders, Code Converters, Adders, Subtractor (Half, Full), BCD Adder/ Subtractor, ripple and carry look-ahead addition booth's Algorithm, bit-pair recoding, Integer Division- restoring and non-restoring division"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential circuit Design-I",
+      "hours": null,
+      "topics": [
+        "Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops",
+        "Master Slave Conversion of one of type of F/F to another Sequential circuit",
+        "Analysis \u2013Input equations, state table, and analysis with J-K Flip flops",
+        "Sequential circuit Design, Design procedure, designing with D & J-K Flip flop"
+      ],
+      "raw_text": "Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops. Master Slave Conversion of one of type of F/F to another Sequential circuit. Analysis \u2013Input equations, state table, and analysis with J-K Flip flops. Sequential circuit Design, Design procedure, designing with D & J-K Flip flop."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential circuit Design-II",
+      "hours": null,
+      "topics": [
+        "Counters, asynchronous and synchronous design using state and excitation tables",
+        "Registers & Shift registers., Mealey & Moore Machines"
+      ],
+      "raw_text": "Counters, asynchronous and synchronous design using state and excitation tables. Registers & Shift registers., Mealey & Moore Machines"
+    },
+    {
+      "unit_number": 5,
+      "title": "Memory & Programmable logic Devices",
+      "hours": null,
+      "topics": [
+        "Semiconductor RAM memories",
+        "Static and Dynamic Memories",
+        "ROM",
+        "higher order memory design",
+        "multi-module memories",
+        "Memory interleaving",
+        "Secondary storage \u2013 Magnetic disk",
+        "Optical disk",
+        "PLA",
+        "PAL"
+      ],
+      "raw_text": "Semiconductor RAM memories, Static and Dynamic Memories, ROM, higher order memory design, multi-module memories, Memory interleaving, Secondary storage \u2013 Magnetic disk, Optical disk, PLA, PAL."
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamental of Microprocessor",
+      "hours": null,
+      "topics": [
+        "Introduction to \u00b5p 8085, Addressing modes, Instruction set, Programming of \u00b5p 8085"
+      ],
+      "raw_text": "Introduction to \u00b5p 8085, Addressing modes, Instruction set, Programming of \u00b5p 8085."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

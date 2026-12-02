@@ -1,0 +1,78 @@
+{
+  "course_slug": "financial-accounting",
+  "course_code": "24SM50TH1177",
+  "course_name": "Financial Accounting",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Accounting",
+      "hours": null,
+      "topics": [
+        "Book Keeping: - definition & objectives",
+        "Financial Accounting: - definition and Scope, objectives, advantages & limitation",
+        "Accounting v/s Book Keeping",
+        "Branches of Accounting",
+        "users of accounting information",
+        "Terms used in accounting",
+        "Accounting Principles",
+        "Concepts and Conventions"
+      ],
+      "raw_text": "Book Keeping: - definition & objectives. Financial Accounting: - definition and Scope, objectives, advantages & limitation. Accounting v/s Book Keeping, Branches of Accounting, users of accounting information, Terms used in accounting, Accounting Principles, Concepts and Conventions."
+    },
+    {
+      "unit_number": 2,
+      "title": "Recording of Transactions",
+      "hours": null,
+      "topics": [
+        "Accounting Process, Journals, Ledger and Preparation of Trial Balance"
+      ],
+      "raw_text": "Accounting Process, Journals, Ledger and Preparation of Trial Balance."
+    },
+    {
+      "unit_number": 3,
+      "title": "Cash Book and Bank Reconciliation of Statement",
+      "hours": null,
+      "topics": [
+        "Cash Book",
+        "Meaning",
+        "need & importance of Bank Reconciliation Statement",
+        "Preparation of Bank Reconciliation Statement"
+      ],
+      "raw_text": "Cash Book, Meaning, need & importance of Bank Reconciliation Statement, Preparation of Bank Reconciliation Statement."
+    },
+    {
+      "unit_number": 4,
+      "title": "Depreciation Accounting",
+      "hours": null,
+      "topics": [
+        "Meaning",
+        "need & importance of depreciation",
+        "methods of charging depreciation (WDV & SLM"
+      ],
+      "raw_text": "Meaning, need & importance of depreciation, methods of charging depreciation (WDV & SLM)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Preparation of final accounts of Professional/Service establishments",
+      "hours": null,
+      "topics": [
+        "Preparation of Income and Expenditure Account and Balance sheet of Professional / Service establishments"
+      ],
+      "raw_text": "Preparation of Income and Expenditure Account and Balance sheet of Professional / Service establishments."
+    },
+    {
+      "unit_number": 6,
+      "title": "Preparation of Financial Statements",
+      "hours": null,
+      "topics": [
+        "Introduction and preparation of Financial Statements of Corporate Entities"
+      ],
+      "raw_text": "Introduction and preparation of Financial Statements of Corporate Entities."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}
