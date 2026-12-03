@@ -33,24 +33,57 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Dataset",
-        "name": "Campus PYQ Archive — RBU & RCOEM Nagpur",
-        "description": "Searchable repository of 12,742 OCR-processed university previous year question papers (2011-2026) and 216,563 extracted exam questions mapped against official syllabi.",
-        "url": "https://deveshbaderiya.github.io/projects/1249/",
-        "sameAs": "https://github.com/DeveshBaderiya/campus-pyq-archive",
-        "creator": {
-          "@type": "Person",
-          "name": "Devesh Baderiya",
-          "url": "https://github.com/DeveshBaderiya"
-        },
-        "keywords": [
-          "RBU Nagpur PYQ",
-          "RCOEM Question Papers",
-          "Ramdeobaba University Previous Year Papers",
-          "Syllabus Unit Weightage",
-          "OCR Question Bank"
-        ],
-        "isAccessibleForFree": true
+        "@graph": [
+          {
+            "@type": "Dataset",
+            "name": "Campus PYQ Archive — RBU & RCOEM Nagpur",
+            "description": "Searchable repository of 12,742 OCR-processed university previous year question papers (2011-2026) and 216,563 extracted exam questions mapped against official syllabi.",
+            "url": "https://deveshbaderiya.github.io/projects/1249/",
+            "sameAs": "https://github.com/DeveshBaderiya/campus-pyq-archive",
+            "creator": {
+              "@type": "Person",
+              "name": "Devesh Baderiya",
+              "url": "https://github.com/DeveshBaderiya"
+            },
+            "keywords": [
+              "RBU Nagpur PYQ",
+              "RCOEM Question Papers",
+              "Ramdeobaba University Previous Year Papers",
+              "Syllabus Unit Weightage",
+              "OCR Question Bank"
+            ],
+            "isAccessibleForFree": true
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which university question papers are indexed in Campus PYQ Archive?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The archive indexes 12,742 previous year question papers (2011-2026) from Ramdeobaba University (RBU), Nagpur and RCOEM across B.E/B.Tech (CSE, ECS, ECE, EE, CE, ME, RAI, First Year, Legacy), M.Tech, MBA, MBA Integrated, MCA, BCA, and BBA."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are scanned question paper PDFs searchable with Ctrl+F?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Scanned PDFs are processed with OCRmyPDF and Tesseract to embed a selectable Ctrl+F text layer inside every PDF, while all 216,563 extracted questions are searchable client-side via Pagefind."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are syllabus unit weightage and repeated questions calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Extracted questions are mapped against 53 parsed RBU and RCOEM official syllabus PDFs using semantic embeddings and BM25 ranking to compute unit weightage tiers and recurring question clusters."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
