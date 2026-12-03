@@ -2,8 +2,13 @@ name: Check FTP & Notify on Changes
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # Off-peak UTC every ~10 days (1st, 11th, 21st) to avoid top-of-hour cron drops
+    - cron: "17 3 1,11,21 * *"
   workflow_dispatch:
+
+concurrency:
+  group: check-ftp-sync
+  cancel-in-progress: false
 
 permissions:
   contents: read

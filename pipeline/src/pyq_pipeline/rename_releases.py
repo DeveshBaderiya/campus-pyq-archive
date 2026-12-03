@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import concurrent.futures
 import copy
 import http.client
 import json
 import os
 import re
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -163,20 +165,24 @@ class GitHubReleaseClient:
         self.sleep_fn = sleep_fn
         self.urlopen_fn = urlopen_fn
         self.api_calls = 0
-        self._conn: http.client.HTTPSConnection | None = None
+        self._lock = threading.Lock()
+        self._tls = threading.local()
 
     def _get_conn(self) -> http.client.HTTPSConnection:
-        if self._conn is None:
-            self._conn = http.client.HTTPSConnection("api.github.com", timeout=30)
-        return self._conn
+        conn = getattr(self._tls, "conn", None)
+        if conn is None:
+            conn = http.client.HTTPSConnection("api.github.com", timeout=30)
+            self._tls.conn = conn
+        return conn
 
     def _close_conn(self) -> None:
-        if self._conn is not None:
+        conn = getattr(self._tls, "conn", None)
+        if conn is not None:
             try:
-                self._conn.close()
+                conn.close()
             except Exception:
                 pass
-            self._conn = None
+            self._tls.conn = None
 
     def _send_once(
         self, method: str, url: str, headers: dict[str, str], payload: bytes | None
@@ -215,14 +221,16 @@ class GitHubReleaseClient:
         if payload is not None:
             headers["Content-Type"] = "application/json"
 
-        for attempt in range(4):
+        max_attempts = 6
+        for attempt in range(max_attempts):
             try:
                 status, resp_headers, raw = self._send_once(method, url, headers, payload)
-                self.api_calls += 1
+                with self._lock:
+                    self.api_calls += 1
             except (http.client.HTTPException, OSError) as exc:
                 self._close_conn()
-                if attempt < 3:
-                    wait_s = float(2 ** (attempt + 1))
+                if attempt < max_attempts - 1:
+                    wait_s = float(min(30, 2 ** (attempt + 1)))
                     print(f"Network error ({exc}) on {method} {url}; retrying in {wait_s:.0f}s...", flush=True)
                     self.sleep_fn(wait_s)
                     continue
@@ -233,7 +241,7 @@ class GitHubReleaseClient:
                 or resp_headers.get("x-ratelimit-remaining") == "0"
                 or "retry-after" in resp_headers
             )
-            if is_rate_limit and attempt < 3:
+            if is_rate_limit and attempt < max_attempts - 1:
                 retry_after = resp_headers.get("retry-after")
                 if retry_after and retry_after.isdigit():
                     wait_s = max(5.0, float(retry_after) + 2.0)
@@ -244,8 +252,8 @@ class GitHubReleaseClient:
                 self.sleep_fn(wait_s)
                 continue
 
-            if status in (500, 502, 503, 504) and attempt < 3:
-                wait_s = float(2 ** (attempt + 1))
+            if status in (500, 502, 503, 504) and attempt < max_attempts - 1:
+                wait_s = float(min(30, 2 ** (attempt + 1)))
                 self._close_conn()
                 print(f"Transient GitHub {status} on {method} {url}; retrying in {wait_s:.0f}s...", flush=True)
                 self.sleep_fn(wait_s)
@@ -405,10 +413,25 @@ def fetch_live_release_inventory(
 
     inventory: dict[str, dict[str, int]] = {}
     sorted_tags = sorted(tags)
-    for idx, tag in enumerate(sorted_tags, start=1):
-        inventory[tag] = client.list_release_assets_by_tag(tag)
-        if idx % 15 == 0 or idx == len(sorted_tags):
-            print(f"Inventoried {idx}/{len(sorted_tags)} release tags ({client.api_calls} API calls)...", flush=True)
+    if client.urlopen_fn is not None or len(sorted_tags) <= 1:
+        for idx, tag in enumerate(sorted_tags, start=1):
+            inventory[tag] = client.list_release_assets_by_tag(tag)
+            if idx % 15 == 0 or idx == len(sorted_tags):
+                print(f"Inventoried {idx}/{len(sorted_tags)} release tags ({client.api_calls} API calls)...", flush=True)
+        return inventory
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        future_map = {pool.submit(client.list_release_assets_by_tag, tag): tag for tag in sorted_tags}
+        done_count = 0
+        for fut in concurrent.futures.as_completed(future_map):
+            tag = future_map[fut]
+            inventory[tag] = fut.result()
+            done_count += 1
+            if done_count % 15 == 0 or done_count == len(sorted_tags):
+                print(
+                    f"Inventoried {done_count}/{len(sorted_tags)} release tags ({client.api_calls} API calls)...",
+                    flush=True,
+                )
     return inventory
 
 

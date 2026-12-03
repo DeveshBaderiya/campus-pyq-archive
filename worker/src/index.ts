@@ -5,7 +5,24 @@ export interface Env {
   WORKFLOW_FILE: string;
   ALLOWED_ORIGIN: string;
   COOLDOWN_SECONDS: string;
+  AUTO_COOLDOWN_SECONDS?: string;
 }
+
+interface WorkflowRunsResponse {
+  workflow_runs?: Array<{
+    id: number;
+    status: string;
+    created_at: string;
+  }>;
+}
+
+const ACTIVE_RUN_STATUSES = new Set([
+  "queued",
+  "in_progress",
+  "waiting",
+  "requested",
+  "pending",
+]);
 
 function corsHeaders(origin: string | null, allowedOrigin: string): Record<string, string> {
   const allow =
@@ -16,6 +33,15 @@ function corsHeaders(origin: string | null, allowedOrigin: string): Record<strin
     "Access-Control-Allow-Origin": allow,
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
+    "Content-Type": "application/json",
+  };
+}
+
+function githubHeaders(pat: string): Record<string, string> {
+  return {
+    Authorization: `Bearer ${pat}`,
+    Accept: "application/vnd.github+json",
+    "User-Agent": "campus-pyq-ping-worker",
     "Content-Type": "application/json",
   };
 }
@@ -32,32 +58,63 @@ export default {
       return new Response(JSON.stringify({ error: "Method not allowed" }), { status: 405, headers });
     }
 
-    const cooldownSec = Math.max(60, Number(env.COOLDOWN_SECONDS || "1800"));
-    const cache = caches.default;
-    const cacheKey = new Request("https://cooldown.internal/pyq-ping-lock");
-
-    const cached = await cache.match(cacheKey);
-    if (cached) {
-      return new Response(JSON.stringify({ status: "cooldown", cached: true }), {
-        status: 200,
-        headers,
-      });
+    let isManual = false;
+    try {
+      const text = await request.text();
+      if (text) {
+        const body = JSON.parse(text) as { manual?: unknown };
+        isManual = body.manual === true;
+      }
+    } catch {
+      // Treat malformed/empty body as non-manual automatic check
     }
 
-    const lockResp = new Response("locked", {
-      headers: { "Cache-Control": `public, max-age=${cooldownSec}` },
-    });
-    await cache.put(cacheKey, lockResp);
+    const manualCooldown = Math.max(60, Number(env.COOLDOWN_SECONDS || "5400"));
+    const autoCooldown = Math.max(manualCooldown, Number(env.AUTO_COOLDOWN_SECONDS || "864000"));
+    const effectiveCooldown = isManual ? manualCooldown : autoCooldown;
 
-    const ghUrl = `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW_FILE}/dispatches`;
+    // Query GitHub Actions directly because caches.default is a no-op on *.workers.dev
+    // and per-POP caches do not prevent concurrent triggers across datacenters.
+    const runsUrl =
+      `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW_FILE}/runs?per_page=1`;
+    const runsResp = await fetch(runsUrl, {
+      method: "GET",
+      headers: githubHeaders(env.GITHUB_PAT),
+    });
+
+    if (runsResp.ok) {
+      const runsData = (await runsResp.json()) as WorkflowRunsResponse;
+      const latest = runsData.workflow_runs?.[0];
+      if (latest) {
+        if (ACTIVE_RUN_STATUSES.has(latest.status)) {
+          return new Response(
+            JSON.stringify({
+              status: "already_running",
+              run_id: latest.id,
+              created_at: latest.created_at,
+            }),
+            { status: 200, headers }
+          );
+        }
+        const createdMs = Date.parse(latest.created_at);
+        if (!Number.isNaN(createdMs) && Date.now() - createdMs < effectiveCooldown * 1000) {
+          return new Response(
+            JSON.stringify({
+              status: "cooldown",
+              last_run_at: latest.created_at,
+              cooldown_seconds: effectiveCooldown,
+            }),
+            { status: 200, headers }
+          );
+        }
+      }
+    }
+
+    const ghUrl =
+      `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW_FILE}/dispatches`;
     const ghResp = await fetch(ghUrl, {
       method: "POST",
-      headers: {
-        Authorization: `Bearer ${env.GITHUB_PAT}`,
-        Accept: "application/vnd.github+json",
-        "User-Agent": "campus-pyq-ping-worker",
-        "Content-Type": "application/json",
-      },
+      headers: githubHeaders(env.GITHUB_PAT),
       body: JSON.stringify({ ref: env.GITHUB_BRANCH || "main" }),
     });
 
@@ -69,9 +126,12 @@ export default {
       );
     }
 
-    return new Response(JSON.stringify({ status: "dispatched", cooldown_seconds: cooldownSec }), {
-      status: 202,
-      headers,
-    });
+    return new Response(
+      JSON.stringify({ status: "dispatched", manual: isManual, cooldown_seconds: effectiveCooldown }),
+      {
+        status: 202,
+        headers,
+      }
+    );
   },
 };

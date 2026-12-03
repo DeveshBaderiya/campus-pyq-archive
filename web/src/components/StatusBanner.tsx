@@ -24,18 +24,25 @@ export function StatusBanner() {
   const [status, setStatus] = useState<FtpStatusFeed | null>(null);
   const [pingNote, setPingNote] = useState<string>("");
 
-  const triggerBackgroundPing = useCallback(async (forceNote: boolean) => {
+  const triggerBackgroundPing = useCallback(async (manualClick: boolean) => {
     if (!SITE_CONFIG.pingWorkerUrl) return;
     try {
-      const resp = await fetch(SITE_CONFIG.pingWorkerUrl, { method: "POST" });
+      const resp = await fetch(SITE_CONFIG.pingWorkerUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ manual: manualClick }),
+      });
       if (!resp.ok) return;
-      const body = (await resp.json()) as { status?: string };
-      if (forceNote) {
-        setPingNote(
-          body.status === "dispatched"
-            ? "Background FTP check started — email will be sent automatically if files changed."
-            : "Checked recently (30-min cooldown active)."
-        );
+      const body = (await resp.json()) as { status?: string; cooldown_seconds?: number };
+      if (manualClick) {
+        if (body.status === "dispatched") {
+          setPingNote("Background FTP check started — owner alert will be created if files changed.");
+        } else if (body.status === "already_running") {
+          setPingNote("Background FTP check is already running.");
+        } else {
+          const mins = body.cooldown_seconds ? Math.round(body.cooldown_seconds / 60) : 90;
+          setPingNote(`Checked recently (${mins}-min cooldown active).`);
+        }
       }
     } catch {
       // Non-blocking background check
@@ -46,9 +53,6 @@ export function StatusBanner() {
     let active = true;
     async function loadStatus() {
       if (!SITE_CONFIG.statusGistUrl) {
-        if (SITE_CONFIG.pingWorkerUrl) {
-          void triggerBackgroundPing(false);
-        }
         return;
       }
       try {
@@ -57,13 +61,11 @@ export function StatusBanner() {
         const data = (await resp.json()) as FtpStatusFeed;
         if (!active) return;
         setStatus(data);
-        if (isStale(data.checked_at, SITE_CONFIG.staleMinutes)) {
+        if (data.checked_at && isStale(data.checked_at, SITE_CONFIG.staleMinutes)) {
           void triggerBackgroundPing(false);
         }
       } catch {
-        if (SITE_CONFIG.pingWorkerUrl) {
-          void triggerBackgroundPing(false);
-        }
+        // Do not dispatch FTP crawls blindly if the Gist status feed fails temporarily
       }
     }
     void loadStatus();

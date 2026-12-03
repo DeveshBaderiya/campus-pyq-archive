@@ -4,8 +4,8 @@ export const SITE_CONFIG = {
   statusGistUrl: import.meta.env.VITE_STATUS_GIST_URL || "",
   // Cloudflare Worker proxy URL for rate-limited background FTP check dispatch
   pingWorkerUrl: import.meta.env.VITE_PING_WORKER_URL || "",
-  // Cooldown before a page visit triggers a background check (30 minutes)
-  staleMinutes: 30,
+  // Cooldown before a page visit triggers a background check (10 days)
+  staleMinutes: 14400,
 };
 
 export function dataUrl(relativePath: string): string {
