@@ -257,7 +257,7 @@ class GitHubReleaseClient:
             "Accept": "application/vnd.github+json",
             "Authorization": f"Bearer {self.token}",
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "campus-pyq-archive-renamer",
+            "User-Agent": "rbu-rcoem-pyq-archive-renamer",
             "Connection": "keep-alive",
         }
         payload = json.dumps(body).encode("utf-8") if body is not None else None

@@ -36,7 +36,7 @@ def test_end_to_end_syllabus_and_catalog_build(tmp_path: Path):
                 "pages": 2,
                 "chars_per_page": 950.0,
                 "low_confidence": False,
-                "release_url": "https://github.com/deveshbaderiya/campus-pyq-archive/releases/download/pyqs-be-pre2020/d1b53afb_data-structure-and-program-design.pdf",
+                "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-pre2020/d1b53afb_data-structure-and-program-design.pdf",
                 "page_texts": [
                     "1. (a) Write a note on Asymptotic Notations. [4 Marks]\n(b) Write a program for addition of two sparse matrices. [6 Marks]\n2. (a) Convert infix expression to postfix expression using stack. [7 Marks]"
                 ],

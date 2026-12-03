@@ -13,7 +13,7 @@ def test_format_change_summary():
         modified=[],
         removed=[],
         site_url="https://deveshbaderiya.github.io/projects/1249/",
-        repo_url="https://github.com/DeveshBaderiya/campus-pyq-archive",
+        repo_url="https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive",
     )
     assert "1 new / 0 updated" in subject
     assert "/B. E/CSE/OS.pdf" in body
@@ -41,7 +41,7 @@ def test_cmd_notify_uses_github_issue_without_smtp_password(tmp_path: Path, monk
 
     monkeypatch.delenv("SMTP_PASS", raising=False)
     monkeypatch.setenv("GH_TOKEN", "dummy-token")
-    monkeypatch.setenv("GITHUB_REPOSITORY", "DeveshBaderiya/campus-pyq-archive")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "DeveshBaderiya/rbu-rcoem-pyq-archive")
 
     captured = {}
 
@@ -53,7 +53,7 @@ def test_cmd_notify_uses_github_issue_without_smtp_password(tmp_path: Path, monk
             return False
 
         def read(self):
-            return json.dumps({"html_url": "https://github.com/DeveshBaderiya/campus-pyq-archive/issues/1"}).encode()
+            return json.dumps({"html_url": "https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/issues/1"}).encode()
 
     def fake_urlopen(req, timeout=20):
         captured["url"] = req.full_url
@@ -64,6 +64,6 @@ def test_cmd_notify_uses_github_issue_without_smtp_password(tmp_path: Path, monk
         rc = main(["notify", "--diff-file", str(diff_path)])
 
     assert rc == 0
-    assert captured["url"] == "https://api.github.com/repos/DeveshBaderiya/campus-pyq-archive/issues"
+    assert captured["url"] == "https://api.github.com/repos/DeveshBaderiya/rbu-rcoem-pyq-archive/issues"
     assert captured["body"]["assignees"] == ["DeveshBaderiya"]
     assert "1 new / 0 updated" in captured["body"]["title"]

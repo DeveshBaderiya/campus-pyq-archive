@@ -18,7 +18,7 @@ class PipelineConfig:
     ftp_user: str = "anonymous"
     ftp_password: str = "anonymous@example.com"
     ftp_timeout: int = 20
-    github_repo: str = "deveshbaderiya/campus-pyq-archive"
+    github_repo: str = "deveshbaderiya/rbu-rcoem-pyq-archive"
     site_base_path: str = "/projects/1249/"
     embedding_model: str = "BAAI/bge-small-en-v1.5"
     repeat_similarity_threshold: float = 0.80
@@ -66,7 +66,7 @@ class PipelineConfig:
             ftp_user=os.getenv("FTP_USER", "anonymous"),
             ftp_password=os.getenv("FTP_PASSWORD", "anonymous@example.com"),
             ftp_timeout=int(os.getenv("FTP_TIMEOUT", "20")),
-            github_repo=os.getenv("GITHUB_REPOSITORY", "deveshbaderiya/campus-pyq-archive"),
+            github_repo=os.getenv("GITHUB_REPOSITORY", "deveshbaderiya/rbu-rcoem-pyq-archive"),
             site_base_path=os.getenv("VITE_BASE_PATH", "/projects/1249/"),
         )
 

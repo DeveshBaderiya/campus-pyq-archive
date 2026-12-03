@@ -5,10 +5,10 @@
 **OCR-searchable previous year question papers (PYQs), official syllabus unit-weightage analytics, and repeated-question clustering for Ramdeobaba University (RBU), Nagpur & Shri Ramdeobaba College of Engineering and Management (RCOEM).**
 
 [![Live Portal](https://img.shields.io/badge/Live%20Archive-deveshbaderiya.github.io%2Fprojects%2F1249-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://deveshbaderiya.github.io/projects/1249/)
-[![Build & Deploy Archive Site](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/build-site.yml/badge.svg)](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/build-site.yml)
-[![Check FTP & Notify on Changes](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/check-ftp.yml/badge.svg)](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/check-ftp.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/DeveshBaderiya/campus-pyq-archive?style=flat&logo=github)](https://github.com/DeveshBaderiya/campus-pyq-archive/stargazers)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/DeveshBaderiya/campus-pyq-archive?style=flat&logo=git)](https://github.com/DeveshBaderiya/campus-pyq-archive/commits/main)
+[![Build & Deploy Archive Site](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/actions/workflows/build-site.yml/badge.svg)](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/actions/workflows/build-site.yml)
+[![Check FTP & Notify on Changes](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/actions/workflows/check-ftp.yml/badge.svg)](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/actions/workflows/check-ftp.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/DeveshBaderiya/rbu-rcoem-pyq-archive?style=flat&logo=github)](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/stargazers)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/DeveshBaderiya/rbu-rcoem-pyq-archive?style=flat&logo=git)](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive/commits/main)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat)](LICENSE)
 
 ![Papers Indexed](https://img.shields.io/badge/PYQ%20PDFs-12%2C742-16a34a?style=flat-square)
@@ -187,17 +187,17 @@ No. PDFs are stored on public GitHub Releases, manifests and OCR caches live in 
 
 ## License & Attribution
 
-- **Codebase & Portal:** Licensed under the standard [`MIT License`](LICENSE) — free to use, fork, and adapt. Please credit **[Devesh Baderiya](https://github.com/DeveshBaderiya)** and link back to [`DeveshBaderiya/campus-pyq-archive`](https://github.com/DeveshBaderiya/campus-pyq-archive) (see [`DISCLAIMER.md`](DISCLAIMER.md)).
+- **Codebase & Portal:** Licensed under the standard [`MIT License`](LICENSE) — free to use, fork, and adapt. Please credit **[Devesh Baderiya](https://github.com/DeveshBaderiya)** and link back to [`DeveshBaderiya/rbu-rcoem-pyq-archive`](https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive) (see [`DISCLAIMER.md`](DISCLAIMER.md)).
 - **University PDFs & Syllabi Disclaimer:** All previous year question papers and syllabus documents belong to their respective institution (**Ramdeobaba University (RBU) / RCOEM, Nagpur**), not the repository author, and are indexed strictly for educational student access. See [`DISCLAIMER.md`](DISCLAIMER.md) for takedown contact details.
 
 ---
 
 ## Star History
 
-<a href="https://www.star-history.com/#DeveshBaderiya/campus-pyq-archive&Date">
+<a href="https://www.star-history.com/#DeveshBaderiya/rbu-rcoem-pyq-archive&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DeveshBaderiya/campus-pyq-archive&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=DeveshBaderiya/campus-pyq-archive&type=Date" />
-   <img alt="Star History Chart for DeveshBaderiya/campus-pyq-archive" src="https://api.star-history.com/svg?repos=DeveshBaderiya/campus-pyq-archive&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DeveshBaderiya/rbu-rcoem-pyq-archive&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=DeveshBaderiya/rbu-rcoem-pyq-archive&type=Date" />
+   <img alt="Star History Chart for DeveshBaderiya/rbu-rcoem-pyq-archive" src="https://api.star-history.com/svg?repos=DeveshBaderiya/rbu-rcoem-pyq-archive&type=Date" />
  </picture>
 </a>

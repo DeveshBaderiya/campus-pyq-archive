@@ -106,7 +106,7 @@ def test_execute_release_renames_updates_split_manifest_and_urls(tmp_path: Path)
             "records": {
                 "/B. E/FIRST YEAR/REGULAR/SUMMER-2025/6001.pdf": {
                     "ftp_path": "/B. E/FIRST YEAR/REGULAR/SUMMER-2025/6001.pdf",
-                    "release_url": "https://github.com/deveshbaderiya/campus-pyq-archive/releases/download/pyqs-be-2025-p2/abcd1234_6001.pdf",
+                    "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-2025-p2/abcd1234_6001.pdf",
                     "metadata": {
                         "paper_id": "abcd1234ef56",
                         "ftp_path": "/B. E/FIRST YEAR/REGULAR/SUMMER-2025/6001.pdf",
@@ -150,12 +150,12 @@ def test_execute_release_renames_updates_split_manifest_and_urls(tmp_path: Path)
                 {
                     "id": 999,
                     "name": new_name,
-                    "browser_download_url": f"https://github.com/deveshbaderiya/campus-pyq-archive/releases/download/pyqs-be-2025-p2/{new_name}",
+                    "browser_download_url": f"https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-2025-p2/{new_name}",
                 }
             )
         raise AssertionError(f"Unexpected HTTP call: {method} {url}")
 
-    client = GitHubReleaseClient("deveshbaderiya/campus-pyq-archive", "tok", urlopen_fn=fake_urlopen)
+    client = GitHubReleaseClient("deveshbaderiya/rbu-rcoem-pyq-archive", "tok", urlopen_fn=fake_urlopen)
     res = execute_release_renames(config, apply=True, client=client)
 
     expected_name = "be_fy_engineering-physics_pht101_sem2_regular_2025-summer_1.pdf"

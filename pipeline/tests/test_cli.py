@@ -65,7 +65,7 @@ def test_sync_shard_incremental_crawl_after_rename_preserves_and_increments_coun
                     "ftp_path": old_ftp,
                     "size": 100,
                     "mtime_str": "01-01-25 10:00AM",
-                    "release_url": "https://github.com/deveshbaderiya/campus-pyq-archive/releases/download/pyqs-be-2025/be_cse_dbms_cst301_sem5_regular_2025-summer_1.pdf",
+                    "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-2025/be_cse_dbms_cst301_sem5_regular_2025-summer_1.pdf",
                     "metadata": {
                         "paper_id": "aaa111111111",
                         "ftp_path": old_ftp,
@@ -88,7 +88,7 @@ def test_sync_shard_incremental_crawl_after_rename_preserves_and_increments_coun
                     "ftp_path": mod_ftp,
                     "size": 100,
                     "mtime_str": "01-01-25 10:00AM",
-                    "release_url": "https://github.com/deveshbaderiya/campus-pyq-archive/releases/download/pyqs-be-2025-p2/be_cse_os_cst302_sem5_regular_2025-summer_1.pdf",
+                    "release_url": "https://github.com/deveshbaderiya/rbu-rcoem-pyq-archive/releases/download/pyqs-be-2025-p2/be_cse_os_cst302_sem5_regular_2025-summer_1.pdf",
                     "metadata": {
                         "paper_id": "bbb222222222",
                         "ftp_path": mod_ftp,

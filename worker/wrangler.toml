@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-01-01"
 
 [vars]
-GITHUB_REPO = "deveshbaderiya/campus-pyq-archive"
+GITHUB_REPO = "deveshbaderiya/rbu-rcoem-pyq-archive"
 GITHUB_BRANCH = "main"
 WORKFLOW_FILE = "check-ftp.yml"
 ALLOWED_ORIGIN = "https://deveshbaderiya.github.io"

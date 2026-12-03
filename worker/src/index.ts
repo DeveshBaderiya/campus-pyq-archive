@@ -57,9 +57,12 @@ function parseAllowedReleasePdf(rawUrl: string | null, githubRepo: string): { ur
   if (parsed.protocol !== "https:" || parsed.username || parsed.password) return null;
   if (parsed.hostname.toLowerCase() !== "github.com") return null;
 
-  const expectedPrefix = `/${githubRepo.toLowerCase()}/releases/download/`;
   const lowerPath = parsed.pathname.toLowerCase();
-  if (!lowerPath.startsWith(expectedPrefix) || !lowerPath.endsWith(".pdf")) {
+  const allowedPrefixes = [
+    `/${githubRepo.toLowerCase()}/releases/download/`,
+    "/deveshbaderiya/campus-pyq-archive/releases/download/",
+  ];
+  if (!allowedPrefixes.some((p) => lowerPath.startsWith(p)) || !lowerPath.endsWith(".pdf")) {
     return null;
   }
   const rawName = parsed.pathname.split("/").pop() || "question-paper.pdf";

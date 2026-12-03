@@ -1,5 +1,5 @@
-export const REPO_URL = "https://github.com/DeveshBaderiya/campus-pyq-archive";
-export const REPO_API_URL = "https://api.github.com/repos/DeveshBaderiya/campus-pyq-archive";
+export const REPO_URL = "https://github.com/DeveshBaderiya/rbu-rcoem-pyq-archive";
+export const REPO_API_URL = "https://api.github.com/repos/DeveshBaderiya/rbu-rcoem-pyq-archive";
 
 const DEFAULT_WORKER_URL = "https://campus-pyq-ping-worker.25baderiyad.workers.dev";
 
