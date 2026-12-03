@@ -71,8 +71,8 @@ jobs:
           mkdir -p downloaded-shards
           pip install -e ./pipeline
           pyq merge-shards --shards-dir downloaded-shards
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "DeveshBaderiya"
+          git config user.email "DeveshBaderiya@users.noreply.github.com"
           git add state/manifest/ state/texts/
           if ! git diff --cached --quiet; then
             git commit -m "chore: update OCR manifest from backfill"

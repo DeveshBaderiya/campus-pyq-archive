@@ -10,6 +10,10 @@ on:
       - "pipeline/**"
   workflow_dispatch:
 
+concurrency:
+  group: build-site-deploy
+  cancel-in-progress: true
+
 permissions:
   contents: write
   pages: write
@@ -65,8 +69,8 @@ jobs:
           cp -r web/dist/* portfolio-repo/projects/1249/
           touch portfolio-repo/.nojekyll
           cd portfolio-repo
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "DeveshBaderiya"
+          git config user.email "DeveshBaderiya@users.noreply.github.com"
           git add projects/1249 .nojekyll
           if ! git diff --cached --quiet; then
             git commit -m "chore: deploy campus PYQ archive to /projects/1249"
