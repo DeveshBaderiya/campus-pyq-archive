@@ -1,22 +1,16 @@
-MIT License (with Attribution Notice & University Content Disclaimer)
+MIT License
 
-Copyright (c) 2026 Devesh Baderiya (https://github.com/DeveshBaderiya/campus-pyq-archive)
-
-1. SOFTWARE CODE LICENSE & ATTRIBUTION REQUIREMENT
+Copyright (c) 2026 Devesh Baderiya
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software, pipeline code, web interface, and documentation files (the
-"Software"), to deal in the Software without restriction, including without
-limitation the rights to use, copy, modify, merge, publish, distribute,
-sublicense, and/or sell copies of the Software, subject to the following
-conditions:
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-  a) The above copyright notice and this permission notice shall be included in
-     all copies or substantial portions of the Software.
-  b) Any public redistribution, fork, deployment, derivative portal, or
-     published showcase built using this Software must visibly attribute
-     "Devesh Baderiya" and include a direct link back to the original
-     repository: https://github.com/DeveshBaderiya/campus-pyq-archive.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -25,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-2. THIRD-PARTY PDF & SYLLABUS CONTENT DISCLAIMER
-
-All archived question paper PDFs, examination papers, and official syllabus
-documents indexed or referenced by this repository remain the sole property
-and copyright of their respective university and examination authorities
-(Ramdeobaba University (RBU), Nagpur / Shri Ramdeobaba College of Engineering
-and Management (RCOEM)). They are indexed strictly for non-commercial student
-reference, accessibility (searchable OCR), and educational study. The
-repository author claims no ownership over any university PDFs. Copyright
-holders wishing to request removal or modification of specific documents may
-open an issue on https://github.com/DeveshBaderiya/campus-pyq-archive/issues.

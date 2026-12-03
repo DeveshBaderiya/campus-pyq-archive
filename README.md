@@ -9,7 +9,7 @@
 [![Check FTP & Notify on Changes](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/check-ftp.yml/badge.svg)](https://github.com/DeveshBaderiya/campus-pyq-archive/actions/workflows/check-ftp.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/DeveshBaderiya/campus-pyq-archive?style=flat&logo=github)](https://github.com/DeveshBaderiya/campus-pyq-archive/stargazers)
 [![GitHub Last Commit](https://img.shields.io/github/last-commit/DeveshBaderiya/campus-pyq-archive?style=flat&logo=git)](https://github.com/DeveshBaderiya/campus-pyq-archive/commits/main)
-[![License](https://img.shields.io/badge/License-Attribution%20MIT-f59e0b?style=flat)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat)](LICENSE)
 
 ![Papers Indexed](https://img.shields.io/badge/PYQ%20PDFs-12%2C742-16a34a?style=flat-square)
 ![Extracted Questions](https://img.shields.io/badge/Extracted%20Questions-216%2C563-2563eb?style=flat-square)
@@ -187,8 +187,8 @@ No. PDFs are stored on public GitHub Releases, manifests and OCR caches live in 
 
 ## License & Attribution
 
-- **Codebase & Portal:** Licensed under the terms in [`LICENSE`](LICENSE) — free to use, fork, and adapt provided you **credit [Devesh Baderiya](https://github.com/DeveshBaderiya) and link back to [`DeveshBaderiya/campus-pyq-archive`](https://github.com/DeveshBaderiya/campus-pyq-archive)**.
-- **University PDFs & Syllabi Disclaimer:** All previous year question papers and syllabus documents belong to their respective institution (**Ramdeobaba University (RBU) / RCOEM, Nagpur**), not the repository author, and are indexed strictly for educational student access.
+- **Codebase & Portal:** Licensed under the standard [`MIT License`](LICENSE) — free to use, fork, and adapt. Please credit **[Devesh Baderiya](https://github.com/DeveshBaderiya)** and link back to [`DeveshBaderiya/campus-pyq-archive`](https://github.com/DeveshBaderiya/campus-pyq-archive) (see [`DISCLAIMER.md`](DISCLAIMER.md)).
+- **University PDFs & Syllabi Disclaimer:** All previous year question papers and syllabus documents belong to their respective institution (**Ramdeobaba University (RBU) / RCOEM, Nagpur**), not the repository author, and are indexed strictly for educational student access. See [`DISCLAIMER.md`](DISCLAIMER.md) for takedown contact details.
 
 ---
 
