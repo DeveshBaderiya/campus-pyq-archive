@@ -71,6 +71,66 @@ def test_save_manifest_caps_large_program_year_buckets(tmp_path, monkeypatch):
     assert load_manifest(config.manifest_dir)["records"] == records
 
 
+def test_save_manifest_retries_temporary_replace_and_old_chunk_unlink(tmp_path, monkeypatch):
+    config = PipelineConfig(repo_root=tmp_path)
+    config.manifest_dir.mkdir(parents=True)
+    stale_chunk = config.manifest_dir / "stale.json"
+    stale_chunk.write_text("stale", encoding="utf-8")
+    target_chunk = config.manifest_dir / "be-2024.json"
+    original_replace = type(target_chunk).replace
+    original_unlink = type(target_chunk).unlink
+    attempts = {"replace": 0, "unlink": 0}
+    delays = []
+
+    def flaky_replace(source, target):
+        if target == target_chunk and attempts["replace"] < 2:
+            attempts["replace"] += 1
+            raise PermissionError("temporarily locked")
+        return original_replace(source, target)
+
+    def flaky_unlink(path, *args, **kwargs):
+        if path == stale_chunk and attempts["unlink"] < 2:
+            attempts["unlink"] += 1
+            raise PermissionError("temporarily locked")
+        return original_unlink(path, *args, **kwargs)
+
+    monkeypatch.setattr(type(target_chunk), "replace", flaky_replace)
+    monkeypatch.setattr(type(target_chunk), "unlink", flaky_unlink)
+    monkeypatch.setattr(ftp_crawler.time, "sleep", delays.append)
+
+    manifest = {"records": {"/be-2024.pdf": _record("/be-2024.pdf")}}
+    save_manifest(config.manifest_dir, manifest)
+
+    assert load_manifest(config.manifest_dir)["records"] == manifest["records"]
+    assert not stale_chunk.exists()
+    assert attempts == {"replace": 2, "unlink": 2}
+    assert delays == [0.05, 0.1, 0.05, 0.1]
+
+
+def test_save_manifest_stops_after_eight_replace_attempts(tmp_path, monkeypatch):
+    config = PipelineConfig(repo_root=tmp_path)
+    target_chunk = config.manifest_dir / "be-2024.json"
+    attempts = 0
+    delays = []
+
+    def always_locked(source, target):
+        nonlocal attempts
+        attempts += 1
+        raise PermissionError("still locked")
+
+    monkeypatch.setattr(type(target_chunk), "replace", always_locked)
+    monkeypatch.setattr(ftp_crawler.time, "sleep", delays.append)
+
+    with pytest.raises(PermissionError, match="still locked"):
+        save_manifest(
+            config.manifest_dir,
+            {"records": {"/be-2024.pdf": _record("/be-2024.pdf")}},
+        )
+
+    assert attempts == 8
+    assert delays == [0.05 * attempt for attempt in range(1, 8)]
+
+
 def test_load_manifest_rejects_duplicate_paths_across_chunks(tmp_path):
     manifest_dir = tmp_path / "manifest"
     manifest_dir.mkdir()

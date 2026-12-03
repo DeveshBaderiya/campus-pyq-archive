@@ -6,6 +6,7 @@ import ftplib
 import hashlib
 import json
 import re
+import time
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -561,6 +562,17 @@ def _partition_manifest_records(records: dict, metadata: dict) -> dict[str, list
     return chunks
 
 
+def _retry_manifest_fs_operation(operation: Callable[[], object]) -> None:
+    for attempt in range(1, 9):
+        try:
+            operation()
+            return
+        except PermissionError:
+            if attempt == 8:
+                raise
+            time.sleep(0.05 * attempt)
+
+
 def save_manifest(path: Path, data: dict) -> None:
     """Write deterministic compact program-year chunks below the GitHub file limit."""
     if path.suffix.lower() == ".json":
@@ -597,7 +609,7 @@ def save_manifest(path: Path, data: dict) -> None:
             temporary.write_bytes(content)
             temporary_paths.append(temporary)
         for temporary, target in zip(temporary_paths, output):
-            temporary.replace(target)
+            _retry_manifest_fs_operation(lambda: temporary.replace(target))
     finally:
         for temporary in temporary_paths:
             if temporary.exists():
@@ -605,7 +617,7 @@ def save_manifest(path: Path, data: dict) -> None:
 
     for old_chunk in path.glob("*.json"):
         if old_chunk not in output:
-            old_chunk.unlink()
+            _retry_manifest_fs_operation(old_chunk.unlink)
 
 
 def entry_to_dict(entry: RemoteEntry) -> dict:
