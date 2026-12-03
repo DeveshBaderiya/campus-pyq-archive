@@ -15,11 +15,13 @@ function getSystemDark(): boolean {
   return typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches;
 }
 
-function syncMeta(override: Override): void {
+function syncThemeDom(override: Override, systemDark: boolean): void {
+  const resolved = override ?? (systemDark ? "dark" : "light");
   const meta = document.querySelector('meta[name="color-scheme"]');
   if (meta) {
     meta.setAttribute("content", override ?? "light dark");
   }
+  document.documentElement.setAttribute("data-theme", resolved);
 }
 
 export function ThemeToggle() {
@@ -27,8 +29,8 @@ export function ThemeToggle() {
   const [systemDark, setSystemDark] = useState<boolean>(getSystemDark);
 
   useEffect(() => {
-    syncMeta(override);
-  }, [override]);
+    syncThemeDom(override, systemDark);
+  }, [override, systemDark]);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-color-scheme: dark)");
@@ -71,11 +73,13 @@ export function ThemeToggle() {
   return (
     <button
       type="button"
-      className="btn"
+      className="pill-btn"
       onClick={handleToggle}
       aria-label={renderedDark ? "Switch to light color scheme" : "Switch to dark color scheme"}
+      title={renderedDark ? "Switch to Paper Light" : "Switch to Midnight Ink"}
     >
-      {renderedDark ? "Light theme" : "Dark theme"}
+      <span aria-hidden="true">{renderedDark ? "☀" : "☾"}</span>
+      <span className="hide-xs">{renderedDark ? "Light" : "Dark"}</span>
     </button>
   );
 }

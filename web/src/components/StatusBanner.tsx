@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { SITE_CONFIG } from "../lib/config";
 import type { FtpStatusFeed } from "../lib/types";
 
@@ -23,6 +23,8 @@ function formatRelative(iso: string): string {
 export function StatusBanner() {
   const [status, setStatus] = useState<FtpStatusFeed | null>(null);
   const [pingNote, setPingNote] = useState<string>("");
+  const [open, setOpen] = useState<boolean>(false);
+  const anchorRef = useRef<HTMLDivElement | null>(null);
 
   const triggerBackgroundPing = useCallback(async (manualClick: boolean) => {
     if (!SITE_CONFIG.pingWorkerUrl) return;
@@ -36,12 +38,12 @@ export function StatusBanner() {
       const body = (await resp.json()) as { status?: string; cooldown_seconds?: number };
       if (manualClick) {
         if (body.status === "dispatched") {
-          setPingNote("Background FTP check started — owner alert will be created if files changed.");
+          setPingNote("FTP check started — owner alert sent if files changed.");
         } else if (body.status === "already_running") {
-          setPingNote("Background FTP check is already running.");
+          setPingNote("FTP check is already running.");
         } else {
           const mins = body.cooldown_seconds ? Math.round(body.cooldown_seconds / 60) : 90;
-          setPingNote(`Checked recently (${mins}-min cooldown active).`);
+          setPingNote(`Checked recently (${mins}m cooldown active).`);
         }
       }
     } catch {
@@ -52,9 +54,7 @@ export function StatusBanner() {
   useEffect(() => {
     let active = true;
     async function loadStatus() {
-      if (!SITE_CONFIG.statusGistUrl) {
-        return;
-      }
+      if (!SITE_CONFIG.statusGistUrl) return;
       try {
         const resp = await fetch(`${SITE_CONFIG.statusGistUrl}?t=${Math.floor(Date.now() / 60_000)}`);
         if (!resp.ok) return;
@@ -74,55 +74,106 @@ export function StatusBanner() {
     };
   }, [triggerBackgroundPing]);
 
-  if (!SITE_CONFIG.statusGistUrl && !SITE_CONFIG.pingWorkerUrl) {
-    return (
-      <span className="status-pill">
-        Watcher not linked yet (set Gist &amp; Worker env vars)
-      </span>
-    );
-  }
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (anchorRef.current && !anchorRef.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
 
-  let pillClass = "status-pill";
-  let label = "Awaiting first FTP check...";
-  if (status && typeof status.accessible === "boolean" && Boolean(status.checked_at)) {
+  let dotClass = "status-dot";
+  let pillTone = "pill-btn--ok";
+  let shortLabel = "FTP Sync";
+  let detailSummary = "Watcher monitoring RCOEM / RBU FTP server.";
+
+  if (!SITE_CONFIG.statusGistUrl && !SITE_CONFIG.pingWorkerUrl) {
+    dotClass = "status-dot status-dot--muted";
+    pillTone = "";
+    shortLabel = "FTP Status";
+    detailSummary = "Status feed not configured in this preview build.";
+  } else if (status && typeof status.accessible === "boolean" && Boolean(status.checked_at)) {
     if (!status.accessible) {
-      pillClass = "status-pill err";
-      label = `FTP Unreachable (${formatRelative(status.checked_at)})`;
+      dotClass = "status-dot status-dot--err";
+      pillTone = "pill-btn--err";
+      shortLabel = "FTP Offline";
+      detailSummary = `Last checked ${formatRelative(status.checked_at)} — server unreachable.`;
     } else if (status.changed) {
-      pillClass = "status-pill warn";
-      label = `FTP Online · ${status.added_count + status.modified_count} new/updated files (Maintainer notified)`;
+      dotClass = "status-dot status-dot--warn";
+      pillTone = "pill-btn--warn";
+      shortLabel = "FTP Updates";
+      detailSummary = `${status.added_count + status.modified_count} new/updated files (${formatRelative(status.checked_at)}).`;
     } else {
-      pillClass = "status-pill ok";
-      label = `FTP Online (${status.remote_count} PDFs) · Up to date · ${formatRelative(status.checked_at)}`;
+      shortLabel = "FTP Online";
+      detailSummary = `${status.remote_count.toLocaleString()} PDFs indexed · Checked ${formatRelative(status.checked_at)}.`;
     }
+  } else {
+    dotClass = "status-dot status-dot--muted";
+    pillTone = "";
+    shortLabel = "Checking FTP";
   }
 
   return (
-    <div className="header-actions">
-      <span className={pillClass} role="status">
-        {label}
-      </span>
-      {SITE_CONFIG.pingWorkerUrl && (
-        <button
-          type="button"
-          className="btn"
-          onClick={() => void triggerBackgroundPing(true)}
-        >
-          Check FTP
-        </button>
-      )}
-      {pingNote && <span className="muted">{pingNote}</span>}
-      {status?.changed && status.new_files_sample.length > 0 && (
-        <details>
-          <summary>View {status.new_files_sample.length} detected FTP changes</summary>
-          <ul>
-            {status.new_files_sample.map((path) => (
-              <li key={path}>
-                <code>{path}</code>
-              </li>
-            ))}
-          </ul>
-        </details>
+    <div ref={anchorRef} className="popover-anchor">
+      <button
+        type="button"
+        className={`pill-btn ${pillTone}`}
+        aria-expanded={open}
+        aria-label={`Campus FTP status: ${shortLabel}`}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span className={dotClass} aria-hidden="true" />
+        <span className="hide-xs">{shortLabel}</span>
+      </button>
+
+      {open && (
+        <div className="popover-card" role="dialog" aria-label="Campus FTP Watcher Status">
+          <div className="popover-head">
+            <strong>Campus FTP Watcher</strong>
+            <span className="tabular muted-text">{shortLabel}</span>
+          </div>
+          <p className="muted-text" style={{ margin: "0 0 10px" }}>
+            {detailSummary}
+          </p>
+          <div className="popover-foot">
+            <span className="muted-text" style={{ flex: 1 }}>
+              {pingNote || "Auto-checks every 10 days"}
+            </span>
+            {SITE_CONFIG.pingWorkerUrl && (
+              <button
+                type="button"
+                className="btn-ghost"
+                onClick={() => void triggerBackgroundPing(true)}
+              >
+                Check FTP
+              </button>
+            )}
+          </div>
+          {status?.changed && status.new_files_sample.length > 0 && (
+            <details style={{ marginTop: "10px" }}>
+              <summary style={{ cursor: "pointer", fontSize: "12px", fontWeight: 600 }}>
+                View {status.new_files_sample.length} detected changes
+              </summary>
+              <ul className="ftp-changes-list">
+                {status.new_files_sample.map((path) => (
+                  <li key={path}>
+                    <code className="mono">{path}</code>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </div>
       )}
     </div>
   );

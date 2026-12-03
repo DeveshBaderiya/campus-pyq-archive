@@ -1,10 +1,14 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CourseDetailView } from "./components/CourseDetailView";
+import { PdfViewerDialog } from "./components/PdfViewerDialog";
+import { StarRepoButton, StarRepoPopup } from "./components/StarRepoPopup";
 import { StatusBanner } from "./components/StatusBanner";
 import { ThemeToggle } from "./components/ThemeToggle";
-import { dataUrl } from "./lib/config";
+import { REPO_URL, dataUrl, formatProgramLabel, plural } from "./lib/config";
 import { searchPagefind, type PagefindHit } from "./lib/pagefind";
-import type { CatalogIndex, CourseDetail } from "./lib/types";
+import type { CatalogIndex, CourseDetail, PaperRecord } from "./lib/types";
+
+type SortMode = "papers" | "repeats" | "recent" | "az";
 
 export function App() {
   const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
@@ -16,13 +20,19 @@ export function App() {
   const [branch, setBranch] = useState<string>("all");
   const [semester, setSemester] = useState<string>("all");
   const [year, setYear] = useState<string>("all");
+  const [sortMode, setSortMode] = useState<SortMode>("papers");
   const [onlyHighWeightage, setOnlyHighWeightage] = useState<boolean>(false);
   const [onlyRepeated, setOnlyRepeated] = useState<boolean>(false);
   const [onlyWithSyllabus, setOnlyWithSyllabus] = useState<boolean>(false);
+  const [studyDrawerOpen, setStudyDrawerOpen] = useState<boolean>(false);
+  const [mobileRailOpen, setMobileRailOpen] = useState<boolean>(false);
 
   const [selectedCourseId, setSelectedCourseId] = useState<string>("");
   const [courseDetail, setCourseDetail] = useState<CourseDetail | null>(null);
   const [loadingDetail, setLoadingDetail] = useState<boolean>(false);
+  const [activePdfPaper, setActivePdfPaper] = useState<PaperRecord | null>(null);
+
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -35,7 +45,8 @@ export function App() {
         if (!active) return;
         setCatalog(data);
         if (data.courses.length > 0) {
-          setSelectedCourseId(data.courses[0].course_id);
+          const sortedFirst = [...data.courses].sort((a, b) => b.paper_count - a.paper_count)[0];
+          setSelectedCourseId(sortedFirst.course_id);
         }
       })
       .catch((err) => {
@@ -88,22 +99,42 @@ export function App() {
 
   const branchOptions = useMemo(() => {
     if (!catalog) return [];
-    if (program === "all") return catalog.facets.branches;
+    if (program === "all") return [...catalog.facets.branches].sort((a, b) => a.localeCompare(b));
     const set = new Set<string>();
     for (const c of catalog.courses) {
       if (c.program === program) {
         c.branches.forEach((b) => set.add(b));
       }
     }
-    return Array.from(set).sort();
+    return Array.from(set).sort((a, b) => a.localeCompare(b));
   }, [catalog, program]);
+
+  const semesterOptions = useMemo(() => {
+    if (!catalog) return [];
+    if (program === "all") return [...catalog.facets.semesters].sort((a, b) => a - b);
+    const set = new Set<number>();
+    for (const c of catalog.courses) {
+      if (c.program === program) {
+        c.semesters.forEach((s) => set.add(s));
+      }
+    }
+    return Array.from(set).sort((a, b) => a - b);
+  }, [catalog, program]);
+
+  const pagefindHitMap = useMemo(() => {
+    const map = new Map<string, PagefindHit>();
+    if (!pagefindHits) return map;
+    for (const hit of pagefindHits) {
+      if (!map.has(hit.courseId)) map.set(hit.courseId, hit);
+    }
+    return map;
+  }, [pagefindHits]);
 
   const filteredCourses = useMemo(() => {
     if (!catalog) return [];
-    const hitIds = pagefindHits ? new Set(pagefindHits.map((h) => h.courseId)) : null;
     const qLower = query.trim().toLowerCase();
 
-    return catalog.courses.filter((c) => {
+    const list = catalog.courses.filter((c) => {
       if (program !== "all" && c.program !== program) return false;
       if (branch !== "all" && !c.branches.includes(branch)) return false;
       if (semester !== "all" && !c.semesters.includes(Number(semester))) return false;
@@ -113,13 +144,109 @@ export function App() {
       if (onlyRepeated && c.repeated_cluster_count === 0) return false;
 
       if (qLower.length >= 2) {
-        if (hitIds && hitIds.has(c.course_id)) return true;
+        if (pagefindHitMap.has(c.course_id)) return true;
         const metaHay = `${c.course_name} ${c.course_codes.join(" ")} ${c.topics.join(" ")} ${c.branches.join(" ")}`.toLowerCase();
         return metaHay.includes(qLower);
       }
       return true;
     });
-  }, [catalog, pagefindHits, query, program, branch, semester, year, onlyWithSyllabus, onlyHighWeightage, onlyRepeated]);
+
+    list.sort((a, b) => {
+      if (sortMode === "az") return a.course_name.localeCompare(b.course_name);
+      if (sortMode === "repeats") {
+        return b.repeated_cluster_count - a.repeated_cluster_count || b.paper_count - a.paper_count;
+      }
+      if (sortMode === "recent") {
+        const maxA = a.years.length ? Math.max(...a.years) : 0;
+        const maxB = b.years.length ? Math.max(...b.years) : 0;
+        return maxB - maxA || b.paper_count - a.paper_count;
+      }
+      return b.paper_count - a.paper_count || a.course_name.localeCompare(b.course_name);
+    });
+    return list;
+  }, [
+    catalog,
+    pagefindHitMap,
+    query,
+    program,
+    branch,
+    semester,
+    year,
+    onlyWithSyllabus,
+    onlyHighWeightage,
+    onlyRepeated,
+    sortMode,
+  ]);
+
+  useEffect(() => {
+    if (filteredCourses.length > 0 && !filteredCourses.some((c) => c.course_id === selectedCourseId)) {
+      setSelectedCourseId(filteredCourses[0].course_id);
+    }
+  }, [filteredCourses, selectedCourseId]);
+
+  const handleProgramChange = useCallback(
+    (nextProg: string) => {
+      setProgram(nextProg);
+      if (!catalog || nextProg === "all") return;
+      const nextBranches = new Set<string>();
+      const nextSems = new Set<number>();
+      for (const c of catalog.courses) {
+        if (c.program === nextProg) {
+          c.branches.forEach((b) => nextBranches.add(b));
+          c.semesters.forEach((s) => nextSems.add(s));
+        }
+      }
+      if (branch !== "all" && !nextBranches.has(branch)) setBranch("all");
+      if (semester !== "all" && !nextSems.has(Number(semester))) setSemester("all");
+    },
+    [catalog, branch, semester]
+  );
+
+  const resetAllFilters = useCallback(() => {
+    setQuery("");
+    setProgram("all");
+    setBranch("all");
+    setSemester("all");
+    setYear("all");
+    setOnlyHighWeightage(false);
+    setOnlyRepeated(false);
+    setOnlyWithSyllabus(false);
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const inInput = target && ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName);
+      if (e.key === "/" && !inInput) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+      } else if ((e.key === "ArrowDown" || e.key === "ArrowUp") && !inInput && !activePdfPaper) {
+        const idx = filteredCourses.findIndex((c) => c.course_id === selectedCourseId);
+        if (idx === -1 || filteredCourses.length === 0) return;
+        const nextIdx =
+          e.key === "ArrowDown"
+            ? Math.min(filteredCourses.length - 1, idx + 1)
+            : Math.max(0, idx - 1);
+        if (nextIdx !== idx) {
+          e.preventDefault();
+          setSelectedCourseId(filteredCourses[nextIdx].course_id);
+        }
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [filteredCourses, selectedCourseId, activePdfPaper]);
+
+  const activeSummary = useMemo(() => {
+    if (courseDetail) return courseDetail;
+    return filteredCourses.find((c) => c.course_id === selectedCourseId) ?? null;
+  }, [courseDetail, filteredCourses, selectedCourseId]);
+
+  const activeStudyFilterCount =
+    (year !== "all" ? 1 : 0) +
+    (onlyHighWeightage ? 1 : 0) +
+    (onlyRepeated ? 1 : 0) +
+    (onlyWithSyllabus ? 1 : 0);
 
   return (
     <div className="app-shell">
@@ -127,232 +254,370 @@ export function App() {
         Skip to main content
       </a>
 
-      <header className="site-header">
-        <div className="header-brand">
-          <h1>Campus PYQ Archive</h1>
-          <p className="muted">
-            OCR-searchable previous year papers, syllabus topic filters, and unit weightage insights
-          </p>
-        </div>
-        <div className="header-actions">
-          <StatusBanner />
-          <ThemeToggle />
-        </div>
-      </header>
+      <header className="topbar">
+        <div className="topbar-inner">
+          <div className="brand">
+            <div className="brand-mark" aria-hidden="true">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+              </svg>
+            </div>
+            <div style={{ minWidth: 0 }}>
+              <h1 className="brand-title">Campus PYQ Archive</h1>
+              <p className="brand-sub tabular">
+                {catalog
+                  ? `${catalog.total_courses.toLocaleString()} courses · ${catalog.total_papers.toLocaleString()} papers · ${catalog.total_questions.toLocaleString()} questions`
+                  : "Loading archive index..."}
+              </p>
+            </div>
+          </div>
 
-      <main id="main-content" tabIndex={-1}>
-        <section className="panel" aria-label="Search and filter papers">
-          <search>
-            <form onSubmit={(e) => e.preventDefault()}>
-              <div className="search-grid">
-                <div className="field field-full">
-                  <label htmlFor="global-search">
-                    Search across OCR text, questions, course codes, or syllabus topics
-                  </label>
-                  <input
-                    id="global-search"
-                    type="search"
-                    value={query}
-                    onChange={(e) => setQuery(e.target.value)}
-                    placeholder="e.g. Dijkstra, AVL tree, CST201, thermodynamic cycle..."
-                  />
-                </div>
-
-                <div className="field">
-                  <label htmlFor="filter-program">Program</label>
-                  <select
-                    id="filter-program"
-                    value={program}
-                    onChange={(e) => {
-                      setProgram(e.target.value);
-                      setBranch("all");
-                    }}
-                  >
-                    <option value="all">All programs</option>
-                    {catalog?.facets.programs.map((p) => (
-                      <option key={p} value={p}>
-                        {p}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div className="field">
-                  <label htmlFor="filter-branch">Branch / Department</label>
-                  <select
-                    id="filter-branch"
-                    value={branch}
-                    onChange={(e) => setBranch(e.target.value)}
-                  >
-                    <option value="all">All branches</option>
-                    {branchOptions.map((b) => (
-                      <option key={b} value={b}>
-                        {b}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div className="field">
-                  <label htmlFor="filter-semester">Semester</label>
-                  <select
-                    id="filter-semester"
-                    value={semester}
-                    onChange={(e) => setSemester(e.target.value)}
-                  >
-                    <option value="all">All semesters</option>
-                    {catalog?.facets.semesters.map((s) => (
-                      <option key={s} value={String(s)}>
-                        Semester {s}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div className="field">
-                  <label htmlFor="filter-year">Year</label>
-                  <select
-                    id="filter-year"
-                    value={year}
-                    onChange={(e) => setYear(e.target.value)}
-                  >
-                    <option value="all">All years</option>
-                    {catalog?.facets.years.map((y) => (
-                      <option key={y} value={String(y)}>
-                        {y}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-              </div>
-
-              <div className="chip-row">
+          <search className="search-wrap" role="search">
+            <span className="search-icon" aria-hidden="true">
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+            </span>
+            <label htmlFor="global-search" className="sr-only">
+              Search courses, codes, or exam questions
+            </label>
+            <input
+              ref={searchInputRef}
+              id="global-search"
+              className="search-input"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search courses, codes, or questions..."
+            />
+            <div className="search-kbd">
+              {query.trim() && (
                 <button
                   type="button"
-                  className="btn"
-                  aria-pressed={onlyHighWeightage}
-                  onClick={() => setOnlyHighWeightage((v) => !v)}
-                >
-                  High Weightage Units
-                </button>
-                <button
-                  type="button"
-                  className="btn"
-                  aria-pressed={onlyRepeated}
-                  onClick={() => setOnlyRepeated((v) => !v)}
-                >
-                  Repeated Questions (2+ Yrs)
-                </button>
-                <button
-                  type="button"
-                  className="btn"
-                  aria-pressed={onlyWithSyllabus}
-                  onClick={() => setOnlyWithSyllabus((v) => !v)}
-                >
-                  Has Syllabus Mapped
-                </button>
-                <button
-                  type="button"
-                  className="btn"
+                  className="clear-btn"
+                  aria-label="Clear search"
                   onClick={() => {
                     setQuery("");
-                    setProgram("all");
-                    setBranch("all");
-                    setSemester("all");
-                    setYear("all");
-                    setOnlyHighWeightage(false);
-                    setOnlyRepeated(false);
-                    setOnlyWithSyllabus(false);
+                    searchInputRef.current?.focus();
                   }}
                 >
-                  Reset Filters
+                  Clear
                 </button>
-              </div>
-            </form>
+              )}
+              <span className="kbd-chip">/</span>
+            </div>
           </search>
 
-          <p className="muted" aria-live="polite" style={{ marginBlockStart: "0.75rem" }}>
-            {loadError
-              ? `Failed loading catalog: ${loadError}`
-              : catalog
-                ? `Showing ${filteredCourses.length} of ${catalog.total_courses} courses (${catalog.total_papers} papers, ${catalog.total_questions} extracted questions).`
-                : "Loading course index..."}
-          </p>
-        </section>
+          <div className="topbar-actions">
+            <StarRepoButton />
+            <StatusBanner />
+            <ThemeToggle />
+          </div>
+        </div>
 
-        {catalog && catalog.courses.length === 0 ? (
-          <div className="panel">
-            <h2>No PYQs indexed yet</h2>
-            <p className="muted">
-              Run the <code>backfill-ocr</code> GitHub Actions workflow to crawl the campus FTP,
-              OCR all PDFs, upload them to GitHub Releases, and rebuild the site index.
+        <nav className="filter-bar" aria-label="Catalog filters">
+          <div className="filter-inner">
+            <div className="field-group">
+              <label htmlFor="filter-program" className="field-label">
+                Program
+              </label>
+              <select
+                id="filter-program"
+                className="field-select"
+                value={program}
+                onChange={(e) => handleProgramChange(e.target.value)}
+              >
+                <option value="all">All Programs</option>
+                {catalog?.facets.programs.map((p) => (
+                  <option key={p} value={p}>
+                    {formatProgramLabel(p)}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="filter-branch" className="field-label">
+                <span>Branch / Specialization</span>
+                <span className="muted-text">{branchOptions.length}</span>
+              </label>
+              <select
+                id="filter-branch"
+                className="field-select"
+                value={branch}
+                onChange={(e) => setBranch(e.target.value)}
+              >
+                <option value="all">All Branches ({branchOptions.length})</option>
+                {branchOptions.map((b) => (
+                  <option key={b} value={b}>
+                    {b}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="filter-semester" className="field-label">
+                Semester
+              </label>
+              <select
+                id="filter-semester"
+                className="field-select"
+                value={semester}
+                onChange={(e) => setSemester(e.target.value)}
+              >
+                <option value="all">All Semesters</option>
+                {semesterOptions.map((s) => (
+                  <option key={s} value={String(s)}>
+                    Sem {s}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="filter-sort" className="field-label">
+                Sort Order
+              </label>
+              <select
+                id="filter-sort"
+                className="field-select"
+                value={sortMode}
+                onChange={(e) => setSortMode(e.target.value as SortMode)}
+              >
+                <option value="papers">Most Papers</option>
+                <option value="repeats">Most Repeated</option>
+                <option value="recent">Latest Year First</option>
+                <option value="az">Course Name A → Z</option>
+              </select>
+            </div>
+
+            <div className="filter-actions-cell">
+              <button
+                type="button"
+                className="pill-btn"
+                style={{ height: "35px" }}
+                aria-expanded={studyDrawerOpen}
+                onClick={() => setStudyDrawerOpen((v) => !v)}
+              >
+                <span>Study Filters</span>
+                {activeStudyFilterCount > 0 && (
+                  <span className="mono" style={{ color: "var(--accent)" }}>
+                    ({activeStudyFilterCount})
+                  </span>
+                )}
+              </button>
+            </div>
+          </div>
+
+          {studyDrawerOpen && (
+            <div className="study-drawer">
+              <select
+                aria-label="Filter by exam year"
+                className="field-select"
+                style={{ width: "auto", minWidth: "120px" }}
+                value={year}
+                onChange={(e) => setYear(e.target.value)}
+              >
+                <option value="all">All Years</option>
+                {catalog?.facets.years.map((y) => (
+                  <option key={y} value={String(y)}>
+                    {y}
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                className="toggle-chip"
+                aria-pressed={onlyWithSyllabus}
+                onClick={() => setOnlyWithSyllabus((v) => !v)}
+              >
+                ✓ Has Syllabus Mapped
+              </button>
+              <button
+                type="button"
+                className="toggle-chip"
+                aria-pressed={onlyHighWeightage}
+                onClick={() => setOnlyHighWeightage((v) => !v)}
+              >
+                ★ High Weightage Units
+              </button>
+              <button
+                type="button"
+                className="toggle-chip"
+                aria-pressed={onlyRepeated}
+                onClick={() => setOnlyRepeated((v) => !v)}
+              >
+                ↻ Repeated Questions (2+ Yrs)
+              </button>
+              <button
+                type="button"
+                className="clear-btn"
+                style={{ marginLeft: "auto" }}
+                onClick={resetAllFilters}
+              >
+                Reset all filters
+              </button>
+            </div>
+          )}
+        </nav>
+      </header>
+
+      <main id="main-content" tabIndex={-1} className="workspace">
+        {loadError ? (
+          <div className="section-panel" style={{ gridColumn: "1 / -1" }}>
+            <h2 style={{ marginTop: 0 }}>Failed loading archive index</h2>
+            <p className="muted-text">{loadError}</p>
+          </div>
+        ) : catalog && catalog.courses.length === 0 ? (
+          <div className="section-panel" style={{ gridColumn: "1 / -1" }}>
+            <h2 style={{ marginTop: 0 }}>No PYQs indexed yet</h2>
+            <p className="muted-text">
+              Run the <code>backfill-ocr</code> workflow to crawl the campus FTP, OCR all PDFs, upload release assets, and rebuild the site index.
             </p>
           </div>
         ) : (
-          <div className="workspace">
-            <aside aria-label="Matching courses">
-              <ul className="course-list">
-                {filteredCourses.map((c) => (
-                  <li key={c.course_id}>
+          <>
+            <div className="mobile-switcher-bar">
+              <div className="mobile-switcher-info">
+                <span className="mobile-switcher-sub">
+                  {activeSummary
+                    ? `${formatProgramLabel(activeSummary.program)} · ${activeSummary.branches[0] || "General"}`
+                    : "Select subject"}
+                </span>
+                <span className="mobile-switcher-title">
+                  {activeSummary?.course_name || "Browse Courses"}
+                </span>
+              </div>
+              <button
+                type="button"
+                className="pill-btn"
+                aria-expanded={mobileRailOpen}
+                aria-controls="course-rail"
+                onClick={() => setMobileRailOpen((v) => !v)}
+              >
+                <span>Courses ({filteredCourses.length})</span>
+                <span aria-hidden="true">{mobileRailOpen ? "▴" : "▾"}</span>
+              </button>
+            </div>
+
+            <aside
+              id="course-rail"
+              className={`course-rail ${mobileRailOpen ? "is-mobile-open" : ""}`}
+              aria-label="Matching courses"
+            >
+              <div className="rail-head" aria-live="polite">
+                <span>
+                  <strong className="tabular">Showing {filteredCourses.length}</strong> of{" "}
+                  {catalog ? catalog.total_courses.toLocaleString() : "…"} courses
+                </span>
+                <span className="mono">↑ ↓</span>
+              </div>
+              <ul className="course-list" role="listbox" aria-label="Courses">
+                {filteredCourses.length === 0 ? (
+                  <li style={{ padding: "22px 12px", textAlign: "center" }}>
+                    <div className="muted-text">No subjects match those filters.</div>
                     <button
                       type="button"
-                      className="course-card-btn"
-                      aria-current={selectedCourseId === c.course_id ? "true" : undefined}
-                      onClick={() => setSelectedCourseId(c.course_id)}
+                      className="btn-ghost"
+                      style={{ marginTop: "10px" }}
+                      onClick={resetAllFilters}
                     >
-                      <strong>{c.course_name}</strong>
-                      <span className="muted">
-                        {c.program} · {c.branches[0]}
-                      </span>
-                      <span className="badge-row">
-                        <span className="badge">{c.paper_count} papers</span>
-                        {c.course_codes.slice(0, 2).map((code) => (
-                          <span key={code} className="badge">
-                            {code}
-                          </span>
-                        ))}
-                        {c.high_weightage_units.length > 0 && (
-                          <span className="badge high">
-                            High-wt: Unit {c.high_weightage_units.join(", ")}
-                          </span>
-                        )}
-                        {c.repeated_cluster_count > 0 && (
-                          <span className="badge medium">
-                            {c.repeated_cluster_count} repeated
-                          </span>
-                        )}
-                      </span>
+                      Reset filters
                     </button>
                   </li>
-                ))}
+                ) : (
+                  filteredCourses.map((c) => {
+                    const active = selectedCourseId === c.course_id;
+                    const pfHit = query.trim().length >= 2 ? pagefindHitMap.get(c.course_id) : undefined;
+                    return (
+                      <li key={c.course_id}>
+                        <button
+                          type="button"
+                          role="option"
+                          aria-selected={active}
+                          className={`course-item-btn ${active ? "is-active" : ""}`}
+                          onClick={() => {
+                            setSelectedCourseId(c.course_id);
+                            setMobileRailOpen(false);
+                          }}
+                        >
+                          <span className="course-item-title">{c.course_name}</span>
+                          <span className="course-item-meta">
+                            {c.course_codes[0] && (
+                              <span className="code-tag">{c.course_codes[0]}</span>
+                            )}
+                            {c.course_codes.length > 1 && (
+                              <span className="tabular">+{c.course_codes.length - 1}</span>
+                            )}
+                            <span>·</span>
+                            <span>{c.branches[0] || formatProgramLabel(c.program)}</span>
+                            <span>·</span>
+                            <span className="tabular">{plural(c.paper_count, "paper")}</span>
+                          </span>
+                          {pfHit && <span className="qhit-pill">Question match</span>}
+                        </button>
+                      </li>
+                    );
+                  })
+                )}
               </ul>
             </aside>
 
-            <div>
+            <div style={{ minWidth: 0 }}>
               {loadingDetail ? (
-                <div className="panel">
-                  <progress aria-label="Loading course details" />
+                <div className="study-canvas" style={{ padding: "28px" }}>
+                  <progress aria-label="Loading course details" style={{ width: "100%" }} />
                 </div>
               ) : courseDetail ? (
                 <CourseDetailView
                   course={courseDetail}
                   globalQuery={query}
+                  globalYear={year}
                   onlyHighWeightage={onlyHighWeightage}
                   onlyRepeated={onlyRepeated}
+                  onOpenPdf={setActivePdfPaper}
                 />
               ) : (
-                <div className="panel">
-                  <p className="muted">Select a course from the list to explore papers and syllabus analytics.</p>
+                <div className="study-canvas" style={{ padding: "28px" }}>
+                  <p className="muted-text" style={{ margin: 0 }}>
+                    Select a course from the list to explore papers, inline PDFs, and syllabus analytics.
+                  </p>
                 </div>
               )}
             </div>
-          </div>
+          </>
         )}
       </main>
 
       <footer className="site-footer">
-        Served via GitHub Pages &amp; GitHub Releases · Automated FTP check &amp; OCR pipeline
+        <span>Served via GitHub Pages &amp; GitHub Releases · Automated FTP check &amp; OCR pipeline · </span>
+        <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
+          Star on GitHub ★
+        </a>
       </footer>
+
+      <PdfViewerDialog paper={activePdfPaper} onClose={() => setActivePdfPaper(null)} />
+      <StarRepoPopup />
     </div>
   );
 }

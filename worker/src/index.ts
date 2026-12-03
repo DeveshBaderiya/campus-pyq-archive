@@ -37,6 +37,86 @@ function corsHeaders(origin: string | null, allowedOrigin: string): Record<strin
   };
 }
 
+function pdfCorsHeaders(): Record<string, string> {
+  return {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
+    "Access-Control-Allow-Headers": "Range, Content-Type",
+    "Access-Control-Expose-Headers": "Accept-Ranges, Content-Length, Content-Range",
+  };
+}
+
+function parseAllowedReleasePdf(rawUrl: string | null, githubRepo: string): { url: URL; filename: string } | null {
+  if (!rawUrl) return null;
+  let parsed: URL;
+  try {
+    parsed = new URL(rawUrl);
+  } catch {
+    return null;
+  }
+  if (parsed.protocol !== "https:" || parsed.username || parsed.password) return null;
+  if (parsed.hostname.toLowerCase() !== "github.com") return null;
+
+  const expectedPrefix = `/${githubRepo.toLowerCase()}/releases/download/`;
+  const lowerPath = parsed.pathname.toLowerCase();
+  if (!lowerPath.startsWith(expectedPrefix) || !lowerPath.endsWith(".pdf")) {
+    return null;
+  }
+  const rawName = parsed.pathname.split("/").pop() || "question-paper.pdf";
+  const safeName = rawName.replace(/[^A-Za-z0-9._-]/g, "_");
+  return { url: parsed, filename: safeName };
+}
+
+async function handlePdfRequest(request: Request, env: Env, reqUrl: URL): Promise<Response> {
+  const baseHeaders = pdfCorsHeaders();
+  if (request.method === "OPTIONS") {
+    return new Response(null, { status: 204, headers: baseHeaders });
+  }
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method not allowed", { status: 405, headers: baseHeaders });
+  }
+
+  const target = parseAllowedReleasePdf(reqUrl.searchParams.get("url"), env.GITHUB_REPO);
+  if (!target) {
+    return new Response("Invalid or disallowed PDF URL", { status: 403, headers: baseHeaders });
+  }
+
+  const upstreamHeaders: Record<string, string> = {
+    "User-Agent": "campus-pyq-ping-worker",
+  };
+  const range = request.headers.get("Range");
+  if (range) upstreamHeaders["Range"] = range;
+
+  const upstream = await fetch(target.url.toString(), {
+    method: request.method,
+    headers: upstreamHeaders,
+    redirect: "follow",
+  });
+  if (!upstream.ok && upstream.status !== 206) {
+    return new Response(`Upstream asset returned ${upstream.status}`, {
+      status: upstream.status === 404 ? 404 : 502,
+      headers: baseHeaders,
+    });
+  }
+
+  const headers = new Headers(baseHeaders);
+  headers.set("Content-Type", "application/pdf");
+  headers.set("Content-Disposition", `inline; filename="${target.filename}"`);
+  headers.set("Cache-Control", "public, max-age=86400");
+  headers.set("Accept-Ranges", upstream.headers.get("Accept-Ranges") || "bytes");
+  const len = upstream.headers.get("Content-Length");
+  if (len) headers.set("Content-Length", len);
+  const contentRange = upstream.headers.get("Content-Range");
+  if (contentRange) headers.set("Content-Range", contentRange);
+  const etag = upstream.headers.get("ETag");
+  if (etag) headers.set("ETag", etag);
+
+  return new Response(request.method === "HEAD" ? null : upstream.body, {
+    status: upstream.status,
+    headers,
+  });
+}
+
 function githubHeaders(pat: string): Record<string, string> {
   return {
     Authorization: `Bearer ${pat}`,
@@ -48,6 +128,11 @@ function githubHeaders(pat: string): Record<string, string> {
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
+    const reqUrl = new URL(request.url);
+    if (reqUrl.pathname === "/pdf") {
+      return handlePdfRequest(request, env, reqUrl);
+    }
+
     const origin = request.headers.get("Origin");
     const headers = corsHeaders(origin, env.ALLOWED_ORIGIN);
 
