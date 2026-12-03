@@ -1,0 +1,82 @@
+{
+  "course_slug": "the-objective-of-the-course-is-to-prepare-the-students",
+  "course_code": "MET452-1",
+  "course_name": "The objective of the course is to prepare the students",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of vibrations, Vibration of single degree of freedom (SDF) system, Undamped free vibrations, Free",
+      "hours": null,
+      "topics": [
+        "damped vibrations",
+        "Governing Differential Equations",
+        "Free damped vibrations",
+        "Modelling of stiffness and damping (both Viscous and Coulomb",
+        "Estimation of damping by decay plots"
+      ],
+      "raw_text": "damped vibrations, Governing Differential Equations, Free damped vibrations, Modelling of stiffness and damping (both Viscous and Coulomb). Estimation of damping by decay plots"
+    },
+    {
+      "unit_number": 2,
+      "title": "Impulse, transient and forced vibration response of SDF, support motion, Theory and practice of",
+      "hours": null,
+      "topics": [
+        "vibration isolation",
+        "Vibration measuring instruments, vibrometer, accelerometer",
+        "Vibration control"
+      ],
+      "raw_text": "vibration isolation. Vibration measuring instruments, vibrometer, accelerometer. Vibration control."
+    },
+    {
+      "unit_number": 3,
+      "title": "Two-degree freedom system. Application to undamped and damped absorbers. Multi- degree freedom",
+      "hours": null,
+      "topics": [
+        "systems",
+        "Modal analysis",
+        "Rayleigh s and Dunkerley's method",
+        "Holzer's method"
+      ],
+      "raw_text": "systems. Modal analysis. Rayleigh s and Dunkerley's method. Holzer's method"
+    },
+    {
+      "unit_number": 4,
+      "title": "Continuous systems governed by wave equation and Euler Bernoulli equation. Free and forced",
+      "hours": null,
+      "topics": [
+        "vibrations including modal analysis",
+        "Lateral vibration of string",
+        "Torsional vibration of uniform shaft",
+        "longitudinal vibrations of beams 161 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "vibrations including modal analysis. Lateral vibration of string, Torsional vibration of uniform shaft, longitudinal vibrations of beams 161 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Finite element based dynamic analysis of simple systems. Variational functional formulation for axial",
+      "hours": null,
+      "topics": [
+        "element and Rayleigh - Ritz method",
+        "Shape function for rod and beam elements",
+        "Derivation of mass and stiffness matrix",
+        "Natural frequencies and mode shape computation for simple rod and beam problem"
+      ],
+      "raw_text": "element and Rayleigh - Ritz method. Shape function for rod and beam elements. Derivation of mass and stiffness matrix. Natural frequencies and mode shape computation for simple rod and beam problem."
+    },
+    {
+      "unit_number": 6,
+      "title": "Industrial applications - rotors and other systems, vibration standards, vibration-based condition",
+      "hours": null,
+      "topics": [
+        "monitoring"
+      ],
+      "raw_text": "monitoring."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

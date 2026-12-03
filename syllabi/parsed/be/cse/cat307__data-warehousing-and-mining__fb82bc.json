@@ -1,0 +1,80 @@
+{
+  "course_slug": "data-warehousing-and-mining",
+  "course_code": "CAT307",
+  "course_name": "Data Warehousing and Mining",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Data Warehouse, Data Warehouse basic Concepts, Architecture of Data Warehouse,",
+      "hours": null,
+      "topics": [
+        "Overview of ETL and OLAP OLTP integration \u2013 comparison of OLAP with OLTP systems",
+        "ROLAP,MOLAP and HOLAP",
+        "Multidimensional modeling"
+      ],
+      "raw_text": "Overview of ETL and OLAP OLTP integration \u2013 comparison of OLAP with OLTP systems, ROLAP,MOLAP and HOLAP, Multidimensional modeling"
+    },
+    {
+      "unit_number": 2,
+      "title": "Data Cube, Data Cube Computation methods, Advanced SQL support for OLAP, Data Preprocessing",
+      "hours": null,
+      "topics": [
+        "Data Cleaning methods",
+        "Descriptive Data Summarization",
+        "Data Reduction",
+        "Data Discretization and Concept hierarchy generation"
+      ],
+      "raw_text": "Data Cleaning methods, Descriptive Data Summarization, Data Reduction, Data Discretization and Concept hierarchy generation"
+    },
+    {
+      "unit_number": 3,
+      "title": "Space Management in Data warehouse - Schemas for storing data in warehouse using different",
+      "hours": null,
+      "topics": [
+        "storage structures",
+        "B-tree index",
+        "hash index",
+        "clusters",
+        "Bitmap index functional index",
+        "domain index",
+        "Data partitions"
+      ],
+      "raw_text": "storage structures, B-tree index, hash index, clusters, Bitmap index functional index, domain index, Data partitions."
+    },
+    {
+      "unit_number": 4,
+      "title": "Introduction: - What is Data mining? Data Mining on what kind of data, Data mining Functionalities,",
+      "hours": null,
+      "topics": [
+        "Classification of Data Mining Systems",
+        "Major Issues on Data mining",
+        "KDD Process",
+        "Association Rule mining"
+      ],
+      "raw_text": "Classification of Data Mining Systems, Major Issues on Data mining, KDD Process, Association Rule mining."
+    },
+    {
+      "unit_number": 5,
+      "title": "Classification and Prediction:- Classification by decision tree induction, Bayesian Classification,",
+      "hours": null,
+      "topics": [
+        "Rulebased Classification, Associative Classification"
+      ],
+      "raw_text": "Rulebased Classification, Associative Classification."
+    },
+    {
+      "unit_number": 6,
+      "title": "Clustering: Measuring Data Similarity and Dissimilarity Partition based Clustering, Hierarchical",
+      "hours": null,
+      "topics": [
+        "based clustering, Density based clustering"
+      ],
+      "raw_text": "based clustering, Density based clustering."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

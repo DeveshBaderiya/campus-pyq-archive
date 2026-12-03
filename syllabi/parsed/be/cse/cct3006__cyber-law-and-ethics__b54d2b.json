@@ -1,0 +1,83 @@
+{
+  "course_slug": "cyber-law-and-ethics",
+  "course_code": "CCT3006",
+  "course_name": "Cyber Law and Ethics",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Cyber laws and rights in today's digital age; IT Act, Intellectual Property Issues connected with use and",
+      "hours": null,
+      "topics": [
+        "management of Digital Data, Emergence of Cyberspace, Cyber Jurisprudence"
+      ],
+      "raw_text": "management of Digital Data, Emergence of Cyberspace, Cyber Jurisprudence."
+    },
+    {
+      "unit_number": 2,
+      "title": "Cyber Crimes against Individuals, Institution and State, Hacking, Digital Forgery, Cyber",
+      "hours": null,
+      "topics": [
+        "Stalking/Harassment",
+        "Cyber terrorism",
+        "Cyber Defamation",
+        "Different offenses under IT Act",
+        "2000,Cyber Torts"
+      ],
+      "raw_text": "Stalking/Harassment, Cyber terrorism, Cyber Defamation, Different offenses under IT Act, 2000,Cyber Torts."
+    },
+    {
+      "unit_number": 3,
+      "title": "Ethics in business world, Ethics in IT, Ethics for IT professionals and IT users, IT professional malpractices,",
+      "hours": null,
+      "topics": [
+        "communications eavesdropping",
+        "computer break-ins",
+        "denial-of-service",
+        "destruction and modification of data",
+        "distortion and fabrication of information",
+        "Types of Exploits and Perpetrators"
+      ],
+      "raw_text": "communications eavesdropping, computer break-ins, denial-of-service, destruction and modification of data, distortion and fabrication of information, Types of Exploits and Perpetrators."
+    },
+    {
+      "unit_number": 4,
+      "title": "Intellectual Property: Copyrights, Patents, Trade Secret Laws, Key Intellectual property issues, Plagiarism,",
+      "hours": null,
+      "topics": [
+        "Competitive Intelligence",
+        "Cybersquatting",
+        "Information warfare policy and ethical Issues"
+      ],
+      "raw_text": "Competitive Intelligence, Cybersquatting, Information warfare policy and ethical Issues."
+    },
+    {
+      "unit_number": 5,
+      "title": "Privacy: The right of Privacy, Protection, Key Privacy and Anonymity issues, Identity Theft, Consumer",
+      "hours": null,
+      "topics": [
+        "Profiling",
+        "Defamation",
+        "Freedom of Expression",
+        "Anonymity",
+        "National",
+        "Security Letters",
+        "Defamation and Hate Speech"
+      ],
+      "raw_text": "Profiling, Defamation, Freedom of Expression, Anonymity, National, Security Letters, Defamation and Hate Speech."
+    },
+    {
+      "unit_number": 6,
+      "title": "Ethics of IT Organization: Contingent Workers H- IB Workers, Whistle- blowing, Protection for Whistle",
+      "hours": null,
+      "topics": [
+        "Blowers, Handling Whistle- blowing situation, Digital divide"
+      ],
+      "raw_text": "Blowers, Handling Whistle- blowing situation, Digital divide."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

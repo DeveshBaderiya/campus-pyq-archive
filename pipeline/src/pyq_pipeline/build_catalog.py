@@ -5,11 +5,18 @@ from __future__ import annotations
 import html
 import json
 import shutil
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import PipelineConfig
+from .metadata import (
+    _are_similar_for_merge,
+    clean_subject_fragment,
+    format_course_title,
+    is_placeholder_subject,
+    normalize_subject_slug,
+)
 from .naming import resolve_department
 from .question_ai import ExtractedQuestion, TextSimilarityBackend, analyze_course_questions
 from .syllabus_parser import ParsedSyllabus, load_parsed_syllabi, lookup_syllabus
@@ -35,24 +42,117 @@ def _match_syllabus(course_record: dict, syllabi_map: dict[str, ParsedSyllabus])
 
 
 def _canonical_course_id(meta: dict, syllabi_map: dict[str, ParsedSyllabus]) -> str:
-    """Group papers with the same syllabus course code while keeping First Year separate."""
+    """Group papers with the same syllabus course code while keeping First Year and distinct electives separate."""
     dept_info = resolve_department(
         meta["program_slug"],
         meta.get("raw_branch") or meta.get("branch"),
         meta.get("course_code"),
     )
     code = (meta.get("course_code") or "").upper()
+    raw_name = meta.get("course_name") or meta["course_id"].split("__")[-1]
+    raw_slug = normalize_subject_slug(raw_name)
     syl = lookup_syllabus(
         syllabi_map,
         program_slug=meta["program_slug"],
         dept_slug=dept_info.slug,
         course_codes=[code] if code else (),
+        subject_slug=raw_slug,
     )
-    raw_slug = meta["course_id"].split("__")[-1]
-    canon_slug = syl.course_slug if syl is not None else raw_slug
+    canon_slug = raw_slug
+    if syl is not None and not is_placeholder_subject(syl.course_name, code):
+        canon_slug = normalize_subject_slug(syl.course_name)
     if dept_info.slug == "fy":
         return f"{meta['program_slug']}__fy__{canon_slug}"
     return f"{meta['program_slug']}__{canon_slug}"
+
+
+def _merge_similar_code_buckets(
+    courses_grouped: dict[str, dict],
+    papers_by_course: dict[str, list[dict]],
+    syllabi_map: dict[str, ParsedSyllabus],
+) -> None:
+    """Merge near-duplicate typo/plural buckets sharing `(program_slug, is_fy, course_code)` cleanly."""
+    merged_into: dict[str, str] = {}
+
+    def find_root(cid: str) -> str:
+        while cid in merged_into:
+            cid = merged_into[cid]
+        return cid
+
+    by_code: dict[tuple[str, bool, str], list[str]] = defaultdict(list)
+    for cid, info in sorted(courses_grouped.items()):
+        is_fy = "fy" in info["dept_slugs"]
+        for code in sorted(info["course_codes"]):
+            if code:
+                by_code[(info["program_slug"], is_fy, code.upper())].append(cid)
+
+    for (prog_slug, _is_fy, _code), cids in sorted(by_code.items()):
+        if len(cids) < 2:
+            continue
+        roots = []
+        for cid in cids:
+            r = find_root(cid)
+            if r not in roots:
+                roots.append(r)
+        if len(roots) < 2:
+            continue
+
+        def canonical_rank(cid: str) -> tuple[int, int, str]:
+            info = courses_grouped[cid]
+            syl = _match_syllabus(
+                {
+                    "course_codes": sorted(info["course_codes"]),
+                    "subject_slug": info["subject_slug"],
+                    "_program_slug": prog_slug,
+                    "_dept_slugs": sorted(info["dept_slugs"]),
+                },
+                syllabi_map,
+            )
+            has_valid_syl = int(
+                syl is not None and not is_placeholder_subject(syl.course_name, syl.course_code)
+            )
+            return (-has_valid_syl, -len(papers_by_course[cid]), cid)
+
+        roots.sort(key=canonical_rank)
+        kept: list[str] = []
+        for cid in roots:
+            cid = find_root(cid)
+            if cid not in courses_grouped:
+                continue
+            target_id = None
+            for k in kept:
+                if _are_similar_for_merge(courses_grouped[k]["subject_slug"], courses_grouped[cid]["subject_slug"]):
+                    target_id = k
+                    break
+            if target_id is None:
+                kept.append(cid)
+                continue
+
+            tgt = courses_grouped[target_id]
+            src = courses_grouped.pop(cid)
+            merged_into[cid] = target_id
+            tgt["dept_slugs"].update(src["dept_slugs"])
+            tgt["branches"].update(src["branches"])
+            tgt["semesters"].update(src["semesters"])
+            tgt["course_codes"].update(src["course_codes"])
+            tgt["years"].update(src["years"])
+            tgt["title_counts"].update(src["title_counts"])
+            papers_by_course[target_id].extend(papers_by_course.pop(cid))
+
+
+def _resolve_bucket_display_name(
+    info: dict,
+    syllabus: ParsedSyllabus | None,
+) -> str:
+    if syllabus is not None and not is_placeholder_subject(syllabus.course_name, syllabus.course_code):
+        cleaned = clean_subject_fragment(syllabus.course_name)
+        if cleaned:
+            return format_course_title(cleaned) if cleaned.isupper() else cleaned
+    most_common = info["title_counts"].most_common()
+    for title, _count in most_common:
+        if title and not is_placeholder_subject(title):
+            return title
+    return info["course_name"]
 
 
 def build_web_bundle(
@@ -107,7 +207,12 @@ def build_web_bundle(
             course_codes=[meta["course_code"]] if meta.get("course_code") else (),
             subject_slug=subject_slug,
         )
-        display_name = matched_syl.course_name if (matched_syl and len(matched_syl.course_name) >= 4 and not matched_syl.course_name.upper().startswith("COURSE")) else meta["course_name"]
+        raw_clean_name = format_course_title(meta["course_name"])
+        if matched_syl and not is_placeholder_subject(matched_syl.course_name, meta.get("course_code")):
+            syl_clean = clean_subject_fragment(matched_syl.course_name) or matched_syl.course_name
+            display_name = format_course_title(syl_clean) if syl_clean.isupper() else syl_clean
+        else:
+            display_name = raw_clean_name
         bucket = courses_grouped.setdefault(
             course_id,
             {
@@ -121,8 +226,10 @@ def build_web_bundle(
                 "semesters": set(),
                 "course_codes": set(),
                 "years": set(),
+                "title_counts": Counter(),
             },
         )
+        bucket["title_counts"][raw_clean_name] += 1
         branch_label = dept_info.ui_label
         bucket["dept_slugs"].add(dept_info.slug)
         bucket["branches"].add(branch_label)
@@ -144,10 +251,12 @@ def build_web_bundle(
 
         papers_by_course[course_id].append(rec)
 
+    _merge_similar_code_buckets(courses_grouped, papers_by_course, syllabi_map)
+
     catalog_courses: list[dict] = []
 
     for course_id, info in sorted(courses_grouped.items()):
-        info_serialized = {
+        info_for_syl = {
             "course_id": course_id,
             "subject_slug": info["subject_slug"],
             "course_name": info["course_name"],
@@ -159,12 +268,17 @@ def build_web_bundle(
         }
         syllabus = _match_syllabus(
             {
-                **info_serialized,
+                **info_for_syl,
                 "_program_slug": info["program_slug"],
                 "_dept_slugs": sorted(info["dept_slugs"]),
             },
             syllabi_map,
         )
+        final_course_name = _resolve_bucket_display_name(info, syllabus)
+        info_serialized = {
+            **info_for_syl,
+            "course_name": final_course_name,
+        }
 
         raw_questions: list[ExtractedQuestion] = []
         paper_entries: list[dict] = []

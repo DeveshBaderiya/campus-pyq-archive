@@ -1,0 +1,52 @@
+{
+  "course_slug": "of-civil-engineering",
+  "course_code": "CET457-5",
+  "course_name": "of Civil Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Aircraft characteristics; Aircraft performance characteristics: Airport planning Airport Site Selection; Wind",
+      "hours": null,
+      "topics": [
+        "rose, cross wind component, Runway Orientation and configuration. (10"
+      ],
+      "raw_text": "rose, cross wind component, Runway Orientation and configuration. (10)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Terminal Building, Facilities for passengers, Aircraft Parking. (10)",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Geometric Design of the Airfield: Determination of Runway Capacity and Delay - Taxiway and Gate",
+      "hours": null,
+      "topics": [
+        "Capacity (10"
+      ],
+      "raw_text": "Capacity (10)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Air Traffic Management: Navigational aids: ground based systems, satellite based systems \u2013 Air traffic control",
+      "hours": null,
+      "topics": [
+        "and surveillance facilities",
+        "Visual Aids: AirPort marking and Lighting for runway, Taxiway and other areas",
+        "Air traffic control: Need",
+        "network",
+        "control aids",
+        "instrumental landing systems",
+        "advances in air traffic controls. (10"
+      ],
+      "raw_text": "and surveillance facilities. Visual Aids: AirPort marking and Lighting for runway, Taxiway and other areas. Air traffic control: Need, network, control aids, instrumental landing systems, advances in air traffic controls. (10)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

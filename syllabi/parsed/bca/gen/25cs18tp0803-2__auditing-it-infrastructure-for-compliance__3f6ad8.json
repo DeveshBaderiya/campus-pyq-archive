@@ -1,0 +1,80 @@
+{
+  "course_slug": "auditing-it-infrastructure-for-compliance",
+  "course_code": "25CS18TP0803-2",
+  "course_name": "Auditing IT Infrastructure for Compliance",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to IT Infrastructure Auditing",
+      "hours": null,
+      "topics": [
+        "Overview of IT audits",
+        "Need for compliance and governance",
+        "Roles of auditors and security professionals",
+        "Risk management and audit planning",
+        "Introduction to frameworks - ISO 27001",
+        "COBIT",
+        "NIST"
+      ],
+      "raw_text": "Overview of IT audits, Need for compliance and governance, Roles of auditors and security professionals, Risk management and audit planning, Introduction to frameworks - ISO 27001, COBIT, NIST"
+    },
+    {
+      "unit_number": 2,
+      "title": "Legal, Ethical and Regulatory Compliance",
+      "hours": null,
+      "topics": [
+        "Understanding compliance - HIPAA",
+        "SOX",
+        "PCI-DSS",
+        "GDPR",
+        "Legal and ethical responsibilities",
+        "Audit lifecycle and methodologies",
+        "Compliance-driven policies and controls"
+      ],
+      "raw_text": "Understanding compliance - HIPAA, SOX, PCI-DSS, GDPR, Legal and ethical responsibilities, Audit lifecycle and methodologies, Compliance-driven policies and controls"
+    },
+    {
+      "unit_number": 3,
+      "title": "Operating System & Application Audits",
+      "hours": null,
+      "topics": [
+        "System audit techniques (Windows, Linux",
+        "Security settings and audit logs",
+        "Software compliance and license management",
+        "Patch and update management audits"
+      ],
+      "raw_text": "System audit techniques (Windows, Linux), Security settings and audit logs, Software compliance and license management, Patch and update management audits"
+    },
+    {
+      "unit_number": 4,
+      "title": "Network & Cloud Infrastructure Audits",
+      "hours": null,
+      "topics": [
+        "Auditing network devices",
+        "firewalls",
+        "routers",
+        "Intrusion Detection/Prevention Systems (IDS/IPS",
+        "Vulnerability assessment tools (Nessus, OpenVAS",
+        "Auditing cloud environments and shared responsibility"
+      ],
+      "raw_text": "Auditing network devices, firewalls, routers, Intrusion Detection/Prevention Systems (IDS/IPS), Vulnerability assessment tools (Nessus, OpenVAS), Auditing cloud environments and shared responsibility"
+    },
+    {
+      "unit_number": 5,
+      "title": "Audit Reporting and Case Studies",
+      "hours": null,
+      "topics": [
+        "Gathering audit evidence",
+        "preparing audit documentation",
+        "creating audit reports and communicating results",
+        "Real-world case studies in IT auditing and compliance"
+      ],
+      "raw_text": "Gathering audit evidence, preparing audit documentation, creating audit reports and communicating results, Real-world case studies in IT auditing and compliance"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,99 @@
+{
+  "course_slug": "electromagnetic-waves",
+  "course_code": "ECT351",
+  "course_name": "Electromagnetic Waves",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Transmission Lines: general solution (voltage and current on transmission line),",
+      "hours": null,
+      "topics": [
+        "propagation constant and characteristic impedance",
+        "infinite transmission line",
+        "wave distortion",
+        "distortion-less transmission line",
+        "standing waves",
+        "reflection coefficient and VSWR",
+        "impedance t ransformation on loss-less and low loss transmission line",
+        "power transfer on transmission line",
+        "Smith chart",
+        "applications of transmission lines: impedance matching",
+        "use of transmission line sections as circuit elements"
+      ],
+      "raw_text": "propagation constant and characteristic impedance, infinite transmission line, wave distortion, distortion-less transmission line, standing waves, reflection coefficient and VSWR, impedance t ransformation on loss-less and low loss transmission line, power transfer on transmission line, Smith chart, applications of transmission lines: impedance matching, use of transmission line sections as circuit elements."
+    },
+    {
+      "unit_number": 2,
+      "title": "Uniform Plane Wave: Maxwell\u201fs equation and boundary condition, propagation of",
+      "hours": null,
+      "topics": [
+        "wave",
+        "Poincare\u201fs Sphere",
+        "wave propagation in conducting medium",
+        "power flow and Poynting vector",
+        "surface current and power loss in a conductor"
+      ],
+      "raw_text": "wave, Poincare\u201fs Sphere, wave propagation in conducting medium, power flow and Poynting vector, surface current and power loss in a conductor"
+    },
+    {
+      "unit_number": 3,
+      "title": "Plane waves at a media interface: plane wave in arbitrary direction, reflection and refraction",
+      "hours": null,
+      "topics": [
+        "at dielectric interface",
+        "total internal reflection",
+        "wave polarization at media interface",
+        "reflection from a conducting boundary. 75",
+        "P a g e"
+      ],
+      "raw_text": "at dielectric interface, total internal reflection, wave polarization at media interface, reflection from a conducting boundary. 75 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Parallel Plane Waveguide: wave propagation in parallel plane wave guide, analysis of wave",
+      "hours": null,
+      "topics": [
+        "guide general approach",
+        "phase and group velocity modal propagation in waveguide",
+        "surface currents on the waveguide walls",
+        "field visualization",
+        "attenuation in waveguide",
+        "wave impedance"
+      ],
+      "raw_text": "guide general approach, phase and group velocity modal propagation in waveguide, surface currents on the waveguide walls, field visualization, attenuation in waveguide, wave impedance."
+    },
+    {
+      "unit_number": 5,
+      "title": "Rectangular Waveguide: wave propagation in rectangular plane waveguide, analysis of",
+      "hours": null,
+      "topics": [
+        "waveguide general approach, modal propagation in waveguide, field visualization"
+      ],
+      "raw_text": "waveguide general approach, modal propagation in waveguide, field visualization."
+    },
+    {
+      "unit_number": 6,
+      "title": "Radiation: concept of radiation, radiation pattern, near and far-field regions, reciprocity,",
+      "hours": null,
+      "topics": [
+        "directivity and gain",
+        "effective aperture",
+        "polarization",
+        "input impedance",
+        "efficiency",
+        "solution for potential function",
+        "radiation from the Hertz dipole",
+        "power radiated",
+        "receiving antenna",
+        "monopole and dipole antenna",
+        "Friis transmission equation"
+      ],
+      "raw_text": "directivity and gain, effective aperture, polarization, input impedance, efficiency, solution for potential function, radiation from the Hertz dipole, power radiated, receiving antenna, monopole and dipole antenna, Friis transmission equation."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

@@ -1,0 +1,56 @@
+{
+  "course_slug": "machine-learning-tools-and-techniques",
+  "course_code": "CAT398",
+  "course_name": "Machine Learning \u2013 Tools and Techniques",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Machine Learning Basics: Types of ML, Data preprocessing, Over fitting and under fitting;",
+      "hours": null,
+      "topics": [
+        "Introduction to IPython"
+      ],
+      "raw_text": "Introduction to IPython"
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to NumPy ; Data Manipulation with Python",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 3,
+      "title": "Visualization with Matplotlib & Scipy; Sci-kit Learn",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 4,
+      "title": "Tensorflow, Pytorch",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 5,
+      "title": "Keras, Rapid Minor",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    },
+    {
+      "unit_number": 6,
+      "title": "Colab, Shogun, Weka",
+      "hours": null,
+      "topics": [],
+      "raw_text": ""
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

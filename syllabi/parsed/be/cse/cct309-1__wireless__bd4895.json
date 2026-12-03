@@ -1,0 +1,111 @@
+{
+  "course_slug": "wireless",
+  "course_code": "CCT309-1",
+  "course_name": "Wireless",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Wireless Network Foundations",
+      "hours": null,
+      "topics": [
+        "Introduction to Wireless & Mobile Networks",
+        "Historical Evolution \u2013 Networks",
+        "Networking Models - ISO",
+        "TCP/IP",
+        "IP Addressing",
+        "Subnetting",
+        "Supernetting",
+        "IPv4 vs IPv6",
+        "Wired vs Wireless",
+        "Security Threats Overview: Wired",
+        "Wireless & Mobile",
+        "International Compliance Standards"
+      ],
+      "raw_text": "Introduction to Wireless & Mobile Networks, Historical Evolution \u2013 Networks, Networking Models - ISO, TCP/IP, IP Addressing, Subnetting, Supernetting, IPv4 vs IPv6, Wired vs Wireless, Security Threats Overview: Wired, Wireless & Mobile, International Compliance Standards"
+    },
+    {
+      "unit_number": 2,
+      "title": "Wireless LAN",
+      "hours": null,
+      "topics": [
+        "WLAN & Operations",
+        "Wireless Technologies - IrDA",
+        "Bluetooth",
+        "Wibree",
+        "Wi-Fi",
+        "WiMAX",
+        "RFID etc",
+        "Wireless Protocols",
+        "Wireless Communication Languages",
+        "Wireless Devices"
+      ],
+      "raw_text": "WLAN & Operations, Wireless Technologies - IrDA, Bluetooth, Wibree, Wi-Fi, WiMAX, RFID etc., Wireless Protocols, Wireless Communication Languages, Wireless Devices."
+    },
+    {
+      "unit_number": 3,
+      "title": "Security in Wireless Networks",
+      "hours": null,
+      "topics": [
+        "Attacks on Wireless Networks",
+        "Attacking Wireless Networks",
+        "Securing Wireless Networks",
+        "Handling Wireless Guest Access & Rogue Access Points",
+        "Bluetooth Security",
+        "WiMAX Security"
+      ],
+      "raw_text": "Attacks on Wireless Networks, Attacking Wireless Networks, Securing Wireless Networks, Handling Wireless Guest Access & Rogue Access Points, Bluetooth Security, WiMAX Security"
+    },
+    {
+      "unit_number": 4,
+      "title": "Security in Wireless Sensor Networks",
+      "hours": null,
+      "topics": [
+        "Overview of Wireless Sensor Networks & Their Security",
+        "Vulnerabilities & Attacks in Wireless Sensor Networks",
+        "Symmetric & Public-Key Primitives",
+        "Key Management",
+        "WSN Link-Layer Security Frameworks",
+        "Secure Routing & Data Aggregation",
+        "Privacy Protection & Intrusion Detection"
+      ],
+      "raw_text": "Overview of Wireless Sensor Networks & Their Security, Vulnerabilities & Attacks in Wireless Sensor Networks, Symmetric & Public-Key Primitives, Key Management, WSN Link-Layer Security Frameworks, Secure Routing & Data Aggregation, Privacy Protection & Intrusion Detection"
+    },
+    {
+      "unit_number": 5,
+      "title": "IoT Security",
+      "hours": null,
+      "topics": [
+        "Introduction to IoT",
+        "IoT Architecture",
+        "Flawed IoT Devices",
+        "Security Requirements for IoT",
+        "IoT Threats & Attacks - Physical & Logical",
+        "IoT Security Framework",
+        "Secure IoT Design"
+      ],
+      "raw_text": "Introduction to IoT, IoT Architecture, Flawed IoT Devices, Security Requirements for IoT, IoT Threats & Attacks - Physical & Logical, IoT Security Framework, Secure IoT Design"
+    },
+    {
+      "unit_number": 6,
+      "title": "Mobile Network & Device Security",
+      "hours": null,
+      "topics": [
+        "Introduction to Mobile Networks",
+        "Mobile Communication Security Challenges - Android",
+        "iOS",
+        "Windows",
+        "Mobile Device Security Models - Android",
+        "BYOD Security",
+        "Mobile Wireless Attacks & Remediation",
+        "Mobile Device Fingerprinting",
+        "Mobile Malware & Application-Based Threats"
+      ],
+      "raw_text": "Introduction to Mobile Networks, Mobile Communication Security Challenges - Android, iOS, Windows, Mobile Device Security Models - Android, iOS, Windows, BYOD Security, Mobile Wireless Attacks & Remediation, Mobile Device Fingerprinting, Mobile Malware & Application-Based Threats."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

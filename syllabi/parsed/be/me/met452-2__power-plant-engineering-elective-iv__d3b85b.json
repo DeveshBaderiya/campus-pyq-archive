@@ -1,0 +1,113 @@
+{
+  "course_slug": "power-plant-engineering-elective-iv",
+  "course_code": "MET452-2",
+  "course_name": "Power Plant Engineering (Elective-IV",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Economics of Power Generation",
+      "hours": null,
+      "topics": [
+        "Indian Energy scenario",
+        "Load curves",
+        "various terms & definition",
+        "effect of fluctuating load",
+        "Power plant economics, Tariffs, load division, and cost of electric energy"
+      ],
+      "raw_text": "Indian Energy scenario, Load curves, various terms & definition, effect of fluctuating load. Power plant economics, Tariffs, load division, and cost of electric energy."
+    },
+    {
+      "unit_number": 2,
+      "title": "Hydroelectric Power Plants",
+      "hours": null,
+      "topics": [
+        "Hydrology : Rainfall, Runoff, Hydro graph, flow duration curve",
+        "Plant capacity estimation",
+        "Hydroelectric power plant : Site selection",
+        "classification of hydroelectric power plant",
+        "different components",
+        "prime movers",
+        "governing",
+        "models & model testing",
+        "advantages"
+      ],
+      "raw_text": "Hydrology : Rainfall, Runoff, Hydro graph, flow duration curve. Plant capacity estimation. Hydroelectric power plant : Site selection, classification of hydroelectric power plant, different components, prime movers, governing, models & model testing, advantages."
+    },
+    {
+      "unit_number": 3,
+      "title": "Steam Power Plants",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Power plant layouts",
+        "Analysis of Steam Cycles",
+        "Coal : Properties",
+        "handling & storage",
+        "fuel firing methods",
+        "ash & dust handling",
+        "Steam generators",
+        "steam turbine",
+        "condenser and cooling towers. 163 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Introduction, Power plant layouts, Analysis of Steam Cycles, Coal : Properties, handling & storage, fuel firing methods, ash & dust handling. Steam generators, steam turbine, condenser and cooling towers. 163 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 4,
+      "title": "Gas Turbine Power Diesel Power Plants",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "classification",
+        "various components",
+        "different arrangement",
+        "governing",
+        "methods to improve efficiency",
+        "Diesel Electric Power Plant : Introduction",
+        "Outline",
+        "type of engines",
+        "different components",
+        "performance",
+        "plant layout",
+        "comparison with other power plant"
+      ],
+      "raw_text": "Introduction, classification, various components, different arrangement, governing, methods to improve efficiency. Diesel Electric Power Plant : Introduction, Outline, type of engines, different components, performance, plant layout, comparison with other power plant."
+    },
+    {
+      "unit_number": 5,
+      "title": "Energy Storage Systems & Renewable Sources of Energy",
+      "hours": null,
+      "topics": [
+        "Peak Load plants, waste heat recovery system",
+        "Various energy storage - systems viz. pumped hydro",
+        "compressed air",
+        "flywheel",
+        "battery storage etc",
+        "Introduction to unconventional power sources : Solar, wind, Tidal, geothermal etc"
+      ],
+      "raw_text": "Peak Load plants, waste heat recovery system. Various energy storage - systems viz. pumped hydro, compressed air, flywheel, battery storage etc. Introduction to unconventional power sources : Solar, wind, Tidal, geothermal etc."
+    },
+    {
+      "unit_number": 6,
+      "title": "Nuclear Power Generation",
+      "hours": null,
+      "topics": [
+        "Introduction to Nuclear Engineering : Nuclear reactions & its initiation",
+        "fission",
+        "component of nuclear reactors",
+        "Nuclear Reactors :Types of reactors, PWR, BWR, CANDU etc",
+        "Nuclear Waste Disposal : Effects of nuclear waste on environment",
+        "its disposal to soil",
+        "water",
+        "air",
+        "sea etc"
+      ],
+      "raw_text": "Introduction to Nuclear Engineering : Nuclear reactions & its initiation, fission, component of nuclear reactors. Nuclear Reactors :Types of reactors, PWR, BWR, CANDU etc. Nuclear Waste Disposal : Effects of nuclear waste on environment, its disposal to soil, water, air, sea etc"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

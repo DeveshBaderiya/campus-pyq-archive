@@ -1,0 +1,100 @@
+{
+  "course_slug": "the-objective-of-the-course-is-to-prepare-the-students",
+  "course_code": "MET453-1",
+  "course_name": "The objective of the course is to prepare the students",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Concept of open & closed loop control system, Transfer Function",
+      "hours": null,
+      "topics": [
+        "a) Concept of system: physical system, Physical model, Linear and nonlinear systems, Time variant and invariant system. b) Mathematical Modeling Equations of physical systems (Mass-Spring-Dashpot system, R-L-C series & parallel circuit) transfer function",
+        "Procedure of obtaining transfer function",
+        "Electrical system, etc"
+      ],
+      "raw_text": "a) Concept of system: physical system, Physical model, Linear and nonlinear systems, Time variant and invariant system. b) Mathematical Modeling Equations of physical systems (Mass-Spring-Dashpot system, R-L-C series & parallel circuit) transfer function, Procedure of obtaining transfer function. Electrical system, etc."
+    },
+    {
+      "unit_number": 2,
+      "title": "Time domain analysis",
+      "hours": null,
+      "topics": [
+        "Typical test signals",
+        "Time domain specifications",
+        "Steady state response",
+        "Types of system",
+        "Steady state error constants and steady state error",
+        "Numerical examples",
+        "transient response",
+        "Numerical",
+        "Concept of stability",
+        "Determination of stability by Routh - Hurwitz criterion. 173 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Typical test signals, Time domain specifications, Steady state response, Types of system, Steady state error constants and steady state error, Numerical examples, transient response, Numerical, Concept of stability, Determination of stability by Routh - Hurwitz criterion. 173 Shri Ramdeobaba College Of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 3,
+      "title": "Frequency domain analysis",
+      "hours": null,
+      "topics": [
+        "Introduction to frequency response",
+        "Advantages of frequency domain analysis",
+        "Polar plots",
+        "Numerical",
+        "Bode plots",
+        "Introduction to Nyquist plot",
+        "Definition of Root Locus, Construction of root locus, and Stability from root locus plots"
+      ],
+      "raw_text": "Introduction to frequency response, Advantages of frequency domain analysis, Polar plots, Numerical, Bode plots, , Introduction to Nyquist plot,. Definition of Root Locus, Construction of root locus, and Stability from root locus plots"
+    },
+    {
+      "unit_number": 4,
+      "title": "Controls of Systems",
+      "hours": null,
+      "topics": [
+        "Introduction to Proportional (P",
+        "Integral (I) & Derivative (D) controller",
+        "individual effect on overall system performance",
+        "P-PI & PID control",
+        "Force Control and Adaptive Control"
+      ],
+      "raw_text": "Introduction to Proportional (P), Integral (I) & Derivative (D) controller, individual effect on overall system performance, P-PI & PID control, Force Control and Adaptive Control"
+    },
+    {
+      "unit_number": 5,
+      "title": "Hydraulic Control System",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Principles of Hydraulic Circuits",
+        "Basic Elements of Hydraulic Circuits",
+        "Advantages and Disadvantages of Hydraulic Circuits",
+        "Control Valves",
+        "Hydraulic Pumps",
+        "Actuators",
+        "Comparison between Hydraulic and Pneumatic Control System",
+        "Comparison between Hydraulic",
+        "pneumatic and electrical control system",
+        "Hydraulic Controllers"
+      ],
+      "raw_text": "Introduction, Principles of Hydraulic Circuits, Basic Elements of Hydraulic Circuits, Advantages and Disadvantages of Hydraulic Circuits, Control Valves, Hydraulic Pumps, Actuators, Comparison between Hydraulic and Pneumatic Control System, Comparison between Hydraulic, pneumatic and electrical control system, Hydraulic Controllers"
+    },
+    {
+      "unit_number": 6,
+      "title": "Pneumatic Control System",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Basic elements of Pneumatic circuits Advantages and Limitations of Pneumatic system",
+        "Force balance and Force Distance type controllers Nozzle flapper amplifier Pneumatic Controller"
+      ],
+      "raw_text": "Introduction, Basic elements of Pneumatic circuits Advantages and Limitations of Pneumatic system, Force balance and Force Distance type controllers Nozzle flapper amplifier Pneumatic Controller"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

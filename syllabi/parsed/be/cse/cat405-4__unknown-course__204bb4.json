@@ -1,0 +1,102 @@
+{
+  "course_slug": "unknown-course",
+  "course_code": "CAT405-4",
+  "course_name": "Code",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Game Theory",
+      "hours": null,
+      "topics": [
+        "Game Theory Introduction",
+        "Classification of Games",
+        "Self-Interested Agents and Utility Theory",
+        "Defining Games",
+        "Examples of Games",
+        "Theory of rational choice",
+        "interacting decision makers"
+      ],
+      "raw_text": "Game Theory Introduction, Classification of Games, Self-Interested Agents and Utility Theory, Defining Games, Examples of Games, Theory of rational choice, interacting decision makers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Strategic Games and Nash Equilibrium",
+      "hours": null,
+      "topics": [
+        "Strategic Reasoning",
+        "Strategic games: examples",
+        "Nash Equilibrium Introduction",
+        "concept and examples",
+        "Best response functions",
+        "Nash Equilibrium of Example Games Dominant Strategies",
+        "Dominated Actions",
+        "Symmetric games and symmetric equilibrium"
+      ],
+      "raw_text": "Strategic Reasoning, Strategic games: examples, Nash Equilibrium Introduction, concept and examples, Best response functions, Nash Equilibrium of Example Games Dominant Strategies, Dominated Actions, Symmetric games and symmetric equilibrium."
+    },
+    {
+      "unit_number": 3,
+      "title": "Illustrations of Nash Equilibrium",
+      "hours": null,
+      "topics": [
+        "Cournot's model of duopoly market",
+        "Bertrand's model of duopoly market",
+        "Electoral Competition",
+        "War of Attrition",
+        "Auctions",
+        "Accident Laws"
+      ],
+      "raw_text": "Cournot's model of duopoly market, Bertrand's model of duopoly market, Electoral Competition, War of Attrition, Auctions, Accident Laws."
+    },
+    {
+      "unit_number": 4,
+      "title": "Mixed Strategy Nash Equilibrium",
+      "hours": null,
+      "topics": [
+        "Introduction",
+        "Strategic games with randomization",
+        "Mixed strategy Nash equilibrium: concept and 43",
+        "P a g e examples",
+        "Computing Mixed Nash Equilibrium",
+        "Dominated Actions",
+        "Formation of Players' beliefs",
+        "Alternate solution concepts"
+      ],
+      "raw_text": "Introduction, Strategic games with randomization, Mixed strategy Nash equilibrium: concept and 43 | P a g e examples, Computing Mixed Nash Equilibrium, Dominated Actions, Formation of Players' beliefs, Alternate solution concepts."
+    },
+    {
+      "unit_number": 5,
+      "title": "Extensive Games and Nash Equilibrium",
+      "hours": null,
+      "topics": [
+        "Introduction to extensive games",
+        "Strategies and outcomes",
+        "Subgame perfect Nash equilibrium",
+        "Backward induction"
+      ],
+      "raw_text": "Introduction to extensive games, Strategies and outcomes, Subgame perfect Nash equilibrium, Backward induction."
+    },
+    {
+      "unit_number": 6,
+      "title": "Advanced Topics",
+      "hours": null,
+      "topics": [
+        "Repeated games",
+        "finite and infinite repeated games",
+        "stochastic games and learning",
+        "Bayesian Games: Definition",
+        "Analyzing Bayesian Games",
+        "and Coalitional Game Theory: Definitions",
+        "The Shapley Value",
+        "The Core",
+        "Comparing the Core and Shapley value"
+      ],
+      "raw_text": "Repeated games, finite and infinite repeated games, stochastic games and learning, Bayesian Games: Definition, Analyzing Bayesian Games, and Coalitional Game Theory: Definitions, The Shapley Value, The Core, Comparing the Core and Shapley value."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

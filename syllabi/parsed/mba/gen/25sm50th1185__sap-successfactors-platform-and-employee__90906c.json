@@ -1,0 +1,106 @@
+{
+  "course_slug": "sap-successfactors-platform-and-employee",
+  "course_code": "25SM50TH1185",
+  "course_name": "SAP SuccessFactors Platform & Employee",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to SAP SuccessFactors and Employee Central",
+      "hours": null,
+      "topics": [
+        "Overview of SAP SuccessFactors architecture, its modules, and key features",
+        "Understanding the Employee Central module as the core HR database",
+        "Exploring provisioning setup",
+        "instance configuration",
+        "and module integration (Recruiting, Payroll, and Onboarding",
+        "Example: Setting up provisioning to enable Employee Central module access and enabling features for a new customer instance. (Related COs: CO1, CO2"
+      ],
+      "raw_text": "Overview of SAP SuccessFactors architecture, its modules, and key features. Understanding the Employee Central module as the core HR database. Exploring provisioning setup, instance configuration, and module integration (Recruiting, Payroll, and Onboarding). Example: Setting up provisioning to enable Employee Central module access and enabling features for a new customer instance. (Related COs: CO1, CO2)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Provisioning and Role-Based Permissions (RBP)",
+      "hours": null,
+      "topics": [
+        "Accessing provisioning to manage company settings",
+        "enabling modules",
+        "and configuring Single Sign-On (SSO",
+        "Creating and managing administrator accounts",
+        "Setting up Role-Based Permissions (RBP",
+        "permission roles",
+        "groups",
+        "and proxy management to ensure secure user access",
+        "Example: Assigning HR Manager access to manage employee transfers using RBP configuration. (Related COs: CO1, CO2"
+      ],
+      "raw_text": "Accessing provisioning to manage company settings, enabling modules, and configuring Single Sign-On (SSO). Creating and managing administrator accounts. Setting up Role-Based Permissions (RBP), permission roles, groups, and proxy management to ensure secure user access. Example: Assigning HR Manager access to manage employee transfers using RBP configuration. (Related COs: CO1, CO2)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Organizational Structure and Employee Data Management",
+      "hours": null,
+      "topics": [
+        "Defining and maintaining Foundation Objects such as Legal Entity",
+        "Business Unit",
+        "Division",
+        "Department",
+        "Location",
+        "and Pay Components",
+        "Managing People Profile",
+        "Data Models (Corporate, Succession, and Country-Specific",
+        "and HRIS elements",
+        "Maintaining employee data such as job, compensation, and employment details",
+        "Example: Configuring a new department structure and updating employee records during a merger. (Related COs: CO3"
+      ],
+      "raw_text": "Defining and maintaining Foundation Objects such as Legal Entity, Business Unit, Division, Department, Location, and Pay Components. Managing People Profile, Data Models (Corporate, Succession, and Country-Specific), and HRIS elements. Maintaining employee data such as job, compensation, and employment details. Example: Configuring a new department structure and updating employee records during a merger. (Related COs: CO3)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Business Rules, Workflows, and Process Automation",
+      "hours": null,
+      "topics": [
+        "Creating and managing Business Rules using the SAP SuccessFactors Rule Engine",
+        "Applying rules for data validation, field defaulting, and event derivation",
+        "Designing Workflows for HR processes like hire, promotion, and termination",
+        "Configuring Workflow participants, approvers, and routing logic for automation",
+        "Example: Automating the approval workflow for new employee hires using event-based Business Rules. (Related COs: CO4"
+      ],
+      "raw_text": "Creating and managing Business Rules using the SAP SuccessFactors Rule Engine. Applying rules for data validation, field defaulting, and event derivation. Designing Workflows for HR processes like hire, promotion, and termination. Configuring Workflow participants, approvers, and routing logic for automation. Example: Automating the approval workflow for new employee hires using event-based Business Rules. (Related COs: CO4)"
+    },
+    {
+      "unit_number": 5,
+      "title": "Administrative Tools and Data Management",
+      "hours": null,
+      "topics": [
+        "Using Admin Center tools such as Check Tool",
+        "Job Scheduler",
+        "and Execution Manager for daily system maintenance",
+        "Performing employee data imports using templates and Data Import Tools",
+        "Managing Background Jobs and Job Monitor for system activities",
+        "Using the Instance Synchronization tool for cross-instance data updates",
+        "Example: Running a scheduled background job to sync employee profiles after a data import. (Related COs: CO5"
+      ],
+      "raw_text": "Using Admin Center tools such as Check Tool, Job Scheduler, and Execution Manager for daily system maintenance. Performing employee data imports using templates and Data Import Tools. Managing Background Jobs and Job Monitor for system activities. Using the Instance Synchronization tool for cross-instance data updates. Example: Running a scheduled background job to sync employee profiles after a data import. (Related COs: CO5)"
+    },
+    {
+      "unit_number": 6,
+      "title": "System Monitoring, Upgrades, and Reporting",
+      "hours": null,
+      "topics": [
+        "Using Upgrade Center to manage new releases",
+        "perform instance validation",
+        "and enable new features",
+        "Monitoring system processes using Execution Manager and Job Monitor",
+        "Generating HR and organizational reports through Canvas Reports",
+        "Story Reports",
+        "and Integration Center",
+        "Applying continuous learning through SAP Learning Hub and community forums"
+      ],
+      "raw_text": "Using Upgrade Center to manage new releases, perform instance validation, and enable new features. Monitoring system processes using Execution Manager and Job Monitor. Generating HR and organizational reports through Canvas Reports, Story Reports, and Integration Center. Applying continuous learning through SAP Learning Hub and community forums."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

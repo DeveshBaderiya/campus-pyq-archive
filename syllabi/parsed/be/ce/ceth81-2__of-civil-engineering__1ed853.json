@@ -1,0 +1,87 @@
+{
+  "course_slug": "of-civil-engineering",
+  "course_code": "CETH81-2",
+  "course_name": "of Civil Engineering",
+  "source_file": "RCOEM-VII-VIII-Sem-scheme-syallbus.pdf",
+  "units": [
+    {
+      "unit_number": 2,
+      "title": "Cross Section Elements",
+      "hours": null,
+      "topics": [
+        "Right of way and width considerations",
+        "roadway",
+        "shoulders",
+        "kerbs",
+        "traffic barriers",
+        "medians",
+        "frontage roads",
+        "facilities for pedestrians",
+        "bicycles",
+        "buses and trucks",
+        "Pavement surface characteristics - types",
+        "cross slope",
+        "skid resistance",
+        "unevenness",
+        "speed arresters. (06"
+      ],
+      "raw_text": "Right of way and width considerations, roadway, shoulders, kerbs, traffic barriers, medians, frontage roads; facilities for pedestrians, bicycles, buses and trucks, Pavement surface characteristics - types, cross slope, skid resistance, unevenness, speed arresters. (06)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Sight Distance and design of Horizontal alignments",
+      "hours": null,
+      "topics": [
+        "Sight distances",
+        "Horizontal alignment - design considerations",
+        "stability at curves",
+        "super elevation",
+        "widening",
+        "transition curves",
+        "curvature at intersections. (06"
+      ],
+      "raw_text": "Sight distances, Horizontal alignment - design considerations, stability at curves, super elevation, widening, transition curves; curvature at intersections. (06)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Vertical alignment",
+      "hours": null,
+      "topics": [
+        "Grades",
+        "ramps",
+        "design of summit and valley curves",
+        "combination of vertical and horizontal alignment",
+        "and design of hair pin bends. (06) 200 Shri Ramdeobaba College of Engineering and Management",
+        "Nagpur"
+      ],
+      "raw_text": "Grades, ramps, design of summit and valley curves, combination of vertical and horizontal alignment, and design of hair pin bends. (06) 200 Shri Ramdeobaba College of Engineering and Management, Nagpur"
+    },
+    {
+      "unit_number": 5,
+      "title": "Geometrics of National Highways &Expressways",
+      "hours": null,
+      "topics": [
+        "Design of expressways, National Highways, IRC standards and guidelines for design. (06"
+      ],
+      "raw_text": "Design of expressways, National Highways, IRC standards and guidelines for design. (06)"
+    },
+    {
+      "unit_number": 6,
+      "title": "Traffic Designs",
+      "hours": null,
+      "topics": [
+        "Various types of Intersections",
+        "Interchanges",
+        "Designs of Signals",
+        "Traffic Rotary",
+        "Design of Parking lot",
+        "Capacity & Level of Service. (10"
+      ],
+      "raw_text": "Various types of Intersections, Interchanges, Designs of Signals, Traffic Rotary, Design of Parking lot, Capacity & Level of Service. (10)"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

@@ -9,7 +9,12 @@ import tempfile
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from .metadata import normalize_subject_slug
+from .metadata import (
+    _are_similar_for_merge,
+    clean_subject_fragment,
+    is_placeholder_subject,
+    normalize_subject_slug,
+)
 from .naming import resolve_department
 from .ocr_worker import process_pdf
 
@@ -254,8 +259,22 @@ def _clean_course_name(raw_name: str, code: str | None) -> str:
     if code:
         name = re.sub(rf"\bCourse\s*Code\s*[:\-]?\s*{re.escape(code)}\b", "", name, flags=re.IGNORECASE)
     name = re.sub(r"\bCourse(?:\s*(?:Title|Name))?\s*[:\-]\s*", "", name, flags=re.IGNORECASE)
-    name = re.sub(r"\s+", " ", name).strip(" .:-")
+    name = clean_subject_fragment(name)
     return name
+
+
+_STOPWORDS = frozenset({"and", "or", "of", "for", "to", "in", "the", "with", "on", "a", "an", "using"})
+
+
+def slugs_compatible(slug_a: str, slug_b: str) -> bool:
+    """Return True if two normalized subject slugs refer to the same subject rather than unrelated electives."""
+    if not slug_a or not slug_b:
+        return True
+    if _are_similar_for_merge(slug_a, slug_b):
+        return True
+    toks_a = {t for t in slug_a.split("-") if t and t not in _STOPWORDS}
+    toks_b = {t for t in slug_b.split("-") if t and t not in _STOPWORDS}
+    return bool(toks_a and toks_b and (toks_a & toks_b))
 
 
 def _parse_units_from_block(block: str) -> list[SyllabusUnit]:
@@ -295,6 +314,23 @@ def _parse_units_from_block(block: str) -> list[SyllabusUnit]:
     return units
 
 
+def _extend_wrapped_title(name: str, chunk: str) -> str:
+    if not name or not re.search(r"(?:&|,|\b(?:and|of|for|to|in|with))\s*$", name, re.IGNORECASE):
+        return name
+    lines = chunk.splitlines()
+    for idx, line in enumerate(lines[:3]):
+        if name.strip().lower() in line.strip().lower() and idx + 1 < len(lines):
+            nxt = lines[idx + 1].strip()
+            if (
+                nxt
+                and not _UNIT_HEADER_RE.match("\n" + nxt)
+                and not re.match(r"^(?:L\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Title|Outcomes?|Objectives?)|T\s*:|P\s*:)", nxt, re.I)
+                and len(nxt) <= 70
+            ):
+                return f"{name.rstrip()} {nxt}"
+    return name
+
+
 def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
     """Parse one raw text blob into one or multiple ParsedSyllabus objects."""
     text = _clean_extracted_text(text)
@@ -304,18 +340,20 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
     if len(header_matches) >= 2:
         for idx, m in enumerate(header_matches):
             code = (m.group(1) or m.group(3) or "").strip().upper() or None
-            name = (m.group(2) or m.group(4) or "").strip()
+            name = _extend_wrapped_title((m.group(2) or m.group(4) or "").strip(), text[m.start() : m.start() + 400])
             start = m.start()
             end = header_matches[idx + 1].start() if idx + 1 < len(header_matches) else len(text)
             chunk = text[start:end]
             if _UNIT_HEADER_RE.search(chunk):
-                if not name:
-                    for line in chunk.splitlines()[1:6]:
-                        line_c = line.strip()
+                cleaned_hdr = _clean_course_name(name, code)
+                if not cleaned_hdr or is_placeholder_subject(cleaned_hdr, code):
+                    for line in chunk.splitlines()[1:8]:
+                        line_c = _clean_course_name(line.strip(), code)
                         if (
                             line_c
-                            and not _UNIT_HEADER_RE.match("\n" + line_c)
-                            and not re.match(r"^(?:L\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Outcomes))", line_c, re.I)
+                            and not _UNIT_HEADER_RE.match("\n" + line.strip())
+                            and not re.match(r"^(?:L\s*:|T\s*:|P\s*:|Total\s*Credits|SYLLABUS|Course\s*(?:Code|Outcomes?|Objectives?))", line.strip(), re.I)
+                            and not is_placeholder_subject(line_c, code)
                         ):
                             name = line_c
                             break
@@ -328,8 +366,9 @@ def parse_syllabus_text(text: str, source_name: str) -> list[ParsedSyllabus]:
         if header_matches:
             m0 = header_matches[0]
             code = (m0.group(1) or m0.group(3) or "").strip().upper() or None
-            candidate_name = _clean_course_name(m0.group(2) or m0.group(4) or "", code)
-            if candidate_name:
+            raw_hdr = _extend_wrapped_title(m0.group(2) or m0.group(4) or "", text[m0.start() : m0.start() + 400])
+            candidate_name = _clean_course_name(raw_hdr, code)
+            if candidate_name and not is_placeholder_subject(candidate_name, code):
                 name = candidate_name
         slices.append((code, name, text))
 
@@ -411,7 +450,14 @@ def load_parsed_syllabi(parsed_dir: Path) -> dict[str, ParsedSyllabus]:
 
     def put_best(key: str, syl: ParsedSyllabus) -> None:
         existing = mapping.get(key)
-        if existing is None or len(syl.units) > len(existing.units):
+        if existing is None:
+            mapping[key] = syl
+            return
+        new_valid = not is_placeholder_subject(syl.course_name, syl.course_code)
+        old_valid = not is_placeholder_subject(existing.course_name, existing.course_code)
+        if new_valid and not old_valid:
+            mapping[key] = syl
+        elif new_valid == old_valid and len(syl.units) > len(existing.units):
             mapping[key] = syl
 
     for json_file in sorted(parsed_dir.rglob("*.json")):
@@ -470,7 +516,21 @@ def lookup_syllabus(
     """Resolve the best matching syllabus preferring `(program_slug, dept_slug)` before global keys."""
     p = (program_slug or "").lower().strip()
     d = (dept_slug or "").lower().strip()
+    s = (subject_slug or "").strip()
+    subj_is_placeholder = not s or is_placeholder_subject(s.replace("-", " "))
 
+    if s and not subj_is_placeholder:
+        for key in (
+            f"{p}::{d}::{s}" if (p and d) else "",
+            f"{p}::{s}" if p else "",
+            s,
+        ):
+            if key and key in syllabi_map:
+                hit = syllabi_map[key]
+                if not is_placeholder_subject(hit.course_name, hit.course_code):
+                    return hit
+
+    placeholder_fallback: ParsedSyllabus | None = None
     for raw_code in course_codes:
         c = (raw_code or "").upper().strip()
         if not c:
@@ -481,15 +541,11 @@ def lookup_syllabus(
             c,
         ):
             if key and key in syllabi_map:
-                return syllabi_map[key]
-
-    s = (subject_slug or "").strip()
-    if s:
-        for key in (
-            f"{p}::{d}::{s}" if (p and d) else "",
-            f"{p}::{s}" if p else "",
-            s,
-        ):
-            if key and key in syllabi_map:
-                return syllabi_map[key]
-    return None
+                hit = syllabi_map[key]
+                hit_placeholder = is_placeholder_subject(hit.course_name, hit.course_code)
+                if not hit_placeholder:
+                    if subj_is_placeholder or slugs_compatible(s, hit.course_slug):
+                        return hit
+                elif "MDM" not in (hit.course_name or "").upper() and placeholder_fallback is None:
+                    placeholder_fallback = hit
+    return placeholder_fallback

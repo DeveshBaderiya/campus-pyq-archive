@@ -1,0 +1,89 @@
+{
+  "course_slug": "theory-of-mechanisms-and-elasticity",
+  "course_code": "24ES03TH0202",
+  "course_name": "Theory of Mechanisms & Elasticity",
+  "source_file": "0.-Latest.RAI-Scheme-Syllabus-2024-25.4-July.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Mechanisms and Machines",
+      "hours": null,
+      "topics": [
+        "Basics of Mechanisms and Machines: Basic concept of mechanism",
+        "link",
+        "kinematics pairs",
+        "kinematics chain",
+        "Page 24 of 65 mechanism",
+        "machine",
+        "simple & compound chain",
+        "Degree of freedom",
+        "Kutzbach\u2019s theory",
+        "Grubber\u2019s criterion",
+        "Harding\u2019s notations, Class-I& Class-II mechanisms (8"
+      ],
+      "raw_text": "Basics of Mechanisms and Machines: Basic concept of mechanism, link, kinematics pairs, kinematics chain, Page 24 of 65 mechanism, machine, simple & compound chain, Degree of freedom, Kutzbach\u2019s theory, Grubber\u2019s criterion. Harding\u2019s notations, Class-I& Class-II mechanisms (8)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Applications of Inversion of Mechanisms",
+      "hours": null,
+      "topics": [
+        "Inversions and applications of a four bar chain",
+        "single slider crank chain and double slider chain",
+        "Limiting positions",
+        "Mechanical advantage",
+        "Transmission angle",
+        "various types of mechanism such as Geneva wheel",
+        "Pawl and ratchet mechanism",
+        "and mechanism used in various toys",
+        "Introduction to Belt drive",
+        "Chain drive and gear drives (7"
+      ],
+      "raw_text": "Inversions and applications of a four bar chain, single slider crank chain and double slider chain. Limiting positions, Mechanical advantage, Transmission angle, various types of mechanism such as Geneva wheel, Pawl and ratchet mechanism, and mechanism used in various toys, Introduction to Belt drive, Chain drive and gear drives (7)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Cams and Followers",
+      "hours": null,
+      "topics": [
+        "Classification of cams and followers-Terminology and definitions- Displacement diagrams-uniform velocity",
+        "parabolic",
+        "simple harmonic and cycloidal motions- derivatives of follower motions",
+        "and pressure angle and its significance",
+        "radial follower and offset followers (7"
+      ],
+      "raw_text": "Classification of cams and followers-Terminology and definitions- Displacement diagrams-uniform velocity, parabolic, simple harmonic and cycloidal motions- derivatives of follower motions, and pressure angle and its significance, radial follower and offset followers (7)"
+    },
+    {
+      "unit_number": 4,
+      "title": "Concept of simple stresses and strains",
+      "hours": null,
+      "topics": [
+        "Concept of Elasticity, types of stresses, Hooke's law, stress and strain diagram",
+        "statically indeterminate systems, elastic constants and their relations",
+        "Factor of safety Thermal stresses and strain"
+      ],
+      "raw_text": "Concept of Elasticity, types of stresses, Hooke's law, stress and strain diagram; statically indeterminate systems, elastic constants and their relations; Factor of safety Thermal stresses and strain."
+    },
+    {
+      "unit_number": 5,
+      "title": "Compound stresses and strain",
+      "hours": null,
+      "topics": [
+        "Normal and shear stress on inclined plane",
+        "principal stresses and principal planes",
+        "maximum shear stresses",
+        "Mohr's circle Strain energy: Strain energy stored in a body subjected to axial loading",
+        "& impact loading",
+        "Unit\u2013VI: Shear force and bending moment Relation between load",
+        "shear force and bending moment",
+        "Shear force and bending moment diagrams for different types of beams subjected to different types of loads"
+      ],
+      "raw_text": "Normal and shear stress on inclined plane, principal stresses and principal planes, maximum shear stresses, Mohr's circle Strain energy: Strain energy stored in a body subjected to axial loading, & impact loading. Unit\u2013VI: Shear force and bending moment Relation between load, shear force and bending moment, Shear force and bending moment diagrams for different types of beams subjected to different types of loads."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "RAI",
+  "dept_slug": "rai"
+}

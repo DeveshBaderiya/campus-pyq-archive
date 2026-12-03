@@ -1,0 +1,41 @@
+{
+  "course_slug": "applied-statistics-and-quantitative-techniques",
+  "course_code": "25SM50TH1175",
+  "course_name": "Applied Statistics & Quantitative Techniques",
+  "source_file": "MBA-2025-27-Scheme-Syllabus-2.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Measures of Central Tendency \u2013 Mean, Median, Mode. Measures of Central Tendency",
+      "hours": null,
+      "topics": [
+        "Range, Quartile Deviation, Mean Deviation, Standard Deviation",
+        "Coefficient of Determination Unit \u2013 II: Bivariate analysis: Bivariate correlation and regression",
+        "Coefficient of determination",
+        "assumptions in the regression model",
+        "Fitting linear and second degree trends",
+        "tests of significance for the correlation and regression coefficients",
+        "Unit \u2013 III: Probability Distributions: Binomial, Poisson and Normal Distributions",
+        "Testing of Hypotheses: Basic Concepts",
+        "Type I and Type II Errors",
+        "One Tailed and Two Tailed Tests",
+        "One Sample Tests",
+        "Hypothesis Testing of Means when Population Standard Derivation is Known and when Unknown",
+        "Two Sample Tests for Equality of Means for Large and Small Samples",
+        "Equality of Means for Dependant Samples",
+        "Unit \u2013 IV: Analysis of Variance (One Way Anova): Test for Equality of Means",
+        "Inference about a population variance and about two population variances",
+        "Chi-Square: Chi Square Test of Independence and Goodness of fit",
+        "Unit \u2013 V: Simulation: Monte Carlo Simulation Technique",
+        "Stochastic Simulation and Random Numbers",
+        "Types of Simulation Problems",
+        "Advantages and Disadvantages"
+      ],
+      "raw_text": "Range, Quartile Deviation, Mean Deviation, Standard Deviation. Coefficient of Determination Unit \u2013 II: Bivariate analysis: Bivariate correlation and regression, Coefficient of determination, assumptions in the regression model, Fitting linear and second degree trends, tests of significance for the correlation and regression coefficients. Unit \u2013 III: Probability Distributions: Binomial, Poisson and Normal Distributions. Testing of Hypotheses: Basic Concepts, Type I and Type II Errors, One Tailed and Two Tailed Tests, One Sample Tests, Hypothesis Testing of Means when Population Standard Derivation is Known and when Unknown, Two Sample Tests for Equality of Means for Large and Small Samples, Equality of Means for Dependant Samples, Unit \u2013 IV: Analysis of Variance (One Way Anova): Test for Equality of Means. Inference about a population variance and about two population variances. Chi-Square: Chi Square Test of Independence and Goodness of fit. Unit \u2013 V: Simulation: Monte Carlo Simulation Technique, Stochastic Simulation and Random Numbers, Types of Simulation Problems, Advantages and Disadvantages."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

@@ -1,0 +1,111 @@
+{
+  "course_slug": "construction-engineering-and-management",
+  "course_code": "24ES01TH0406",
+  "course_name": "Construction Engineering & Management",
+  "source_file": "RBUCivilInfraschemesyallbusuptoIVsem.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Construction Management",
+      "hours": null,
+      "topics": [
+        "Planning for Construction Projects",
+        "Principles of Planning",
+        "Objectives",
+        "construction projects types and features",
+        "phases of a project",
+        "agencies involved and their methods of execution",
+        "role of client and contractor",
+        "Process of development of plans and schedules",
+        "work break-down structure",
+        "activity lists"
+      ],
+      "raw_text": "Planning for Construction Projects, Principles of Planning, Objectives, construction projects types and features, phases of a project, agencies involved and their methods of execution; role of client and contractor. Process of development of plans and schedules, work break-down structure, activity lists."
+    },
+    {
+      "unit_number": 2,
+      "title": "Project Planning",
+      "hours": null,
+      "topics": [
+        "Construction Planning",
+        "Project planning",
+        "milestone schedules",
+        "WBS",
+        "Concept of productivities",
+        "estimating durations",
+        "sequence of activities",
+        "activity utility data",
+        "Gantt Charts",
+        "Network techniques",
+        "CPM",
+        "PERT and Line of Balancing Techniques",
+        "Resource Planning",
+        "Scheduling",
+        "Productivity chart",
+        "Project tracking"
+      ],
+      "raw_text": "Construction Planning, Project planning, milestone schedules, WBS, Concept of productivities, estimating durations, sequence of activities, activity utility data; Gantt Charts, Network techniques, CPM, PERT and Line of Balancing Techniques, Resource Planning, Scheduling, Productivity chart, Project tracking"
+    },
+    {
+      "unit_number": 3,
+      "title": "Resource Planning",
+      "hours": null,
+      "topics": [
+        "Resources leveling and smoothing",
+        "Crashing of networks",
+        "direct cost",
+        "Indirect Cost",
+        "Normal cost",
+        "crash cost",
+        "cost-time optimization",
+        "Use of application software for Project Management",
+        "Allocation of Resources"
+      ],
+      "raw_text": "Resources leveling and smoothing. Crashing of networks, direct cost, Indirect Cost, Normal cost, crash cost, cost-time optimization, Use of application software for Project Management, Allocation of Resources."
+    },
+    {
+      "unit_number": 4,
+      "title": "Construction Project Control",
+      "hours": null,
+      "topics": [
+        "Construction Project Control Methodologies and Productivity Improvement: EVM, BIM, LBM",
+        "Earned Value Management- meaning and definition",
+        "Earned value",
+        "cost performance index",
+        "schedule performance index",
+        "cost variances",
+        "schedule variance",
+        "Final Cost",
+        "Final Project Duration",
+        "Funds: cash flow, sources of funds",
+        "Histograms and S-Curves",
+        "Common causes of time and cost overruns andcorrective measures"
+      ],
+      "raw_text": "Construction Project Control Methodologies and Productivity Improvement: EVM, BIM, LBM. Earned Value Management- meaning and definition, Earned value, cost performance index, schedule performance index, cost variances, schedule variance, Final Cost, Final Project Duration. Funds: cash flow, sources of funds; Histograms and S-Curves. Common causes of time and cost overruns andcorrective measures."
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Management",
+      "hours": null,
+      "topics": [
+        "Material Management: Functions",
+        "objectives",
+        "purchasing",
+        "procedures",
+        "Material Stock",
+        "Storing",
+        "Recording",
+        "Inventory control",
+        "Inventory control techniques",
+        "Break even analysis",
+        "ABC analysis",
+        "and EOQ models"
+      ],
+      "raw_text": "Material Management: Functions, objectives, purchasing, procedures, Material Stock, Storing, Recording, Inventory control, Inventory control techniques, Break even analysis, ABC analysis, and EOQ models"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CE",
+  "dept_slug": "ce"
+}

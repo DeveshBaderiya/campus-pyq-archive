@@ -1,0 +1,88 @@
+{
+  "course_slug": "deep-learning-for-computer-vision-and-nlp",
+  "course_code": "25CS18TP0803-3",
+  "course_name": "Deep Learning for Computer Vision and NLP",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Deep Neural Network training and optimization: Introduction to Deep Neural",
+      "hours": null,
+      "topics": [
+        "Networks",
+        "Forward and Backward propagation",
+        "Optimization techniques: Regularization",
+        "Dataset Augmentation",
+        "Early stopping",
+        "Dropout",
+        "Batch optimization",
+        "Learning Rate",
+        "Momentum optimizer"
+      ],
+      "raw_text": "Networks, Forward and Backward propagation, Optimization techniques: Regularization, Dataset Augmentation, Early stopping, Dropout, Batch optimization, Learning Rate, Momentum optimizer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Deep Learning for Computer Vision",
+      "hours": null,
+      "topics": [
+        "Convolutional Neural Networks",
+        "Image Classification",
+        "Transfer Learning & Fine-tuning",
+        "Object Detection: YOLO",
+        "SSD",
+        "Semantic Segmentation"
+      ],
+      "raw_text": "Convolutional Neural Networks, Image Classification, Transfer Learning & Fine-tuning, Object Detection: YOLO, SSD, Semantic Segmentation."
+    },
+    {
+      "unit_number": 3,
+      "title": "Deep Learning for NLP \u2013 Foundations",
+      "hours": null,
+      "topics": [
+        "Basic Text Preprocessing: Tokenization",
+        "Padding",
+        "Encoding",
+        "Word Embeddings: Word2Vec",
+        "GloVe",
+        "RNNs",
+        "LSTMs",
+        "GRUs for Sequence Modeling",
+        "Language Modeling: predicting the next word in a sequence",
+        "autocomplete",
+        "machine translation",
+        "and text generation"
+      ],
+      "raw_text": "Basic Text Preprocessing: Tokenization, Padding, Encoding, Word Embeddings: Word2Vec, GloVe, RNNs, LSTMs, GRUs for Sequence Modeling, Language Modeling: predicting the next word in a sequence, autocomplete, machine translation, and text generation."
+    },
+    {
+      "unit_number": 4,
+      "title": "Transformers and attention-based models for CV and NLP tasks: Attention",
+      "hours": null,
+      "topics": [
+        "Mechanism, Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT",
+        "Vision Transformers (ViT"
+      ],
+      "raw_text": "Mechanism, Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT. Vision Transformers (ViT)."
+    },
+    {
+      "unit_number": 5,
+      "title": "Introduction to transformers and attention-based models: Attention Mechanism,",
+      "hours": null,
+      "topics": [
+        "Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT",
+        "Vision Transformers (ViT",
+        "Test book: 1",
+        "Deep Learning, Ian Goodfellow, Yoshua Bengio and Aaron Courville, MIT Press 2",
+        "Speech and Language Processing by Daniel Jurafsky and James H",
+        "Martin. 3",
+        "Deep Learning for Computer Vision, by Rajalingappaa Shanmugamani packt"
+      ],
+      "raw_text": "Transformer Architecture (Encoder-Decoder), Pretrained Models: BERT, GPT. Vision Transformers (ViT). Test book: 1. Deep Learning, Ian Goodfellow, Yoshua Bengio and Aaron Courville, MIT Press 2. Speech and Language Processing by Daniel Jurafsky and James H. Martin. 3. Deep Learning for Computer Vision, by Rajalingappaa Shanmugamani packt"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

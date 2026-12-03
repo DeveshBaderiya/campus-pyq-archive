@@ -1,0 +1,66 @@
+{
+  "course_slug": "marketing-principles-and-strategies",
+  "course_code": "25SM01TH0203",
+  "course_name": "Marketing Principles and Strategies",
+  "source_file": "BBA_2025_Scheme-Syllabi-Credits-122-162-All-Four-Years-With-new-nomenclature-of-award-of-degree-latest.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Meaning, nature, and scope of marketing, Concepts of marketing mix,",
+      "hours": null,
+      "topics": [
+        "Marketing concepts",
+        "Functions of marketing",
+        "Difference between marketing and selling",
+        "various environmental factors affecting the marketing function"
+      ],
+      "raw_text": "Marketing concepts, Functions of marketing, Difference between marketing and selling, various environmental factors affecting the marketing function"
+    },
+    {
+      "unit_number": 2,
+      "title": "Buying Behaviour: Consumer and business buyer behaviour, Marketing research",
+      "hours": null,
+      "topics": [
+        "and analysis, Stages of the buying decision process"
+      ],
+      "raw_text": "and analysis, Stages of the buying decision process"
+    },
+    {
+      "unit_number": 3,
+      "title": "Market Segmentation: Market segmentation, Targeting, Positioning,",
+      "hours": null,
+      "topics": [
+        "Differentiation"
+      ],
+      "raw_text": "Differentiation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Product, Pricing, Physical Distribution, and Promotion: Product and its",
+      "hours": null,
+      "topics": [
+        "classification",
+        "Product life cycle",
+        "Product mix",
+        "the 4 P\u2019s of marketing",
+        "Pricing objectives",
+        "Factors influencing pricing decisions",
+        "Physical distribution and channel members"
+      ],
+      "raw_text": "classification, Product life cycle, Product mix, the 4 P\u2019s of marketing, Pricing objectives, Factors influencing pricing decisions, Physical distribution and channel members"
+    },
+    {
+      "unit_number": 5,
+      "title": "Recent Trends in Marketing: Digital marketing, Green marketing, Social media",
+      "hours": null,
+      "topics": [
+        "marketing, Search engine optimization (SEO), Search engine marketing (SEM"
+      ],
+      "raw_text": "marketing, Search engine optimization (SEO), Search engine marketing (SEM)"
+    }
+  ],
+  "program": "BBA",
+  "program_slug": "bba",
+  "department": "General",
+  "dept_slug": "gen"
+}

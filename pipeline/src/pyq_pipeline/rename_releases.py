@@ -21,12 +21,17 @@ from typing import Callable
 from .config import PipelineConfig
 from .ftp_crawler import load_manifest, save_manifest
 from .metadata import (
-    _NUMERIC_NAME_RE,
+    _is_short_abbreviation_subject,
+    _is_valid_course_code,
+    _select_header_page,
+    _extract_course_code,
     _extract_semester,
-    extract_subject_title_from_header,
+    clean_subject_fragment,
     format_course_title,
+    is_placeholder_subject,
     load_page_texts_map,
     normalize_subject_slug,
+    resolve_subject_identity,
 )
 from .naming import assign_structured_asset_names, resolve_department
 from .release_sync import parse_release_url
@@ -78,9 +83,9 @@ def _load_syllabus_titles(config: PipelineConfig) -> dict[str, str]:
             if not isinstance(entry, dict):
                 continue
             code = (entry.get("course_code") or "").strip().upper()
-            name = (entry.get("course_name") or "").strip()
-            if code and name and not name.upper().startswith("COURSE"):
-                titles.setdefault(code, name)
+            name = clean_subject_fragment(str(entry.get("course_name") or ""))
+            if code and name and not is_placeholder_subject(name, code):
+                titles.setdefault(code, format_course_title(name))
     return titles
 
 
@@ -95,6 +100,8 @@ def prepare_enriched_manifest(
     dept_updates = 0
     numeric_resolved = 0
     fy_sem_fixed = 0
+    code_title_counts: dict[tuple[str, str], dict[str, int]] = {}
+    unresolved_paths: list[str] = []
 
     for ftp_path in sorted(records.keys()):
         rec = records[ftp_path]
@@ -102,39 +109,75 @@ def prepare_enriched_manifest(
         if not meta:
             continue
 
+        page_texts = rec.get("page_texts") or text_cache.get(meta.get("paper_id", ""), [])
+        header_page = _select_header_page(page_texts)
+        first_page = page_texts[0] if page_texts else ""
+
+        curr_code = meta.get("course_code")
+        if curr_code:
+            curr_code = re.sub(r"\s+", "", str(curr_code)).upper().strip("-")
+        if curr_code and not _is_valid_course_code(curr_code):
+            curr_code = None
+        if not curr_code and header_page:
+            combined_head = "\n".join(page_texts[:4])[:6000]
+            curr_code = _extract_course_code(header_page[:2500]) or _extract_course_code(combined_head)
+        meta["course_code"] = curr_code
+
         raw_branch = meta.get("raw_branch") or meta.get("branch") or "General"
         meta["raw_branch"] = raw_branch
-        dept_info = resolve_department(meta.get("program_slug", ""), raw_branch, meta.get("course_code"))
+        dept_info = resolve_department(meta.get("program_slug", ""), raw_branch, curr_code)
         if meta.get("branch") != dept_info.ui_label:
             meta["branch"] = dept_info.ui_label
             dept_updates += 1
 
-        page_texts = rec.get("page_texts") or text_cache.get(meta.get("paper_id", ""), [])
-        first_page = page_texts[0] if page_texts else ""
-
-        if "FIRST YEAR" in raw_branch.upper() and first_page:
-            ocr_sem = _extract_semester(first_page[:2200])
+        if "FIRST YEAR" in raw_branch.upper() and (header_page or first_page):
+            ocr_sem = _extract_semester((header_page or first_page)[:2500])
             if ocr_sem in (1, 2) and meta.get("semester") != ocr_sem:
                 meta["semester"] = ocr_sem
                 fy_sem_fixed += 1
 
         curr_name = str(meta.get("course_name") or "").strip()
-        if _NUMERIC_NAME_RE.fullmatch(curr_name):
-            header_title = extract_subject_title_from_header(page_texts)
-            code_upper = (meta.get("course_code") or "").strip().upper()
-            fallback_title = syllabus_titles.get(code_upper) if (syllabus_titles and code_upper) else None
-            resolved_raw = header_title or fallback_title
-            if resolved_raw:
-                clean_title = format_course_title(resolved_raw)
-                meta["course_name"] = clean_title
-                meta["course_id"] = f"{meta['program_slug']}__{normalize_subject_slug(resolved_raw)}"
+        was_placeholder = is_placeholder_subject(curr_name, curr_code) or _is_short_abbreviation_subject(curr_name)
+        clean_title, subject_slug = resolve_subject_identity(
+            curr_name,
+            page_texts,
+            ftp_path=ftp_path,
+            course_code=curr_code,
+            syllabus_titles=syllabus_titles,
+        )
+        new_course_id = f"{meta['program_slug']}__{subject_slug}"
+        if clean_title != curr_name or meta.get("course_id") != new_course_id:
+            meta["course_name"] = clean_title
+            meta["course_id"] = new_course_id
+            if was_placeholder or clean_title != curr_name:
                 numeric_resolved += 1
+
+        if not is_placeholder_subject(clean_title, curr_code) and curr_code:
+            key = (meta.get("program_slug", ""), curr_code)
+            bucket = code_title_counts.setdefault(key, {})
+            bucket[clean_title] = bucket.get(clean_title, 0) + 1
+        elif is_placeholder_subject(clean_title, curr_code) and curr_code:
+            unresolved_paths.append(ftp_path)
 
         url_tag, url_asset = parse_release_url(rec.get("release_url"))
         if url_tag:
             meta["release_tag"] = url_tag
         if url_asset:
             meta["release_asset_name"] = url_asset
+
+    # Second pass: resolve remaining placeholder records from unambiguous same-(program, code) sibling papers
+    for ftp_path in unresolved_paths:
+        meta = records[ftp_path]["metadata"]
+        key = (meta.get("program_slug", ""), str(meta.get("course_code") or ""))
+        counts = code_title_counts.get(key)
+        if not counts:
+            continue
+        total = sum(counts.values())
+        best_title, best_n = max(counts.items(), key=lambda kv: (kv[1], kv[0]))
+        if best_n / total >= 0.75:
+            meta["course_name"] = best_title
+            meta["course_id"] = f"{meta['program_slug']}__{normalize_subject_slug(best_title)}"
+            numeric_resolved += 1
 
     target_names = assign_structured_asset_names(records)
     stats = PrepareStats(

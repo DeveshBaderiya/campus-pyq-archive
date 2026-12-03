@@ -310,16 +310,53 @@ def build_structured_asset_name(
 
 
 def assign_structured_asset_names(records: dict[str, dict]) -> dict[str, str]:
-    """Compute deterministic `<base>_<1..n>.pdf` names for every record in a manifest."""
-    counters: dict[str, int] = {}
+    """Compute deterministic `<base>_<1..n>.pdf` names, preserving existing valid slots."""
+    used: dict[str, set[int]] = {}
+    bases: dict[str, str] = {}
     result: dict[str, str] = {}
+    pending: list[str] = []
+
     for ftp_path in sorted(records.keys()):
         rec = records[ftp_path]
         meta = rec.get("metadata")
         if not meta:
             continue
         base = build_asset_base_key(meta)
-        next_idx = counters.get(base, 0) + 1
-        counters[base] = next_idx
-        result[ftp_path] = f"{base}_{next_idx}.pdf"
+        bases[ftp_path] = base
+        used.setdefault(base, set())
+
+        old_asset = str(meta.get("release_asset_name") or "").strip()
+        if not old_asset:
+            release_url = str(rec.get("release_url") or "").strip()
+            if release_url:
+                old_asset = release_url.rsplit("/", 1)[-1]
+
+        prefix = f"{base}_"
+        suffix = ".pdf"
+        if old_asset.startswith(prefix) and old_asset.endswith(suffix):
+            idx_str = old_asset[len(prefix) : -len(suffix)]
+            if (
+                idx_str.isascii()
+                and idx_str.isdigit()
+                and int(idx_str) >= 1
+                and str(int(idx_str)) == idx_str
+            ):
+                idx = int(idx_str)
+                if idx not in used[base]:
+                    used[base].add(idx)
+                    result[ftp_path] = old_asset
+                    continue
+        pending.append(ftp_path)
+
+    next_candidate: dict[str, int] = {}
+    for ftp_path in pending:
+        base = bases[ftp_path]
+        taken = used[base]
+        idx = next_candidate.get(base, 1)
+        while idx in taken:
+            idx += 1
+        taken.add(idx)
+        next_candidate[base] = idx + 1
+        result[ftp_path] = f"{base}_{idx}.pdf"
+
     return result

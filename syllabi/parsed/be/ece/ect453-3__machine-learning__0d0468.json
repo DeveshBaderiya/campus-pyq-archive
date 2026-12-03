@@ -1,0 +1,88 @@
+{
+  "course_slug": "machine-learning",
+  "course_code": "ECT453-3",
+  "course_name": "Machine Learning",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Probability: Probabilities of events, random variables, joint distribution &",
+      "hours": null,
+      "topics": [
+        "densities",
+        "moments of random variables",
+        "estimation of parameters from samples",
+        "minimum risk estimators"
+      ],
+      "raw_text": "densities, moments of random variables, estimation of parameters from samples, minimum risk estimators."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Python toolkits: Matplotlib, NumPy, Scikit-learn, NLTK, Visualizing Data",
+      "hours": null,
+      "topics": [
+        "Bar Charts, Line Charts, Scatterplots",
+        "Working with data: Reading Files",
+        "Scraping the Web",
+        "Using APIs (Example: Using the Twitter APIs",
+        "Cleaning and Munging",
+        "Manipulating Data",
+        "Rescaling",
+        "Dimensionality Reduction. 133",
+        "P a g e"
+      ],
+      "raw_text": "Bar Charts, Line Charts, Scatterplots. Working with data: Reading Files, Scraping the Web, Using APIs (Example: Using the Twitter APIs), Cleaning and Munging, Manipulating Data, Rescaling, Dimensionality Reduction. 133 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Overview of Machine learning concepts \u2013 Introduction to Bayes Theorem, Linear Regression",
+      "hours": null,
+      "topics": [
+        "model assumptions, regularization",
+        "Over fitting and train/test splits",
+        "Types of Machine learning \u2013 Supervised",
+        "Unsupervised",
+        "Reinforced learning"
+      ],
+      "raw_text": "model assumptions, regularization. Over fitting and train/test splits, Types of Machine learning \u2013 Supervised, Unsupervised, Reinforced learning,"
+    },
+    {
+      "unit_number": 4,
+      "title": "Classification and Regression Algorithms-Na\u00efve Bayes, K-Nearest Neighbors, logistic",
+      "hours": null,
+      "topics": [
+        "regression",
+        "support vector machines (SVM",
+        "decision trees",
+        "and random forest and their classification Errors"
+      ],
+      "raw_text": "regression, support vector machines (SVM), decision trees, and random forest and their classification Errors,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Clustering: sequential clustering, hierarchical clustering, probabilistic clustering, partitional",
+      "hours": null,
+      "topics": [
+        "clustering",
+        "clustering for region segmentation",
+        "Introduction to Neural Networks",
+        "back-propagation algorithm",
+        "Overview of Deep Learning"
+      ],
+      "raw_text": "clustering, clustering for region segmentation, Introduction to Neural Networks, back-propagation algorithm, Overview of Deep Learning."
+    },
+    {
+      "unit_number": 6,
+      "title": "Case Studies of Machine Learning Application: Weather forecasting, Stock market prediction,",
+      "hours": null,
+      "topics": [
+        "Object Detection and recognition, Real Time Applications"
+      ],
+      "raw_text": "Object Detection and recognition, Real Time Applications."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

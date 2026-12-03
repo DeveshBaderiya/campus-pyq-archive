@@ -1,0 +1,102 @@
+{
+  "course_slug": "unknown-course",
+  "course_code": "CAT403-1",
+  "course_name": "Code",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Financial Analytics: Introduction to Financial Analytics, Definition,",
+      "hours": null,
+      "topics": [
+        "relevance and scope",
+        "recent trends in financial analytics",
+        "Analytical thinking",
+        "Role of a Financial Analyst",
+        "Data Driven Financial Decision",
+        "Decision making under uncertainty financial analytics",
+        "Financial Accounting \u2010 concepts and conventions",
+        "classification of accounts",
+        "Rules and principles governing Double Entry Book\u2010keeping system",
+        "Meaning",
+        "Preparation of Journal",
+        "Ledger",
+        "Cash book & Trial balance"
+      ],
+      "raw_text": "relevance and scope , recent trends in financial analytics, Analytical thinking, Role of a Financial Analyst, Data Driven Financial Decision, Decision making under uncertainty financial analytics, Financial Accounting \u2010 concepts and conventions, classification of accounts, Rules and principles governing Double Entry Book\u2010keeping system, Meaning, Preparation of Journal, Ledger , Cash book & Trial balance."
+    },
+    {
+      "unit_number": 2,
+      "title": "Introduction to Analysis of Financial Data Using Statistical Tools: Statistical concepts;",
+      "hours": null,
+      "topics": [
+        "Probability",
+        "Normal",
+        "Lognormal",
+        "distribution properties",
+        "multi variate returns",
+        "Data visualization",
+        "Understanding data in finance",
+        "cleaning and pre-processing of data",
+        "Application of software on different forms of financial data set- Time Series and Cross Sectional Data"
+      ],
+      "raw_text": "Probability, Normal, Lognormal, distribution properties, multi variate returns, Data visualization, Understanding data in finance, cleaning and pre-processing of data, Application of software on different forms of financial data set- Time Series and Cross Sectional Data."
+    },
+    {
+      "unit_number": 3,
+      "title": "Financial Modelling: Introduction to Basic Financial Functions in Excel, Discounted Cash",
+      "hours": null,
+      "topics": [
+        "flows, Annuity, PMT, PV, NPV, IRR, Financial modelling using Ratios, An overview of 23",
+        "P a g e Discounted Cash Flow",
+        "NPV",
+        "IRR",
+        "Sensitivity and Simulation analysis",
+        "What if Analysis. income statement and financial statements using Excel"
+      ],
+      "raw_text": "flows, Annuity, PMT, PV, NPV, IRR, Financial modelling using Ratios, An overview of 23 | P a g e Discounted Cash Flow, NPV, IRR, Sensitivity and Simulation analysis, What if Analysis. income statement and financial statements using Excel."
+    },
+    {
+      "unit_number": 4,
+      "title": "Application of Data Science across Financial Services: Learn about Financial Data Analytics",
+      "hours": null,
+      "topics": [
+        "with respect to Data Science in Financial Services",
+        "Artificial Intelligence and Machine Learning in Financial Services",
+        "Usage of AI in Algorithmic Stock Trading",
+        "Automated Robo- Advisors",
+        "Fraud Detection and Prevention"
+      ],
+      "raw_text": "with respect to Data Science in Financial Services, Artificial Intelligence and Machine Learning in Financial Services, Usage of AI in Algorithmic Stock Trading, Automated Robo- Advisors, Fraud Detection and Prevention."
+    },
+    {
+      "unit_number": 5,
+      "title": "Optimal Portfolio Allocation: Capital Allocation Line (CAL) and Optimal Portfolio, Lending",
+      "hours": null,
+      "topics": [
+        "and Borrowing on the CAL, analysis using indifference curves",
+        "CAPM- Features of Markowitz analysis",
+        "expected returns from historical averages",
+        "efficient frontier"
+      ],
+      "raw_text": "and Borrowing on the CAL, analysis using indifference curves. CAPM- Features of Markowitz analysis, expected returns from historical averages, efficient frontier."
+    },
+    {
+      "unit_number": 6,
+      "title": "Risk-Return Trade-off & Quadratic Utility: Investments and trade consumption across time,",
+      "hours": null,
+      "topics": [
+        "trade-off between risk and return",
+        "decision making under uncertainty",
+        "indifference curves",
+        "quadratic utility function",
+        "etc"
+      ],
+      "raw_text": "trade-off between risk and return, decision making under uncertainty, indifference curves, quadratic utility function, etc."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

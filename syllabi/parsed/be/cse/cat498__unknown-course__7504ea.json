@@ -1,0 +1,111 @@
+{
+  "course_slug": "unknown-course",
+  "course_code": "CAT498",
+  "course_name": "Code",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Software Engineering, Software engineering principles, Software",
+      "hours": null,
+      "topics": [
+        "Myths",
+        "Software Engineering- A Layered Technology",
+        "Software Process Framework",
+        "Requirements Engineering Tasks",
+        "Requirement Engineering Process",
+        "Eliciting Requirement: Software Requirements Specification",
+        "Software Process Models",
+        "The Waterfall Model",
+        "Incremental Process Models",
+        "Evolutionary Process Models"
+      ],
+      "raw_text": "Myths, Software Engineering- A Layered Technology, Software Process Framework, Requirements Engineering Tasks, Requirement Engineering Process, Eliciting Requirement: Software Requirements Specification. Software Process Models, The Waterfall Model, Incremental Process Models, Evolutionary Process Models."
+    },
+    {
+      "unit_number": 2,
+      "title": "Agile Process Models, Agile metrics, Extreme Programming (XP), Scrum. An overview,",
+      "hours": null,
+      "topics": [
+        "Requirements Analysis",
+        "Analysis Modeling Approaches",
+        "Data Modeling",
+        "Object- Oriented Analysis",
+        "Scenario-Based Modeling",
+        "Flow-Oriented Modeling",
+        "Class-based Modeling",
+        "Behavioral Model",
+        "Design Engineering Concepts, Design Model, Unified Modelling Language: Star UML. 61",
+        "P a g e"
+      ],
+      "raw_text": "Requirements Analysis, Analysis Modeling Approaches, Data Modeling, Object- Oriented Analysis, Scenario-Based Modeling, Flow-Oriented Modeling, Class-based Modeling, Behavioral Model. Design Engineering Concepts, Design Model, Unified Modelling Language: Star UML. 61 | P a g e"
+    },
+    {
+      "unit_number": 3,
+      "title": "Basic concepts of testing, Testing Life Cycle, Structural Testing, Functional Technique,",
+      "hours": null,
+      "topics": [
+        "Static testing",
+        "Dynamic testing",
+        "Unit Testing",
+        "Integration Testing",
+        "Validation Testing",
+        "System Testing",
+        "Debugging",
+        "Black-Box Testing, White-Box Testing, Web Testing, Automated Testing, Selenium, JUnit"
+      ],
+      "raw_text": "Static testing, Dynamic testing, Unit Testing, Integration Testing, Validation Testing, System Testing, Debugging. Black-Box Testing, White-Box Testing, Web Testing, Automated Testing, Selenium, JUnit."
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Project management. Project Evaluation, Cost-benefit evaluation technique,",
+      "hours": null,
+      "topics": [
+        "Project Planning-stepwise project Planning",
+        "Software Effort Estimation- Albrecht Function Point Analysis",
+        "COSMIC Function Point",
+        "Cost Estimation",
+        "Project Scheduling",
+        "Gantt Chart creation tool"
+      ],
+      "raw_text": "Project Planning-stepwise project Planning, Software Effort Estimation- Albrecht Function Point Analysis, COSMIC Function Point, Cost Estimation, Project Scheduling, Gantt Chart creation tool."
+    },
+    {
+      "unit_number": 5,
+      "title": "An overview, Software Quality, A Framework for Product Metrics, Metrics for",
+      "hours": null,
+      "topics": [
+        "Analysis & Design Models",
+        "Metrics for Source Code",
+        "Metrics for Testing & Maintenance",
+        "Metrics for process & project - Software measurement",
+        "metrics for software quality",
+        "metrics for small organization",
+        "managing people in software environment"
+      ],
+      "raw_text": "Analysis & Design Models, Metrics for Source Code, Metrics for Testing & Maintenance. Metrics for process & project - Software measurement, metrics for software quality, metrics for small organization, managing people in software environment."
+    },
+    {
+      "unit_number": 6,
+      "title": "Risk management - Risk strategies, Software risks, Risk identification, Risk",
+      "hours": null,
+      "topics": [
+        "refinement",
+        "RMMM",
+        "Risk Response development & Risk Response Control",
+        "Risk Analysis: Agile risk management using Jira",
+        "Change Management- Software Configuration Management",
+        "SCM Repository",
+        "SCM Process",
+        "Estimation",
+        "Reengineering- Software reengineering",
+        "Reverse engineering"
+      ],
+      "raw_text": "refinement, RMMM, Risk Response development & Risk Response Control, Risk Analysis: Agile risk management using Jira, Change Management- Software Configuration Management, SCM Repository, SCM Process, Estimation, Reengineering- Software reengineering, Reverse engineering."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

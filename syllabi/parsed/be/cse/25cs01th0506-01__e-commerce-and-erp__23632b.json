@@ -1,0 +1,78 @@
+{
+  "course_slug": "e-commerce-and-erp",
+  "course_code": "25CS01TH0506-01",
+  "course_name": "E Commerce & ERP",
+  "source_file": "RBU-CSE-SAP-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to E-Commerce",
+      "hours": null,
+      "topics": [
+        "Definition, Evolution, and Impact of E-Commerce",
+        "E-Commerce Framework, Business Models: B2B, B2C, C2C, G2C",
+        "Benefits and limitations",
+        "E-Commerce Infrastructure: Internet, Intranet, Extranet, World Wide Web"
+      ],
+      "raw_text": "Definition, Evolution, and Impact of E-Commerce. E-Commerce Framework, Business Models: B2B, B2C, C2C, G2C. Benefits and limitations. E-Commerce Infrastructure: Internet, Intranet, Extranet, World Wide Web."
+    },
+    {
+      "unit_number": 2,
+      "title": "Electronic Payment Systems & Security",
+      "hours": null,
+      "topics": [
+        "Types of Electronic Payment Systems: Credit Cards",
+        "Debit Cards",
+        "E-Cash",
+        "E-Wallets",
+        "Smart Cards",
+        "Electronic data interchange",
+        "Risk and security issues: Encryption",
+        "Firewalls",
+        "SSL",
+        "Secure Electronic Transaction (SET",
+        "Digital Signatures and Certificates"
+      ],
+      "raw_text": "Types of Electronic Payment Systems: Credit Cards, Debit Cards, E-Cash, E-Wallets, Smart Cards. Electronic data interchange, Risk and security issues: Encryption, Firewalls, SSL, Secure Electronic Transaction (SET), Digital Signatures and Certificates."
+    },
+    {
+      "unit_number": 3,
+      "title": "ERP Fundamentals",
+      "hours": null,
+      "topics": [
+        "ERP Introduction: Overview, Evolution, Need, Characteristics, Benefits",
+        "ERP Architecture: Technical and Functional Modules",
+        "Business Process Reengineering and ERP",
+        "ERP and Related Technologies: SCM, CRM, Data Warehousing"
+      ],
+      "raw_text": "ERP Introduction: Overview, Evolution, Need, Characteristics, Benefits. ERP Architecture: Technical and Functional Modules. Business Process Reengineering and ERP. ERP and Related Technologies: SCM, CRM, Data Warehousing."
+    },
+    {
+      "unit_number": 4,
+      "title": "ERP Implementation and Lifecycle",
+      "hours": null,
+      "topics": [
+        "ERP Implementation Lifecycle: Planning, Selection, Implementation, Training, Maintenance",
+        "Critical Success Factors and Challenges",
+        "Role of Consultants, Vendors, and Users",
+        "Post-Implementation Review and Support"
+      ],
+      "raw_text": "ERP Implementation Lifecycle: Planning, Selection, Implementation, Training, Maintenance. Critical Success Factors and Challenges. Role of Consultants, Vendors, and Users. Post-Implementation Review and Support."
+    },
+    {
+      "unit_number": 5,
+      "title": "Case Studies and Trends",
+      "hours": null,
+      "topics": [
+        "Case Studies of E-Commerce platforms (e.g., Amazon, Flipkart",
+        "ERP Case Studies (SAP, Oracle, Microsoft Dynamics",
+        "Emerging Trends: M-Commerce, Social Commerce, Cloud ERP, Open Source ERP"
+      ],
+      "raw_text": "Case Studies of E-Commerce platforms (e.g., Amazon, Flipkart). ERP Case Studies (SAP, Oracle, Microsoft Dynamics). Emerging Trends: M-Commerce, Social Commerce, Cloud ERP, Open Source ERP."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

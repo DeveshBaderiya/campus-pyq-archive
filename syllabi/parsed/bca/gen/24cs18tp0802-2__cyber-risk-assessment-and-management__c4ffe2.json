@@ -1,0 +1,86 @@
+{
+  "course_slug": "cyber-risk-assessment-and-management",
+  "course_code": "24CS18TP0802-2",
+  "course_name": "Cyber Risk Assessment & Management",
+  "source_file": "BCA_Course-Book.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Defining computer security, the principles of secure software, trusted computing base, etc,",
+      "hours": null,
+      "topics": [
+        "threat modeling",
+        "advanced techniques for mapping security requirements into design specifications",
+        "Secure software implementation, deployment and ongoing management"
+      ],
+      "raw_text": "threat modeling, advanced techniques for mapping security requirements into design specifications. Secure software implementation, deployment and ongoing management."
+    },
+    {
+      "unit_number": 2,
+      "title": "Software design and an introduction to hierarchical design representations",
+      "hours": null,
+      "topics": [
+        "Difference between high-level and detailed design",
+        "Handling security with high-level design",
+        "General Design Notions",
+        "Security concerns designs at multiple levels of abstraction",
+        "Design patterns",
+        "quality assurance activities and strategies that support early vulnerability detection",
+        "Trust models",
+        "security Architecture & design reviews"
+      ],
+      "raw_text": "Difference between high-level and detailed design. Handling security with high-level design. General Design Notions. Security concerns designs at multiple levels of abstraction, Design patterns, quality assurance activities and strategies that support early vulnerability detection, Trust models, security Architecture & design reviews ."
+    },
+    {
+      "unit_number": 3,
+      "title": "Software Assurance Model: Identify project security risks & selecting risk",
+      "hours": null,
+      "topics": [
+        "management strategies",
+        "Risk Management Framework",
+        "Security Best practices/ Known Security Flaws",
+        "Architectural risk analysis",
+        "Security Testing & Reliability (Penn testing",
+        "RiskBased Security Testing"
+      ],
+      "raw_text": "management strategies, Risk Management Framework, Security Best practices/ Known Security Flaws, Architectural risk analysis, Security Testing & Reliability (Penn testing, RiskBased Security Testing."
+    },
+    {
+      "unit_number": 4,
+      "title": "Software Security in Enterprise Business: Identification and authentication, Enterprise",
+      "hours": null,
+      "topics": [
+        "Information Security",
+        "Symmetric and asymmetric cryptography",
+        "including public key cryptography",
+        "data encryption standard (DES",
+        "advanced encryption standard (AES",
+        "algorithms for hashes and message digests",
+        "Authentication",
+        "authentication schemes",
+        "access control models",
+        "Kerberos protocol",
+        "public key infrastructure (PKI",
+        "protocols specially designed for e-commerce and web applications",
+        "firewalls and VPNs"
+      ],
+      "raw_text": "Information Security, Symmetric and asymmetric cryptography, including public key cryptography, data encryption standard (DES), advanced encryption standard (AES), algorithms for hashes and message digests. Authentication, authentication schemes , access control models, Kerberos protocol, public key infrastructure (PKI), protocols specially designed for e-commerce and web applications, firewalls and VPNs."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security development frameworks. Security issues associated with the development and",
+      "hours": null,
+      "topics": [
+        "deployment of information systems",
+        "including Internet-based e-commerce",
+        "e-business",
+        "and e- service systems"
+      ],
+      "raw_text": "deployment of information systems, including Internet-based e-commerce, e-business, and e- service systems"
+    }
+  ],
+  "program": "BCA",
+  "program_slug": "bca",
+  "department": "General",
+  "dept_slug": "gen"
+}

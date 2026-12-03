@@ -1,0 +1,112 @@
+{
+  "course_slug": "chemistry",
+  "course_code": "CHT152",
+  "course_name": "Chemistry",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Solid State Chemistry",
+      "hours": 7,
+      "topics": [
+        "Bondings in atoms: Primary bonding: ionic, covalent, metallic",
+        "Secondary bonding: dipole- dipole",
+        "induced dipole-induced dipole",
+        "London dispersion/van der Waals",
+        "hydrogen",
+        "Shapes of molecules: hybridization, LCAO-MO, VSEPR theory",
+        "Electronic material: Band theory: metals, insulators, and semiconductors",
+        "Band gaps, doping",
+        "Silicon wafer production"
+      ],
+      "raw_text": "Bondings in atoms: Primary bonding: ionic, covalent, metallic. Secondary bonding: dipole- dipole, induced dipole-induced dipole, London dispersion/van der Waals, hydrogen. Shapes of molecules: hybridization, LCAO-MO, VSEPR theory. Electronic material: Band theory: metals, insulators, and semiconductors. Band gaps, doping. Silicon wafer production."
+    },
+    {
+      "unit_number": 2,
+      "title": "Nano-material-I",
+      "hours": 7,
+      "topics": [
+        "Basics of Nanochemistry: Defination of Nano",
+        "Scientific revolution-Atomic Structure and atomic size",
+        "emergence and challengs of nanoscience and nanotechnology",
+        "carbon age- new form of carbon (CNT to Graphene",
+        "One dimensional",
+        "Two dimensional and Three dimensional nanostructured materials",
+        "mechanical-physical-chemical properties",
+        "Application of Nanomaterial: Molecular electronics and nanoelectronics",
+        "Nanotechnology for waste reduction and improved energy efficiency",
+        "Carbon Nanotubes for energy storage",
+        "Hydrogen Storage in Carbon Nanotubes",
+        "nanotechnology based water treatment strategies"
+      ],
+      "raw_text": "Basics of Nanochemistry: Defination of Nano, Scientific revolution-Atomic Structure and atomic size, emergence and challengs of nanoscience and nanotechnology, carbon age- new form of carbon (CNT to Graphene), One dimensional, Two dimensional and Three dimensional nanostructured materials, mechanical-physical-chemical properties. Application of Nanomaterial: Molecular electronics and nanoelectronics, Nanotechnology for waste reduction and improved energy efficiency, Carbon Nanotubes for energy storage, Hydrogen Storage in Carbon Nanotubes, nanotechnology based water treatment strategies."
+    },
+    {
+      "unit_number": 3,
+      "title": "Advanced Materials",
+      "hours": 7,
+      "topics": [
+        "Composite materials: Introduction",
+        "Classification: Polymer Matrix Composites",
+        "Metal Matrix Composites",
+        "Ceramic Matrix Composites",
+        "Carbon\u2013Carbon Composites",
+        "Fiber- Reinforced Composites and Applications",
+        "Reinforcements: Fibres- Glass, Kevlar, Carbon, Silicon Carbide, And Born Carbide Fibres",
+        "Industrial Polymer: Thermoplastics",
+        "Thermosetting Plastics",
+        "Polymers used in electronic industries",
+        "Piezo and pyroelectric polymers",
+        "Polymers in optical media data storage devices"
+      ],
+      "raw_text": "Composite materials: Introduction, Classification: Polymer Matrix Composites, Metal Matrix Composites, Ceramic Matrix Composites, Carbon\u2013Carbon Composites, Fiber- Reinforced Composites and Applications. Reinforcements: Fibres- Glass, Kevlar, Carbon, Silicon Carbide, And Born Carbide Fibres. Industrial Polymer: Thermoplastics, Thermosetting Plastics, Polymers used in electronic industries, Piezo and pyroelectric polymers, Polymers in optical media data storage devices."
+    },
+    {
+      "unit_number": 4,
+      "title": "Computational Chemistry",
+      "hours": 6,
+      "topics": [
+        "Rate of the reaction",
+        "Order and Molecularity of the reaction",
+        "Rate expression for Zero Order",
+        "First Order and Second Order Reactions",
+        "Effect of the temperature",
+        "Use of Mathematica for determining rate of the reaction",
+        "etc"
+      ],
+      "raw_text": "Rate of the reaction, Order and Molecularity of the reaction, Rate expression for Zero Order, First Order and Second Order Reactions, Effect of the temperature, Use of Mathematica for determining rate of the reaction, etc."
+    },
+    {
+      "unit_number": 5,
+      "title": "Material Characterization using different Spectroscopic Techniques",
+      "hours": 7,
+      "topics": [
+        "Fundamentals of spectroscopy",
+        "Infrared Spectroscopy",
+        "Electronic Spectrocopy",
+        "Nuclear Magnetic Resonance Spectroscopy",
+        "Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy"
+      ],
+      "raw_text": "Fundamentals of spectroscopy, Infrared Spectroscopy, Electronic Spectrocopy, Nuclear Magnetic Resonance Spectroscopy. Fundamentals of X-Ray Diffractions (XRD), X-Ray Fluorescence (XRF) spectroscopy."
+    },
+    {
+      "unit_number": 6,
+      "title": "Water Technology",
+      "hours": 8,
+      "topics": [
+        "Impurities in natural water",
+        "hardness and alkalinity",
+        "Disadvantages of hardness i. e. sludge and scale formation",
+        "softening of water using lime-soda",
+        "zeolite and ion-exchange method",
+        "advantages and limitations of these water softening processes",
+        "Desalination of water using Reverse Osmosis"
+      ],
+      "raw_text": "Impurities in natural water, hardness and alkalinity, Disadvantages of hardness i. e. sludge and scale formation, softening of water using lime-soda, zeolite and ion-exchange method, advantages and limitations of these water softening processes, Desalination of water using Reverse Osmosis."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

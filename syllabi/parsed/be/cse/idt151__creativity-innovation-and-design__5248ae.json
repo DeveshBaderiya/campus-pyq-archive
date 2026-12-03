@@ -1,0 +1,84 @@
+{
+  "course_slug": "creativity-innovation-and-design",
+  "course_code": "IDT151",
+  "course_name": "Creativity, Innovation & Design",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Making a case for creativity, Creative thinking as a skill, Valuing",
+      "hours": null,
+      "topics": [
+        "diversity in thinking: Thinking preferences",
+        "Creativity styles",
+        "Creativity in problem solving"
+      ],
+      "raw_text": "diversity in thinking: Thinking preferences, Creativity styles, Creativity in problem solving"
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking: Thinking differently , Lateral thinking, Mind stimulation: games,",
+      "hours": null,
+      "topics": [
+        "brain-twisters and puzzles",
+        "Idea-collection processes",
+        "Brainstorming/Brainwriting",
+        "The SCAMPER methods",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "Mapping thoughts",
+        "Other (new approaches"
+      ],
+      "raw_text": "brain-twisters and puzzles, Idea-collection processes, Brainstorming/Brainwriting, The SCAMPER methods, Metaphoric thinking, Outrageous thinking , Mapping thoughts, Other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Using Math and Science, Systematic logical thinking, Using math concepts, Eight",
+      "hours": null,
+      "topics": [
+        "Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation"
+      ],
+      "raw_text": "Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Systematic Inventive Thinking: Systematic inventive thinking: The TRIZ methodology,",
+      "hours": null,
+      "topics": [
+        "Decision and Evaluation: Focused thinking framework",
+        "Six thinking hats",
+        "Ethical considerations"
+      ],
+      "raw_text": "Decision and Evaluation: Focused thinking framework, Six thinking hats , Ethical considerations"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design for Innovation: Introduction to design for interaction, nine lessons for",
+      "hours": null,
+      "topics": [
+        "innovation, difference in creativity and innovation, Building blocks for innovation"
+      ],
+      "raw_text": "innovation, difference in creativity and innovation, Building blocks for innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Intellectual Property: Introduction to intellectual property: Patents, Copyrights\u00a9,",
+      "hours": null,
+      "topics": [
+        "Trademarks \u00ae, Trade Secret, Unfair Competition"
+      ],
+      "raw_text": "Trademarks \u00ae, Trade Secret, Unfair Competition."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

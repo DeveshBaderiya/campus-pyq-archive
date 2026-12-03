@@ -1,0 +1,89 @@
+{
+  "course_slug": "category-vocational-and-skill-enhancement-course-vsec",
+  "course_code": "CCT1003",
+  "course_name": "Category: Vocational & Skill Enhancement Course (VSEC",
+  "source_file": "CSE-CYSE-PROGRAMME-SCHEME-SYLLABI-2023-24-NEP-1_6.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "UI/UX Overview: Introduction to UI/UX, Principles of UI/UX, UI Components, Design Thinking,",
+      "hours": null,
+      "topics": [
+        "Interaction Design, Usability"
+      ],
+      "raw_text": "Interaction Design, Usability."
+    },
+    {
+      "unit_number": 2,
+      "title": "UI Programming: Basic of HTML5, Elements of HTML5, Background of CSS, Bootstrap CSS,",
+      "hours": null,
+      "topics": [
+        "Fundamentals of JavaScript, HTML DOM Manipulations"
+      ],
+      "raw_text": "Fundamentals of JavaScript, HTML DOM Manipulations."
+    },
+    {
+      "unit_number": 3,
+      "title": "UX Programming: Figma Basics, How to identify user needs, Wireframe and Prototype, Digital",
+      "hours": null,
+      "topics": [
+        "Storytelling"
+      ],
+      "raw_text": "Storytelling."
+    },
+    {
+      "unit_number": 2,
+      "title": "Practical- Exercises for Health and Wellness",
+      "hours": null,
+      "topics": [
+        "Warm-Up and Cool Down - General & Specific Exercises",
+        "Physical Fitness Activities",
+        "Stretching Exercises",
+        "General & Specific Exercises for Strength",
+        "Speed",
+        "Agility",
+        "Flexibility",
+        "coordinative abilities",
+        "Cardiovascular Exercises",
+        "Assessment of BMI",
+        "Relaxation techniques",
+        "Physical Efficiency Tests"
+      ],
+      "raw_text": "\u2022 Warm-Up and Cool Down - General & Specific Exercises \u2022 Physical Fitness Activities \u2022 Stretching Exercises \u2022 General & Specific Exercises for Strength, Speed, Agility, Flexibility, coordinative abilities \u2022 Cardiovascular Exercises \u2022 Assessment of BMI \u2022 Relaxation techniques \u2022 Physical Efficiency Tests"
+    },
+    {
+      "unit_number": 3,
+      "title": "Yoga",
+      "hours": null,
+      "topics": [
+        "Shukshma Vyayam",
+        "Suryanamaskar",
+        "Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position",
+        "Basic Set of Pranayama & Meditation References: 1",
+        "Russell, R.P. (1994",
+        "Health and Fitness Through Physical Education",
+        "USA: Human Kinetics. 2",
+        "Uppal, A.K. (1992",
+        "Physical Fitness",
+        "New Delhi: Friends Publication. 3",
+        "AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4",
+        "Kumar, Ajith. (1984) Yoga Pravesha",
+        "Bengaluru: Rashtrothanna Prakashana. 5",
+        "Devinder K",
+        "Kansal",
+        "A Textbook of Test Evaluation",
+        "Accreditation",
+        "Measurements and Standards (TEAMS \u2018Science) Shri Ramdeobaba College of Engineering & Management",
+        "Nagpur Syllabus for Semester B.Tech",
+        "I / II (Cyber Security, Artificial Intelligence and Machine learning, Data Science, Computer Science and Engineering and Information Technology) Course Code PHT 2001/1006 Category Basic Science Course Course Title Introduction to Quantum Computing (Theory) Scheme& Credits L T P Credits Semester I / II 2 1 0 3 Course Objectives 1",
+        "To introduce the fundamentals of quantum computing to students 2",
+        "The problem-solving approach using finite dimensional mathematics"
+      ],
+      "raw_text": "\u2022 Shukshma Vyayam \u2022 Suryanamaskar \u2022 Basic Set of Yogasanas \u2013 Sitting, standing, supine and prone position \u2022 Basic Set of Pranayama & Meditation References: 1. Russell, R.P. (1994). Health and Fitness Through Physical Education. USA: Human Kinetics. 2. Uppal, A.K. (1992). Physical Fitness. New Delhi: Friends Publication. 3. AAPHERD \u201cHealth related Physical Fitness Test Manual.\u201d1980 Published by Association drive Reston Virginia 4. Kumar, Ajith. (1984) Yoga Pravesha. Bengaluru: Rashtrothanna Prakashana. 5. Dr. Devinder K. Kansal, A Textbook of Test Evaluation, Accreditation, Measurements and Standards (TEAMS \u2018Science) Shri Ramdeobaba College of Engineering & Management, Nagpur Syllabus for Semester B.Tech. I / II (Cyber Security, Artificial Intelligence and Machine learning, Data Science, Computer Science and Engineering and Information Technology) Course Code PHT 2001/1006 Category Basic Science Course Course Title Introduction to Quantum Computing (Theory) Scheme& Credits L T P Credits Semester I / II 2 1 0 3 Course Objectives 1. To introduce the fundamentals of quantum computing to students 2. The problem-solving approach using finite dimensional mathematics"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

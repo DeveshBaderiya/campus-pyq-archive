@@ -1,0 +1,129 @@
+{
+  "course_slug": "principals-of-management-elective-v",
+  "course_code": "MET453-2",
+  "course_name": "Principals of Management (Elective-V",
+  "source_file": "AICTE-Scheme-and-Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to Management : Definition, Meaning, Nature, Characteristics, Scope Importance of",
+      "hours": null,
+      "topics": [
+        "Management",
+        "Management and Administration",
+        "Levels of Management",
+        "Manager as a Professional",
+        "Managerial Functions and Skills",
+        "Managerial Effectiveness",
+        "Qualities of a Good Manager",
+        "Development of Management Thought",
+        "Classical",
+        "Neo-Classical and Modern Approaches",
+        "Contributions of Management Thinkers"
+      ],
+      "raw_text": "Management, Management and Administration, Levels of Management, Manager as a Professional, Managerial Functions and Skills, Managerial Effectiveness, Qualities of a Good Manager. Development of Management Thought, Classical, Neo-Classical and Modern Approaches, Contributions of Management Thinkers."
+    },
+    {
+      "unit_number": 2,
+      "title": "Organization : Introduction, Meaning, Definition, Functions of Organization, Principles of Organization,",
+      "hours": null,
+      "topics": [
+        "Nature or Characteristics of Organization",
+        "Importance of Organization Classification of Organizations",
+        "organizational Structure",
+        "Formal and Informal Organization",
+        "Line and staff functions",
+        "Departmentalization - Need and Importance",
+        "Basis",
+        "Centralization and Decentralization",
+        "Delegation of Authority",
+        "Authority &Responsibility",
+        "Span of Control"
+      ],
+      "raw_text": "Nature or Characteristics of Organization, Importance of Organization Classification of Organizations, organizational Structure, Formal and Informal Organization, Line and staff functions. Departmentalization - Need and Importance, Basis, Centralization and Decentralization, Delegation of Authority, Authority &Responsibility, Span of Control"
+    },
+    {
+      "unit_number": 3,
+      "title": "Planning and Decision Making : Planning - Introduction, Meaning, Definition, Nature , Characteristics,",
+      "hours": null,
+      "topics": [
+        "Objectives of Planning",
+        "Types of Plans",
+        "Steps involved in Planning",
+        "Process of Planning",
+        "Limitations of Planning",
+        "Management by Objectives. 175 Shri Ramdeobaba College Of Engineering and Management",
+        "Nagpur Decision Making -Introduction",
+        "Definition",
+        "Characteristics of Decision-making",
+        "Types of Decisions",
+        "Steps involved in Decision Making",
+        "Individual vs",
+        "Group Decision Making"
+      ],
+      "raw_text": "Objectives of Planning, Types of Plans, Steps involved in Planning, Process of Planning, Limitations of Planning, Management by Objectives. 175 Shri Ramdeobaba College Of Engineering and Management, Nagpur Decision Making -Introduction, Definition, Characteristics of Decision-making, Types of Decisions, Steps involved in Decision Making, Individual vs. Group Decision Making."
+    },
+    {
+      "unit_number": 4,
+      "title": "Communicating and Motivating : Communication - Definition, Importance, Process of Communication,",
+      "hours": null,
+      "topics": [
+        "Types of Communication",
+        "Barriers to Communication",
+        "Principles of Effective Communication",
+        "Technical Communication",
+        "Motivation -Introduction",
+        "Definition",
+        "Importance of Motivation",
+        "Theories of Motivation",
+        "Difference between Motivation and Morale",
+        "Job Satisfaction"
+      ],
+      "raw_text": "Types of Communication, Barriers to Communication, Principles of Effective Communication, Technical Communication. Motivation -Introduction, Definition, Importance of Motivation, Theories of Motivation, Difference between Motivation and Morale, Job Satisfaction."
+    },
+    {
+      "unit_number": 5,
+      "title": "Directing",
+      "hours": null,
+      "topics": [
+        "Coordinating and Controlling : Directing - Introduction",
+        "Definition",
+        "Importance",
+        "Characteristics",
+        "Principles of Direction",
+        "Techniques of Direction",
+        "Co-ordination - Introduction",
+        "Need",
+        "Principles of Co-ordination",
+        "Steps for Effective Co- ordination",
+        "Coordination and Co-operation.n Control - Introduction",
+        "Scope",
+        "Characteristics of Control",
+        "Steps in Control Process",
+        "Requirements of Effective Control System",
+        "Techniques of Control",
+        "Advantages and Limitations of Control"
+      ],
+      "raw_text": "Coordinating and Controlling : Directing - Introduction, Definition, Importance, Characteristics, Principles of Direction, Techniques of Direction. Co-ordination - Introduction, Definition, Need, Importance, Characteristics, Principles of Co-ordination, Steps for Effective Co- ordination, Coordination and Co-operation.n Control - Introduction, Definition, Need, Scope, Characteristics of Control, Steps in Control Process, Requirements of Effective Control System, Techniques of Control, Advantages and Limitations of Control."
+    },
+    {
+      "unit_number": 6,
+      "title": "Leadership : Introduction, Definition, Need or Importance, Characteristics of Leadership, Qualities of",
+      "hours": null,
+      "topics": [
+        "Leadership",
+        "Managers as Leaders",
+        "Theories of Leadership",
+        "Types of Leaders",
+        "Leadership Styles",
+        "Techniques of Leadership",
+        "Team Building and Mentoring"
+      ],
+      "raw_text": "Leadership, Managers as Leaders, Theories of Leadership, Types of Leaders, Leadership Styles, Techniques of Leadership, Team Building and Mentoring."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ME",
+  "dept_slug": "me"
+}

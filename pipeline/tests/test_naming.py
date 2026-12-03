@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from pyq_pipeline.ftp_crawler import normalize_ftp_path
 from pyq_pipeline.metadata import extract_paper_metadata
 from pyq_pipeline.naming import (
@@ -204,3 +206,75 @@ def test_raw_branch_preserved_and_resolve_department_idempotent():
         }
     )
     assert name_leg.startswith("be_legacy-it_computer-networks_")
+
+
+def test_build_catalog_merges_typo_duplicates_without_merging_distinct_subjects(tmp_path: Path):
+    import json
+    from pyq_pipeline.build_catalog import build_web_bundle
+    from pyq_pipeline.config import PipelineConfig
+    from pyq_pipeline.metadata import extract_paper_metadata
+
+    config = PipelineConfig(repo_root=tmp_path)
+    recs = {}
+    samples = [
+        ("/B. E/CSE/REGULAR/SUMMER-2023/SEM5/2-Seta_Cst358_Complier Design-Ok.pdf", "Course Code: CST 358"),
+        ("/B. E/CSE/REGULAR/SUMMER-2024/SEM5/Compiler Design.pdf", "Course Code: CST 358"),
+        ("/B. E/CSE/REGULAR/SUMMER-2022/SEM5/5-Seta_Cst323_Artificial Intelligence-Ok.pdf", "Course Code: CST 323"),
+        ("/B. E/CSE/REGULAR/SUMMER-2023/SEM5/Computer Networks.pdf", "Course Code: CST 323"),
+        ("/MBA/MAKE UP/SUMMER-2017/FINANCIAL MANAGEMENT/SCAN_20170920_124601260.pdf", "Calculate EBIT and NPV."),
+    ]
+    for ftp_path, header in samples:
+        info = normalize_ftp_path(ftp_path)
+        meta = extract_paper_metadata(info, [header])
+        recs[ftp_path] = {
+            "ftp_path": ftp_path,
+            "metadata": meta.to_dict(),
+            "release_url": f"https://github.com/o/r/releases/download/{meta.release_tag}/{meta.release_asset_name}",
+            "page_texts": [header],
+            "pages": 1,
+            "chars_per_page": 50,
+            "low_confidence": False,
+        }
+    (tmp_path / "syllabi" / "parsed").mkdir(parents=True)
+    (tmp_path / "web" / "public" / "data").mkdir(parents=True)
+    catalog = build_web_bundle({"records": recs}, config)
+    by_name = {c["course_name"]: c for c in catalog["courses"]}
+    assert "Compiler Design" in by_name and by_name["Compiler Design"]["paper_count"] == 2
+    assert "Artificial Intelligence" in by_name
+    assert "Computer Networks" in by_name
+    assert "Financial Management" in by_name
+
+
+def test_assign_structured_asset_names_preserves_existing_live_slot():
+    base_meta = {
+        "program_slug": "be",
+        "branch": "CSE",
+        "raw_branch": "CSE",
+        "course_name": "Machine Learning",
+        "course_code": "CST301",
+        "semester": 5,
+        "exam_type": "Regular",
+        "year": 2023,
+        "session": "Summer",
+    }
+    earlier_path = "/B. E/CSE/REGULAR/SUMMER-2023/MACHINE LEARNING (2).pdf"
+    later_clean_path = "/B. E/CSE/MINORS/REGULAR/SUMMER-2023/MACHINE LEARNING.pdf"
+    recs = {
+        earlier_path: {
+            "ftp_path": earlier_path,
+            "metadata": {
+                **base_meta,
+                "release_asset_name": "be_cse_old-dirty-name_cst301_sem5_regular_2023-summer_1.pdf",
+            },
+        },
+        later_clean_path: {
+            "ftp_path": later_clean_path,
+            "metadata": {
+                **base_meta,
+                "release_asset_name": "be_cse_machine-learning_cst301_sem5_regular_2023-summer_1.pdf",
+            },
+        },
+    }
+    assigned = assign_structured_asset_names(recs)
+    assert assigned[later_clean_path] == "be_cse_machine-learning_cst301_sem5_regular_2023-summer_1.pdf"
+    assert assigned[earlier_path] == "be_cse_machine-learning_cst301_sem5_regular_2023-summer_2.pdf"

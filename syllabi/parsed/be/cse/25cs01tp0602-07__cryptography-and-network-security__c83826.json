@@ -1,0 +1,63 @@
+{
+  "course_slug": "cryptography-and-network-security",
+  "course_code": "25CS01TP0602-07",
+  "course_name": "Cryptography & Network Security",
+  "source_file": "RBU-CSE-Scheme-and-Syllabus-2025-26-updated.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Types of Attacks and Software Vulnerabilities, System Security: Buffer overflow and",
+      "hours": null,
+      "topics": [
+        "malicious software, Intrusion detection system, Firewalls",
+        "Mathematics of Cryptography"
+      ],
+      "raw_text": "malicious software, Intrusion detection system, Firewalls. Mathematics of Cryptography."
+    },
+    {
+      "unit_number": 2,
+      "title": "Classical Ciphers, Modern Block ciphers: DES, Triple DES, Blowfish, AES. Block",
+      "hours": null,
+      "topics": [
+        "cipher modes of operation, Asymmetric key ciphers: RSA"
+      ],
+      "raw_text": "cipher modes of operation, Asymmetric key ciphers: RSA."
+    },
+    {
+      "unit_number": 3,
+      "title": "Message Integrity and Authentication: Requirements of Hash functions and MAC,",
+      "hours": null,
+      "topics": [
+        "Algorithms: MD5, SHA-1, Whirlpool, HMAC",
+        "Digital Signatures: Algorithms: RSA, DSS, Attacks, variations and applications"
+      ],
+      "raw_text": "Algorithms: MD5, SHA-1, Whirlpool, HMAC. Digital Signatures: Algorithms: RSA, DSS, Attacks, variations and applications."
+    },
+    {
+      "unit_number": 4,
+      "title": "Key Management: Symmetric key distribution, Symmetric key agreement, Public",
+      "hours": null,
+      "topics": [
+        "key distribution",
+        "Entity Authentication: Password based",
+        "Challenge Response protocols",
+        "Zero knowledge protocols",
+        "Biometrics"
+      ],
+      "raw_text": "key distribution. Entity Authentication: Password based, Challenge Response protocols, Zero knowledge protocols, Biometrics."
+    },
+    {
+      "unit_number": 5,
+      "title": "Security protocols at Application layer: PGP, SET, Kerberos",
+      "hours": null,
+      "topics": [
+        "Security protocol at Network layer: IPSec Security protocol at Transport layer: SSL and TLS"
+      ],
+      "raw_text": "Security protocol at Network layer: IPSec Security protocol at Transport layer: SSL and TLS"
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

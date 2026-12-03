@@ -1,0 +1,90 @@
+{
+  "course_slug": "sensors-for-smart-city",
+  "course_code": "ECTM51",
+  "course_name": "Sensors for Smart City",
+  "source_file": "2022-23_ECE_Syllabus.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Smart City: Concept, Definition, Criteria for smart cities, Smartness (Eg. Environment, Mobility,",
+      "hours": null,
+      "topics": [
+        "Economy, Utilities, Transportation, road Infrastructure, Health Care etc"
+      ],
+      "raw_text": "Economy, Utilities, Transportation, road Infrastructure, Health Care etc.)"
+    },
+    {
+      "unit_number": 2,
+      "title": "Sensor Characteristics: Transfer function, accuracy, calibration, hysteresis, nonlinearity,",
+      "hours": null,
+      "topics": [
+        "saturation",
+        "repeatability",
+        "dead band",
+        "resolution",
+        "output impedance",
+        "excitation",
+        "dynamic characteristics",
+        "environmental factors",
+        "reliability and application characteristics"
+      ],
+      "raw_text": "saturation, repeatability, dead band, resolution, output impedance, excitation, dynamic characteristics, environmental factors, reliability and application characteristics."
+    },
+    {
+      "unit_number": 3,
+      "title": "Review of transducers for various parameters (like temperature, pressure, flow, level,",
+      "hours": null,
+      "topics": [
+        "humidity, acceleration, vibration etc.) 183",
+        "P a g e"
+      ],
+      "raw_text": "humidity, acceleration, vibration etc.) 183 | P a g e"
+    },
+    {
+      "unit_number": 4,
+      "title": "Sensor Materials and overview of sensor technologies: Silicon as Sensing Material, Plastics,",
+      "hours": null,
+      "topics": [
+        "Metals",
+        "Ceramics",
+        "Glasses",
+        "Optical Glasses",
+        "Nano-materials",
+        "Overview of Surface Processing technologies"
+      ],
+      "raw_text": "Metals, Ceramics, Glasses, Optical Glasses, Nano-materials, Overview of Surface Processing technologies."
+    },
+    {
+      "unit_number": 5,
+      "title": "IEEE Standards for advance Sensors: Fundamentals, IEEE 1451 standard for smart sensors,",
+      "hours": null,
+      "topics": [
+        "Sensor Signals and Systems",
+        "Sensor speci\ufb01cations",
+        "Sensor Characteristics",
+        "Physical principles of sensing"
+      ],
+      "raw_text": "Sensor Signals and Systems, Sensor speci\ufb01cations, Sensor Characteristics, Physical principles of sensing."
+    },
+    {
+      "unit_number": 6,
+      "title": "Applications: Smart street lighting, Smart Parking, Environmental pollution monitoring,",
+      "hours": null,
+      "topics": [
+        "Vehicular tracking",
+        "Smart Traffic Control",
+        "Waste Management",
+        "Smart Grid",
+        "Smart Cars",
+        "Smart Homes",
+        "Smart Domestic Appliances",
+        "Smart Toys etc"
+      ],
+      "raw_text": "Vehicular tracking, Smart Traffic Control, Waste Management, Smart Grid, Smart Cars, Smart Homes, Smart Domestic Appliances, Smart Toys etc."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "ECE",
+  "dept_slug": "ece"
+}

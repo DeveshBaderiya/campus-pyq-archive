@@ -1,0 +1,85 @@
+{
+  "course_slug": "cct103",
+  "course_code": "CCT103",
+  "course_name": "Code:CCT103",
+  "source_file": "B.-Tech-Cyber-Security_Syllabus_2022-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Basics of Digital Electronics",
+      "hours": null,
+      "topics": [
+        "Motivation for digital systems: Logic and Boolean Algebra, Number Systems",
+        "Logic Gates & Truth Tables",
+        "Demorgan\u2019s law",
+        "Minimization of combinational circuits using Karnaugh maps upto five variable",
+        "Map manipulation-essential prime implicants, non essential prime implicants"
+      ],
+      "raw_text": "Motivation for digital systems: Logic and Boolean Algebra, Number Systems. Logic Gates & Truth Tables, Demorgan\u2019s law, Minimization of combinational circuits using Karnaugh maps upto five variable. Map manipulation-essential prime implicants, non essential prime implicants."
+    },
+    {
+      "unit_number": 2,
+      "title": "\u2013 Combinational Circuit Design",
+      "hours": null,
+      "topics": [
+        "Design procedure: Multiplexers",
+        "Demultiplexer",
+        "Encoders ,Decoders ,Code Converters",
+        "Adders",
+        "Subtractor (Half ,Full",
+        "BCD Adder/ Subtractor",
+        "ripple and carry look-ahead addition"
+      ],
+      "raw_text": "Design procedure: Multiplexers, Demultiplexer, Encoders ,Decoders ,Code Converters, Adders , Subtractor (Half ,Full), BCD Adder/ Subtractor , ripple and carry look-ahead addition."
+    },
+    {
+      "unit_number": 3,
+      "title": "Sequential circuit Design-I",
+      "hours": null,
+      "topics": [
+        "Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops",
+        "Master Slave Conversion of one of type of F/F to another Sequential circuit",
+        "Analysis \u2013Input equations, state table, analysis with J-K Flip flops",
+        "Sequential circuit Design, Design procedure, Designing with D & J-K Flip flop"
+      ],
+      "raw_text": "Storage elements, Flip-flops and latches: D, T, J/K, S/R flip-flops. Master Slave Conversion of one of type of F/F to another Sequential circuit. Analysis \u2013Input equations, state table, analysis with J-K Flip flops. Sequential circuit Design, Design procedure, Designing with D & J-K Flip flop."
+    },
+    {
+      "unit_number": 4,
+      "title": "Sequential circuit Design-II",
+      "hours": null,
+      "topics": [
+        "Counters, asynchronous and synchronous design using state and excitation tables",
+        "Registers & Shift registers"
+      ],
+      "raw_text": "Counters, asynchronous and synchronous design using state and excitation tables. Registers & Shift registers."
+    },
+    {
+      "unit_number": 5,
+      "title": "Programmable logic Design",
+      "hours": null,
+      "topics": [
+        "Memory & Programmable logic Devices: RAM",
+        "Array of RAM IC\u2019s",
+        "Read only Memory",
+        "PLA",
+        "PAL",
+        "Flash Memories"
+      ],
+      "raw_text": "Memory & Programmable logic Devices: RAM, Array of RAM IC\u2019s, Read only Memory, PLA, PAL, Flash Memories"
+    },
+    {
+      "unit_number": 6,
+      "title": "Fundamentals of Microprocessor",
+      "hours": null,
+      "topics": [
+        "Introduction to \u00b5p 8085, Addressing modes, Instruction set, Programming of \u00b5p 8085"
+      ],
+      "raw_text": "Introduction to \u00b5p 8085, Addressing modes, Instruction set, Programming of \u00b5p 8085."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

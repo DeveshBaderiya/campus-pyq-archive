@@ -1,0 +1,53 @@
+{
+  "course_slug": "applied-statistics-and-quantitative-techniques",
+  "course_code": "24SM50TH1175",
+  "course_name": "Applied Statistics & Quantitative Techniques",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Frequency Distribution and Graphical Representations, Review of Measures of",
+      "hours": null,
+      "topics": [
+        "Central Tendency & Dispersion \u2013 Mean, Median, Mode",
+        "Range, Quartile Deviation, Mean Deviation, Standard Deviation",
+        "Measures of Dispersion",
+        "Range",
+        "Mean Deviation",
+        "Standard Deviation Unit \u2013 II: Bivariate analysis: Bivariate correlation and regression",
+        "Coefficient of determination",
+        "assumptions in the regression model",
+        "Fitting linear and second degree trends",
+        "tests of significance for the correlation and regression coefficients",
+        "Unit \u2013 III : Probability Distributions: Binomial, Poisson and Normal Distributions",
+        "Estimation: Population and Samples",
+        "Parameters and Statistics",
+        "Point and Interval Estimation",
+        "Estimator and Estimates",
+        "Confidence Intervals",
+        "Interval Estimates of Mean and Proportion from Large Samples",
+        "Interval Estimation Using t Distribution",
+        "Sample Size for Estimating Means and Proportions",
+        "Unit \u2013 IV : Linear Programming: Formulation of L.P",
+        "Problems",
+        "Graphical Solutions (Special cases: Multiple optimal solution, infeasibility, unbounded solution",
+        "Simplex Method Unit \u2013 V : Decision Theory: Decision making environment",
+        "Construction of Pay off Table",
+        "Opportunity Loss Table",
+        "Decision under uncertainity",
+        "Decision under Risk: EMV",
+        "EOL",
+        "EVPI",
+        "Unit \u2013 VI : Simulation: Monte Carlo Simulation Technique",
+        "Stochastic Simulation and Random Numbers",
+        "Types of Simulation Problems",
+        "Advantages and Disadvantages"
+      ],
+      "raw_text": "Central Tendency & Dispersion \u2013 Mean, Median, Mode. Range, Quartile Deviation, Mean Deviation, Standard Deviation. Measures of Dispersion, Range, Mean Deviation, Standard Deviation Unit \u2013 II: Bivariate analysis: Bivariate correlation and regression, Coefficient of determination, assumptions in the regression model, Fitting linear and second degree trends, tests of significance for the correlation and regression coefficients. Unit \u2013 III : Probability Distributions: Binomial, Poisson and Normal Distributions. Estimation: Population and Samples, Parameters and Statistics, Point and Interval Estimation, Estimator and Estimates, Confidence Intervals, Interval Estimates of Mean and Proportion from Large Samples, Interval Estimation Using t Distribution, Sample Size for Estimating Means and Proportions. Unit \u2013 IV : Linear Programming: Formulation of L.P. Problems, Graphical Solutions (Special cases: Multiple optimal solution, infeasibility, unbounded solution); Simplex Method Unit \u2013 V : Decision Theory: Decision making environment, Construction of Pay off Table, Opportunity Loss Table, Decision under uncertainity, Decision under Risk: EMV, EOL, EVPI. Unit \u2013 VI : Simulation: Monte Carlo Simulation Technique, Stochastic Simulation and Random Numbers, Types of Simulation Problems, Advantages and Disadvantages."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

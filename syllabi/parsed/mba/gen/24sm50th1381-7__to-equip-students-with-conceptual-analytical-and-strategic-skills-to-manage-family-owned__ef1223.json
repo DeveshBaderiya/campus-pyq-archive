@@ -1,0 +1,64 @@
+{
+  "course_slug": "to-equip-students-with-conceptual-analytical-and-strategic-skills-to-manage-family-owned",
+  "course_code": "24SM50TH1381-7",
+  "course_name": "To equip students with conceptual, analytical, and strategic skills to manage family-owned",
+  "source_file": "MBA-2024-26-final-Credits-101-dt.12.07.2025.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Ownership of an Enterprise Built to Last: Shareholder Priorities, Responsibility of",
+      "hours": null,
+      "topics": [
+        "shareholders, Values and Principles, Effective Governance"
+      ],
+      "raw_text": "shareholders, Values and Principles, Effective Governance"
+    },
+    {
+      "unit_number": 2,
+      "title": "Succession and Transfer of Power: Role of CEO, Transfer of Power, Exit styles,",
+      "hours": null,
+      "topics": [
+        "Role of CEO spouse, Implications"
+      ],
+      "raw_text": "Role of CEO spouse, Implications."
+    },
+    {
+      "unit_number": 3,
+      "title": "HUF & Muslim Law: Distinctive features of HUF, Mode of Creation of HUF, and",
+      "hours": null,
+      "topics": [
+        "Amendments in Hindu Succession Act, Muslim Law"
+      ],
+      "raw_text": "Amendments in Hindu Succession Act, Muslim Law"
+    },
+    {
+      "unit_number": 4,
+      "title": "Financial Considerations and Valuation of The Family Business: Financial",
+      "hours": null,
+      "topics": [
+        "measures that matter",
+        "financial statement analysis",
+        "the dupont approach to return on equity (roe",
+        "what is your business worth? Business Valuation and valuation Methods",
+        "nonfinancial returns and costs not captured by business valuation"
+      ],
+      "raw_text": "measures that matter, financial statement analysis, the dupont approach to return on equity (roe), what is your business worth? Business Valuation and valuation Methods, nonfinancial returns and costs not captured by business valuation."
+    },
+    {
+      "unit_number": 5,
+      "title": "Creating A Strategy: Strategic Planning and Family Business, The Zero Sum Family",
+      "hours": null,
+      "topics": [
+        "Dynamics",
+        "Stages of Business Development",
+        "Life cycle stages influencing Family Business Strategy",
+        "creating value with unique business model"
+      ],
+      "raw_text": "Dynamics, Stages of Business Development, Life cycle stages influencing Family Business Strategy, creating value with unique business model."
+    }
+  ],
+  "program": "MBA",
+  "program_slug": "mba",
+  "department": "General",
+  "dept_slug": "gen"
+}

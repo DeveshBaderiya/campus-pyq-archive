@@ -1,0 +1,108 @@
+{
+  "course_slug": "natural-language-processing",
+  "course_code": "CAT308",
+  "course_name": "Natural Language Processing",
+  "source_file": "B.-Tech.-Artificial-Intelligence-Machine-Learning_22-23.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction to NLP, Morphology",
+      "hours": null,
+      "topics": [
+        "Introduction to NLP",
+        "Stages of NLP",
+        "Ambiguity",
+        "Information Theory Essentials",
+        "Linguistic Essentials : Parts of Speech and Morphology",
+        "Morphological analysis and generation using Finite State Automata and Finite State transducer"
+      ],
+      "raw_text": "Introduction to NLP, Stages of NLP, Ambiguity, Information Theory Essentials , Linguistic Essentials : Parts of Speech and Morphology, Morphological analysis and generation using Finite State Automata and Finite State transducer."
+    },
+    {
+      "unit_number": 2,
+      "title": "Markov Model and POS Tagging",
+      "hours": null,
+      "topics": [
+        "Markov Model: Hidden Markov model",
+        "Fundamentals",
+        "Probability of properties",
+        "Parameter estimation",
+        "Variants",
+        "Multiple input observation",
+        "The Information Sources in Tagging: Markov model taggers",
+        "Viterbi algorithm",
+        "Applying HMMs to POS tagging",
+        "Applications of Tagging"
+      ],
+      "raw_text": "Markov Model: Hidden Markov model, Fundamentals, Probability of properties, Parameter estimation, Variants, Multiple input observation. The Information Sources in Tagging: Markov model taggers, Viterbi algorithm, Applying HMMs to POS tagging, Applications of Tagging"
+    },
+    {
+      "unit_number": 3,
+      "title": "Syntax and Semantics",
+      "hours": null,
+      "topics": [
+        "Shallow Parsing and Chunking",
+        "Shallow Parsing with Conditional Random Fields (CRF",
+        "Lexical Semantics",
+        "WordNet",
+        "Thematic Roles",
+        "Semantic Role Labelling with CRFs"
+      ],
+      "raw_text": "Shallow Parsing and Chunking, Shallow Parsing with Conditional Random Fields (CRF), Lexical Semantics, WordNet, Thematic Roles, Semantic Role Labelling with CRFs."
+    },
+    {
+      "unit_number": 4,
+      "title": "Language Modelling",
+      "hours": null,
+      "topics": [
+        "Corpus based work",
+        "Statistical Inference: n -gram Models over Sparse Data",
+        "Methodological Preliminaries",
+        "Supervised Disambiguation: Bayesian classification",
+        "An information- theoretic approach",
+        "Dictionary-Based Disambiguation: Disambiguation based on sense",
+        "Thesaurus-based disambiguation",
+        "Disambiguation based on translations in a second-language corpus"
+      ],
+      "raw_text": "Corpus based work, Statistical Inference: n -gram Models over Sparse Data, Methodological Preliminaries, Supervised Disambiguation: Bayesian classification, An information- theoretic approach, Dictionary-Based Disambiguation: Disambiguation based on sense, Thesaurus-based disambiguation, Disambiguation based on translations in a second-language corpus."
+    },
+    {
+      "unit_number": 5,
+      "title": "Probabilistic Parsing and Disambiguation",
+      "hours": null,
+      "topics": [
+        "Probabilistic Context Free Grammars and Probabilistic parsing The Probability of a String",
+        "Problems with the Inside-Outside Algorithm",
+        "Parsing for disambiguation",
+        "Treebanks",
+        "Parsing models vs. language models",
+        "Phrase structure grammars and dependency",
+        "Lexicalized models using derivational histories",
+        "Dependency-based models"
+      ],
+      "raw_text": "Probabilistic Context Free Grammars and Probabilistic parsing The Probability of a String, Problems with the Inside-Outside Algorithm, Parsing for disambiguation, Treebanks, Parsing models vs. language models, Phrase structure grammars and dependency, Lexicalized models using derivational histories, Dependency-based models."
+    },
+    {
+      "unit_number": 6,
+      "title": "NLP Applications",
+      "hours": null,
+      "topics": [
+        "Statistical Alignment and Machine Translation",
+        "Text alignment",
+        "Word alignment",
+        "Information extraction",
+        "Text mining",
+        "Information Retrieval",
+        "NL interfaces",
+        "Sentimental Analysis",
+        "Question Answering Systems",
+        "Social network analysis"
+      ],
+      "raw_text": "Statistical Alignment and Machine Translation, Text alignment, Word alignment, Information extraction, Text mining, Information Retrieval, NL interfaces, Sentimental Analysis, Question Answering Systems, Social network analysis."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}

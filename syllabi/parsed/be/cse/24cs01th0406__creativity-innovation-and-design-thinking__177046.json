@@ -1,0 +1,90 @@
+{
+  "course_slug": "creativity-innovation-and-design-thinking",
+  "course_code": "24CS01TH0406",
+  "course_name": "Creativity, Innovation & Design Thinking",
+  "source_file": "RBU-CSE-2024-25.pdf",
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "Introduction: Meaning and concept of creativity - Creativity Process- Nature and characteristics of",
+      "hours": null,
+      "topics": [
+        "creativity",
+        "Factors affecting creativity",
+        "Recognizing and avoiding mental blocks",
+        "understanding creativity from studying the profiles of most creative personalities"
+      ],
+      "raw_text": "creativity, Factors affecting creativity, Recognizing and avoiding mental blocks, understanding creativity from studying the profiles of most creative personalities."
+    },
+    {
+      "unit_number": 2,
+      "title": "Pattern Breaking: Thinking preferences. Lateral Thinking, Different techniques of creative",
+      "hours": null,
+      "topics": [
+        "problem solving- Brain storming",
+        "SCAMPER",
+        "Mind Mapping & Simulation",
+        "Metaphoric thinking",
+        "Outrageous thinking",
+        "other (new approaches"
+      ],
+      "raw_text": "problem solving- Brain storming, SCAMPER, Mind Mapping & Simulation, Metaphoric thinking, Outrageous thinking, other (new approaches)"
+    },
+    {
+      "unit_number": 3,
+      "title": "Decision and Evaluation: Focused Thinking Framework, Six Thinking Hats, Systematic logical",
+      "hours": null,
+      "topics": [
+        "thinking",
+        "Using math concepts",
+        "Eight-Dimensional (8D) Approach to Ideation: Uniqueness",
+        "Dimensionality",
+        "Directionality",
+        "Consolidation",
+        "Segmentation",
+        "Modification",
+        "Similarity",
+        "Experimentation"
+      ],
+      "raw_text": "thinking, Using math concepts, Eight-Dimensional (8D) Approach to Ideation: Uniqueness, Dimensionality, Directionality, Consolidation, Segmentation, Modification, Similarity, Experimentation"
+    },
+    {
+      "unit_number": 4,
+      "title": "Innovation: Meaning and Importance \u2014 Difference with Creativity, Invention and Discovery",
+      "hours": null,
+      "topics": [
+        "Process, Building Blocks for Innovation, Nine lessons for Innovation"
+      ],
+      "raw_text": "Process, Building Blocks for Innovation, Nine lessons for Innovation,"
+    },
+    {
+      "unit_number": 5,
+      "title": "Design Thinking: Understanding the design thinking approach, Human centered design, Case",
+      "hours": null,
+      "topics": [
+        "Studies on Innovation business ideas like Amazon",
+        "Swiggy",
+        "Red bus",
+        "Flip fart",
+        "Ola",
+        "Big Basket",
+        "methods and techniques \u2014 organizational Aspects \u2014 Economic Aspects like venture capital",
+        "angel investors \u2014 Evaluation of Effectiveness of Innovation"
+      ],
+      "raw_text": "Studies on Innovation business ideas like Amazon, Swiggy, Red bus, Flip fart, Ola, Big Basket, methods and techniques \u2014 organizational Aspects \u2014 Economic Aspects like venture capital, angel investors \u2014 Evaluation of Effectiveness of Innovation"
+    },
+    {
+      "unit_number": 6,
+      "title": "Ethical Considerations: Introduction to intellectual property rights - Patents, Copyrights\u00a9,",
+      "hours": null,
+      "topics": [
+        "Trademarks\u00ae, Trade Secret, Unfair Competition"
+      ],
+      "raw_text": "Trademarks\u00ae, Trade Secret, Unfair Competition."
+    }
+  ],
+  "program": "B. E",
+  "program_slug": "be",
+  "department": "CSE",
+  "dept_slug": "cse"
+}
