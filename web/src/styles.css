@@ -221,11 +221,10 @@ mark {
   width: 34px;
   height: 34px;
   border-radius: 9px;
-  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 58%, #8b5cf6));
-  color: var(--accent-fg);
   display: grid;
   place-items: center;
   box-shadow: var(--shadow-sm);
+  overflow: hidden;
   flex-shrink: 0;
 }
 

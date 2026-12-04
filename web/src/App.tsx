@@ -84,7 +84,7 @@ export function App() {
       .then((detail) => {
         if (!active) return;
         setCourseDetail(detail);
-        document.title = `${detail.course_name} | Campus PYQ Archive`;
+        document.title = `${detail.course_name} | RBU & RCOEM PYQ Archive`;
       })
       .catch(() => {
         if (active) setCourseDetail(null);
@@ -258,21 +258,27 @@ export function App() {
         <div className="topbar-inner">
           <div className="brand">
             <div className="brand-mark" aria-hidden="true">
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+              <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="brandGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#5b8cff" />
+                    <stop offset="100%" stopColor="#7c3aed" />
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#brandGrad)" />
+                <path
+                  d="M17 45.5V19.5A5.5 5.5 0 0 1 22.5 14H45a2 2 0 0 1 2 2v32a2 2 0 0 1-2 2H22.5a5.5 5.5 0 0 1-5.5-4.5Zm0 0A4.5 4.5 0 0 1 21.5 41H47"
+                  stroke="#ffffff"
+                  strokeWidth="3.4"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <path d="M25 22h14M25 29h10" stroke="#e2e8f0" strokeWidth="2.8" strokeLinecap="round" />
+                <circle cx="48" cy="16" r="6" fill="#34d399" stroke="#0f172a" strokeWidth="2.2" />
               </svg>
             </div>
             <div style={{ minWidth: 0 }}>
-              <h1 className="brand-title">Campus PYQ Archive</h1>
+              <h1 className="brand-title">RBU &amp; RCOEM PYQ Archive</h1>
               <p className="brand-sub tabular">
                 {catalog
                   ? `${catalog.total_courses.toLocaleString()} courses · ${catalog.total_papers.toLocaleString()} papers · ${catalog.total_questions.toLocaleString()} questions`

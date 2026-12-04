@@ -43,7 +43,7 @@ export function StarRepoButton() {
       href={REPO_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Star Campus PYQ Archive on GitHub"
+      aria-label="Star RBU & RCOEM PYQ Archive on GitHub"
       onClick={() => {
         try {
           localStorage.setItem(STARRED_KEY, "1");
